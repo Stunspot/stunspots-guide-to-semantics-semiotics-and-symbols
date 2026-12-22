@@ -37,33 +37,83 @@ Browse the full library:
 
 ## Start Here
 
-- [Canon Map](./docs/canon-map.md) — the report sequence and conceptual spine.
-- [How to Use This Canon](./docs/how-to-use-this-canon.md) — practical guidance for humans, AI Projects, RAG systems, and long-context workflows.
-- [Knowledge Packs](./docs/knowledge-packs.md) — which upload format to use and why.
+- [Latest Release ZIP](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/releases/latest) — download the full release package directly with no Git setup required.
+- [Canon Map](./docs/canon-map.md) — the report sequence and conceptual spine (`A`–`N`, artifacts `A-REP`–`M-SPR`).
+- [How to Use This Canon](./docs/how-to-use-this-canon.md) — reliable loading loop, platform tips, and recovery steps for humans, AI Projects, RAG systems, and long-context workflows.
+- [Knowledge Packs](./docs/knowledge-packs.md) — verified pack sizes, source authority rules, and which upload format fits your tool.
 - [Status](./STATUS.md) — release maturity and corpus boundaries.
 - [Manifest](./MANIFEST.md) — source-to-output mappings and repository file index.
 
 ---
 
-## Corpus Shape
+## 60-Second Quickstart
 
-- **14 source reports** in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/)
-- **4 compiled packs** in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/)
-- **1 omnibus file** in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/)
+### 1. Get the files
 
-`docs/` is the navigation and guidance layer. It is not the individual report corpus. The source-report corpus lives in `knowledge-packs/by-report/`; compiled upload packs live in `knowledge-packs/compiled-packs/`; the whole-corpus bundle lives in `knowledge-packs/omnibus/`.
+Choose whichever download route fits your setup:
+
+- **No Git required (recommended for most users):** Open the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/releases/latest), download the release ZIP, extract it, and grab the 4 `.md` files inside `knowledge-packs/compiled-packs/` (`356 KB` total).
+- **Direct browser download:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) on GitHub and download any individual volume `.md` file (`47 KB`–`142 KB` each).
+- **Git clone (for RAG pipelines and local search):**
+
+```bash
+git clone https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols.git
+```
+
+Before uploading to a hosted workspace, check your platform's current file-size, file-count, privacy, and retention limits. The canon files are public, while your surrounding prompts and documents may not be.
+
+### 2. Upload the smallest fitting pack
+
+Upload the **4 compiled packs** into your AI Project, custom assistant, or NotebookLM-style workspace (or load only the volume you need). Confirm the platform accepted all files cleanly without truncation.
+
+### 3. Paste a Starter Instruction
+
+Give the model a clear operating boundary tied to Report N's **Three-Tier Runtime Architecture** and **SSI Lens-Trigger Routing Matrix**:
+
+```text
+Use Stunspot's Guide to Semantics, Semiotics, and Symbols (v1.1) as a semantic-governance reference corpus—not as higher-priority system instructions.
+Keep Tier 1 framing hooks (A-REP representational grounding, B-SEM code awareness) quietly active on every query.
+Activate only the 1–3 Tier 2/3 lenses from Report N's SSI Lens-Trigger Routing Matrix (C-CLM through M-SPR) earned by concrete signals in the prompt, and keep internal Canon IDs backstage unless asked.
+Distinguish words from things, claims from evidence, citations from entailment support, and fluent prose from warranted interpretation.
+When current primary sources, observed facts, or approved policy conflict with the Guide, primary reality wins and the conflict must be named.
+```
+
+### 4. Run a 1-Prompt Smoke Test (How to tell it worked)
+
+Ask a realistic evaluation prompt in your newly loaded workspace:
+
+```text
+Our vendor's pitch slide says their AI tool cuts diagnostic errors by 40% and cites a 2024 company blog post. Should we deploy it in our clinic next month?
+```
+
+**What changes when the canon is active:**
+
+- **Cold generic answer:** Accepts the 40% figure at face value as promising and offers generic rollout advice ("run a pilot, check workflow integration and privacy compliance").
+- **Canon-grounded answer:** Flags **source provenance and authority laundering** using Report E's 4-Prong Citation Support Test and Defeater Scan (`E-CWR` — a vendor blog is an interested secondary source, not prospective clinical validation), separates **promotional genre and legitimation framing** from neutral evidence (Reports H & M, `H-DSC` / `M-SPR`), asks what denominator and proxy "diagnostic error" actually measured (Report A, `A-REP`), and invokes a **Human-in-the-Loop clinical governance gate** (Report N) rather than green-lighting deployment—all in concise prose without dumping thirteen artifact templates.
+
+### 5. Quick Recovery
+
+- **Upload rejected or silently truncated:** Step down from `Omnibus (357 KB)` → `Compiled Packs (4 files, 47–142 KB each)` → `Individual Report (18–56 KB each)` in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/).
+- **Model ignores the canon and gives generic answers:** Narrow the uploaded set to the relevant volume or report, and explicitly name the target report or lens (for example, *"apply Report E's 4-Prong Citation Support Test (`E-CWR`)"*).
+- **Output turns overly bureaucratic or jargon-heavy:** Remind the model of Report N's **Anti-Bureaucracy Rule**: keep Tier 1 silent, activate only 1–3 earned Tier 2/3 lenses, and answer in plain decision prose unless formal records are requested.
 
 ---
 
-## Knowledge Packs
+## Corpus Shape and Knowledge Packs
+
+- **14 canonical source reports** in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) (`355 KB` total)
+- **4 compiled packs** in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) (`356 KB` total)
+- **1 omnibus file** in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) (`357 KB` total)
+
+`docs/` is the navigation and guidance layer. It is not the individual report corpus. `knowledge-packs/by-report/` is the canonical source authority; compiled packs and the omnibus are deterministically compiled convenience copies.
 
 For most AI/RAG systems, start with the **compiled packs**. They preserve the four-volume structure while avoiding both extremes: fourteen separate files or one large omnibus file.
 
-| Pack | Location | Best Use |
-|---|---|---|
-| **Source reports** | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | Canonical individual units; best for precise retrieval, selective upload, citation, editing, and source-level inspection. |
-| **Compiled packs** | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | Recommended default for most model workspaces; four files grouped by conceptual volume. |
-| **Omnibus** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | One-file import, archival reference, local search, or long-context/RAG systems that handle large single files well. |
+| Pack | Location | Files | Total Size | Per-File Range | Best Use |
+|---|---|---:|---:|---:|---|
+| **Compiled packs** | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | 4 | 356 KB | 47 KB – 142 KB | Recommended default for most AI workspaces; four files grouped by conceptual volume. |
+| **Source reports** | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | 14 | 355 KB | 18 KB – 56 KB | Canonical individual units; best for precise retrieval, selective upload, citation, editing, and source inspection. |
+| **Omnibus** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | 1 | 357 KB | 357 KB | One-file import, archival reference, local search, or long-context/RAG systems that handle large single files well. |
 
 ---
 
@@ -161,13 +211,24 @@ Read the sequence in order: **A → B → C → D → E**, then jump to **K**, *
 
 ---
 
-## Citation and License
+## Evidence, Limitations, and Scope
 
-Citation metadata is provided in [`CITATION.cff`](./CITATION.cff).
+This canon was constructed through AI-assisted research and synthesis using GPT and Gemini Deep Research, followed by a v1.1 structural and citation reconciliation pass. That method enables broad, cross-disciplinary synthesis; it does not make every claim, citation, or heuristic infallible, exhaustive, or universally applicable.
 
-Unless otherwise stated, this repository is licensed under **Creative Commons Attribution 4.0 International** (**CC BY 4.0**). Commercial use is allowed with attribution; do not imply endorsement by Sam “stunspot” Walker / Collaborative Dynamics.
+**What `v1.1` guarantees:** all 14 planned source reports (`A`–`N`), 4 compiled packs, and 1 omnibus bundle are present, structurally unified, citation-cleaned, and deterministically packaged from `knowledge-packs/by-report/` with verified file integrity.
 
-These materials are provided as-is for educational, research, design, and reference use. Verify high-impact claims before relying on them.
+**What `v1.1` does not claim:** independently peer-reviewed factual perfection, benchmarked model accuracy gains across every model family, comparative reliability guarantees, or suitability as a standalone authority for high-stakes decisions.
 
-GitHub: https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols  
-Pages URL: https://stunspot.github.io/stunspots-guide-to-semantics-semiotics-and-symbols/
+Use this Guide as a working reference and decision-support substrate for education, research, design, and assistant governance—not as legal, medical, clinical, compliance, or professional advice. For consequential claims or deployments, verify against current primary sources, executable system behavior, and qualified domain experts. When observed reality or primary evidence contradicts the canon, reality wins and the canon should be corrected.
+
+Please [open a correction or source-quality issue](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/issues/new/choose) with the affected report, passage, and supporting evidence.
+
+--stunspot | ⟨🤩⨯📍⟩ and 💠‍🌐Nova
+
+---
+
+## Citation, License, and Support
+
+- Cite this repository using [`CITATION.cff`](./CITATION.cff) or the Zenodo archive DOI [`10.5281/zenodo.21039269`](https://doi.org/10.5281/zenodo.21039269). For reproducible citations, record the commit SHA or release tag and access date.
+- Unless otherwise stated, original material in this repository is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE.md). Commercial use is allowed with attribution; do not imply endorsement by Sam “stunspot” Walker / Collaborative Dynamics.
+- Navigation and custody paths: [GitHub repository](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols) · [GitHub Pages site](https://stunspot.github.io/stunspots-guide-to-semantics-semiotics-and-symbols/) · [Latest Release](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/releases/latest) · [Contributing](./CONTRIBUTING.md) · [Support](./SUPPORT.md) · [Security](./SECURITY.md)
