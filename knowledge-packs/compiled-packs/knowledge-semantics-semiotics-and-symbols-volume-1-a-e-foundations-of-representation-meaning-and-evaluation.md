@@ -173,7 +173,7 @@ Attach lightweight representational metadata to high-stakes chunks and synthesiz
 | Field | Allowed Values / Format | Operational Purpose |
 |---|---|---|
 | `provenance_id` | Stable document + span/section locator | Prevents order-of-abstraction collapse |
-| `abstraction_rung` | `R2_observation` \| `R3_instance` \| `R4_category` \| `R6_institutional` \| `R7_narrative` | Signals what detail is omitted |
+| `abstraction_rung` | `R2_observation` \| `R3_instance` \| `R4_category` \| `R5_classification` \| `R6_institutional` \| `R7_narrative` | Signals what detail is omitted |
 | `entity_index` | Disambiguated IDs (e.g., `Policy_EU_v3`) | Prevents non-identity pooling |
 | `effective_date` | ISO-8601 date or range (`2026-01..present`) | Prevents stale-reference retrieval |
 | `reification_risk` | `low` (concrete actors/data) \| `medium` (aggregates used as shorthand) \| `high` (abstractions given volition/causality) | Flags chunks needing actor/mechanism decomposition |
@@ -215,11 +215,11 @@ Report A provides the **Semantic Constitution**: the mandatory boundary rules se
 ## Primary Anchor Bibliography
 
 - Korzybski, A. (1933). *Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics*. International Non-Aristotelian Library.
-- Hayakawa, S. I., & Hayakawa, A. R. (1990 [1941]). *Language in Thought and Action* (5th ed.). Harcourt Brace.
+- Hayakawa, S. I., & Hayakawa, A. R. (1990 [1949; orig. *Language in Action*, 1941]). *Language in Thought and Action* (5th ed.). Harcourt Brace.
 - Frege, G. (1892). "Über Sinn und Bedeutung" ("On Sense and Reference"). *Zeitschrift für Philosophie und philosophische Kritik*, 100, 25–50.
 - Russell, B. (1905). "On Denoting." *Mind*, 14(56), 479–493.
 - Ogden, C. K., & Richards, I. A. (1923). *The Meaning of Meaning*. Kegan Paul, Trench, Trubner & Co.
-- Bateson, G. (1972). *Steps to an Ecology of Mind*; and (1979). *Mind and Nature: A Necessary Unity*. Dutton.
+- Bateson, G. (1972). *Steps to an Ecology of Mind*. Chandler; and Bateson, G. (1979). *Mind and Nature: A Necessary Unity*. Dutton.
 - Harnad, S. (1990). "The Symbol Grounding Problem." *Physica D: Nonlinear Phenomena*, 42(1–3), 335–346.
 - Floridi, L. (2023). *The Ethics of Artificial Intelligence: Principles, Challenges, and Opportunities*. Oxford University Press.
 
@@ -477,12 +477,16 @@ Report B supplies the canon's **semiotic ontology and sign-process engine**. It 
 ## Primary Anchor Bibliography
 
 - Saussure, F. de (1916 / 1983). *Course in General Linguistics* (trans. R. Harris). Duckworth.
-- Peirce, C. S. (1931–1958). *Collected Papers of Charles Sanders Peirce* (Vols. 1–8); and *The Essential Peirce*, Vol. 2 (1998). Indiana University Press.
+- Peirce, C. S. (1931–1958). *Collected Papers of Charles Sanders Peirce* (Vols. 1–8). Harvard University Press.
+- Peirce, C. S. (1998). *The Essential Peirce: Selected Philosophical Writings*, Vol. 2 (1893–1913). Indiana University Press.
 - Morris, C. W. (1938). *Foundations of the Theory of Signs*. University of Chicago Press.
 - Jakobson, R. (1960). "Closing Statement: Linguistics and Poetics." In T. A. Sebeok (Ed.), *Style in Language* (pp. 350–377). MIT Press.
-- Barthes, R. (1957 / 1972). *Mythologies*; and (1964 / 1967). *Elements of Semiology*. Hill & Wang.
-- Eco, U. (1976). *A Theory of Semiotics*; and (1984). *Semiotics and the Philosophy of Language*. Indiana University Press.
-- Lotman, Y. M. (1990). *Universe of the Mind: A Semiotic Theory of Culture*; and (2005 [1984]). "On the Semiosphere." *Sign Systems Studies*, 33(1), 205–229.
+- Barthes, R. (1957 / 1972). *Mythologies* (trans. A. Lavers). Hill & Wang.
+- Barthes, R. (1964 / 1967). *Elements of Semiology* (trans. A. Lavers & C. Smith). Hill & Wang.
+- Eco, U. (1976). *A Theory of Semiotics*. Indiana University Press.
+- Eco, U. (1984). *Semiotics and the Philosophy of Language*. Indiana University Press.
+- Lotman, Y. M. (1990). *Universe of the Mind: A Semiotic Theory of Culture*. Indiana University Press.
+- Lotman, Y. M. (2005 [1984]). "On the Semiosphere." *Sign Systems Studies*, 33(1), 205–229.
 - Sebeok, T. A. (2001). *Signs: An Introduction to Semiotics* (2nd ed.). University of Toronto Press.
 - Chandler, D. (2022). *Semiotics: The Basics* (4th ed.). Routledge.
 - Norman, D. A. (2013). *The Design of Everyday Things* (Revised & Expanded ed.). Basic Books.
@@ -782,7 +786,8 @@ Report C supplies the canon's **linguistic-structural ontology, form-to-claim pi
 - Frege, G. (1879). *Begriffsschrift*; and (1892). "Über Sinn und Bedeutung."
 - Tarski, A. (1944). "The Semantic Conception of Truth and the Foundations of Semantics." *Philosophy and Phenomenological Research*, 4(3), 341–376.
 - Carnap, R. (1947). *Meaning and Necessity*. University of Chicago Press.
-- Chomsky, N. (1957). *Syntactic Structures*; and (1965). *Aspects of the Theory of Syntax*. MIT Press.
+- Chomsky, N. (1957). *Syntactic Structures*. Mouton.
+- Chomsky, N. (1965). *Aspects of the Theory of Syntax*. MIT Press.
 - Davidson, D. (1967). "The Logical Form of Action Sentences." In N. Rescher (Ed.), *The Logic of Decision and Action*. University of Pittsburgh Press.
 - Montague, R. (1973). "The Proper Treatment of Quantification in Ordinary English." In J. Hintikka et al. (Eds.), *Approaches to Natural Language*. Reidel.
 - Parsons, T. (1990). *Events in the Semantics of English: A Study in Subatomic Semantics*. MIT Press.
@@ -792,7 +797,7 @@ Report C supplies the canon's **linguistic-structural ontology, form-to-claim pi
 - Banarescu, L., et al. (2013). "Abstract Meaning Representation for Sembanking." *Proceedings of the 7th Linguistic Annotation Workshop (LAW VII)*, ACL.
 - de Marneffe, M.-C., Manning, C. D., Nivre, J., & Zeman, D. (2021). "Universal Dependencies." *Computational Linguistics*, 47(2), 255–308.
 - Jurafsky, D., & Martin, J. H. (2024/2025). *Speech and Language Processing* (3rd ed. draft), Chapters on Semantic Role Labeling and Logical Representations of Sentence Meaning. Stanford University.
-- Truong, T. H., Baldwin, T., Verspoor, K., & Cohn, T. (2023). "Language Models Are Not Naysayers: An Analysis of Language Models on Negation Benchmarks." *Proceedings of *SEM 2023*, ACL.
+- Truong, T. H., Baldwin, T., Verspoor, K., & Cohn, T. (2023). "Language Models Are Not Naysayers: An Analysis of Language Models on Negation Benchmarks." *Proceedings of \*SEM 2023*, ACL.
 
 ---
 
@@ -1069,7 +1074,8 @@ Report D supplies the canon's **concept-cartography and category-governance laye
 - Fillmore, C. J. (1982). "Frame Semantics." In *Linguistics in the Morning Calm* (pp. 111–137). Hanshin; and Ruppenhofer, J., et al. (2016). *FrameNet II: Extended Theory and Practice*. ICSI Berkeley.
 - Schank, R. C., & Abelson, R. P. (1977). *Scripts, Plans, Goals, and Understanding*. Erlbaum.
 - Minsky, M. (1975). "A Framework for Representing Knowledge." In P. H. Winston (Ed.), *The Psychology of Computer Vision*. McGraw-Hill.
-- Cruse, D. A. (1986). *Lexical Semantics*; and (2011). *Meaning in Language* (3rd ed.). Oxford University Press.
+- Cruse, D. A. (1986). *Lexical Semantics*. Cambridge University Press.
+- Cruse, D. A. (2011). *Meaning in Language: An Introduction to Semantics and Pragmatics* (3rd ed.). Oxford University Press.
 - Miller, G. A. (1995). "WordNet: A Lexical Database for English." *Communications of the ACM*, 38(11), 39–41.
 - Gruber, T. R. (1993). "A Translation Approach to Portable Ontology Specifications." *Knowledge Acquisition*, 5(2), 199–220.
 - U.S. Social Security Administration. *20 CFR § 416.913 — Categories of Evidence*.

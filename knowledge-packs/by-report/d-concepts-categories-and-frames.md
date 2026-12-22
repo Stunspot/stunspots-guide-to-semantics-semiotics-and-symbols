@@ -271,7 +271,8 @@ Report D supplies the canon's **concept-cartography and category-governance laye
 - Fillmore, C. J. (1982). "Frame Semantics." In *Linguistics in the Morning Calm* (pp. 111–137). Hanshin; and Ruppenhofer, J., et al. (2016). *FrameNet II: Extended Theory and Practice*. ICSI Berkeley.
 - Schank, R. C., & Abelson, R. P. (1977). *Scripts, Plans, Goals, and Understanding*. Erlbaum.
 - Minsky, M. (1975). "A Framework for Representing Knowledge." In P. H. Winston (Ed.), *The Psychology of Computer Vision*. McGraw-Hill.
-- Cruse, D. A. (1986). *Lexical Semantics*; and (2011). *Meaning in Language* (3rd ed.). Oxford University Press.
+- Cruse, D. A. (1986). *Lexical Semantics*. Cambridge University Press.
+- Cruse, D. A. (2011). *Meaning in Language: An Introduction to Semantics and Pragmatics* (3rd ed.). Oxford University Press.
 - Miller, G. A. (1995). "WordNet: A Lexical Database for English." *Communications of the ACM*, 38(11), 39–41.
 - Gruber, T. R. (1993). "A Translation Approach to Portable Ontology Specifications." *Knowledge Acquisition*, 5(2), 199–220.
 - U.S. Social Security Administration. *20 CFR § 416.913 — Categories of Evidence*.

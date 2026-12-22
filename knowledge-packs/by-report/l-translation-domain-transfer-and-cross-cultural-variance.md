@@ -218,4 +218,4 @@ Report L gives the SSI canon its **meaning-transfer and interoperability layer**
 - ISO 704 (2022). *Terminology Work — Principles and Methods*. International Organization for Standardization.
 - W3C (2009). *SKOS Simple Knowledge Organization System Reference*; and Matentzoglu, N., et al. (2022). "A Simple Standard for Sharing Ontological Mappings (SSSOM)." *Database*, baac035.
 - République Française (2016). *Ordonnance n° 2016-131 du 10 février 2016 portant réforme du droit des contrats* (reform abolishing *cause* in the French Civil Code).
-- Berlin knee-prosthesis translation incident (2006–2007): documented in medical-device safety and translation-risk literature (e.g., *BMJ* / *Der Spiegel* / ISO 17100 risk analyses, 47 patients at St. Hedwig Hospital).
+- Fakler, J. K. M., Robinson, Y., Heyde, C. E., & John, T. (2007). "Errors in handling and manufacturing of orthopaedic implants: the tip of the iceberg of an unrecognized system problem?" *Patient Safety in Surgery*, 1, 5 (primary clinical report documenting the 47-patient Berlin knee-prosthesis mistranslation incident).

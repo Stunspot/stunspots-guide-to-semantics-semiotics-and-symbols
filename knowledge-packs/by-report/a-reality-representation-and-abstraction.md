@@ -163,7 +163,7 @@ Attach lightweight representational metadata to high-stakes chunks and synthesiz
 | Field | Allowed Values / Format | Operational Purpose |
 |---|---|---|
 | `provenance_id` | Stable document + span/section locator | Prevents order-of-abstraction collapse |
-| `abstraction_rung` | `R2_observation` \| `R3_instance` \| `R4_category` \| `R6_institutional` \| `R7_narrative` | Signals what detail is omitted |
+| `abstraction_rung` | `R2_observation` \| `R3_instance` \| `R4_category` \| `R5_classification` \| `R6_institutional` \| `R7_narrative` | Signals what detail is omitted |
 | `entity_index` | Disambiguated IDs (e.g., `Policy_EU_v3`) | Prevents non-identity pooling |
 | `effective_date` | ISO-8601 date or range (`2026-01..present`) | Prevents stale-reference retrieval |
 | `reification_risk` | `low` (concrete actors/data) \| `medium` (aggregates used as shorthand) \| `high` (abstractions given volition/causality) | Flags chunks needing actor/mechanism decomposition |
@@ -205,10 +205,10 @@ Report A provides the **Semantic Constitution**: the mandatory boundary rules se
 ## Primary Anchor Bibliography
 
 - Korzybski, A. (1933). *Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics*. International Non-Aristotelian Library.
-- Hayakawa, S. I., & Hayakawa, A. R. (1990 [1941]). *Language in Thought and Action* (5th ed.). Harcourt Brace.
+- Hayakawa, S. I., & Hayakawa, A. R. (1990 [1949; orig. *Language in Action*, 1941]). *Language in Thought and Action* (5th ed.). Harcourt Brace.
 - Frege, G. (1892). "Über Sinn und Bedeutung" ("On Sense and Reference"). *Zeitschrift für Philosophie und philosophische Kritik*, 100, 25–50.
 - Russell, B. (1905). "On Denoting." *Mind*, 14(56), 479–493.
 - Ogden, C. K., & Richards, I. A. (1923). *The Meaning of Meaning*. Kegan Paul, Trench, Trubner & Co.
-- Bateson, G. (1972). *Steps to an Ecology of Mind*; and (1979). *Mind and Nature: A Necessary Unity*. Dutton.
+- Bateson, G. (1972). *Steps to an Ecology of Mind*. Chandler; and Bateson, G. (1979). *Mind and Nature: A Necessary Unity*. Dutton.
 - Harnad, S. (1990). "The Symbol Grounding Problem." *Physica D: Nonlinear Phenomena*, 42(1–3), 335–346.
 - Floridi, L. (2023). *The Ethics of Artificial Intelligence: Principles, Challenges, and Opportunities*. Oxford University Press.

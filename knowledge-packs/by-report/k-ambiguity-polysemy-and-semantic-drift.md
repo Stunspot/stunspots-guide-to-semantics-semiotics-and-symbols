@@ -51,8 +51,9 @@ Dictionaries are **weather reports**, not permanent statutes. Meanings migrate s
 
 | Mechanism | Direction of Shift | Classic Historical Example | Modern / Digital Example |
 |---|---|---|---|
-| **Broadening (Generalization)** | Specific → General | *Holiday* (holy day → any vacation day); *Arrive* (reach shore → reach any destination) | *Mouse* (rodent → pointing device); *Cloud* (weather → distributed compute) |
-| **Narrowing (Specialization)** | General → Specific | *Meat* (any solid food → animal flesh); *Deer* (any wild animal → Cervidae) | *Desktop* (physical desk surface → OS workspace) |
+| **Broadening (Generalization)** | Specific → General | *Holiday* (holy day → any vacation day); *Arrive* (reach shore → reach any destination) | *Google* (brand name → generic web search); *Podcast* (iPod broadcast → any episodic digital audio) |
+| **Narrowing (Specialization)** | General → Specific | *Meat* (any solid food → animal flesh); *Deer* (any wild animal → Cervidae) | *Tablet* (any flat slab → touchscreen mobile computer); *Feed* (any supply → algorithmic content stream) |
+| **Metaphorical Extension / Blend** | Source Domain → Target Domain | *Foot* (body part → base of mountain) | *Mouse* (rodent → pointing device); *Cloud* (weather → distributed compute); *Desktop* (desk surface → GUI workspace, cf. Report G double-scope blend) |
 | **Amelioration** | Negative/Neutral → Positive | *Nice* (foolish/ignorant → pleasant); *Knight* (servant/boy → noble warrior) | *Sick / Wicked* (slang amelioration to *"impressive"*) |
 | **Pejoration** | Positive/Neutral → Negative | *Silly* (blessed/happy → foolish); *Villain* (farm worker → scoundrel) | *Spam* (canned pork brand → unsolicited junk messages via metaphorical extension + pejoration) |
 | **Semantic Bleaching** | Concrete/Contentful → Abstract/Grammatical | *Going to* (physical motion → future tense marker); *Very* (truly → generic intensifier) | *Literally* (strictly factual → emphatic intensifier) |
@@ -243,7 +244,8 @@ Report K gives the canon its **semantic-instability layer**. It turns ambiguity,
 - Pustejovsky, J. (1995). *The Generative Lexicon*. MIT Press.
 - Traugott, E. C., & Dasher, R. B. (2002). *Regularity in Semantic Change*. Cambridge University Press.
 - Wilson, D., & Sperber, D. (2012). *Meaning and Relevance*. Cambridge University Press; and Carston, R. (2002). *Thoughts and Utterances*. Blackwell.
-- Pinker, S. (1994). *The Language Instinct* (on the euphemism treadmill); and Allan, K., & Burridge, K. (2006). *Forbidden Words: Taboo and the Censoring of Language*. Cambridge University Press.
+- Pinker, S. (1994, April 5). "The Game of the Name." *The New York Times*; and Pinker, S. (2002). *The Blank Slate: The Modern Denial of Human Nature*. Viking (popularizing the "euphemism treadmill").
+- Allan, K., & Burridge, K. (2006). *Forbidden Words: Taboo and the Censoring of Language*. Cambridge University Press.
 - Dummett, M. (1973). *Frege: Philosophy of Language*; and Jeshion, R. (2020). "Pride and Prejudiced: On the Reclamation of Slurs." *Grazer Philosophische Studien*, 97(1), 106–137.
 - Williamson, T. (1994). *Vagueness*. Routledge; and *TSC Industries, Inc. v. Northway, Inc.*, 426 U.S. 438 (1976) (Reasonable Investor materiality standard).
 - Navigli, R. (2009). "Word Sense Disambiguation: A Survey." *ACM Computing Surveys*, 41(2), 1–69.

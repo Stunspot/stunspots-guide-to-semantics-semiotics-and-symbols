@@ -914,5 +914,5 @@ A ridiculous species. A useful report.
 - Geertz, C. (1973). *The Interpretation of Cultures*. Basic Books.
 - Anderson, B. (1983 / 2006). *Imagined Communities: Reflections on the Origin and Spread of Nationalism*. Verso.
 - Collins, R. (2004). *Interaction Ritual Chains*. Princeton University Press.
-- Shifman, L. (2013). *Memes in Digital Culture*. MIT Press.
+- Shifman, L. (2014). *Memes in Digital Culture*. MIT Press.
 - Bourdieu, P. (1991). *Language and Symbolic Power*. Harvard University Press.

@@ -86,12 +86,12 @@ The execution layer separates **routing** (deciding which tools and SSI lenses a
 | Negations (`not`, `unless`, `except`), modals (`shall`, `may`), passive voice | **`C-CLM` (Report C)** | Extract predicate-argument frame; lock polarity, modal strength, and exception guards. |
 | Classification dispute, statutory/clinical/policy eligibility | **`D-CAT` (Report D)** | Name active governance plane; override folk prototypes with dated formal rules. |
 | Causal claims, conflicting sources, stale dates, high-stakes facts | **`E-CWR` (Report E)** | Run 4-prong Citation Support Test + Defeater Scan; calibrate with WEP + Analytic Confidence. |
-| Indirect request, `"yesterday/here/this"`, loaded `"why did..."` question, hesitation | **`F-PCR` / `F-DRR` / `F-PL` (Report F)** | Answer illocutionary move; anchor deictics to exact doc dates; challenge false presuppositions. |
+| Indirect request, `"yesterday/here/this"`, loaded `"why did..."` question, hesitation | **`F-PCR` / `F-DRR` / `F-UFP` / `F-PL` (Report F)** | Answer illocutionary move; anchor deictics to exact doc dates; challenge false presuppositions. |
 | Load-bearing analogy, `"the market/AI decided"`, `"technical debt"` | **`G-MET` (Report G)** | Run 6-step Metaphorical Entailment Test; expose breaking point and hidden agency. |
 | Policy/PR/advocacy/media text, `"community has spoken"`, legitimacy claims | **`H-DSC` (Report H)** | Identify genre and legitimation strategy; avoid both credulity and suspicion theater. |
 | Flags, badges, checkmarks, rituals, myths, taboos, viral memes | **`I-SYM` (Report I)** | Run symbolic-function analysis *before* factual assessment; check intensity (1–9) & drift. |
 | Charts, diagrams, UI screenshots, cookie modals, synthetic media | **`J-MMW` (Report J)** | Inspect pixels/axes *first* before text captions; check Lie Factor, dark patterns, C2PA. |
-| Polysemous/drifted terms, slurs/reclaimed words, euphemisms, `"material"` | **`K-SNS` / `K-DRF` / `K-REC` (Report K)** | Index sense by date, domain, and speaker position; freeze terms against glosslighting. |
+| Polysemous/drifted terms, slurs/reclaimed words, euphemisms, `"material"` | **`K-SNS` / `K-DRF` / `K-EUP` / `K-REC` (Report K)** | Index sense by date, domain, and speaker position; unpack euphemisms; freeze terms against glosslighting. |
 | Cross-lingual, legal/medical simplification, schema alignment | **`L-TRN` / `L-RES` (Report L)** | Apply Skopos + risk gate; preserve modality; name untranslatable residue & SKOS match type. |
 | Suspected manipulation, retrieval decoy, poisoning, sycophancy pressure | **`M-SPR` / `M-LOF` (Report M)** | Locate failing layer; separate mechanism from motive; apply targeted repair. |
 

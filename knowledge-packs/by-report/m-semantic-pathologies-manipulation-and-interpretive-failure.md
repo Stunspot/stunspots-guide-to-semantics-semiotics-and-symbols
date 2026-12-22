@@ -36,7 +36,16 @@ Report M is a cross-layer forensic overlay built directly on Reports A–L:
 | **Category Error** | Assigning properties of one ontological class to another (*"RAG output = primary observation"*). | Category (D) | Reclassify by generative mechanism and controlling governance plane. |
 | **Abstraction Collapse** | Smashing rungs together—treating one anecdote as a base rate or a summary as line-item truth. | Representation (A) | Restore rung separation; require sampling/base rates or Rung 2–3 specifics. |
 
-### Layer 2: Propositional & Warrant Pathologies (Reports C & E)
+### Layer 2: Sign-Relation, Code & Semiosis Pathologies (Report B)
+
+| Malfunction | Mechanism | Detection Evidence | Targeted Repair Move |
+|---|---|---|---|
+| **Wrong-Code Decoding** | Reading a specialized signifier under the wrong community's code. | Legal, clinical, or subcultural sign read under casual literal norms. | Identify the active code (`B-SEM`) and interpretive community before decoding. |
+| **False / Broken Index** | Citation coordinate, link, or metadata pointer fails to resolve to a real target. | Missing line/section, dead anchor, or coordinate points to unrelated text. | Re-verify exact span coordinates and restore indexical integrity. |
+| **Symbol / Referent Collapse** | Treating a conventional badge or mark as intrinsic merit or causal proof. | Paid verification badge or logo treated as empirical expertise. | Separate issuer convention from independent evidentiary warrant (Report E). |
+| **Connotation Leakage** | Silently carrying loaded second-order associations from source prose into neutral output. | Biased epithets or mythic phrasing echoed without attribution. | Attribute loaded phrasing to its source or rewrite denotatively. |
+
+### Layer 3: Propositional & Warrant Pathologies (Reports C & E)
 
 | Malfunction | Mechanism | Detection Evidence | Targeted Repair Move |
 |---|---|---|---|
@@ -46,19 +55,19 @@ Report M is a cross-layer forensic overlay built directly on Reports A–L:
 | **Attribution Loss** | Dropping *"Source X alleged"* or publication dates from retrieved quotes. | Unsourced assertive prose; dangling deictics (*"recently"*). | Re-attach source attribution, date, and epistemic posture. |
 | **Legitimacy Laundering** | Borrowing scientific, legal, or journalistic aesthetics without their methods. | Genre mimicry (whitepaper layout, faux peer review) masking promotional claims. | Decouple aesthetic authority from independent evidential warrant. |
 
-### Layer 3: Pragmatic & Cognitive Pathologies (Reports F & G)
+### Layer 4: Pragmatic & Cognitive Pathologies (Reports F & G)
 
 - **Presupposition Traps:** Smuggling contested claims into `"why"` / `"how"` / change-of-state questions (*"How should we fix your team's chronic incompetence?"*). Direct answers quietly accommodate the smuggled premise. **Repair:** Surface and separate the presupposition before addressing the question.
 - **Framing Traps:** Selecting one narrow problem definition while hiding structural alternatives (e.g., framing systemic failures purely as individual willpower). **Repair:** Run **frame comparison**—name what the frame foregrounds, what it hides, and at least one competing frame.
 - **Metaphor Overextension & Literalization:** Carrying source-domain inferences past their breaking point (e.g., projecting biological intention onto neural weights). **Repair:** Execute the Metaphorical Entailment Test (`G-MET`) to name the exact breaking point.
 
-### Layer 4: Discursive & Symbolic Pathologies (Reports H & I)
+### Layer 5: Discursive & Symbolic Pathologies (Reports H & I)
 
 - **Propaganda & Epistemically Disabling Ideology (Jason Stanley):** Propaganda does not require outright falsehood; it routinely bypasses rational evaluation by appealing to genuine ideals (*freedom*, *safety*, *merit*) while mobilizing flawed ideological frames, selective salience, repetition/fluency effects, or coded exclusionary terms that erode deliberation.
 - **Ideological Naturalization:** Presenting contingent institutional choices (*"prices have to rise"*, *"technology demands"*) as immutable laws of nature. **Repair:** **Denaturalize**—name the historical policy, business choice, or design alternative.
 - **Bleached Ritual / Symbolic Misfire:** Performing the surface choreography of accountability (a PR apology, a compliance badge, a "listening session") divorced from material restitution or behavioral change. **Repair:** Measure symbolic performance separately from concrete behavioral repair.
 
-### Layer 5: Multimodal & Interface Semiotics Pathologies (Report J)
+### Layer 6: Multimodal & Interface Semiotics Pathologies (Report J)
 
 - **Visual Warrant Distortion:** Truncated Y-axes, nonlinear scales, base-rate omissions, area-encoded 1D values, and selective color emphasis making negligible shifts look catastrophic or dramatic. **Repair:** Run a **mode-integrity check**—read raw numbers off the axes and recompute percentage/base-rate reality independently of visual drama.
 - **Dark Patterns in Interface Semiotics:** Deliberate weaponization of UI signifiers across five core families:
@@ -71,7 +80,7 @@ Report M is a cross-layer forensic overlay built directly on Reports A–L:
 | **Forced Action** | Blocking an unrelated user task until user grants data/account consent. | Core feature gated behind unrelated marketing opt-in. | Decouple unrelated consents from primary utility. |
 | **Nagging** | Repeatedly re-prompting after an explicit refusal. | Modal reappears immediately after `"No thanks"`. | Honor dismissal persistently. |
 
-### Layer 6: Instability & Transfer Pathologies (Reports K & L)
+### Layer 7: Instability & Transfer Pathologies (Reports K & L)
 
 - **Strategic Equivocation & Glosslighting:** Sliding a term (`agent`, `safe`, `open-source`, `verified`) between a narrow technical spec and a sweeping colloquial promise mid-argument. **Repair:** Freeze one explicit operational definition and test whether the conclusion survives.
 - **Euphemism Laundering:** Stripping agency and harm via bleached institutional nouns (*"collateral damage"*, *"downsizing"*, *"incident"*). **Repair:** Translate back to Rung 2–3 observable actions and affected parties.
@@ -114,6 +123,7 @@ Generative AI and retrieval pipelines introduce distinct synthetic failure modes
 
 - Is an aggregate, metric, or model treated as a sentient actor? → **Representation (A): Reification**
 - Is a narrow test score treated as general real-world competence? → **Representation/Category (A/D): Map/Territory & Abstraction Collapse**
+- Is a badge, term of art, or loaded connotation decoded under the wrong code or broken pointer? → **Sign/Code (B): Wrong-Code Decoding / False Index / Connotation Leakage**
 - Did a negation, modal (`may`/`must`), or `unless` guard disappear? → **Structure (C): Structural Distortion**
 - Does the citation share topic words without entailing the claim? → **Warrant (E): Citation Theater / Retrieval Decoy**
 - Is an unproven premise smuggled inside a `"why"` or `"how"` question? → **Pragmatics (F): Presupposition Trap**
@@ -202,5 +212,6 @@ Report M gives the canon its **forensic pathology lab**, unifying every failure 
 - Gray, C. M., Kou, Y., Battles, B., Hoggatt, J., & Toombs, A. L. (2018). "The Dark (Patterns) Side of UX Design." *Proceedings of CHI 2018*, ACM; and Mathur, A., Mayer, J., & Kshirsagar, M. (2021). "What Makes a Dark Pattern... Dark?" *Proceedings of CHI 2021*, ACM.
 - Brignull, H. (2023). *Deceptive Patterns*. Testimonium.
 - Sharma, M., et al. (2024). "Towards Understanding Sycophancy in Language Models." *ICLR 2024*.
-- Zou, W., Geng, R., Wang, B., & Jia, J. (2024). "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models." *USENIX Security 2025 / arXiv:2402.07867*.
-- Perez, E., & Ribeiro, I. (2022) / Wei, A., Haghtalab, N., & Steinhardt, J. (2023). "Jailbroken: How Does LLM Safety Training Fail?" *NeurIPS 2023*.
+- Zou, W., Geng, R., Wang, B., & Jia, J. (2025 [arXiv:2402.07867]). "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models." *Proceedings of USENIX Security 2025*.
+- Perez, F., & Ribeiro, I. (2022). "Ignore Previous Prompt: Attack Techniques For Language Models." *NeurIPS ML Safety Workshop 2022* (`arXiv:2211.09527`).
+- Wei, A., Haghtalab, N., & Steinhardt, J. (2023). "Jailbroken: How Does LLM Safety Training Fail?" *Advances in Neural Information Processing Systems (NeurIPS 2023)*.

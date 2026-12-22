@@ -291,7 +291,8 @@ Report C supplies the canon's **linguistic-structural ontology, form-to-claim pi
 - Frege, G. (1879). *Begriffsschrift*; and (1892). "Über Sinn und Bedeutung."
 - Tarski, A. (1944). "The Semantic Conception of Truth and the Foundations of Semantics." *Philosophy and Phenomenological Research*, 4(3), 341–376.
 - Carnap, R. (1947). *Meaning and Necessity*. University of Chicago Press.
-- Chomsky, N. (1957). *Syntactic Structures*; and (1965). *Aspects of the Theory of Syntax*. MIT Press.
+- Chomsky, N. (1957). *Syntactic Structures*. Mouton.
+- Chomsky, N. (1965). *Aspects of the Theory of Syntax*. MIT Press.
 - Davidson, D. (1967). "The Logical Form of Action Sentences." In N. Rescher (Ed.), *The Logic of Decision and Action*. University of Pittsburgh Press.
 - Montague, R. (1973). "The Proper Treatment of Quantification in Ordinary English." In J. Hintikka et al. (Eds.), *Approaches to Natural Language*. Reidel.
 - Parsons, T. (1990). *Events in the Semantics of English: A Study in Subatomic Semantics*. MIT Press.
@@ -301,4 +302,4 @@ Report C supplies the canon's **linguistic-structural ontology, form-to-claim pi
 - Banarescu, L., et al. (2013). "Abstract Meaning Representation for Sembanking." *Proceedings of the 7th Linguistic Annotation Workshop (LAW VII)*, ACL.
 - de Marneffe, M.-C., Manning, C. D., Nivre, J., & Zeman, D. (2021). "Universal Dependencies." *Computational Linguistics*, 47(2), 255–308.
 - Jurafsky, D., & Martin, J. H. (2024/2025). *Speech and Language Processing* (3rd ed. draft), Chapters on Semantic Role Labeling and Logical Representations of Sentence Meaning. Stanford University.
-- Truong, T. H., Baldwin, T., Verspoor, K., & Cohn, T. (2023). "Language Models Are Not Naysayers: An Analysis of Language Models on Negation Benchmarks." *Proceedings of *SEM 2023*, ACL.
+- Truong, T. H., Baldwin, T., Verspoor, K., & Cohn, T. (2023). "Language Models Are Not Naysayers: An Analysis of Language Models on Negation Benchmarks." *Proceedings of \*SEM 2023*, ACL.

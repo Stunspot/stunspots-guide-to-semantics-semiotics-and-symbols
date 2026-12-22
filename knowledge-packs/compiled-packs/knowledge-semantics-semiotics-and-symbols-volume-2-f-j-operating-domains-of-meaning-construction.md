@@ -272,7 +272,8 @@ Report F opens Volume II with **interactional competence**. It equips assistants
 ## Primary Anchor Bibliography
 
 - Austin, J. L. (1962). *How to Do Things with Words*. Oxford University Press.
-- Searle, J. R. (1969). *Speech Acts: An Essay in the Philosophy of Language*; and (1975). "Indirect Speech Acts." Cambridge University Press.
+- Searle, J. R. (1969). *Speech Acts: An Essay in the Philosophy of Language*. Cambridge University Press.
+- Searle, J. R. (1975). "Indirect Speech Acts." In P. Cole & J. L. Morgan (Eds.), *Syntax and Semantics, Vol. 3: Speech Acts* (pp. 59–82). Academic Press (reprinted in *Expression and Meaning*, Cambridge University Press, 1979).
 - Grice, H. P. (1975). "Logic and Conversation." In P. Cole & J. L. Morgan (Eds.), *Syntax and Semantics, Vol. 3: Speech Acts* (pp. 41–58). Academic Press.
 - Horn, L. R. (1984). "Toward a New Taxonomy for Pragmatic Inference: Q-Based and R-Based Implicature." In D. Schiffrin (Ed.), *Meaning, Form, and Use in Context*. Georgetown University Press.
 - Sperber, D., & Wilson, D. (1995 [1986]). *Relevance: Communication and Cognition* (2nd ed.). Blackwell.
@@ -280,7 +281,8 @@ Report F opens Volume II with **interactional competence**. It equips assistants
 - Stalnaker, R. (2002). "Common Ground." *Linguistics and Philosophy*, 25(5–6), 701–721.
 - Kaplan, D. (1989). "Demonstratives." In J. Almog et al. (Eds.), *Themes from Kaplan*. Oxford University Press.
 - Levinson, S. C. (1983). *Pragmatics*. Cambridge University Press.
-- Goffman, E. (1967). *Interaction Ritual*; and (1981). *Forms of Talk*. University of Pennsylvania Press.
+- Goffman, E. (1967). *Interaction Ritual: Essays on Face-to-Face Behavior*. Anchor Books / Doubleday.
+- Goffman, E. (1981). *Forms of Talk*. University of Pennsylvania Press.
 - Brown, P., & Levinson, S. C. (1987). *Politeness: Some Universals in Language Usage*. Cambridge University Press.
 - Sacks, H., Schegloff, E. A., & Jefferson, G. (1974). "A Simplest Systematics for the Organization of Turn-Taking for Conversation." *Language*, 50(4), 696–735; and Schegloff, E. A. (2007). *Sequence Organization in Interaction*. Cambridge University Press.
 
@@ -1653,7 +1655,7 @@ A ridiculous species. A useful report.
 - Geertz, C. (1973). *The Interpretation of Cultures*. Basic Books.
 - Anderson, B. (1983 / 2006). *Imagined Communities: Reflections on the Origin and Spread of Nationalism*. Verso.
 - Collins, R. (2004). *Interaction Ritual Chains*. Princeton University Press.
-- Shifman, L. (2013). *Memes in Digital Culture*. MIT Press.
+- Shifman, L. (2014). *Memes in Digital Culture*. MIT Press.
 - Bourdieu, P. (1991). *Language and Symbolic Power*. Harvard University Press.
 
 ---

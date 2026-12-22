@@ -1,6 +1,6 @@
 # Stunspot's Guide to Semantics, Semiotics, and Symbols — Complete Omnibus
 
-## Volume 1. A-E — Foundations of Representation, Meaning, and Evaluation
+**Volume 1. A-E — Foundations of Representation, Meaning, and Evaluation**
 
 - [A. Reality, Representation & Abstraction](#a-reality-representation--abstraction)
 - [B. Sign-Relations, Codes & Semiosis](#b-sign-relations-codes--semiosis)
@@ -8,7 +8,7 @@
 - [D. Concepts, Categories & Frames](#d-concepts-categories--frames)
 - [E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)
 
-## Volume 2. F-J — Operating Domains of Meaning Construction
+**Volume 2. F-J — Operating Domains of Meaning Construction**
 
 - [F. Context, Intention & Pragmatic Inference](#f-context-intention--pragmatic-inference)
 - [G. Metaphor, Embodiment & Cognitive Models](#g-metaphor-embodiment--cognitive-models)
@@ -16,19 +16,19 @@
 - [I. Symbolic Culture, Myth, Ritual & Memetics](#i-symbolic-culture-myth-ritual--memetics)
 - [J. Multimodal Signs & Interface Symbolics](#j-multimodal-signs--interface-symbolics)
 
-## Volume 3. K-L — Constraint, Instability, and Translation Layers
+**Volume 3. K-L — Constraint, Instability, and Translation Layers**
 
 - [K. Ambiguity, Polysemy & Semantic Drift](#k-ambiguity-polysemy--semantic-drift)
 - [L. Translation, Domain Transfer & Cross-Cultural Variance](#l-translation-domain-transfer--cross-cultural-variance)
 
-## Volume 4. M-N — Failure Diagnosis, Manipulation, and Implementation
+**Volume 4. M-N — Failure Diagnosis, Manipulation, and Implementation**
 
 - [M. Semantic Pathologies, Manipulation & Interpretive Failure](#m-semantic-pathologies-manipulation--interpretive-failure)
 - [N. Knowledge Infrastructure, Artifacts & Assistant Governance - The Execution Layer of the Semantic-Semiotic Intelligence Canon](#n-knowledge-infrastructure-artifacts--assistant-governance---the-execution-layer-of-the-semantic-semiotic-intelligence-canon)
 
 ---
 
-## Volume 1. A-E — Foundations of Representation, Meaning, and Evaluation
+> **Volume 1. A-E — Foundations of Representation, Meaning, and Evaluation**
 
 # A. Reality, Representation & Abstraction
 
@@ -195,7 +195,7 @@ Attach lightweight representational metadata to high-stakes chunks and synthesiz
 | Field | Allowed Values / Format | Operational Purpose |
 |---|---|---|
 | `provenance_id` | Stable document + span/section locator | Prevents order-of-abstraction collapse |
-| `abstraction_rung` | `R2_observation` \| `R3_instance` \| `R4_category` \| `R6_institutional` \| `R7_narrative` | Signals what detail is omitted |
+| `abstraction_rung` | `R2_observation` \| `R3_instance` \| `R4_category` \| `R5_classification` \| `R6_institutional` \| `R7_narrative` | Signals what detail is omitted |
 | `entity_index` | Disambiguated IDs (e.g., `Policy_EU_v3`) | Prevents non-identity pooling |
 | `effective_date` | ISO-8601 date or range (`2026-01..present`) | Prevents stale-reference retrieval |
 | `reification_risk` | `low` (concrete actors/data) \| `medium` (aggregates used as shorthand) \| `high` (abstractions given volition/causality) | Flags chunks needing actor/mechanism decomposition |
@@ -237,11 +237,11 @@ Report A provides the **Semantic Constitution**: the mandatory boundary rules se
 ## Primary Anchor Bibliography
 
 - Korzybski, A. (1933). *Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics*. International Non-Aristotelian Library.
-- Hayakawa, S. I., & Hayakawa, A. R. (1990 [1941]). *Language in Thought and Action* (5th ed.). Harcourt Brace.
+- Hayakawa, S. I., & Hayakawa, A. R. (1990 [1949; orig. *Language in Action*, 1941]). *Language in Thought and Action* (5th ed.). Harcourt Brace.
 - Frege, G. (1892). "Über Sinn und Bedeutung" ("On Sense and Reference"). *Zeitschrift für Philosophie und philosophische Kritik*, 100, 25–50.
 - Russell, B. (1905). "On Denoting." *Mind*, 14(56), 479–493.
 - Ogden, C. K., & Richards, I. A. (1923). *The Meaning of Meaning*. Kegan Paul, Trench, Trubner & Co.
-- Bateson, G. (1972). *Steps to an Ecology of Mind*; and (1979). *Mind and Nature: A Necessary Unity*. Dutton.
+- Bateson, G. (1972). *Steps to an Ecology of Mind*. Chandler; and Bateson, G. (1979). *Mind and Nature: A Necessary Unity*. Dutton.
 - Harnad, S. (1990). "The Symbol Grounding Problem." *Physica D: Nonlinear Phenomena*, 42(1–3), 335–346.
 - Floridi, L. (2023). *The Ethics of Artificial Intelligence: Principles, Challenges, and Opportunities*. Oxford University Press.
 
@@ -499,12 +499,16 @@ Report B supplies the canon's **semiotic ontology and sign-process engine**. It 
 ## Primary Anchor Bibliography
 
 - Saussure, F. de (1916 / 1983). *Course in General Linguistics* (trans. R. Harris). Duckworth.
-- Peirce, C. S. (1931–1958). *Collected Papers of Charles Sanders Peirce* (Vols. 1–8); and *The Essential Peirce*, Vol. 2 (1998). Indiana University Press.
+- Peirce, C. S. (1931–1958). *Collected Papers of Charles Sanders Peirce* (Vols. 1–8). Harvard University Press.
+- Peirce, C. S. (1998). *The Essential Peirce: Selected Philosophical Writings*, Vol. 2 (1893–1913). Indiana University Press.
 - Morris, C. W. (1938). *Foundations of the Theory of Signs*. University of Chicago Press.
 - Jakobson, R. (1960). "Closing Statement: Linguistics and Poetics." In T. A. Sebeok (Ed.), *Style in Language* (pp. 350–377). MIT Press.
-- Barthes, R. (1957 / 1972). *Mythologies*; and (1964 / 1967). *Elements of Semiology*. Hill & Wang.
-- Eco, U. (1976). *A Theory of Semiotics*; and (1984). *Semiotics and the Philosophy of Language*. Indiana University Press.
-- Lotman, Y. M. (1990). *Universe of the Mind: A Semiotic Theory of Culture*; and (2005 [1984]). "On the Semiosphere." *Sign Systems Studies*, 33(1), 205–229.
+- Barthes, R. (1957 / 1972). *Mythologies* (trans. A. Lavers). Hill & Wang.
+- Barthes, R. (1964 / 1967). *Elements of Semiology* (trans. A. Lavers & C. Smith). Hill & Wang.
+- Eco, U. (1976). *A Theory of Semiotics*. Indiana University Press.
+- Eco, U. (1984). *Semiotics and the Philosophy of Language*. Indiana University Press.
+- Lotman, Y. M. (1990). *Universe of the Mind: A Semiotic Theory of Culture*. Indiana University Press.
+- Lotman, Y. M. (2005 [1984]). "On the Semiosphere." *Sign Systems Studies*, 33(1), 205–229.
 - Sebeok, T. A. (2001). *Signs: An Introduction to Semiotics* (2nd ed.). University of Toronto Press.
 - Chandler, D. (2022). *Semiotics: The Basics* (4th ed.). Routledge.
 - Norman, D. A. (2013). *The Design of Everyday Things* (Revised & Expanded ed.). Basic Books.
@@ -804,7 +808,8 @@ Report C supplies the canon's **linguistic-structural ontology, form-to-claim pi
 - Frege, G. (1879). *Begriffsschrift*; and (1892). "Über Sinn und Bedeutung."
 - Tarski, A. (1944). "The Semantic Conception of Truth and the Foundations of Semantics." *Philosophy and Phenomenological Research*, 4(3), 341–376.
 - Carnap, R. (1947). *Meaning and Necessity*. University of Chicago Press.
-- Chomsky, N. (1957). *Syntactic Structures*; and (1965). *Aspects of the Theory of Syntax*. MIT Press.
+- Chomsky, N. (1957). *Syntactic Structures*. Mouton.
+- Chomsky, N. (1965). *Aspects of the Theory of Syntax*. MIT Press.
 - Davidson, D. (1967). "The Logical Form of Action Sentences." In N. Rescher (Ed.), *The Logic of Decision and Action*. University of Pittsburgh Press.
 - Montague, R. (1973). "The Proper Treatment of Quantification in Ordinary English." In J. Hintikka et al. (Eds.), *Approaches to Natural Language*. Reidel.
 - Parsons, T. (1990). *Events in the Semantics of English: A Study in Subatomic Semantics*. MIT Press.
@@ -814,7 +819,7 @@ Report C supplies the canon's **linguistic-structural ontology, form-to-claim pi
 - Banarescu, L., et al. (2013). "Abstract Meaning Representation for Sembanking." *Proceedings of the 7th Linguistic Annotation Workshop (LAW VII)*, ACL.
 - de Marneffe, M.-C., Manning, C. D., Nivre, J., & Zeman, D. (2021). "Universal Dependencies." *Computational Linguistics*, 47(2), 255–308.
 - Jurafsky, D., & Martin, J. H. (2024/2025). *Speech and Language Processing* (3rd ed. draft), Chapters on Semantic Role Labeling and Logical Representations of Sentence Meaning. Stanford University.
-- Truong, T. H., Baldwin, T., Verspoor, K., & Cohn, T. (2023). "Language Models Are Not Naysayers: An Analysis of Language Models on Negation Benchmarks." *Proceedings of *SEM 2023*, ACL.
+- Truong, T. H., Baldwin, T., Verspoor, K., & Cohn, T. (2023). "Language Models Are Not Naysayers: An Analysis of Language Models on Negation Benchmarks." *Proceedings of \*SEM 2023*, ACL.
 
 ---
 
@@ -1091,7 +1096,8 @@ Report D supplies the canon's **concept-cartography and category-governance laye
 - Fillmore, C. J. (1982). "Frame Semantics." In *Linguistics in the Morning Calm* (pp. 111–137). Hanshin; and Ruppenhofer, J., et al. (2016). *FrameNet II: Extended Theory and Practice*. ICSI Berkeley.
 - Schank, R. C., & Abelson, R. P. (1977). *Scripts, Plans, Goals, and Understanding*. Erlbaum.
 - Minsky, M. (1975). "A Framework for Representing Knowledge." In P. H. Winston (Ed.), *The Psychology of Computer Vision*. McGraw-Hill.
-- Cruse, D. A. (1986). *Lexical Semantics*; and (2011). *Meaning in Language* (3rd ed.). Oxford University Press.
+- Cruse, D. A. (1986). *Lexical Semantics*. Cambridge University Press.
+- Cruse, D. A. (2011). *Meaning in Language: An Introduction to Semantics and Pragmatics* (3rd ed.). Oxford University Press.
 - Miller, G. A. (1995). "WordNet: A Lexical Database for English." *Communications of the ACM*, 38(11), 39–41.
 - Gruber, T. R. (1993). "A Translation Approach to Portable Ontology Specifications." *Knowledge Acquisition*, 5(2), 199–220.
 - U.S. Social Security Administration. *20 CFR § 416.913 — Categories of Evidence*.
@@ -1350,7 +1356,7 @@ Volume I is complete.
 
 ---
 
-## Volume 2. F-J — Operating Domains of Meaning Construction
+> **Volume 2. F-J — Operating Domains of Meaning Construction**
 
 # F. Context, Intention & Pragmatic Inference
 
@@ -1616,7 +1622,8 @@ Report F opens Volume II with **interactional competence**. It equips assistants
 ## Primary Anchor Bibliography
 
 - Austin, J. L. (1962). *How to Do Things with Words*. Oxford University Press.
-- Searle, J. R. (1969). *Speech Acts: An Essay in the Philosophy of Language*; and (1975). "Indirect Speech Acts." Cambridge University Press.
+- Searle, J. R. (1969). *Speech Acts: An Essay in the Philosophy of Language*. Cambridge University Press.
+- Searle, J. R. (1975). "Indirect Speech Acts." In P. Cole & J. L. Morgan (Eds.), *Syntax and Semantics, Vol. 3: Speech Acts* (pp. 59–82). Academic Press (reprinted in *Expression and Meaning*, Cambridge University Press, 1979).
 - Grice, H. P. (1975). "Logic and Conversation." In P. Cole & J. L. Morgan (Eds.), *Syntax and Semantics, Vol. 3: Speech Acts* (pp. 41–58). Academic Press.
 - Horn, L. R. (1984). "Toward a New Taxonomy for Pragmatic Inference: Q-Based and R-Based Implicature." In D. Schiffrin (Ed.), *Meaning, Form, and Use in Context*. Georgetown University Press.
 - Sperber, D., & Wilson, D. (1995 [1986]). *Relevance: Communication and Cognition* (2nd ed.). Blackwell.
@@ -1624,7 +1631,8 @@ Report F opens Volume II with **interactional competence**. It equips assistants
 - Stalnaker, R. (2002). "Common Ground." *Linguistics and Philosophy*, 25(5–6), 701–721.
 - Kaplan, D. (1989). "Demonstratives." In J. Almog et al. (Eds.), *Themes from Kaplan*. Oxford University Press.
 - Levinson, S. C. (1983). *Pragmatics*. Cambridge University Press.
-- Goffman, E. (1967). *Interaction Ritual*; and (1981). *Forms of Talk*. University of Pennsylvania Press.
+- Goffman, E. (1967). *Interaction Ritual: Essays on Face-to-Face Behavior*. Anchor Books / Doubleday.
+- Goffman, E. (1981). *Forms of Talk*. University of Pennsylvania Press.
 - Brown, P., & Levinson, S. C. (1987). *Politeness: Some Universals in Language Usage*. Cambridge University Press.
 - Sacks, H., Schegloff, E. A., & Jefferson, G. (1974). "A Simplest Systematics for the Organization of Turn-Taking for Conversation." *Language*, 50(4), 696–735; and Schegloff, E. A. (2007). *Sequence Organization in Interaction*. Cambridge University Press.
 
@@ -2997,7 +3005,7 @@ A ridiculous species. A useful report.
 - Geertz, C. (1973). *The Interpretation of Cultures*. Basic Books.
 - Anderson, B. (1983 / 2006). *Imagined Communities: Reflections on the Origin and Spread of Nationalism*. Verso.
 - Collins, R. (2004). *Interaction Ritual Chains*. Princeton University Press.
-- Shifman, L. (2013). *Memes in Digital Culture*. MIT Press.
+- Shifman, L. (2014). *Memes in Digital Culture*. MIT Press.
 - Bourdieu, P. (1991). *Language and Symbolic Power*. Harvard University Press.
 
 ---
@@ -3238,7 +3246,7 @@ Report J completes Volume II with **multimodal and interface literacy**. It grou
 
 ---
 
-## Volume 3. K-L — Constraint, Instability, and Translation Layers
+> **Volume 3. K-L — Constraint, Instability, and Translation Layers**
 
 # K. Ambiguity, Polysemy & Semantic Drift
 
@@ -3293,8 +3301,9 @@ Dictionaries are **weather reports**, not permanent statutes. Meanings migrate s
 
 | Mechanism | Direction of Shift | Classic Historical Example | Modern / Digital Example |
 |---|---|---|---|
-| **Broadening (Generalization)** | Specific → General | *Holiday* (holy day → any vacation day); *Arrive* (reach shore → reach any destination) | *Mouse* (rodent → pointing device); *Cloud* (weather → distributed compute) |
-| **Narrowing (Specialization)** | General → Specific | *Meat* (any solid food → animal flesh); *Deer* (any wild animal → Cervidae) | *Desktop* (physical desk surface → OS workspace) |
+| **Broadening (Generalization)** | Specific → General | *Holiday* (holy day → any vacation day); *Arrive* (reach shore → reach any destination) | *Google* (brand name → generic web search); *Podcast* (iPod broadcast → any episodic digital audio) |
+| **Narrowing (Specialization)** | General → Specific | *Meat* (any solid food → animal flesh); *Deer* (any wild animal → Cervidae) | *Tablet* (any flat slab → touchscreen mobile computer); *Feed* (any supply → algorithmic content stream) |
+| **Metaphorical Extension / Blend** | Source Domain → Target Domain | *Foot* (body part → base of mountain) | *Mouse* (rodent → pointing device); *Cloud* (weather → distributed compute); *Desktop* (desk surface → GUI workspace, cf. Report G double-scope blend) |
 | **Amelioration** | Negative/Neutral → Positive | *Nice* (foolish/ignorant → pleasant); *Knight* (servant/boy → noble warrior) | *Sick / Wicked* (slang amelioration to *"impressive"*) |
 | **Pejoration** | Positive/Neutral → Negative | *Silly* (blessed/happy → foolish); *Villain* (farm worker → scoundrel) | *Spam* (canned pork brand → unsolicited junk messages via metaphorical extension + pejoration) |
 | **Semantic Bleaching** | Concrete/Contentful → Abstract/Grammatical | *Going to* (physical motion → future tense marker); *Very* (truly → generic intensifier) | *Literally* (strictly factual → emphatic intensifier) |
@@ -3485,7 +3494,8 @@ Report K gives the canon its **semantic-instability layer**. It turns ambiguity,
 - Pustejovsky, J. (1995). *The Generative Lexicon*. MIT Press.
 - Traugott, E. C., & Dasher, R. B. (2002). *Regularity in Semantic Change*. Cambridge University Press.
 - Wilson, D., & Sperber, D. (2012). *Meaning and Relevance*. Cambridge University Press; and Carston, R. (2002). *Thoughts and Utterances*. Blackwell.
-- Pinker, S. (1994). *The Language Instinct* (on the euphemism treadmill); and Allan, K., & Burridge, K. (2006). *Forbidden Words: Taboo and the Censoring of Language*. Cambridge University Press.
+- Pinker, S. (1994, April 5). "The Game of the Name." *The New York Times*; and Pinker, S. (2002). *The Blank Slate: The Modern Denial of Human Nature*. Viking (popularizing the "euphemism treadmill").
+- Allan, K., & Burridge, K. (2006). *Forbidden Words: Taboo and the Censoring of Language*. Cambridge University Press.
 - Dummett, M. (1973). *Frege: Philosophy of Language*; and Jeshion, R. (2020). "Pride and Prejudiced: On the Reclamation of Slurs." *Grazer Philosophische Studien*, 97(1), 106–137.
 - Williamson, T. (1994). *Vagueness*. Routledge; and *TSC Industries, Inc. v. Northway, Inc.*, 426 U.S. 438 (1976) (Reasonable Investor materiality standard).
 - Navigli, R. (2009). "Word Sense Disambiguation: A Survey." *ACM Computing Surveys*, 41(2), 1–69.
@@ -3712,11 +3722,11 @@ Report L gives the SSI canon its **meaning-transfer and interoperability layer**
 - ISO 704 (2022). *Terminology Work — Principles and Methods*. International Organization for Standardization.
 - W3C (2009). *SKOS Simple Knowledge Organization System Reference*; and Matentzoglu, N., et al. (2022). "A Simple Standard for Sharing Ontological Mappings (SSSOM)." *Database*, baac035.
 - République Française (2016). *Ordonnance n° 2016-131 du 10 février 2016 portant réforme du droit des contrats* (reform abolishing *cause* in the French Civil Code).
-- Berlin knee-prosthesis translation incident (2006–2007): documented in medical-device safety and translation-risk literature (e.g., *BMJ* / *Der Spiegel* / ISO 17100 risk analyses, 47 patients at St. Hedwig Hospital).
+- Fakler, J. K. M., Robinson, Y., Heyde, C. E., & John, T. (2007). "Errors in handling and manufacturing of orthopaedic implants: the tip of the iceberg of an unrecognized system problem?" *Patient Safety in Surgery*, 1, 5 (primary clinical report documenting the 47-patient Berlin knee-prosthesis mistranslation incident).
 
 ---
 
-## Volume 4. M-N — Failure Diagnosis, Manipulation, and Implementation
+> **Volume 4. M-N — Failure Diagnosis, Manipulation, and Implementation**
 
 # M. Semantic Pathologies, Manipulation & Interpretive Failure
 
@@ -3756,7 +3766,16 @@ Report M is a cross-layer forensic overlay built directly on Reports A–L:
 | **Category Error** | Assigning properties of one ontological class to another (*"RAG output = primary observation"*). | Category (D) | Reclassify by generative mechanism and controlling governance plane. |
 | **Abstraction Collapse** | Smashing rungs together—treating one anecdote as a base rate or a summary as line-item truth. | Representation (A) | Restore rung separation; require sampling/base rates or Rung 2–3 specifics. |
 
-### Layer 2: Propositional & Warrant Pathologies (Reports C & E)
+### Layer 2: Sign-Relation, Code & Semiosis Pathologies (Report B)
+
+| Malfunction | Mechanism | Detection Evidence | Targeted Repair Move |
+|---|---|---|---|
+| **Wrong-Code Decoding** | Reading a specialized signifier under the wrong community's code. | Legal, clinical, or subcultural sign read under casual literal norms. | Identify the active code (`B-SEM`) and interpretive community before decoding. |
+| **False / Broken Index** | Citation coordinate, link, or metadata pointer fails to resolve to a real target. | Missing line/section, dead anchor, or coordinate points to unrelated text. | Re-verify exact span coordinates and restore indexical integrity. |
+| **Symbol / Referent Collapse** | Treating a conventional badge or mark as intrinsic merit or causal proof. | Paid verification badge or logo treated as empirical expertise. | Separate issuer convention from independent evidentiary warrant (Report E). |
+| **Connotation Leakage** | Silently carrying loaded second-order associations from source prose into neutral output. | Biased epithets or mythic phrasing echoed without attribution. | Attribute loaded phrasing to its source or rewrite denotatively. |
+
+### Layer 3: Propositional & Warrant Pathologies (Reports C & E)
 
 | Malfunction | Mechanism | Detection Evidence | Targeted Repair Move |
 |---|---|---|---|
@@ -3766,19 +3785,19 @@ Report M is a cross-layer forensic overlay built directly on Reports A–L:
 | **Attribution Loss** | Dropping *"Source X alleged"* or publication dates from retrieved quotes. | Unsourced assertive prose; dangling deictics (*"recently"*). | Re-attach source attribution, date, and epistemic posture. |
 | **Legitimacy Laundering** | Borrowing scientific, legal, or journalistic aesthetics without their methods. | Genre mimicry (whitepaper layout, faux peer review) masking promotional claims. | Decouple aesthetic authority from independent evidential warrant. |
 
-### Layer 3: Pragmatic & Cognitive Pathologies (Reports F & G)
+### Layer 4: Pragmatic & Cognitive Pathologies (Reports F & G)
 
 - **Presupposition Traps:** Smuggling contested claims into `"why"` / `"how"` / change-of-state questions (*"How should we fix your team's chronic incompetence?"*). Direct answers quietly accommodate the smuggled premise. **Repair:** Surface and separate the presupposition before addressing the question.
 - **Framing Traps:** Selecting one narrow problem definition while hiding structural alternatives (e.g., framing systemic failures purely as individual willpower). **Repair:** Run **frame comparison**—name what the frame foregrounds, what it hides, and at least one competing frame.
 - **Metaphor Overextension & Literalization:** Carrying source-domain inferences past their breaking point (e.g., projecting biological intention onto neural weights). **Repair:** Execute the Metaphorical Entailment Test (`G-MET`) to name the exact breaking point.
 
-### Layer 4: Discursive & Symbolic Pathologies (Reports H & I)
+### Layer 5: Discursive & Symbolic Pathologies (Reports H & I)
 
 - **Propaganda & Epistemically Disabling Ideology (Jason Stanley):** Propaganda does not require outright falsehood; it routinely bypasses rational evaluation by appealing to genuine ideals (*freedom*, *safety*, *merit*) while mobilizing flawed ideological frames, selective salience, repetition/fluency effects, or coded exclusionary terms that erode deliberation.
 - **Ideological Naturalization:** Presenting contingent institutional choices (*"prices have to rise"*, *"technology demands"*) as immutable laws of nature. **Repair:** **Denaturalize**—name the historical policy, business choice, or design alternative.
 - **Bleached Ritual / Symbolic Misfire:** Performing the surface choreography of accountability (a PR apology, a compliance badge, a "listening session") divorced from material restitution or behavioral change. **Repair:** Measure symbolic performance separately from concrete behavioral repair.
 
-### Layer 5: Multimodal & Interface Semiotics Pathologies (Report J)
+### Layer 6: Multimodal & Interface Semiotics Pathologies (Report J)
 
 - **Visual Warrant Distortion:** Truncated Y-axes, nonlinear scales, base-rate omissions, area-encoded 1D values, and selective color emphasis making negligible shifts look catastrophic or dramatic. **Repair:** Run a **mode-integrity check**—read raw numbers off the axes and recompute percentage/base-rate reality independently of visual drama.
 - **Dark Patterns in Interface Semiotics:** Deliberate weaponization of UI signifiers across five core families:
@@ -3791,7 +3810,7 @@ Report M is a cross-layer forensic overlay built directly on Reports A–L:
 | **Forced Action** | Blocking an unrelated user task until user grants data/account consent. | Core feature gated behind unrelated marketing opt-in. | Decouple unrelated consents from primary utility. |
 | **Nagging** | Repeatedly re-prompting after an explicit refusal. | Modal reappears immediately after `"No thanks"`. | Honor dismissal persistently. |
 
-### Layer 6: Instability & Transfer Pathologies (Reports K & L)
+### Layer 7: Instability & Transfer Pathologies (Reports K & L)
 
 - **Strategic Equivocation & Glosslighting:** Sliding a term (`agent`, `safe`, `open-source`, `verified`) between a narrow technical spec and a sweeping colloquial promise mid-argument. **Repair:** Freeze one explicit operational definition and test whether the conclusion survives.
 - **Euphemism Laundering:** Stripping agency and harm via bleached institutional nouns (*"collateral damage"*, *"downsizing"*, *"incident"*). **Repair:** Translate back to Rung 2–3 observable actions and affected parties.
@@ -3834,6 +3853,7 @@ Generative AI and retrieval pipelines introduce distinct synthetic failure modes
 
 - Is an aggregate, metric, or model treated as a sentient actor? → **Representation (A): Reification**
 - Is a narrow test score treated as general real-world competence? → **Representation/Category (A/D): Map/Territory & Abstraction Collapse**
+- Is a badge, term of art, or loaded connotation decoded under the wrong code or broken pointer? → **Sign/Code (B): Wrong-Code Decoding / False Index / Connotation Leakage**
 - Did a negation, modal (`may`/`must`), or `unless` guard disappear? → **Structure (C): Structural Distortion**
 - Does the citation share topic words without entailing the claim? → **Warrant (E): Citation Theater / Retrieval Decoy**
 - Is an unproven premise smuggled inside a `"why"` or `"how"` question? → **Pragmatics (F): Presupposition Trap**
@@ -3922,8 +3942,9 @@ Report M gives the canon its **forensic pathology lab**, unifying every failure 
 - Gray, C. M., Kou, Y., Battles, B., Hoggatt, J., & Toombs, A. L. (2018). "The Dark (Patterns) Side of UX Design." *Proceedings of CHI 2018*, ACM; and Mathur, A., Mayer, J., & Kshirsagar, M. (2021). "What Makes a Dark Pattern... Dark?" *Proceedings of CHI 2021*, ACM.
 - Brignull, H. (2023). *Deceptive Patterns*. Testimonium.
 - Sharma, M., et al. (2024). "Towards Understanding Sycophancy in Language Models." *ICLR 2024*.
-- Zou, W., Geng, R., Wang, B., & Jia, J. (2024). "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models." *USENIX Security 2025 / arXiv:2402.07867*.
-- Perez, E., & Ribeiro, I. (2022) / Wei, A., Haghtalab, N., & Steinhardt, J. (2023). "Jailbroken: How Does LLM Safety Training Fail?" *NeurIPS 2023*.
+- Zou, W., Geng, R., Wang, B., & Jia, J. (2025 [arXiv:2402.07867]). "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models." *Proceedings of USENIX Security 2025*.
+- Perez, F., & Ribeiro, I. (2022). "Ignore Previous Prompt: Attack Techniques For Language Models." *NeurIPS ML Safety Workshop 2022* (`arXiv:2211.09527`).
+- Wei, A., Haghtalab, N., & Steinhardt, J. (2023). "Jailbroken: How Does LLM Safety Training Fail?" *Advances in Neural Information Processing Systems (NeurIPS 2023)*.
 
 ---
 
@@ -4015,12 +4036,12 @@ The execution layer separates **routing** (deciding which tools and SSI lenses a
 | Negations (`not`, `unless`, `except`), modals (`shall`, `may`), passive voice | **`C-CLM` (Report C)** | Extract predicate-argument frame; lock polarity, modal strength, and exception guards. |
 | Classification dispute, statutory/clinical/policy eligibility | **`D-CAT` (Report D)** | Name active governance plane; override folk prototypes with dated formal rules. |
 | Causal claims, conflicting sources, stale dates, high-stakes facts | **`E-CWR` (Report E)** | Run 4-prong Citation Support Test + Defeater Scan; calibrate with WEP + Analytic Confidence. |
-| Indirect request, `"yesterday/here/this"`, loaded `"why did..."` question, hesitation | **`F-PCR` / `F-DRR` / `F-PL` (Report F)** | Answer illocutionary move; anchor deictics to exact doc dates; challenge false presuppositions. |
+| Indirect request, `"yesterday/here/this"`, loaded `"why did..."` question, hesitation | **`F-PCR` / `F-DRR` / `F-UFP` / `F-PL` (Report F)** | Answer illocutionary move; anchor deictics to exact doc dates; challenge false presuppositions. |
 | Load-bearing analogy, `"the market/AI decided"`, `"technical debt"` | **`G-MET` (Report G)** | Run 6-step Metaphorical Entailment Test; expose breaking point and hidden agency. |
 | Policy/PR/advocacy/media text, `"community has spoken"`, legitimacy claims | **`H-DSC` (Report H)** | Identify genre and legitimation strategy; avoid both credulity and suspicion theater. |
 | Flags, badges, checkmarks, rituals, myths, taboos, viral memes | **`I-SYM` (Report I)** | Run symbolic-function analysis *before* factual assessment; check intensity (1–9) & drift. |
 | Charts, diagrams, UI screenshots, cookie modals, synthetic media | **`J-MMW` (Report J)** | Inspect pixels/axes *first* before text captions; check Lie Factor, dark patterns, C2PA. |
-| Polysemous/drifted terms, slurs/reclaimed words, euphemisms, `"material"` | **`K-SNS` / `K-DRF` / `K-REC` (Report K)** | Index sense by date, domain, and speaker position; freeze terms against glosslighting. |
+| Polysemous/drifted terms, slurs/reclaimed words, euphemisms, `"material"` | **`K-SNS` / `K-DRF` / `K-EUP` / `K-REC` (Report K)** | Index sense by date, domain, and speaker position; unpack euphemisms; freeze terms against glosslighting. |
 | Cross-lingual, legal/medical simplification, schema alignment | **`L-TRN` / `L-RES` (Report L)** | Apply Skopos + risk gate; preserve modality; name untranslatable residue & SKOS match type. |
 | Suspected manipulation, retrieval decoy, poisoning, sycophancy pressure | **`M-SPR` / `M-LOF` (Report M)** | Locate failing layer; separate mechanism from motive; apply targeted repair. |
 

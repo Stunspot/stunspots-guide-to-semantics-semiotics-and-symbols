@@ -250,12 +250,16 @@ Report B supplies the canon's **semiotic ontology and sign-process engine**. It 
 ## Primary Anchor Bibliography
 
 - Saussure, F. de (1916 / 1983). *Course in General Linguistics* (trans. R. Harris). Duckworth.
-- Peirce, C. S. (1931–1958). *Collected Papers of Charles Sanders Peirce* (Vols. 1–8); and *The Essential Peirce*, Vol. 2 (1998). Indiana University Press.
+- Peirce, C. S. (1931–1958). *Collected Papers of Charles Sanders Peirce* (Vols. 1–8). Harvard University Press.
+- Peirce, C. S. (1998). *The Essential Peirce: Selected Philosophical Writings*, Vol. 2 (1893–1913). Indiana University Press.
 - Morris, C. W. (1938). *Foundations of the Theory of Signs*. University of Chicago Press.
 - Jakobson, R. (1960). "Closing Statement: Linguistics and Poetics." In T. A. Sebeok (Ed.), *Style in Language* (pp. 350–377). MIT Press.
-- Barthes, R. (1957 / 1972). *Mythologies*; and (1964 / 1967). *Elements of Semiology*. Hill & Wang.
-- Eco, U. (1976). *A Theory of Semiotics*; and (1984). *Semiotics and the Philosophy of Language*. Indiana University Press.
-- Lotman, Y. M. (1990). *Universe of the Mind: A Semiotic Theory of Culture*; and (2005 [1984]). "On the Semiosphere." *Sign Systems Studies*, 33(1), 205–229.
+- Barthes, R. (1957 / 1972). *Mythologies* (trans. A. Lavers). Hill & Wang.
+- Barthes, R. (1964 / 1967). *Elements of Semiology* (trans. A. Lavers & C. Smith). Hill & Wang.
+- Eco, U. (1976). *A Theory of Semiotics*. Indiana University Press.
+- Eco, U. (1984). *Semiotics and the Philosophy of Language*. Indiana University Press.
+- Lotman, Y. M. (1990). *Universe of the Mind: A Semiotic Theory of Culture*. Indiana University Press.
+- Lotman, Y. M. (2005 [1984]). "On the Semiosphere." *Sign Systems Studies*, 33(1), 205–229.
 - Sebeok, T. A. (2001). *Signs: An Introduction to Semiotics* (2nd ed.). University of Toronto Press.
 - Chandler, D. (2022). *Semiotics: The Basics* (4th ed.). Routledge.
 - Norman, D. A. (2013). *The Design of Everyday Things* (Revised & Expanded ed.). Basic Books.
