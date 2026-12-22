@@ -7,7 +7,7 @@
 **The Semantic-Semiotic Intelligence Canon**  
 *A model-facing field manual for representation, reference, signs, meaning, symbols, interpretation, grounding, and semantic governance.*
 
-![Status](https://img.shields.io/badge/status-v1.0_release-darkgreen)
+![Status](https://img.shields.io/badge/status-v1.1_release-darkgreen)
 ![Source reports](https://img.shields.io/badge/source_reports-14-blue)
 ![Compiled packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
 ![Omnibus](https://img.shields.io/badge/omnibus-1-informational)
@@ -29,9 +29,9 @@ Use it as RAG substrate.
 Use it as project knowledge.  
 Use it as doctrine for assistants that need to reason about language, symbols, meaning, source claims, interpretation, and semantic failure without collapsing everything into vibes. Very stylish vibes, yes, but still vibes.
 
-Part of the Stunspot’s Guide to… Advanced Knowledge Base Library
-Browse the full library: 
-[Gateway Repo](https://github.com/Stunspot/stunspots-guides) · [stunspot.com](stunspot.com/#guides)
+Part of the Stunspot’s Guide to… Advanced Knowledge Base Library  
+Browse the full library:  
+[Gateway Repo](https://github.com/Stunspot/stunspots-guides) · [stunspot.com](https://stunspot.com/#guides)
 
 ---
 
@@ -81,7 +81,7 @@ It covers:
 - multimodal signs, interface symbolics, UI meaning, visual rhetoric, and cross-channel interpretation
 - ambiguity, polysemy, semantic drift, translation, domain transfer, and cross-cultural variance
 - semantic pathologies, manipulation, interpretive failure, symbolic charge, ideological framing, and assistant governance
-- knowledge infrastructure, provenance, semantic routing, active metadata, reusable lenses, and RAG-ready artifacts
+- knowledge infrastructure, unified artifact registry (`A-REP` through `M-SPR`), selective lens routing, provenance, and the Behavior Change Test
 
 ---
 
@@ -134,6 +134,9 @@ Read the sequence in order: **A → B → C → D → E**, then jump to **K**, *
 ├── LICENSE.md
 ├── CITATION.cff
 ├── CHANGELOG.md
+├── CONTRIBUTING.md
+├── SECURITY.md
+├── SUPPORT.md
 ├── STATUS.md
 ├── MANIFEST.md
 ├── manifest.json
@@ -147,10 +150,10 @@ Read the sequence in order: **A → B → C → D → E**, then jump to **K**, *
 │   │   └── default.html
 │   └── assets/
 │       ├── brand/
-│       │   └── coldwire-bg.jpg
 │       └── css/
 │           └── style.css
 └── knowledge-packs/
+    ├── README.md
     ├── by-report/
     ├── compiled-packs/
     └── omnibus/

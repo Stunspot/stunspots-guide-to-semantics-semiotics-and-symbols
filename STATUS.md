@@ -1,22 +1,22 @@
 # Status
 
-*Stunspot's Guide to Semantics, Semiotics, and Symbols* is at **v1.0**: a complete initial public release of the Semantic-Semiotic Intelligence canon as a model-facing Markdown knowledge corpus.
+*Stunspot's Guide to Semantics, Semiotics, and Symbols* is at **v1.1**: a reconciled, citation-cleaned, operationally unified public release of the Semantic-Semiotic Intelligence (SSI) canon as a model-facing Markdown knowledge corpus.
 
 ## Release Facts
 
-- Version: 1.0
-- Release date: 2026-06-27
+- Version: 1.1
+- Release date: 2026-12-22 (initial v1.0 release: 2026-06-27)
 - Source reports: 14
 - Compiled packs: 4
 - Omnibus files: 1
-- License: Creative Commons Attribution 4.0 International
+- License: Creative Commons Attribution 4.0 International (CC BY 4.0)
 - Author attribution: Sam “stunspot” Walker / Collaborative Dynamics
 
 ## Maturity
 
-This release is suitable for AI/RAG ingestion, source-level inspection, citation-aware retrieval, long-context reference, and assistant-governance experiments.
+This release is suitable for AI/RAG ingestion, source-level inspection, citation-aware retrieval, long-context reference, and assistant-governance implementations.
 
-The corpus is intentionally dense and model-facing. It is not packaged as a lightweight consumer tutorial. Source reports are the canonical individual units; compiled packs and the omnibus are convenience formats.
+The corpus is intentionally dense and model-facing. All 14 source reports share consistent operational structure (inherited foundations, failure-mode repair tables, before/after imitation patterns, RAG-ready artifacts, boundary discipline, doctrine capsules, and curated primary anchor bibliographies), unified by Report N's runtime artifact registry (`A-REP` through `M-SPR`) and selective lens-routing matrix. Source reports are the canonical individual units; compiled packs and the omnibus are deterministically generated convenience formats.
 
 ## Directory Policy
 

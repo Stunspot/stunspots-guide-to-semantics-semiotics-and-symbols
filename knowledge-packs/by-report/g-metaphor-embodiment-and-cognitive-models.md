@@ -1,269 +1,243 @@
 # G. Metaphor, Embodiment & Cognitive Models
 
-The architecture of meaning in human and artificial systems relies upon a layer of cognitive mapping that operates beneath the surface of literal semantics and pragmatic intent. This report, designated as Report G of the Semantic-Semiotic Intelligence canon, identifies and formalizes the structures of embodied experience, metaphorical projection, mental spaces, and analogical transfer that constitute the "cognitive engine" of meaning construction. While Report F established the importance of utterance-in-context and situational force, Report G moves into the cognitive architecture that makes such context-sensitive meaning possible at all. This layer provides the necessary bridge between the sensory-motor interactions of an embodied agent and the highly abstract propositions of formal logic and technical discourse.1
+## 1. Abstract
 
-The governing thesis of this analysis posits that cognitive meaning is not a collection of static definitions but an emergent property of cross-domain mappings and embodied simulations. Semantic intelligence achieves cognitive fluency only when it can recognize how one domain (the source) structures another (the target), preserve the internal logic of useful mappings, and critically distinguish between literal mechanisms and metaphorical models. The central investigative question for any intelligence system encountering a complex sign remains: what source domain, embodied schema, or mental model is currently structuring this meaning—and which inferences transfer, which break, and which are being quietly smuggled in?.2
-
-## **The Foundations of Embodied Meaning: Image Schema Theory**
-
-At the bedrock of human cognition lie image schemas—recurrent, dynamic patterns of sensorimotor experience that emerge from our physical interactions with the environment. Introduced by Mark Johnson and George Lakoff, image schemas are neither mental pictures nor abstract propositions; they are preconceptual gestalts that provide the "logic" for higher-level reasoning.1 These schemas are learned in early infancy as spatiotemporal relationships that enable action and structure perception.2
-
-### **The Kantian Heritage and Schematic Structure**
-
-The concept of the schema traces back to Immanuel Kant, who posited it as a mediating representation between sensory percepts and abstract concepts. For Kant, a schema is a structure of the imagination that synthesizes different modes of representation into a coherent judgment.1 Johnson’s "image schema" theory extends this by arguing that abstract reasoning is directly shaped by underlying spatial and force-dynamic patterns derived from bodily movement and object manipulation.1
-
-Image schemas function as "distillers" of spatial and temporal experience. They are characterized by several essential properties: they are emergent from world interaction, they are abstract rather than detailed, and they are dynamic rather than static templates . For example, the CONTAINER schema is not a specific memory of a cup, but the abstract realization of an interior, a boundary, and an exterior that can be applied to a cup, a room, a forest, or a social category .
-
-### **A Taxonomy of Primary Image Schemas**
-
-The logic of our most complex systems is often a projection of a few primary schemas. Semantic intelligence must be able to decompose an utterance or a technical concept into these constituent structures to predict its inferential behavior.
-
-| Schema Group | Primary Schemas | Internal Logic and Inferences |
-| :---- | :---- | :---- |
-| **Space** | UP-DOWN, FRONT-BACK, LEFT-RIGHT, NEAR-FAR, CENTER-PERIPHERY, CONTACT | Defines orientation and proximity. Verticality often maps to power, mood, and quantity . |
-| **Containment** | CONTAINER, IN-OUT, SURFACE, FULL-EMPTY, CONTENT | Governs transitivity (if A is in B and B is in C, A is in C) and the law of the excluded middle . |
-| **Locomotion** | PATH, SOURCE-PATH-GOAL, MOMENTUM | Structures time and purpose as linear movement through space. Involves starting points, trajectories, and endpoints . |
-| **Force** | COMPULSION, BLOCKAGE, COUNTERFORCE, DIVERSION, REMOVAL OF RESTRAINT, ENABLEMENT, ATTRACTION, RESISTANCE | Structures causality, agency, and social pressure. Derived from the experience of physical barriers and motion . |
-| **Unity/Multiplicity** | PART-WHOLE, COUNT-MASS, LINK, COLLECTION, MERGING, SPLITTING | Governs the relationship between entities and their components. LINK structures connection and mutual influence . |
-| **Balance** | AXIS BALANCE, TWIN-PAN BALANCE, POINT BALANCE, EQUILIBRIUM | Structures fairness, stability, and ethical compensation. Derived from the experience of bodily stability . |
-
-### **Image Schemas in Abstract Reasoning**
-
-The power of image schemas lies in their ability to provide a "physical logic" to non-physical domains. Johnson demonstrates that the logic of containment is not merely spatial; it informs the way we reason about states of being. If an individual is "deep in a depression," the logic of the CONTAINER schema suggests they are far from the boundary and will take longer to "get out".2 Similarly, the TRANSITIVITY property of the path schema dictates that if one moves from A to B and then B to C, they have moved from A to C—a logic that underpins our understanding of narrative progress and historical development.2
-
-In the context of artificial intelligence and agent design, formalizing these schemas is crucial for grounding reasoning in fundamental conceptual structures.10 A neurosymbolic approach that translates natural language into formal representations of image schemas—such as OBJECT_INTO_CONTAINER—enables agents to understand the qualitative relationships in an environment (e.g., "Berlin is in Germany") without requiring exact coordinate geometry.10
-
-## **Conceptual Metaphor as Reasoning Machinery**
-
-Conceptual Metaphor Theory (CMT) asserts that metaphor is not a matter of words but a matter of thought. A conceptual metaphor is a systematic mapping from a concrete source domain (often based on an image schema) to an abstract target domain.12 These mappings are typically unidirectional, moving from the more familiar or sensorimotor to the less familiar or more abstract .
-
-### **The Systematicity of Mapping**
-
-Metaphors are load-bearing structures for everyday and technical inference. They do not merely describe; they prescribe the logical moves available within a discourse. For example, the metaphor ARGUMENT IS WAR dictates that one "defends" a position, "attacks" a weak point, and "wins" a debate. This mapping highlights the competitive nature of discourse while hiding the possibilities for collaborative sense-making.12
-
-| Conceptual Metaphor | Source Domain | Target Domain | Key Inferences and Entailments |
-| :---- | :---- | :---- | :---- |
-| **LIFE IS A JOURNEY** | Physical Travel | The Life Course | Purposes are destinations; milestones are landmarks; difficulties are obstacles.17 |
-| **TIME IS MONEY** | Finance/Resource | Temporal Duration | Time can be spent, wasted, invested, or saved. Implies a limited, quantifiable commodity.12 |
-| **KNOWING IS SEEING** | Visual Perception | Intellectual Understanding | "I see what you mean"; "That's a clear explanation." Obscurity implies lack of knowledge.18 |
-| **IDEAS ARE OBJECTS** | Physical Entities | Thoughts/Concepts | Ideas can be handed over, broken down, or thrown away. Implies that ideas are discrete and stable.5 |
-| **MORE IS UP** | Vertical Scale | Quantity | "Prices are rising"; "High volume." Based on the experience of piles growing higher . |
-| **GOOD IS LIGHT** | Visibility/Safety | Moral/Qualitative Value | "A bright future"; "Innocence is white." Darkness maps to danger and secrecy.18 |
-
-### **Highlighting, Hiding, and the Invariance Principle**
-
-A mapping never transfers the entirety of a source domain to a target. It is a selective process. The Invariance Principle states that metaphorical mappings preserve the cognitive topology (the image-schematic structure) of the source domain, provided that it is consistent with the inherent structure of the target domain.2
-
-When we use the metaphor THE MARKET PANICKED, we are projecting the human affective state of PANIC onto a complex economic system.21 This mapping **highlights** the aggregate, volatile behavior of participants and the "contagion" of fear. However, it **hides** the specific causal mechanisms—the high-frequency trading algorithms, the margin calls, and the regulatory triggers—that actually drive the behavior. Treating the metaphor as a literal truth (that the market has a mind) can lead to the "hallucination" of agency where only structural feedback loops exist.21
-
-## **Mental Spaces and Conceptual Integration (Blending)**
-
-While conceptual metaphors provide stable, long-term mappings, human thought often requires more dynamic and creative combinations of domains. Mental Space Theory and Conceptual Blending (Integration) Theory explain how we construct meaning in real-time through the manipulation of "mental spaces"—small, temporary conceptual packets built in working memory during discourse.23
-
-### **The Conceptual Integration Network**
-
-The core of blending is the four-space integration network. This network allows for the creation of "emergent structure" that exists in neither of the original inputs .
-
-1. **Input Space 1 & 2:** These contain the specific scenarios or concepts being blended (e.g., a "computer" and a "desktop") .  
-2. **Generic Space:** This captures the common structure shared by both inputs (e.g., a "workspace" with "tools") .  
-3. **Blended Space:** This is where integration occurs through selective projection, completion, and elaboration .
-
-In the "computer desktop" blend, we project the *actions* of a physical office (opening a folder, moving a document) onto the *electronic operations* of a machine. The result is a new, emergent category of experience—the GUI—where "clicking" on an icon "opens" a file. This blend is so successful it has become a "dead" or technicalized metaphor .
-
-### **Types of Blending Networks**
-
-* **Simplex Networks:** One input provides an organizing frame (e.g., "Family"), and the other provides specific elements (e.g., "John, Mary, and Paul").27  
-* **Mirror Networks:** All spaces share the same organizing frame. The "Buddhist Monk" riddle is a mirror network where two different time-frames of the same path are blended into a single scene.25  
-* **Single-Scope Networks:** The two inputs have different frames, but the blend inherits the frame of only one (e.g., "CEO as Captain of a ship") .  
-* **Double-Scope Networks:** The inputs have different frames, and the blend inherits structure from both, creating new, highly complex frames—the hallmark of human creativity.25
-
-### **Operations of the Blend: Composition, Completion, and Elaboration**
-
-* **Composition:** Establishing relations between elements projected from the inputs .  
-* **Completion:** Bringing in background knowledge and frames to fill out the scene. If we see a "race," we recruitment the frame of competition and its emotions .  
-* **Elaboration:** Mentally "running" the blend to see what happens. This simulation allows us to reason about counterfactuals (e.g., "What if Roosevelt were debating Clinton?") .
-
-## **Structure-Mapping Theory and the Logic of Analogy**
-
-Analogy is the cognitive process of mapping a relational system from a familiar base domain to a target domain. Dedre Gentner's Structure-Mapping Theory (SMT) provides the formal constraints for how these mappings are evaluated .
-
-### **The Systematicity Principle**
-
-Humans have a tacit preference for mapping systems of relations governed by higher-order predicates (such as CAUSE, IF-THEN, or PROPORTIONAL) rather than isolated object attributes.4
-
-An analogy is considered strong if it preserves the relational structure. In the analogy "An electric battery is like a reservoir," the objects (electrons vs. water) share almost no attributes. However, the relations (STORE-IN, FLOW-FROM, PROVIDE-POWER) map perfectly.4
-
-### **Constraints on Structural Consistency**
-
-* **One-to-One Mapping:** Each element in the base must map to at most one element in the target .  
-* **Parallel Connectivity:** If a relation maps from base to target, its arguments must also map.29  
-* **Arity Preservation:** Attributes (one-argument predicates) are often ignored, while relations (two or more arguments) are preserved .
-
-| Comparison Type | Relational Structure | Object Attributes | Example |
-| :---- | :---- | :---- | :---- |
-| **Analogy** | Mapped | Ignored | "A battery is like a reservoir".4 |
-| **Literal Similarity** | Mapped | Mapped | "This lithium battery is like that one" . |
-| **Appearance Match** | Ignored | Mapped | "A round battery looks like a coin" . |
-| **Abstraction** | Mapped | General/Variables | "A storage device holds potential energy".4 |
-
-### **Analogy as Explanation vs. Analogy as Evidence**
-
-A critical operational distinction is the difference between an analogy used for **explanation** (heuristic) and one used for **evidence** (proof). An explanatory analogy leverages a familiar relational structure to make a new concept understandable.31 However, the analogy itself does not prove that the target domain *is* the base domain. The "candidate inferences" must be checked against existing knowledge of the target domain for factual correctness .
-
-## **Grounded Cognition and the Affective Basis of Abstract Meaning**
-
-Grounded cognition argues that the representation of concepts—including abstract ones—is linked to systems for perception and action .
-
-### **Embodied Simulation and Affective Grounding**
-
-Understanding a sentence about physical motion (e.g., "He threw the ball") activates the motor cortex associated with grasping and throwing . For abstract concepts (e.g., "Justice"), grounding is achieved through:
-
-1. **Metaphorical Mapping:** JUSTICE IS BALANCE.17  
-2. **Situated Simulation:** Representing the concept through typical social situations.34  
-3. **Affective Grounding:** Grounding the concept in emotional states. Abstract concepts are often more emotionally "loaded" than concrete ones .
-
-### **Affective Orientation and Verticality**
-
-Verticality schemas (UP/DOWN) are deeply mapped to emotional valence—phenomena known as Space-Valence Associations (SVAs) .
-
-* **GOOD IS UP / BAD IS DOWN:** "High spirits," "deep despair" .  
-* **POWER IS UP / SUBMISSION IS DOWN:** "High-ranking officials," "bowing down".8  
-* **MORE IS UP / LESS IS DOWN:** "High volume," "low numbers".3
-
-## **Applied Domain Analysis: Technical Metaphors**
-
-### **Technical Debt: The Financialization of Code**
-
-"Technical debt" maps FINANCE to SOFTWARE MAINTENANCE.36
-
-| Source Domain: FINANCE | Target Domain: SOFTWARE | Valid Entailment | Breaking Point / Smuggled Inference |
-| :---- | :---- | :---- | :---- |
-| **Principal** | Shortcuts/cruft in code. | Must be paid back. | Implies debt was always intentional.36 |
-| **Interest** | Extra work for new features. | Slows development. | **Break:** Interest only accrues when code is *touched*.36 |
-| **Creditor** | Bank or lender. | None. | **Break:** No literal creditor can foreclose . |
-| **Leverage** | Debt used to grow faster. | Works if team outpaces interest. | **Risk:** Hits "debt ceiling" if team growth stalls.36 |
-
-The critical "broken entailment" is the trigger of interest. In finance, interest is triggered by the passage of time. In software, if "crufty" code is stable and never modified, it triggers no interest and is effectively not a problem.33
-
-### **Data is Oil: The Extraction Framing**
-
-* **Highlights:** Economic value, refining needs, industrial scale .  
-* **Hides:** Human behavior, relationships, and agency .  
-* **Smuggles:** Ownership and depletion. Data is **non-rivalrous** (infinite use) and **non-fungible** (context matters) .  
-* **Policy Danger:** Leads to "data sovereignty" and localization, ignoring that data's value increases with its flow .
-
-### **AI Memory: Retrieval vs. Reconstruction**
-
-* **Mapping:** Context Window as "Working Memory," Vector Databases as "Long-term Memory".30  
-* **Breaking Point:** Human memory is **constructive** and **malleable**; it is updated every time it is accessed.9 AI memory is currently an **archive** that retrieves static documents.40  
-* **Smuggled Entailment:** "Learning" often describes merely adding a document. However, "learning" implies behavioral change (modifying weights/policy), which does not happen in standard RAG .
-
-## **AI Performance: Figurative Language and Failure Modes**
-
-### **The "Orphaned Sophistication" Signal**
-
-A reliable signal for AI-generated text is "orphaned sophistication"—the use of high-level figurative language without the structural architecture to "earn" it.32
-
-* **Isolation:** A dense metaphor (e.g., "hungry steel teeth") appears in an otherwise plain passage.32  
-* **Lack of Chain Connectivity:** Human writers tend to extend metaphors across sentences, creating a "chain." AI-generated images are often isolated spikes from different figurative worlds.32  
-* **No Preparation:** AI drops metaphors "cold," without rhythmic or thematic preparation (e.g., "as though" similes).32
-
-### **Failure Modes in Metaphor Comprehension**
-
-Using datasets like **MUNCH** (Metaphor Understanding Challenge), researchers have highlighted systemic limitations 19:
-
-* **Trigger Word Error:** Inferring mappings based on word co-occurrence (e.g., identifying "The arms race" as COMPETITION IS WAR because "arm" and "war" are frequent neighbors).5  
-* **Conceptual Irrelevance:** Models generate 15-25% conceptually irrelevant interpretations (e.g., interpreting "fall in love" literally as "dropping down").7  
-* **Syntactic Fragility:** Sensitivity to syntax over structural meaning; simple "syntactic shuffles" can degrade model identification of mappings.5  
-* **Ambiguity Resolution:** LLMs struggle to handle metaphorical ambiguity, often committing to a single interpretation rather than seeking clarification.45
-
-### **Benchmarking Analogical Reasoning: AnaloBench and RSA**
-
-The **AnaloBench** framework evaluates an agent's ability to identify abstract analogies across complex narratives.46 While models align with humans at a surface level, they diverge significantly at the representational level, as measured by Representational Similarity Analysis (RSA).44 For example, in RSA tests, humans might judge distances such as: |A - B| = 9, |A - C| = 13, |B - C| = 14. This indicates a stable relational structure. AI models often fail to mirror this "representational geometry," suggesting they lack the underlying interpretative structure of human thought.10
-
-## **Operational Doctrine: RAG-Ready Artifacts**
-
-### **Metaphorical Entailment Test (MET)**
-
-1. **Identify Domain Pair:** Explicitly name Source and Target Domains.  
-2. **Map Primary Structure:** List the core relations being transferred.  
-3. **Test the Invariance Principle:** Does the mapping violate the target's inherent structure?  
-4. **Identify Smuggled Entailments:** Look for source attributes used to drive inference that are not part of the explicit mapping.  
-5. **Agency Audit:** Does the metaphor hide human agents (e.g., "The model hallucinated")?  
-6. **Literal Translation:** Force a rewrite into literal, propositional terms.
-
-### **Figurative-Language Failure/Repair Table**
-
-| Detected Failure | Description | Repair Move |
-| :---- | :---- | :---- |
-| **Literalizing Metaphor** | Treating a metaphorical model as a literal mechanism (e.g., AI "perceives").22 | Unpack the mapping. Name the underlying literal process (e.g., token prediction). |
-| **Orphaned Sophistication** | Isolated, unearned metaphors in text.32 | Lower confidence in stylistic integrity. Check for consistency chains. |
-| **Trigger Word Error** | Mapping based on word co-occurrence rather than context.5 | Perform a "Syntactic Shuffle." Test if the meaning holds under different phrasing. |
-| **Metaphor Laundering** | Using metaphors to obscure responsibility (e.g., "data leak") . | Re-insert agency. Ask: "Who allowed the access?" |
-
-## **What Report G Gives the Canon**
-
-Report G provides the Semantic-Semiotic Intelligence canon with the deep cognitive layer necessary for the disciplined interpretation of non-literal meaning. By moving beneath the surface of signs, it establishes the fundamental sensorimotor and relational logic that governs how humans structure their reality.
-
-Through the formalization of **image schemas**, the canon gains a toolkit for qualitative reasoning more robust than simple geometry. Through **conceptual metaphor**, it tracks the "reasoning machinery" of discourse, distinguishing between useful heuristics and dangerous rhetorical manipulations. Through **mental spaces and blending**, it accounts for the creative dynamism of thought. Through **structure-mapping**, it secures the logic of analogy, ensuring relational transfers are evaluated with rigor.
-
-Finally, by identifying the **failure modes** of AI—such as orphaned sophistication—it allows the canon to audit the cognitive grounding of artificial agents. It transforms metaphor from ornament into a technical model, allowing the omnibus to distinguish between:
-
-* **Metaphorical vs. Literal:** "Is this a mechanism or a model?"  
-* **Source vs. Target:** "Which domain provides the logic?"  
-* **Valid vs. Invalid Entailment:** "Which inferences are warranted?"  
-* **Affective vs. Factual:** "Is this term trying to make me feel something or describe something?"  
-* **Dead vs. Active Metaphor:** "Is this mapping still guiding thought?"
-
-Report G prepares the ground for Report H, which moves into the social layer, analyzing how these cognitive mappings are aggregated into shared myths and narratives.
-
-#### **Works cited**
-
-1. (PDF) Image Schemas - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/288562955_Image_Schemas](https://www.researchgate.net/publication/288562955_Image_Schemas)  
-2. Image schema - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Image_schema](https://en.wikipedia.org/wiki/Image_schema)  
-3. Abstract concepts: Sensory-motor grounding, metaphors, and beyond. | Request PDF, accessed May 14, 2026, [https://www.researchgate.net/publication/224969400_Abstract_concepts_Sensory-motor_grounding_metaphors_and_beyond](https://www.researchgate.net/publication/224969400_Abstract_concepts_Sensory-motor_grounding_metaphors_and_beyond)  
-4. Structure-Mapping: A Theoretical Framework for Analogy*, accessed May 14, 2026, [http://matt.colorado.edu/teaching/highcog/readings/g83.pdf](http://matt.colorado.edu/teaching/highcog/readings/g83.pdf)  
-5. Unveiling LLMs' Metaphorical Understanding: Exploring Conceptual Irrelevance, Context Leveraging and Syntactic Influence - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2510.04120v1](https://arxiv.org/html/2510.04120v1)  
-6. (PDF) Image Schemas - Academia.edu, accessed May 14, 2026, [https://www.academia.edu/357340/Image_Schemas](https://www.academia.edu/357340/Image_Schemas)  
-7. Unveiling LLMs' Metaphorical Understanding: Exploring Conceptual Irrelevance, Context Leveraging and Syntactic Influence | Request PDF - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/396250152_Unveiling_LLMs'_Metaphorical_Understanding_Exploring_Conceptual_Irrelevance_Context_Leveraging_and_Syntactic_Influence](https://www.researchgate.net/publication/396250152_Unveiling_LLMs'_Metaphorical_Understanding_Exploring_Conceptual_Irrelevance_Context_Leveraging_and_Syntactic_Influence)  
-8. A Literature Review of the Image Schema Theory and Concepts of Construction, accessed May 14, 2026, [https://www.ijlll.org/vol9/IJLLL-V9N6-467.pdf](https://www.ijlll.org/vol9/IJLLL-V9N6-467.pdf)  
-9. A Survey on the Security of Long-Term Memory in LLM Agents: Toward Mnemonic Sovereignty - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2604.16548v1](https://arxiv.org/html/2604.16548v1)  
-10. Grounding Agent Reasoning in Image Schemas: A Neurosymbolic Approach to Embodied Cognition - IFAAMAS, accessed May 14, 2026, [https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p2875.pdf](https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p2875.pdf)  
-11. Can LLMs interpret figurative language as humans do?: surface-level vs representational similarity - arXiv, accessed May 14, 2026, [https://arxiv.org/pdf/2601.09041](https://arxiv.org/pdf/2601.09041)  
-12. Conceptual Metaphor Theory | SBL Handbook of Style, accessed May 14, 2026, [https://sblhs2.com/2016/11/24/conceptual-metaphor-theory/](https://sblhs2.com/2016/11/24/conceptual-metaphor-theory/)  
-13. Metaphor: bridging embodiment to abstraction - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC5033247/](https://pmc.ncbi.nlm.nih.gov/articles/PMC5033247/)  
-14. June 29, 2022 Australia's Department of the Prime Minister and Cabinet Andrew Fisher Building 1 National Circuit Barton ACT 2, accessed May 14, 2026, [https://www2.itif.org/2022-australian-national-data-strategy.pdf](https://www2.itif.org/2022-australian-national-data-strategy.pdf)  
-15. Not all ANIMALs are equal: metaphorical framing through source domains and semantic frames - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2604.20454v1](https://arxiv.org/html/2604.20454v1)  
-16. Loki's Dance of Illusions: A Comprehensive Survey of Hallucination in Large Language Models - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2507.02870v1](https://arxiv.org/html/2507.02870v1)  
-17. How to Represent Abstract Concepts? From the Perspective of Conceptual Metaphor Theory, accessed May 14, 2026, [https://openaccesspub.org/human-psychology/article/1516](https://openaccesspub.org/human-psychology/article/1516)  
-18. Performances of LLMs in Multimodal Metaphor Understanding, Generation, Consistency and Creativity Based on FDPEF - Science Publishing Group, accessed May 14, 2026, [https://www.sciencepg.com/article/10.11648/j.ijll.20261402.12](https://www.sciencepg.com/article/10.11648/j.ijll.20261402.12)  
-19. Metaphor Understanding Challenge Dataset for LLMs - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2403.11810v1](https://arxiv.org/html/2403.11810v1)  
-20. Conceptual Blending - FunBlocks AI, accessed May 14, 2026, [https://www.funblocks.net/thinking-matters/classic-mental-models/conceptual-blending](https://www.funblocks.net/thinking-matters/classic-mental-models/conceptual-blending)  
-21. The Words We Use in Data Policy | Defend Digital Me, accessed May 14, 2026, [https://defenddigitalme.org/research/words-data-policy/](https://defenddigitalme.org/research/words-data-policy/)  
-22. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers) - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/volumes/2025.naacl-long/](https://aclanthology.org/volumes/2025.naacl-long/)  
-23. Conceptual blending The goal of this video is to introduce the concept of conceptual blending or conceptual integration. Concept, accessed May 14, 2026, [https://www.hf.uio.no/ilos/english/research/centre/lce/studies/digital-teaching-materials/conceptual-blending-or-conceptual-integration---text---saric-script.pdf](https://www.hf.uio.no/ilos/english/research/centre/lce/studies/digital-teaching-materials/conceptual-blending-or-conceptual-integration---text---saric-script.pdf)  
-24. CONCEPTUAL BLENDING, FORM AND MEANING1 1. Introduction - TECFA, accessed May 14, 2026, [https://tecfa.unige.ch/tecfa/maltt/cofor-1/textes/Fauconnier-Turner03.pdf](https://tecfa.unige.ch/tecfa/maltt/cofor-1/textes/Fauconnier-Turner03.pdf)  
-25. Conceptual Blending - Neuro Humanities Studies, accessed May 14, 2026, [https://www.neurohumanitiestudies.eu/archivio/blending.pdf](https://www.neurohumanitiestudies.eu/archivio/blending.pdf)  
-26. Memory is the next step that AI companies need to solve : r/ArtificialInteligence - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/ArtificialInteligence/comments/1q6w0o6/memory_is_the_next_step_that_ai_companies_need_to/](https://www.reddit.com/r/ArtificialInteligence/comments/1q6w0o6/memory_is_the_next_step_that_ai_companies_need_to/)  
-27. Conceptual blending - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Conceptual_blending](https://en.wikipedia.org/wiki/Conceptual_blending)  
-28. Structure-mapping: A computational model of analogy and similarity - Qualitative Reasoning Group, accessed May 14, 2026, [https://www.qrg.northwestern.edu/ideas/smeidea.htm](https://www.qrg.northwestern.edu/ideas/smeidea.htm)  
-29. Structure- Mapping: A Theoretical Framework for Analogy - DTIC, accessed May 14, 2026, [https://apps.dtic.mil/sti/pdfs/ADA122891.pdf](https://apps.dtic.mil/sti/pdfs/ADA122891.pdf)  
-30. Thinking Beyond Tokens: From Brain-Inspired Intelligence to Cognitive Foundations for Artificial General Intelligence and its Societal Impact - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2507.00951v3](https://arxiv.org/html/2507.00951v3)  
-31. Structure-mapping theory - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Structure-mapping_theory](https://en.wikipedia.org/wiki/Structure-mapping_theory)  
-32. [Research] Orphaned Sophistication — LLMs use figurative language they didn't earn, and that's detectable : r/LanguageTechnology - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/LanguageTechnology/comments/1rc0me1/research_orphaned_sophistication_llms_use/](https://www.reddit.com/r/LanguageTechnology/comments/1rc0me1/research_orphaned_sophistication_llms_use/)  
-33. Structure mapping engine - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Structure_mapping_engine](https://en.wikipedia.org/wiki/Structure_mapping_engine)  
-34. Boundaries to grounding abstract concepts - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC6015828/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6015828/)  
-35. Grounding Abstractness: Abstract Concepts and the Activation of the Mouth - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC5056183/](https://pmc.ncbi.nlm.nih.gov/articles/PMC5056183/)  
-36. Technical Debt - Martin Fowler, accessed May 14, 2026, [https://martinfowler.com/bliki/TechnicalDebt.html](https://martinfowler.com/bliki/TechnicalDebt.html)  
-37. insolvent - Environment & Society Portal, accessed May 14, 2026, [https://www.environmentandsociety.org/sites/default/files/key_docs/becker_2023_-_insolvent.pdf](https://www.environmentandsociety.org/sites/default/files/key_docs/becker_2023_-_insolvent.pdf)  
-38. Towards an Ethical Digital Society: From Theory to Practice Prof. Anupam Guha Centre for Policy Studies, IITB International Inst, accessed May 14, 2026, [http://digimat.in/nptelpdf/Humanities%20and%20Social%20Sciences/109106184%20-%20NOC-Towards%20an%20Ethical%20Digital%20Society-%20From%20Theory%20to%20Practice/lec7.pdf](http://digimat.in/nptelpdf/Humanities%20and%20Social%20Sciences/109106184%20-%20NOC-Towards%20an%20Ethical%20Digital%20Society-%20From%20Theory%20to%20Practice/lec7.pdf)  
-39. Loki's Dance of Illusions: A Comprehensive Survey of Hallucination in Large Language Models - arXiv, accessed May 14, 2026, [https://arxiv.org/pdf/2507.02870](https://arxiv.org/pdf/2507.02870)  
-40. Context Is Not Memory : r/AIMemory - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/AIMemory/comments/1slv3c3/context_is_not_memory/](https://www.reddit.com/r/AIMemory/comments/1slv3c3/context_is_not_memory/)  
-41. HiMem: Hierarchical Long-Term Memory for LLM Long-Horizon Agents - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.06377v1](https://arxiv.org/html/2601.06377v1)  
-42. [2510.04120] Unveiling LLMs' Metaphorical Understanding: Exploring Conceptual Irrelevance, Context Leveraging and Syntactic Influence - arXiv, accessed May 14, 2026, [https://arxiv.org/abs/2510.04120](https://arxiv.org/abs/2510.04120)  
-43. Metaphor Understanding Challenge Dataset for LLMs - OpenReview, accessed May 14, 2026, [https://openreview.net/pdf/10ff01b597e285d57788c3247e58751a918363e3.pdf](https://openreview.net/pdf/10ff01b597e285d57788c3247e58751a918363e3.pdf)  
-44. Can LLMs interpret figurative language as humans do?: surface-level vs representational similarity - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/399776907_Can_LLMs_interpret_figurative_language_as_humans_do_surface-level_vs_representational_similarity](https://www.researchgate.net/publication/399776907_Can_LLMs_interpret_figurative_language_as_humans_do_surface-level_vs_representational_similarity)  
-45. Daily Papers - Hugging Face, accessed May 14, 2026, [https://huggingface.co/papers?q=referential%20ambiguity](https://huggingface.co/papers?q=referential+ambiguity)  
-46. AnaloBench: Benchmarking the Identification of Abstract and Long-context Analogies - arXiv, accessed May 14, 2026, [https://arxiv.org/abs/2402.12370](https://arxiv.org/abs/2402.12370)
+Report G supplies the **cognitive-mapping layer** of Volume II in the Semantic-Semiotic Intelligence (SSI) canon. Beneath literal grammar (Report C) and situated pragmatic moves (Report F) lies an engine of embodied **image schemas**, **conceptual metaphors**, **mental-space blends**, and **structure-mapped analogies**. Report G formalizes how humans and technical communities recruit concrete source domains to think through abstract target domains—and equips AI assistants to preserve productive structural mappings while catching **broken entailments**, **literalized metaphors**, and **agency-hiding metaphor laundering**.
 
 ---
+
+## 2. Inherited Foundations from Reports A–F
+
+- **From Report A:** A metaphor is a high-compression map of a target territory; mistaking source-domain properties for literal target mechanics is a classic map/territory error.
+- **From Report B:** Novel metaphors exemplify Eco's *ratio difficilis* and Peircean iconic-relational signification.
+- **From Report C:** Non-compositional figurative expressions and lexical coercions depend on conceptual mappings beyond word-by-word syntax.
+- **From Report D:** Frames and scripts supply the structured source and target domains across which metaphorical projections run.
+- **From Report E:** Explanatory analogies are heuristics, never proof—every candidate inference projected from a source domain requires independent warrant in the target domain.
+- **From Report F:** Pragmatic context determines whether an utterance activates a literal, figurative, dead-metaphor, or ironic reading.
+
+---
+
+## 3. Governing Question and Foundational Thesis
+
+**Thesis:** Cognitive meaning is not a warehouse of static dictionary definitions; it is an active system of embodied schemas, cross-domain mappings, and dynamic conceptual blends. Semantic intelligence achieves cognitive fluency when it recognizes which source model is structuring a target domain, keeps valid relational inferences intact, exposes where the mapping breaks, and strips out hidden agency-laundering entailments.
+
+**Governing Question:** *What image schema, conceptual metaphor, mental blend, or analogical source domain is structuring this discourse—which relations transfer validly, where does the mapping break, and what assumptions or actors are being hidden or smuggled in?*
+
+---
+
+## 4. Foundations of Embodied Meaning: Image Schema Theory
+
+Mark Johnson and George Lakoff identified **image schemas**—preconceptual, recurrent dynamic patterns of sensorimotor interaction (extending Kant's notion of mediating *schemata*) that distill spatial, bodily, and force-dynamic experience into reusable qualitative logic. An image schema is neither a rich picture nor a bare verbal proposition; it is an abstract topological pattern (e.g., `CONTAINER` has an interior, boundary, and exterior applicable to a cup, a room, a memory buffer, or a legal category).
+
+### Taxonomy of Primary Image Schemas
+
+| Schema Group | Primary Schemas | Structural Logic & Qualitative Inferences |
+|---|---|---|
+| **Space / Orientation** | `UP-DOWN`, `FRONT-BACK`, `NEAR-FAR`, `CENTER-PERIPHERY`, `CONTACT` | Grounds scalar quantity, hierarchy, intimacy, and centrality (*"high risk"*, *"core vs. fringe"*). |
+| **Containment** | `CONTAINER`, `IN-OUT`, `BOUNDARY`, `FULL-EMPTY`, `SURFACE` | Grounds enclosure, exclusion, and transitivity (if `A ∈ B` and `B ∈ C`, then `A ∈ C`). |
+| **Locomotion / Path** | `SOURCE-PATH-GOAL`, `TRAJECTORY`, `MOMENTUM` | Structures time, plans, and progress as motion along a route with obstacles and milestones. |
+| **Force Dynamics** | `COMPULSION`, `BLOCKAGE`, `COUNTERFORCE`, `ENABLEMENT`, `REMOVAL OF RESTRAINT`, `ATTRACTION` | Grounds physical causality, social pressure, and deontic modality (*must* = force; *may* = removed barrier). |
+| **Unity / Multiplicity** | `PART-WHOLE`, `LINK`, `COLLECTION`, `MERGING`, `SPLITTING` | Structures composition, dependency, and system coupling. |
+| **Balance** | `AXIS BALANCE`, `TWIN-PAN BALANCE`, `EQUILIBRIUM` | Grounds justice, trade-offs, accounting, and homeostasis. |
+
+Because these schemas carry native qualitative logic, saying someone is *"deep in debt"* or *"trapped in a legacy stack"* activates `CONTAINER` inferences (distance from exit, boundary resistance) without needing numerical geometry.
+
+---
+
+## 5. Conceptual Metaphor as Reasoning Machinery
+
+In **Conceptual Metaphor Theory (CMT)** (Lakoff & Johnson), metaphor is primarily a systematic mapping across conceptual domains—typically projecting relational structure from a concrete, sensorimotor **source domain** onto a less tangible **target domain**.
+
+| Conceptual Metaphor | Source Domain | Target Domain | Highlighted Entailments | Hidden Alternatives |
+|---|---|---|---|---|
+| **ARGUMENT IS WAR** | Combat | Disagreement | Positions attacked/defended; winners and losers. | Collaborative truth-seeking or mutual refinement. |
+| **LIFE / PROJECT IS A JOURNEY** | Physical Travel | Temporal Endeavor | Goals as destinations; setbacks as roadblocks; speed as progress. | Cyclical maintenance, stewardship, or open exploration. |
+| **TIME IS MONEY** | Financial Resource | Duration | Spent, budgeted, wasted, invested. | Rest, maturation, or non-fungible seasonal rhythm. |
+| **KNOWING IS SEEING** | Visual Perception | Comprehension | Clear, illuminating, opaque, blind spots. | Tacit skill, auditory/social attunement, statistical inference. |
+| **IDEAS ARE OBJECTS** | Physical Solids | Concepts | Handed over, unpacked, discarded, weighed. | Dynamic, context-dependent processes. |
+| **MORE IS UP / GOOD IS LIGHT** | Verticality / Visibility | Quantity / Value | Rising prices, high spirits, bright outlook, dark secrets. | Saturation limits or neutral obscurity. |
+
+### Highlighting, Hiding, and the Invariance Principle
+Every metaphor is selective: it **highlights** aspects of the target that align with the source while **hiding** everything that does not fit. Lakoff's **Invariance Principle** observes that metaphorical mappings preserve the image-schematic topology of the source domain *only insofar as it remains consistent with the inherent structure of the target domain*.
+
+When commentators say *"the market panicked"*, projecting human emotion (`PANIC`) onto an exchange highlights synchronized rapid selling—while hiding limit-order books, margin triggers, algorithmic liquidity withdrawal, and policy announcements. Literalizing that metaphor hallucinates a conscious mind where mechanical feedback loops operate.
+
+---
+
+## 6. Mental Spaces and Conceptual Blending
+
+Gilles Fauconnier and Mark Turner extended static metaphor mappings into real-time **Conceptual Integration (Blending)** over temporary working-memory structures called **mental spaces**:
+
+1. **Input Spaces 1 & 2:** Distinct conceptual frames brought together (e.g., *physical office desktop* + *electronic file system*).
+2. **Generic Space:** Abstract structure shared by both inputs (*workspace with manipulable artifacts*).
+3. **Blended Space:** Selective projection from both inputs generating **emergent structure** absent from either input alone (the graphical desktop UI, where dragging a file icon onto a trash icon deletes pointers on disk).
+
+### Four Blending Network Types
+- **Simplex:** One input supplies an organizing frame (*Family*), the other supplies values (*Alice, Bob*).
+- **Mirror:** All spaces share one organizing frame (e.g., comparing two eras of a race on the same track).
+- **Single-Scope:** Two distinct frames enter, and the blend adopts the organizing frame of only one (*"CEO as ship captain"*).
+- **Double-Scope:** Two clashing organizing frames both contribute structure to the blend, yielding genuinely novel concepts (e.g., the computer desktop or *"digging one's own grave"*).
+
+### Three Blending Operations
+- **Composition:** Pairing projected elements across inputs into new relations.
+- **Completion:** Automatically recruiting background frames and cultural knowledge (seeing a *race* recruits competition, finish lines, and winners).
+- **Elaboration ("Running the Blend"):** Simulating the blended scene forward to test counterfactuals and explore emergent consequences.
+
+---
+
+## 7. Structure-Mapping Theory and the Logic of Analogy
+
+Dedre Gentner's **Structure-Mapping Theory (SMT)** provides rigorous structural criteria for evaluating analogies:
+
+- **Systematicity Principle:** Strong analogies align deeply connected systems of **higher-order relations** (`CAUSE`, `PROPORTIONAL`, `IF-THEN`) rather than superficial object attributes. In *"an electric battery is like a water reservoir"*, electrons share almost no surface traits with water, yet `STORE-IN`, `POTENTIAL-DIFFERENCE`, and `FLOW-DRIVES-WORK` map cleanly.
+- **Structural Consistency Constraints:**
+  - *One-to-One Mapping:* Each element in the base aligns with at most one element in the target.
+  - *Parallel Connectivity:* If a relation maps across domains, its arguments must map consistently too.
+  - *Relational Focus:* Multi-argument relations carry weight over isolated single-argument surface attributes.
+
+| Comparison Type | Relational Structure Mapped? | Surface Object Attributes Mapped? | Example |
+|---|---|---|---|
+| **Analogy** | Yes | No | *"A battery is like a water reservoir."* |
+| **Literal Similarity** | Yes | Yes | *"This lithium-ion cell is like that lithium-ion cell."* |
+| **Mere Appearance** | No | Yes | *"A coin cell looks like a silver coin."* |
+| **Abstraction** | Yes | Replaced by general variables | *"An energy-storage device holds convertible potential."* |
+
+**Explanation vs. Evidence (Report E Link):** Analogy is a legitimate **explanatory and hypothesis-generating heuristic**, never standalone proof. Every *candidate inference* projected from the base domain must be independently checked against target-domain facts.
+
+---
+
+## 8. Grounded Cognition and Affective Orientation
+
+Lawrence Barsalou's **Grounded Cognition** research demonstrates that human conceptual processing recruits modality-specific perceptual, motor, introspective, and emotional systems—not solely amodal symbol strings. Abstract concepts (such as *justice*, *trust*, or *risk*) rely heavily on three pillars:
+1. **Metaphorical projection** from concrete schemas (`JUSTICE IS BALANCE`).
+2. **Situated simulation** of recurring social scenarios.
+3. **Affective grounding**—linking concepts to emotional valence and spatial orientation (**Space-Valence Associations**: `GOOD IS UP`, `POWER IS UP`, `MORAL PURITY IS CLEAN`).
+
+Because LLMs lack biological sensorimotor bodies, they acquire these patterns statistically from human text—capturing surface metaphorical co-occurrences fluently while still risking representational mismatches when novel physical or structural entailments are tested.
+
+---
+
+## 9. Applied Audits of Load-Bearing Technical Metaphors
+
+### 1. "Technical Debt" (`FINANCE → SOFTWARE MAINTENANCE`, Ward Cunningham / Martin Fowler)
+
+| Source Element (Finance) | Target Mapping (Software) | Valid Entailment | Breaking Point / Smuggled Inference |
+|---|---|---|---|
+| **Principal** | Design shortcuts / structural cruft | Rework cost required to clean up | Smuggles assumption that all cruft was *deliberate* strategic borrowing (often it is accidental decay). |
+| **Interest** | Ongoing friction adding new features | Compounding maintenance drag | **Breaks on trigger:** financial interest accrues with *time*; code "interest" accrues only when the crufty module is *touched or depended upon*. |
+| **Creditor** | Lender who can foreclose | External accountability pressure | **Breaks:** there is no external lender; teams choose when to pay down or retire code. |
+| **Leverage** | Strategic borrowing to ship faster | Can accelerate early learning | Fails when teams never budget repayment and hit architectural gridlock. |
+
+### 2. "Data Is the New Oil" (`EXTRACTION → INFORMATION`)
+- **Highlights:** Industrial value, need for collection and refining pipelines.
+- **Hides:** Human privacy, consent, context dependence, and social relationships.
+- **Breaks:** Oil is **rivalrous and depletable** (burning a barrel destroys it) and **fungible**; data is **non-rivalrous** (copyable without depletion) and **non-fungible** (value depends completely on schema, freshness, and context).
+
+### 3. "AI Memory" (`HUMAN MEMORY → CONTEXT & RETRIEVAL`)
+- **Mapping:** Context window as *working memory*; vector database / notes as *long-term memory*.
+- **Breaks:** Biological memory is **reconstructive** and continuously re-encoded upon recall; standard RAG storage is an **external archive** retrieving immutable chunks.
+- **Smuggled Inference:** Calling chunk ingestion *"learning"* obscures that frozen model weights did not update—change vanishes the moment retrieval misses the chunk.
+
+---
+
+## 10. Figurative & Analogical Failure Modes in AI Systems
+
+Empirical evaluations of figurative language and analogy in LLMs reveal five recurring vulnerabilities:
+
+1. **Metaphorical Literalization:** Treating a descriptive heuristic (`"the model perceives"`, `"the market decided"`, `"AI memory"`) as a literal underlying mechanism.
+2. **Trigger-Word Co-Occurrence Shortcuts:** Inferring metaphorical frames from frequent surface tokens (*"arms race"* → `"arm"` + `"war"`) rather than checking relational structure—causing performance drops under lexical paraphrase or syntactic shuffling.
+3. **Broken-Entailment Carry-Over:** Extending a productive analogy past its invariance limit (e.g., arguing that untouched legacy code is "bankrupting" a company purely because financial interest compounds every month).
+4. **Agency-Hiding Metaphor Laundering:** Adopting passive natural-disaster metaphors (`"data leak"`, `"viral spread"`, `"headwinds"`) that erase responsible actors and design decisions.
+5. **Surface-vs.-Relational Divergence:** Matching humans on familiar surface idioms while diverging on deeper **Representational Similarity Analysis (RSA)** geometry when asked to align unfamiliar multi-step relational structures across narratives—or dropping isolated, unextended decorative metaphors without thematic continuity.
+
+---
+
+## 11. Operational Doctrine and RAG-Ready Artifacts
+
+### The Metaphorical Entailment Test (`G-MET`)
+
+Run this 6-step audit whenever a metaphor or analogy is doing load-bearing argumentative work:
+
+1. **Name the Domain Pair:** Explicitly state Source Domain and Target Domain.
+2. **Map Core Relations:** List the specific structural relations being transferred (Gentner check).
+3. **Test Invariance:** Identify where source topology conflicts with target mechanics (the exact breaking point).
+4. **Expose Smuggled Entailments:** Catch unstated premises hitching a ride on the source frame.
+5. **Run an Agency Audit:** Ask what human or institutional actors the metaphor hides (`"leak"`, `"panic"`, `"hallucination"`).
+6. **Check Literal Paraphrase:** Restate the core claim literally—does the argument still hold without the metaphor's rhetorical glow?
+
+### Figurative-Language Failure & Repair Table
+
+| Failure Mode | Mechanism | SSI Repair Move |
+|---|---|---|
+| **Literalized Metaphor** | Treating a model/metaphor as physical mechanism. | Unpack mapping; state the literal mechanism explicitly. |
+| **Broken Entailment** | Inferring target facts from non-transferable source traits. | Name the breaking point; demand independent target-domain evidence. |
+| **Trigger-Word Shortcut** | Decoding figurative phrasing via surface word co-occurrence. | Paraphrase structurally and check contextual relations. |
+| **Metaphor Laundering** | Hiding human agency or accountability behind natural-force metaphors. | Re-insert responsible actors, policies, or mechanisms. |
+| **Analogy-as-Proof** | Treating structural similarity as empirical confirmation. | Downgrade to explanatory hypothesis; apply Report E warrant checks. |
+| **Dead-Metaphor Blindness** | Missing active framing bias inside frozen technical terms (*"debt"*, *"oil"*, *"architecture"*). | Surface what the frozen metaphor highlights and hides. |
+
+---
+
+## 12. Assistant Imitation Patterns
+
+### Pattern 1: Breaking-Point Audit on Technical Debt
+- **User:** *"That old billing export script hasn't been touched in three years, but it's messy—so it's compounding massive technical debt interest every quarter."*
+- **Naive:** *"Yes, technical debt compounds over time, so you should prioritize refactoring that script immediately."*
+- **SSI-Disciplined:** *"That's where the financial-debt metaphor breaks. Financial interest accrues with the calendar; software 'interest' accrues only when engineers have to read, modify, or integrate with the messy code. If that script is stable, isolated, and untouched, its active drag is near zero—prioritize refactoring modules you actively change."*
+
+### Pattern 2: Agency Audit on Metaphor Laundering
+- **Source:** *"Customer records leaked during the migration storm."*
+- **Naive:** *"Unforeseen migration turbulence caused a data leak."*
+- **SSI-Disciplined:** *"The weather/plumbing metaphors ('storm', 'leak') hide causal agency. Literally: during a planned database migration, an exposed bucket or misconfigured access rule allowed unauthorized external access. Identify the exact configuration error and owner."*
+
+---
+
+## 13. Boundary Discipline: What Report G Owns vs. Later Reports
+
+| Concept | Report G Owns | Deepened In | Boundary Rule |
+|---|---|---|---|
+| **Embodied & Conceptual Metaphors** | Image schemas, CMT, blending, analogy | **Report H** (Ideological Framing & Discourse) | G owns cognitive mapping mechanics; H owns how recurring metaphors organize institutional power. |
+| **Archetypal & Sacred Imagery** | Affective orientation (*light/dark, pure/polluted*) | **Report I** (Myth, Ritual, Sacred/Profane) | G owns embodied roots; I owns collective cultural charge and taboo. |
+| **Visual & UI Metaphors** | Desktop blend & conceptual models | **Report J** (Skeuomorphism, Affordances, Diagrams) | G owns conceptual integration; J owns interface signifiers and visual grammar. |
+| **Metaphorical Sense Extension** | Cross-domain projection | **Report K** (Polysemy & Historical Drift) | G owns live mapping; K owns lexicalized sense inventories over time. |
+| **Manipulative Metaphors** | Smuggled entailments & agency hiding | **Report M** (Semantic Pathologies & Manipulation) | G owns cognitive limits; M owns forensic diagnosis of strategic distortion. |
+
+---
+
+## 14. Source Conflict and Debate Map
+
+- **Strong Embodiment vs. Hybrid Grounded Pluralism:** Radical embodiment argues all thought reduces to sensorimotor simulation; pluralist models recognize both embodied simulations and amodal linguistic/symbolic computation. **SSI Integration:** Treat embodied schemas as major structural priors in human language without claiming disembodied models require biological limbs to track relational constraints.
+- **Active Conceptual Mapping vs. Dead Lexicalization:** Critics of CMT note that speakers often use frozen idioms (*"spend time"*) as conventional polysemes without consciously running a full cross-domain mapping. **SSI Integration:** Distinguish *dead/conventionalized metaphors* (still shaping framing subtly) from *active live analogies* (driving novel inference).
+
+---
+
+## 15. Doctrine Capsule
+
+1. Metaphor is reasoning machinery, not mere poetic decoration.
+2. Every metaphorical mapping highlights one structure while hiding competing structures.
+3. Image schemas (`CONTAINER`, `PATH`, `FORCE`, `BALANCE`) supply qualitative physical logic underneath abstract talk.
+4. Conceptual blends create emergent structure absent from either input space alone.
+5. Strong analogies align connected higher-order relations, not surface appearances (Gentner's Systematicity Principle).
+6. Analogy is valid for explanation and hypothesis generation—never standalone empirical proof.
+7. Test every load-bearing metaphor for its exact **breaking point** where source topology violates target reality.
+8. Audit natural-force and passive metaphors (*"leak"*, *"panic"*, *"storm"*) for hidden human and technical agency.
+9. Never literalize a computational metaphor (*"AI memory"*, *"AI perceives"*) into false assumptions about underlying mechanisms.
+
+---
+
+## 16. What Report G Gives the Canon
+
+Report G supplies the canon's **cognitive-mapping layer**. It equips assistants to decode image schemas, conceptual metaphors, mental blends, and structural analogies rigorously—separating valid relational transfer from broken entailments, literalized models, and agency-hiding rhetoric—and prepares the ground for Report H's macro-social layer of discourse, narrative, and institutional reality.
+
+---
+
+## Primary Anchor Bibliography
+
+- Lakoff, G., & Johnson, M. (1980 / 2003). *Metaphors We Live By*; and (1999). *Philosophy in the Flesh*. University of Chicago Press / Basic Books.
+- Johnson, M. (1987). *The Body in the Mind: The Bodily Basis of Meaning, Imagination, and Reason*. University of Chicago Press.
+- Lakoff, G. (1993). "The Contemporary Theory of Metaphor." In A. Ortony (Ed.), *Metaphor and Thought* (2nd ed., pp. 202–251). Cambridge University Press.
+- Fauconnier, G., & Turner, M. (2002). *The Way We Think: Conceptual Blending and the Mind's Hidden Complexities*. Basic Books.
+- Gentner, D. (1983). "Structure-Mapping: A Theoretical Framework for Analogy." *Cognitive Science*, 7(2), 155–170; and Gentner, D., & Markman, A. B. (1997). "Structure Mapping in Analogy and Similarity." *American Psychologist*, 52(1), 45–56.
+- Barsalou, L. W. (1999). "Perceptual Symbol Systems." *Behavioral and Brain Sciences*, 22(4), 577–660; and (2008). "Grounded Cognition." *Annual Review of Psychology*, 59, 617–645.
+- Cunningham, W. (1992). "The WyCash Portfolio Management System." *OOPSLA '92 Experience Report*; and Fowler, M. (2009). "Technical Debt Quadrant." *martinfowler.com*.
+- Kriegeskorte, N., Mur, M., & Bandettini, P. (2008). "Representational Similarity Analysis — Connecting the Branches of Systems Neuroscience." *Frontiers in Systems Neuroscience*, 2, 4.

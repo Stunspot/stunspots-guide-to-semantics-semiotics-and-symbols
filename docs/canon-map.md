@@ -52,7 +52,7 @@ Volume 4 turns the canon into a runtime discipline. It identifies semantic patho
 | Code | Report | Function in the Canon |
 |---|---|---|
 | M | [Semantic Pathologies, Manipulation & Interpretive Failure](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/m-semantic-pathologies-manipulation-and-interpretive-failure.md) | Maps reification, equivocation, framing manipulation, ideological distortion, source laundering, interpretive overreach, and semantic failure modes. |
-| N | [Knowledge Infrastructure, Artifacts & Assistant Governance — The Execution Layer of the Semantic-Semiotic Intelligence Canon](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/n-knowledge-infrastructure-artifacts-and-assistant-governance.md) | Defines the execution layer: ontological minimalism, active metadata, reusable lenses, semantic routing, provenance, citation faithfulness, and governance protocols. |
+| N | [Knowledge Infrastructure, Artifacts & Assistant Governance — The Execution Layer of the Semantic-Semiotic Intelligence Canon](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/n-knowledge-infrastructure-artifacts-and-assistant-governance.md) | Unifies Reports A–M (`A-REP` through `M-SPR`) into a three-tier runtime execution layer: active metadata hooks, the SSI Lens-Trigger Routing Matrix, PROV-O/CiTO/SHACL governance, tiered oversight, and the Behavior Change Test. |
 
 ---
 
