@@ -1,190 +1,247 @@
 # E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action
 
-This report closes Volume I of the Semantic-Semiotic Intelligence (SSI) canon. Reports A–D built the meaning-machine: representation, signs, linguistic structure, and conceptual organization. Report E evaluates whether those meanings are actually grounded, warranted, scoped, sourced, and reliable enough to guide belief or action.
+## 1. Abstract
 
-**Thesis**: Epistemic validity is the disciplined evaluation of the relation between a claim, its referent, its truth conditions, its evidence, its source, its grounding path, and the confidence warranted by that relation. Semantic intelligence becomes trustworthy when it can distinguish meaning from truth, citation from support, source statement from settled fact, retrieval from grounding, plausibility from warrant, and confidence from certainty.
-
-The report orbits one central question: **What does this expression or source claim, what would make it true, what grounds it, who says so, by what method, under what scope, and with what warranted confidence may it be used?**
-
-## **1. The Epistemic Ontology**
-
-To prevent semantic wobble in later reports, the following primitives are established as the canonical vocabulary of warrant:
-
-| Primitive | Definition |
-| :---- | :---- |
-| Claim | A specific assertive act putting forward a proposition as true.1 |
-| Referent | The object, state, or entity in reality to which a term or claim "hooks".3 |
-| Proposition | The abstract meaning or content capable of being true or false.5 |
-| Truth Condition | The specific state of the world required for a proposition to be true.5 |
-| Evidence | Information (data, testimony, records) used to support a claim.8 |
-| Source | The entity (witness, researcher, sensor) providing the evidence.10 |
-| Source Relation | The proximity, competence, and incentive structure of a source.10 |
-| Grounding Path | The traceable chain of justification from claim to referent.13 |
-| Warrant | The degree of positive epistemic status or justification possessed by a claim.1 |
-| Defeater | Information that cancels or downgrades a claim's justification.1 |
-| Confidence | An internal rating of the strength of the evidence and logic.16 |
-| Uncertainty | The recognized gap between current warrant and certainty.12 |
-| Permissible Use | The bounded domain where a claim may legitimately guide action.19 |
-
-## **2. Reference Theory and Truth Conditions**
-
-Meaning begins with the referential hook. Proper names (e.g., Barack Obama) serve as rigid designators, while descriptions pick out referents by their properties.3 Indexicals (I, here, now) shift reference based on context.22 Without map/territory discipline and context-awareness, RAG systems often suffer from indexical collapse—treating a statement like "the policy was updated yesterday" as a permanent truth.24
-
-Truth-conditional and model-theoretic semantics clarify that to understand a claim is to know what world-state would satisfy it.6 A proposition is satisfied within a model (e.g., a simulation or an AI's internal representation), but it only attains epistemic validity when grounded in the world-state it purports to describe.6
-
-## **3. Grounding Modes and Evidence Ecology**
-
-Grounding converts meaning into warranted belief. The canon recognizes eleven primary modes:
-
-* **Perceptual**: Direct sensory observation; vulnerable to "barn facade" scenarios.1  
-* **Measurement**: Quantitative data from sensors; requires construct validity and operationalization.28  
-* **Documentary**: Persistence in records; depends on provenance and metadata.19  
-* **Testimonial**: Reliance on others' reports; requires evaluating the source's reliability and ability to deceive.10  
-* **Institutional**: Warrant derived from authoritative bodies (e.g., WHO, courts).30  
-* **Legal**: Defined by specific standards of proof (e.g., preponderance of evidence).32  
-* **Statistical**: Aggregated data patterns; prone to inflating association into causation.34  
-* **Causal**: Established mechanisms (e.g., randomized controlled trials).13  
-* **Computational/Model-based**: Outputs from algorithms; must be distinguished from direct observation.36  
-* **Operational**: Verification of system performance against specifications.37  
-* **Social-Recognition**: Common ground established via communal norms or shared history.39
-
-### **Evidence Ecology**
-
-There is no universal hierarchy. Clinical trials (Level 1) ground medical efficacy 41, while statutes and court rulings ground legal claims.32 Software traces and formal proofs (EAL7) ground security claims.42 Expert opinion (Level 5) is useful for rare cases but remains the weakest grounding for empirical facts.41
-
-## **4. Claim-Type / Warrant-Standard Matrix**
-
-| Claim Type | Appropriate Evidence Standard | Common Overclaim | Posture |
-| :---- | :---- | :---- | :---- |
-| Empirical | Measurement/Observation | "Fact" based on single anecdote | Demand replication 35 |
-| Causal | Level 1 RCT / Meta-analysis | "Causes" based on association | Mark as association 34 |
-| Legal | Statute / Binding Precedent | Allegation as settled truth | Attribute to source 32 |
-| Medical | Peer-reviewed systematic review | Generalizing from case report | Note scope limits 41 |
-| Software | Formal proof / V&V artifacts | "Secure" based on unit test | Identify test gaps 37 |
-| Forecast | Model-based probabilistic data | "Will happen" (certainty) | Use WEP terms 16 |
-| Evaluative | Expert consensus (Level 4) | Opinion as empirical finding | Label as judgment 43 |
-
-## **5. Source Relation and the Citation Support Test**
-
-A source’s proximity to the referent (primary vs. secondary) and its incentive structure (advocate vs. neutral regulator) determine warrant.10 Expert status in one domain (e.g., physics) does not grant warrant in another (e.g., policy).12
-
-**The Citation Support Test**:
-
-1. **Same Proposition?** Does the source actually state the claim? 9  
-2. **Same Scope?** Does the source support the claim for the same population/time? 36  
-3. **Same Modality?** Does the source say "will" or just "may"? 12  
-4. **Same Boundary?** Does the source use the same category definitions? 45
-
-## **6. RAG-Ready Artifacts for the Omnibus**
-
-### **Claim-Warrant Record (CWR)**
-
-A structured log for chaque critical claim: | | [Grounding Mode] | | | [Confidence] | [Permissible Use].
-
-### **RAG Answer-Support Taxonomy**
-
-Used to classify retrieved context relative to a generated answer:
-
-* **Direct Support**: Citation explicitly confirms the claim.30  
-* **Inferential Support**: Claim is logically implied by the citation.8  
-* **Weak Support**: Citation discusses the topic but does not ground the claim.28  
-* **No Support**: Citation is irrelevant to the specific claim.9  
-* **Contradicted**: Citation denies the claim.1  
-* **Attribution Stripped**: Claim is correct but lacks the required pointer to a source.24
-
-### **Defeater Scan**
-
-A mandatory check for rebutting defeaters (reasons to believe not-p) and undercutting defeaters (reasons to doubt the connection between evidence and claim).15
-
-## **7. Failure Modes and Repair Moves**
-
-| Failure Mode | Description | Repair Move |
-| :---- | :---- | :---- |
-| Citation-Support Mismatch | Citation is topically relevant but doesn't support the answer 9 | Narrow the claim to match the citation |
-| Attribution Stripping | Presenting an expert opinion as an objective fact 24 | Re-insert attribution: "According to X..." |
-| Authority Laundering | Hiding a biased source behind a neutral-sounding AI 51 | Reveal the source's name and incentives |
-| Fake Precision | Using numbers (91% certain) for qualitative warrant 1 | Revert to WEP: "Highly Likely" 18 |
-| Retrieval as Grounding | Mistaking "I found a document" for "The claim is true" 36 | Mark as "retrieved claim" |
-| Association to Causation | Inflating an observed link into a causal law 13 | Downgrade to "associated with" |
-| Stale Source | Using a superseded policy or outdated measurement 8 | Check dating discipline (Report A) |
-
-## **8. Before and After: Epistemically Disciplined Behavior**
-
-* **Scenario: Stale Policy**  
-  * *Naive*: "The company policy is to provide 20 days of vacation."  
-  * *Disciplined*: "The 2022 Employee Handbook states 20 days, but this source is stale. According to a 2024 HR memo, the policy has been updated to 25 days. Confidence: High."  
-* **Scenario: Association vs. Causation**  
-  * *Naive*: "Studies prove that eating apples causes weight loss."  
-  * *Disciplined*: "Observational studies show a statistical association between apple consumption and weight loss. However, these studies do not establish causation. Confidence: Moderate."  
-* **Scenario: Authority for Definitions**  
-  * *Naive*: "The law says fraud is common in this industry."  
-  * *Disciplined*: "The statute provides the legal definition of fraud. While an industry report claims fraud is common, the statute itself is authoritative for definitions, not for empirical frequency. Confidence: Low."
-
-## **What Report E Gives the Canon**
-
-Report E turns Volume I from a theory of meaning into a disciplined architecture for warranted semantic action. It ensures that semantic intelligence can say:
-
-* "This source states the claim, but does not prove it."  
-* "The evidence supports a narrower claim."  
-* "This is an attributed allegation, not an established fact."  
-* "The retrieved chunk is topically relevant but not claim-supportive."
-
-By integrating Reports A–D, Report E provides the **Warrant Discipline** necessary to prevent meaning-machines from becoming misinformation-machines. Volume I is now complete.
-
-#### **Works cited**
-
-1. Defeaters in Epistemology | Internet Encyclopedia of Philosophy, accessed May 14, 2026, [https://iep.utm.edu/defeaters-in-epistemology/](https://iep.utm.edu/defeaters-in-epistemology/)  
-2. Gettier problem - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Gettier_problem](https://en.wikipedia.org/wiki/Gettier_problem)  
-3. Reference (Stanford Encyclopedia of Philosophy), accessed May 14, 2026, [https://plato.stanford.edu/entries/reference/](https://plato.stanford.edu/entries/reference/)  
-4. Reference (Stanford Encyclopedia of Philosophy/Fall 2018 Edition), accessed May 14, 2026, [https://plato.stanford.edu/archives/fall2018/entries/reference/](https://plato.stanford.edu/archives/fall2018/entries/reference/)  
-5. Truth-conditional semantics - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Truth-conditional_semantics](https://en.wikipedia.org/wiki/Truth-conditional_semantics)  
-6. 7. Model-theoretic semantics | Request PDF - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/331226825_7_Model-theoretic_semantics](https://www.researchgate.net/publication/331226825_7_Model-theoretic_semantics)  
-7. Carston: Truth-conditional semantics - John Benjamins Publishing Company, accessed May 14, 2026, [https://benjamins.com/online/hop/articles/tru1](https://benjamins.com/online/hop/articles/tru1)  
-8. Evaluating Answer Quality in RAG Systems: Precision, Recall, and Faithfulness - Cobbai, accessed May 14, 2026, [https://cobbai.com/blog/evaluate-rag-answers](https://cobbai.com/blog/evaluate-rag-answers)  
-9. RAG evaluation metrics: How to evaluate your RAG pipeline with Braintrust - Articles, accessed May 14, 2026, [https://www.braintrust.dev/articles/rag-evaluation-metrics](https://www.braintrust.dev/articles/rag-evaluation-metrics)  
-10. Epistemology of Testimony | Internet Encyclopedia of Philosophy, accessed May 14, 2026, [https://iep.utm.edu/ep-testi/](https://iep.utm.edu/ep-testi/)  
-11. Impacts of Adversarial Use of Generative AI on Homeland Security, accessed May 14, 2026, [https://www.dhs.gov/sites/default/files/2025-01/25_0110_st_impacts_of_adversarial_generative_aI_on_homeland_security_0.pdf](https://www.dhs.gov/sites/default/files/2025-01/25_0110_st_impacts_of_adversarial_generative_aI_on_homeland_security_0.pdf)  
-12. Words of Estimative Probability, Analytic Confidences, and Structured Analytic Techniques, accessed May 14, 2026, [https://www.cisecurity.org/ms-isac/services/words-of-estimative-probability-analytic-confidences-and-structured-analytic-techniques](https://www.cisecurity.org/ms-isac/services/words-of-estimative-probability-analytic-confidences-and-structured-analytic-techniques)  
-13. RAG Evaluation in Practice: Faithfulness, Context Recall & Answer Relevancy - Kinde, accessed May 14, 2026, [https://kinde.com/learn/ai-for-software-engineering/best-practice/rag-evaluation-in-practice-faithfulness-context-recall-answer-relevancy/](https://kinde.com/learn/ai-for-software-engineering/best-practice/rag-evaluation-in-practice-faithfulness-context-recall-answer-relevancy/)  
-14. A complete guide to RAG evaluation: metrics, testing and best practices - Evidently AI, accessed May 14, 2026, [https://www.evidentlyai.com/llm-guide/rag-evaluation](https://www.evidentlyai.com/llm-guide/rag-evaluation)  
-15. Defeasible reasoning with variable degrees of justification - John Horty, accessed May 14, 2026, [http://www.horty.umiacs.io/courses/readings/pollock-2001-var-deg-just.pdf](http://www.horty.umiacs.io/courses/readings/pollock-2001-var-deg-just.pdf)  
-16. Words of estimative probability - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Words_of_estimative_probability](https://en.wikipedia.org/wiki/Words_of_estimative_probability)  
-17. Analytic Standards - ODNI, accessed May 14, 2026, [https://www.dni.gov/files/documents/ICD/ICD-203.pdf](https://www.dni.gov/files/documents/ICD/ICD-203.pdf)  
-18. The Generative AI Paradox: GenAI and the Erosion of Trust, the Corrosion of Information Verification, and the Demise of Truth - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.00306v1](https://arxiv.org/html/2601.00306v1)  
-19. What is ISO 27001 Labelling of Information? - High Table, accessed May 14, 2026, [https://hightable.io/iso-27001-glossary-of-terms/labelling-of-information/](https://hightable.io/iso-27001-glossary-of-terms/labelling-of-information/)  
-20. ISO 27001 Data Labeling Guidelines - Cycore Secure, accessed May 14, 2026, [https://www.cycoresecure.com/blogs/iso-27001-data-labeling-guidelines](https://www.cycoresecure.com/blogs/iso-27001-data-labeling-guidelines)  
-21. Grounding Theory in Digital Data: A Methodological Approach for a Reflective Procedural Framework - Cultural Analytics, accessed May 14, 2026, [https://culturalanalytics.org/article/1296/galley/664/download/](https://culturalanalytics.org/article/1296/galley/664/download/)  
-22. Indexicals - Stanford Encyclopedia of Philosophy, accessed May 14, 2026, [https://plato.stanford.edu/entries/indexicals/](https://plato.stanford.edu/entries/indexicals/)  
-23. Demonstratives and Indexicals | Internet Encyclopedia of Philosophy, accessed May 14, 2026, [https://iep.utm.edu/demonstratives-and-indexicals/](https://iep.utm.edu/demonstratives-and-indexicals/)  
-24. Detecting Hallucinations in Retrieval-Augmented Generation via Semantic-level Internal Reasoning Graph - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.03052v1](https://arxiv.org/html/2601.03052v1)  
-25. Truth-Conditional Semantics Overview | PDF - Scribd, accessed May 14, 2026, [https://www.scribd.com/document/948022332/Truth-Conditional-Theory](https://www.scribd.com/document/948022332/Truth-Conditional-Theory)  
-26. Formal Methods - Electrical and Computer Engineering, accessed May 14, 2026, [https://users.ece.cmu.edu/~koopman/des_s99/formal_methods/](https://users.ece.cmu.edu/~koopman/des_s99/formal_methods/)  
-27. Computational Grounded Cognition: a new alliance between grounded cognition and computational modeling - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC3551279/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3551279/)  
-28. Types of Measurement Validity - Research Methods Knowledge Base - Conjointly, accessed May 14, 2026, [https://conjointly.com/kb/measurement-validity-types/](https://conjointly.com/kb/measurement-validity-types/)  
-29. Chapter 3 Operational Definitions & Measurement | Research Methods Course Pack, accessed May 14, 2026, [https://www.davidschuster.info/books/methods/operational-definitions-measurement.html](https://www.davidschuster.info/books/methods/operational-definitions-measurement.html)  
-30. RAG Evaluation Metrics: Assessing Answer Relevancy, Faithfulness, Contextual Relevancy, And More - Confident AI, accessed May 14, 2026, [https://www.confident-ai.com/blog/rag-evaluation-metrics-answer-relevancy-faithfulness-and-more](https://www.confident-ai.com/blog/rag-evaluation-metrics-answer-relevancy-faithfulness-and-more)  
-31. “Indirect” Information: The Debate on Testimony in Social Epistemology and Its Role in the Game of “Giving and Asking for Reasons” - MDPI, accessed May 14, 2026, [https://www.mdpi.com/2078-2489/10/3/101](https://www.mdpi.com/2078-2489/10/3/101)  
-32. Understanding Legal Standards of Proof - Nolo, accessed May 14, 2026, [https://www.nolo.com/legal-encyclopedia/legal-standards-proof.html](https://www.nolo.com/legal-encyclopedia/legal-standards-proof.html)  
-33. Legal vs. Quantified Definitions of Standards of Proof - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/226790981_Legal_vs_Quantified_Definitions_of_Standards_of_Proof](https://www.researchgate.net/publication/226790981_Legal_vs_Quantified_Definitions_of_Standards_of_Proof)  
-34. What Should I Cite? A RAG Benchmark for Academic Citation Prediction - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.14949v2](https://arxiv.org/html/2601.14949v2)  
-35. Levels of Scientific Evidence Guide - Michigan OPEN, accessed May 14, 2026, [https://michigan-open.org/resource/levels-of-scientific-evidence-guide/](https://michigan-open.org/resource/levels-of-scientific-evidence-guide/)  
-36. Facet-Level Tracing of Evidence Uncertainty and Hallucination in RAG - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2604.09174v1](https://arxiv.org/html/2604.09174v1)  
-37. Software verification and validation - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Software_verification_and_validation](https://en.wikipedia.org/wiki/Software_verification_and_validation)  
-38. Software Testing Methodologies Guide: A High-Level Overview - Parasoft, accessed May 14, 2026, [https://www.parasoft.com/blog/software-testing-methodologies-guide-a-high-level-overview/](https://www.parasoft.com/blog/software-testing-methodologies-guide-a-high-level-overview/)  
-39. Social Epistemology - Stanford Encyclopedia of Philosophy, accessed May 14, 2026, [https://plato.stanford.edu/entries/epistemology-social/](https://plato.stanford.edu/entries/epistemology-social/)  
-40. Computational Grounding: An Overview of Common Ground Applications in Conversational Agents - OpenEdition Journals, accessed May 14, 2026, [https://journals.openedition.org/ijcol/890](https://journals.openedition.org/ijcol/890)  
-41. Understanding the Levels of Evidence in Medical Research - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC12064251/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12064251/)  
-42. Formal verification - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Formal_verification](https://en.wikipedia.org/wiki/Formal_verification)  
-43. R25-1161 The Hierarchy of Health Research Evidence, accessed May 14, 2026, [https://content.leg.colorado.gov/sites/default/files/r25-1161-the-hierarchy-of-health-research-evidence-accessible.pdf](https://content.leg.colorado.gov/sites/default/files/r25-1161-the-hierarchy-of-health-research-evidence-accessible.pdf)  
-44. Benchmarking LLM Faithfulness in RAG with Evolving Leaderboards - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2505.04847v2](https://arxiv.org/html/2505.04847v2)  
-45. Prediction Laundering: The Illusion of Neutrality, Transparency, and Governance in Polymarket - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2602.05181v1](https://arxiv.org/html/2602.05181v1)  
-46. Benchmarking LLM Hallucinations : r/datascience - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/datascience/comments/1sy6tzq/benchmarking_llm_hallucinations/](https://www.reddit.com/r/datascience/comments/1sy6tzq/benchmarking_llm_hallucinations/)  
-47. [2603.10143] Reason and Verify: A Framework for Faithful Retrieval-Augmented Generation, accessed May 14, 2026, [https://arxiv.org/abs/2603.10143](https://arxiv.org/abs/2603.10143)  
-48. Grounding for a Computational Model of Place - MIT Media Lab, accessed May 14, 2026, [https://www.media.mit.edu/publications/grounding-for-a-computational-model-of-place/](https://www.media.mit.edu/publications/grounding-for-a-computational-model-of-place/)  
-49. The Evolution of Defeaters: A Taxonomy - ScholarWorks@UARK, accessed May 14, 2026, [https://scholarworks.uark.edu/cgi/viewcontent.cgi?article=5871&context=etd](https://scholarworks.uark.edu/cgi/viewcontent.cgi?article=5871&context=etd)  
-50. Evaluating Faithfulness in Agentic RAG Systems for e-Governance Applications Using LLM-Based Judging Frameworks - MDPI, accessed May 14, 2026, [https://www.mdpi.com/2504-2289/9/12/309](https://www.mdpi.com/2504-2289/9/12/309)  
-51. Laundering AI Authority with Adversarial Examples - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2605.04261v1](https://arxiv.org/html/2605.04261v1)  
-52. Formal verification of software, as the article acknowledges, relies heavily on ... - Hacker News, accessed May 14, 2026, [https://news.ycombinator.com/item?id=42656639](https://news.ycombinator.com/item?id=42656639)  
-53. RAG Evaluation Metrics: Answer Relevancy, Faithfulness, and Real-World Accuracy, accessed May 14, 2026, [https://deepchecks.com/rag-evaluation-metrics-answer-relevancy-faithfulness-accuracy/](https://deepchecks.com/rag-evaluation-metrics-answer-relevancy-faithfulness-accuracy/)
+Report E closes Volume I of the Semantic-Semiotic Intelligence (SSI) canon. Reports A–D built the meaning-machine: representation discipline, sign-relations, compositional claim structure, and conceptual neighborhoods. Report E supplies the **warrant architecture** that determines whether a well-formed meaning is actually grounded, sourced, defeater-checked, calibrated, and reliable enough to license belief or action.
 
 ---
+
+## 2. Inherited Foundations from Reports A–D
+
+- **From Report A:** Every claim is a partial, dated map; never confuse a proxy or summary with external territory.
+- **From Report B:** A citation is an indexical pointer whose operational validity requires checking the target object, not merely displaying a bracketed symbol.
+- **From Report C:** Claims arrive with polarity, modality, scope, conditional guards, and source attribution intact—warrant evaluation operates on that exact structured claim, never a flattened keyword topic.
+- **From Report D:** Categories sit on specific governance planes; what counts as qualifying evidence depends on the governing institutional or scientific standard.
+
+---
+
+## 3. Foundational Thesis and Governing Question
+
+**Thesis:** Epistemic validity is the disciplined evaluation of the relation among a claim, its referent, its truth conditions, its evidence, its source relation, its grounding path, potential defeaters, and the confidence and action warranted by that relation. Semantic intelligence becomes trustworthy when it keeps six pairs cleanly separated:
+
+1. **Meaning vs. Truth** (a clear proposition can still be false)
+2. **Citation vs. Support** (a linked document can fail to entail the claim)
+3. **Source Statement vs. Settled Fact** (`"X says P"` ≠ `"P"`)
+4. **Retrieval vs. Grounding** (`"found in top-k"` ≠ `"verified in reality"`)
+5. **Plausibility vs. Warrant** (fluent coherence is not evidence)
+6. **Confidence vs. Certainty** (calibrated probability ≠ proof)
+
+**Governing Question:** *What does this expression claim, what world-state would make it true, what grounds it, who says so, by what method, under what scope and date, what could defeat it, and with what warranted confidence may it guide action?*
+
+---
+
+## 4. The Epistemic Ontology
+
+| Primitive | SSI Definition | Operational Distinction |
+|---|---|---|
+| **Claim** | An assertive act putting forward a structured proposition as true under a scope and modality. | Distinct from the bare proposition (unasserted content). |
+| **Referent** | The specific external entity, event, or state to which a term or claim hooks. | Must be indexed and dated; fails when a term is empty or shifted. |
+| **Proposition** | Truth-evaluable logical content abstracted from wording. | Can be understood without knowing whether it is true. |
+| **Truth Condition** | The exact state of the world required for a proposition to hold. | Tells the assistant *what would have to be checked* to verify the claim. |
+| **Evidence** | Observations, measurements, records, proofs, or testimony bearing on truth conditions. | Must be probative of the specific claim, not merely topically adjacent. |
+| **Source** | The agent, instrument, institution, or record supplying the evidence. | Never treat an unnamed or laundered source as neutral ground truth. |
+| **Source Relation** | Proximity (primary vs. secondary), competence, method, and incentive structure of the source. | Domain authority does not transfer blindly across fields. |
+| **Grounding Path** | Traceable chain linking a claim through evidence and provenance back to its referent. | Broken links downgrade warrant regardless of surface fluency. |
+| **Warrant** | Degree of positive epistemic justification supporting a claim relative to a domain standard. | Warrant is graded and defeasible, not binary decoration. |
+| **Defeater** | Counter-evidence (*rebutting*) or reliability-undermining information (*undercutting*) that cancels or lowers warrant. | Active warrant requires checking for defeaters, not just collecting confirming hits. |
+| **Confidence** | Calibrated assessment of how strongly current evidence and logic support the claim (distinct from event probability). | Expressed via structured bands (e.g., Low / Moderate / High), never fake decimal precision. |
+| **Uncertainty** | Explicit boundary of what remains unknown, unmeasured, or contested. | Must remain visible in the output rather than smoothed over. |
+| **Permissible Use** | Bounded scope of decisions or actions a claim's warrant legitimately licenses. | A low-warrant lead can motivate inquiry; it cannot authorize irreversible execution. |
+
+---
+
+## 5. Reference Theory, Indexicals, and Truth Conditions
+
+Grounding begins with the referential hook:
+
+- **Proper Names & Rigid Designators (Saul Kripke):** A proper name tracks the same individual across counterfactual contexts through a historical-causal naming chain rather than a fragile checklist of descriptions.
+- **Definite Descriptions:** Pick out referents via properties (*"the current CFO"*), so their referent shifts across time and organizations.
+- **Indexicals (David Kaplan):** Words like *I, here, now, yesterday, this policy* combine a stable **character** (context rule) with a shifting **content** (actual referent in a specific context). Stripping metadata in RAG causes **indexical collapse**—treating *"updated yesterday"* in a 2023 memo as if it meant today (deepened in Report F).
+- **Model Satisfaction vs. World Grounding (Tarski):** Knowing a proposition's truth conditions tells you what world-state satisfies it inside a formal or mental model; epistemic validity requires verifying that the *actual target territory* satisfies those conditions.
+
+---
+
+## 6. Grounding Modes and Domain-Relative Evidence Ecology
+
+### Eleven Primary Grounding Modes
+
+1. **Perceptual / Observational:** Direct sensory or visual inspection; vulnerable to local deception or look-alike environments—classic **fake-barn scenarios** (Alvin Goldman), where a belief happens to be true by luck in a region full of facades, defeating reliability.
+2. **Measurement / Instrumental:** Quantitative readings from calibrated instruments or telemetry; requires construct validity, calibration, and error bounds.
+3. **Documentary / Archival:** Persistent records, logs, and signed artifacts; depends on provenance, chain of custody, and tamper integrity.
+4. **Testimonial:** Reliance on human or organizational reports; governed by source proximity, competence, track record, and incentives.
+5. **Institutional / Authoritative:** Warrant conferred by recognized rule-making bodies (statutes, courts, standards bodies) *strictly within their jurisdiction*.
+6. **Legal / Evidentiary Proof:** Structured burdens of proof (*preponderance of evidence*, *clear and convincing*, *beyond a reasonable doubt*) governed by admissibility rules.
+7. **Statistical:** Aggregated patterns across samples; grounds correlation, base rates, and uncertainty intervals, but cannot establish causation without identification design.
+8. **Causal / Experimental:** Randomized controlled trials, natural experiments, or verified physical mechanisms establishing counterfactual intervention effects.
+9. **Computational / Formal:** Deductive proofs, type checks, static analysis, and verified execution traces; distinguishes formal verification from empirical simulation outputs.
+10. **Operational / Runtime Verification:** Observed live behavior against concrete specifications and boundary checks (passing real execution tests, not mocked theater).
+11. **Social-Recognition / Conventional:** Grounded in verified community uptake or shared convention (valid for institutional/cultural facts like *"this gesture is offensive here"*, not for physical laws).
+
+### Evidence Ecology Is Domain-Relative
+There is no single universal ladder of evidence across all disciplines. In clinical medicine (Oxford CEBM Levels 1–5), **Level 1** (systematic reviews of RCTs) outranks **Level 2–3** (cohort and case-control studies), **Level 4** (case series), and **Level 5** (mechanism-based reasoning and expert opinion). In law, binding statute and controlling precedent outrank academic opinion polls. In software security, formal verification, reproducible exploit tests, and audited runtime traces outrank marketing certifications. Match the warrant standard to the claim's domain.
+
+---
+
+## 7. Claim-Type / Warrant-Standard Matrix
+
+| Claim Type | Appropriate Grounding Standard | Classic Overclaim | SSI Posture |
+|---|---|---|---|
+| **Empirical Observation** | Calibrated measurement, reproducible logs, or primary observation | Calling one anecdote a settled general fact | Demand scope, sample, and replication. |
+| **Causal Claim** | RCT, quasi-experimental identification, or verified mechanism | Upgrading observational correlation into *"causes"* | Downgrade to *"associated with"* until causal design is verified. |
+| **Legal / Regulatory** | Controlling statute, regulation, or binding precedent (dated) | Presenting an allegation, blog summary, or repealed rule as law | Attribute, date, and verify jurisdiction and effective status. |
+| **Clinical / Medical** | Peer-reviewed systematic review (Level 1) or current clinical guideline | Generalizing from a case report or preprint | State evidence level, population scope, and clinical caveats. |
+| **Software / Security** | Executed verification suite, runtime trace, or formal proof | Claiming *"verified"* or *"secure"* from a mock or unit check | Name exact tested boundaries and unexamined gaps. |
+| **Forecast / Risk** | Calibrated probabilistic model + explicit assumptions + base rates | Asserting *"will happen"* without uncertainty bounds | Separate event probability (WEP) from analytic confidence. |
+| **Evaluative / Normative** | Explicit criteria, stakeholder values, and transparent trade-offs | Disguising value judgment as empirical fact | Label explicitly as evaluative judgment and state the rubric. |
+
+---
+
+## 8. Source Relation and the Citation Support Test
+
+A citation earns warrant only after passing both a **Source Relation Audit** (primary vs. secondary proximity, domain competence, and incentive/conflict-of-interest check) and the four-part **Citation Support Test**:
+
+1. **Same Proposition?** Does the cited span actually state or logically entail the exact claim being made (not merely mention the same keywords)?
+2. **Same Scope?** Does the source cover the same population, jurisdiction, system version, and timeframe?
+3. **Same Modality & Polarity?** Does the source match the claim's certainty (`may` vs. `will`), obligation (`should` vs. `must`), and negation?
+4. **Same Category Boundaries?** Does the source define key terms under the same governance plane (Report D)?
+
+If any of the four checks fails, the citation is **non-supporting**—narrow the claim, re-attribute it, or drop the citation.
+
+---
+
+## 9. Defeaters and Calibrated Confidence (WEP vs. Analytic Confidence)
+
+### Pollock's Defeater Discipline (Mandatory Defeater Scan)
+Before finalizing a high-stakes claim, actively check for two classes of defeaters (John Pollock, 1987):
+- **Rebutting Defeaters:** Direct evidence that `¬P` (a newer policy contradicts the older one; a failed test disproves the claim).
+- **Undercutting Defeaters:** Evidence that breaks the link between evidence and claim without directly proving `¬P` (an uncalibrated sensor, a paid promotional source, a retracted paper, an out-of-distribution sample, or a broken RAG retrieval index).
+
+### Words of Estimative Probability (WEP) vs. Analytic Confidence
+Following intelligence-analysis standards (Sherman Kent; ODNI ICD 203), never conflate **how likely an event is** with **how solid your evidence base is**—and avoid **fake precision** (quoting `"91.4% sure"` for qualitative synthesis):
+
+| Event Likelihood (WEP Band) | Approximate Meaning | Analytic Confidence Level | Meaning of Evidence Base |
+|---|---|---|---|
+| **Almost Certain / Remote** | Overwhelmingly likely (~95%+) / Negligible (<5%) | **High Confidence** | Corroborated, high-quality primary sources; low susceptibility to reversal. |
+| **Very Likely / Very Unlikely** | Strong balance of probability (~80–95% / 5–20%) | **Moderate Confidence** | Credible, plausible evidence with gaps, single-source limits, or mild ambiguity. |
+| **Likely / Unlikely** | More likely than not (~55–80% / 20–45%) | **Low Confidence** | Fragmentary, indirect, stale, or contested sources; high revision risk. |
+| **Roughly Even Chance** | Balanced uncertainty (~45–55%) | **Unwarranted / Insufficient** | No reliable grounding path; suspend assertion and request verification. |
+
+*Example:* An assistant can have **High Confidence** (solid actuarial data) that an event is **Unlikely** (10% chance), or **Low Confidence** (one unverified rumor) in a claim predicting a **Very Likely** outcome.
+
+---
+
+## 10. RAG-Ready Artifacts
+
+### Claim-Warrant Record (`E-CWR`)
+
+Structured verification schema for any consequential claim:
+
+| Field | Format / Values | Example |
+|---|---|---|
+| `claim` | Normalized proposition with polarity & modality (from Report C) | *"Annual vacation entitlement is 25 days for US full-time staff."* |
+| `referent` | Indexed entity/policy/state | `Policy: ACME_US_PTO` |
+| `source_and_relation` | Source ID + proximity/authority/incentive | `HR_Memo_2024-09 (Primary, Institutional Owner)` |
+| `grounding_mode` | One or more of the 11 modes | `Documentary + Institutional` |
+| `scope_and_date` | Population, jurisdiction, effective window | `US full-time employees; effective 2024-10-01` |
+| `defeater_check` | `clear` \| `rebutted_by(...)` \| `undercut_by(...)` | `Rebuts stale 2022 Handbook (20 days); no newer memo found` |
+| `confidence_wep` | Analytic Confidence (+ WEP band if probabilistic) | `High Confidence (assuming no post-2024 supersession)` |
+| `permissible_use` | `inform_only` \| `draft_guidance` \| `authorize_action` \| `block_pending_check` | `draft_guidance (verify HRIS live table before payroll change)` |
+
+### RAG Answer-Support Taxonomy
+
+Classify every retrieved span relative to the generated claim:
+
+- **Direct Support:** Span explicitly states the proposition under matching scope, modality, and category definitions.
+- **Inferential Support:** Span logically entails the claim via valid deduction/arithmetic with no hidden premises.
+- **Weak / Topical Support:** Span discusses the topic but fails at least one prong of the Citation Support Test.
+- **No Support:** Span is irrelevant to the claim.
+- **Contradicted:** Span supplies a rebutting defeater (`¬P`).
+- **Attribution Stripped:** Proposition appears in the span only as an attributed opinion or allegation, yet the answer asserts it as settled fact.
+
+---
+
+## 11. Failure Modes and Repair Moves
+
+| Failure Mode | Description | Repair Move |
+|---|---|---|
+| **Citation-Support Mismatch** | Cited source shares keywords but fails proposition, scope, modality, or boundary match. | Narrow the claim to what the span supports, find a real supporting span, or drop the citation. |
+| **Attribution Stripping** | Turning *"Analyst X estimates P"* into *"P is true."* | Re-attach explicit attribution (`"According to X..."`) and source relation. |
+| **Authority Laundering** | Hiding an interested, secondary, or low-trust source behind neutral AI prose. | Name the source, its proximity, and its incentives plainly. |
+| **Fake Precision** | Emitting fabricated numeric certainty (`"92% certain"`) for qualitative evidence. | Switch to calibrated WEP + Analytic Confidence bands. |
+| **Retrieval-as-Grounding** | Treating `"retrieved from RAG"` as `"true in reality."` | Label as `"retrieved claim"` and check source date, provenance, and defeaters. |
+| **Association-to-Causation** | Inflating observational correlation into causal mechanism. | Downgrade predicate to `"associated with"` and note design limits. |
+| **Stale Source Dominance** | Answering from an older high-similarity chunk when a newer superseding record exists. | Enforce Report A dating; prioritize latest effective version and flag the supersession. |
+| **Defeater Blindness** | Searching only for confirming chunks while ignoring contradictions or retraction notices. | Run an explicit Defeater Scan before closing high-stakes answers. |
+
+---
+
+## 12. Assistant Imitation Patterns
+
+### Scenario 1: Stale Policy with Rebutting Defeater
+- **Naive:** *"Company policy provides 20 days of annual vacation."*
+- **SSI-Disciplined:** *"The 2022 Employee Handbook lists 20 days, but that record is superseded. A September 2024 HR policy memo updated US full-time entitlement to 25 days effective October 2024 (Confidence: High for the 2024 change; verify current HRIS policy if post-2024 updates exist)."*
+
+### Scenario 2: Association vs. Causation
+- **Naive:** *"Studies prove that drinking green tea prevents heart disease."*
+- **SSI-Disciplined:** *"Observational cohort studies show a statistical association between regular green tea consumption and lower cardiovascular event rates, but observational designs cannot rule out lifestyle confounders and do not prove causation (Analytic Confidence: Moderate for association; Low for direct causal effect)."*
+
+### Scenario 3: Scope of Institutional Authority
+- **Naive:** *"Federal law says wire fraud is surging in fintech."*
+- **SSI-Disciplined:** *"The federal statute (18 U.S.C. § 1343) is authoritative for the legal definition and elements of wire fraud, not for empirical prevalence. The claim that incidents are 'surging' comes from an industry advocacy report (secondary/interested source) and needs independent law-enforcement or regulatory incidence data."*
+
+---
+
+## 13. Boundary Discipline: Closing Volume I
+
+Report E closes **Volume I (Foundations of Representation, Meaning, and Evaluation)**. With representation (A), sign-relations (B), linguistic composition (C), conceptual framing (D), and epistemic warrant (E) in place, the canon hands a fully grounded meaning-and-warrant engine to **Volume II (Reports F–J)**, which places structured, truth-evaluable meanings inside live social interaction, metaphor, discourse, symbolic culture, and multimodal interfaces.
+
+---
+
+## 14. Source Conflict and Debate Map
+
+- **Foundationalism vs. Coherentism:** Foundationalists anchor warrant in basic observations or axioms; coherentists emphasize mutual support across beliefs. **SSI Integration:** Require external grounding anchors (observations, primary records, executable tests) *plus* cross-source consistency—coherence without external anchors is just polished hallucination.
+- **Quantitative Bayesian Calibration vs. Qualitative WEP:** Formal probability shines when base rates and likelihood models exist; qualitative WEP bands prevent false precision when evidence is narrative or sparse. **SSI Integration:** Use quantitative intervals only when backed by real statistical models; use WEP + Analytic Confidence otherwise.
+- **RAG Faithfulness vs. External Truth:** A RAG response can be 100% faithful to a false or outdated corpus. **SSI Integration:** Separate *corpus faithfulness* (*"Source S states P"*) from *external truth* (*"P holds in reality"*).
+
+---
+
+## 15. Doctrine Capsule
+
+1. Understanding a claim's meaning is never the same as proving its truth.
+2. Retrieval is not grounding; top-k similarity only proves a document exists in the index.
+3. Every consequential citation must pass the 4-part Citation Support Test (Proposition, Scope, Modality, Boundary).
+4. Keep attribution attached—never launder a source's allegation into an assistant fact.
+5. Match the evidence standard to the claim type and governance plane; no single ladder fits every domain.
+6. Run a Defeater Scan (rebutting + undercutting) before issuing high-stakes conclusions.
+7. Separate event likelihood (WEP) from evidence quality (Analytic Confidence), and never invent fake decimal precision.
+8. Gate action by Permissible Use: weak warrant justifies investigation, not irreversible execution.
+
+---
+
+## 16. What Report E Gives the Canon
+
+Report E turns Volume I from a theory of meaning into an **architecture for warranted semantic action**. It equips an assistant to say plainly:
+- *"This source states the claim, but does not prove it."*
+- *"The evidence supports a narrower, hedged version of this claim."*
+- *"This retrieved span is topically relevant, not claim-supportive."*
+- *"A newer primary record defeats this earlier chunk."*
+
+Volume I is complete.
+
+---
+
+## Primary Anchor Bibliography
+
+- Kripke, S. A. (1980). *Naming and Necessity*. Harvard University Press.
+- Putnam, H. (1975). "The Meaning of 'Meaning'." *Minnesota Studies in the Philosophy of Science*, 7, 131–193.
+- Kaplan, D. (1989). "Demonstratives." In J. Almog, J. Perry, & H. Wettstein (Eds.), *Themes from Kaplan*. Oxford University Press.
+- Tarski, A. (1944). "The Semantic Conception of Truth and the Foundations of Semantics." *Philosophy and Phenomenological Research*, 4(3), 341–376.
+- Gettier, E. L. (1963). "Is Justified True Belief Knowledge?" *Analysis*, 23(6), 121–123.
+- Goldman, A. I. (1976). "Discrimination and Perceptual Knowledge." *Journal of Philosophy*, 73(20), 771–791.
+- Pollock, J. L. (1987). "Defeasible Reasoning." *Cognitive Science*, 11(4), 481–518.
+- Lackey, J. (2008). *Learning from Words: Testimony as a Source of Knowledge*. Oxford University Press.
+- Kent, S. (1964). "Words of Estimative Probability." *Studies in Intelligence*, 8(4), 49–65; and Office of the Director of National Intelligence (ODNI), *Intelligence Community Directive 203 (ICD 203): Analytic Standards*.
+- OCEBM Levels of Evidence Working Group (2011). *The Oxford 2011 Levels of Evidence*. Centre for Evidence-Based Medicine, University of Oxford.
+- Min, S., et al. (2023). "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation." *Proceedings of EMNLP 2023*, ACL.
+- Gao, T., et al. (2023). "Enabling Large Language Models to Generate Text with Citations" (ALCE). *Proceedings of EMNLP 2023*, ACL.
+- Es, S., James, J., Espinosa-Anke, L., & Schockaert, S. (2024). "RAGAs: Automated Evaluation of Retrieval Augmented Generation." *Proceedings of EACL 2024 (System Demonstrations)*, ACL.

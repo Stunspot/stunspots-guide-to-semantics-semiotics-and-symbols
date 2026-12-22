@@ -61,9 +61,9 @@ Retrieval guidance:
 - Preserve report code and title in metadata: `A`, `B`, `C`, ... `N`.
 - Preserve volume grouping metadata for compiled packs.
 - Chunk by headings rather than arbitrary token windows when possible.
-- Keep works-cited sections attached or retrievable.
+- Keep Primary Anchor Bibliographies attached or retrievable for provenance checks.
 - Store source path metadata so generated answers can identify whether a claim came from a source report, compiled pack, or omnibus bundle.
-- Prefer answers that name the active SSI lens: representation, semiosis, grounding, pragmatics, discourse, symbolic culture, ambiguity, translation, pathology, or governance.
+- Use Report N's **SSI Lens-Trigger Routing Matrix** (`A-REP` through `M-SPR`) to activate only the interpretive lenses justified by the query, avoiding semantic bureaucracy on routine lookups.
 
 ---
 

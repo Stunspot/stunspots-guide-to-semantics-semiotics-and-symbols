@@ -1,2262 +1,2095 @@
-# [KNOWLEDGE] - Semantics, Semiotics, and Symbols
+# Stunspot's Guide to Semantics, Semiotics, and Symbols — Complete Omnibus
 
+**Volume 1. A-E — Foundations of Representation, Meaning, and Evaluation**
 
-# Volume 1. Foundations of Representation, Meaning, and Evaluation
 - [A. Reality, Representation & Abstraction](#a-reality-representation--abstraction)
 - [B. Sign-Relations, Codes & Semiosis](#b-sign-relations-codes--semiosis)
 - [C. Linguistic Structure & Compositional Meaning](#c-linguistic-structure--compositional-meaning)
 - [D. Concepts, Categories & Frames](#d-concepts-categories--frames)
 - [E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)
 
-# Volume 2. F-J Operating Domains of Meaning Construction
+**Volume 2. F-J — Operating Domains of Meaning Construction**
+
 - [F. Context, Intention & Pragmatic Inference](#f-context-intention--pragmatic-inference)
 - [G. Metaphor, Embodiment & Cognitive Models](#g-metaphor-embodiment--cognitive-models)
 - [H. Discourse, Narrative & Social Reality](#h-discourse-narrative--social-reality)
 - [I. Symbolic Culture, Myth, Ritual & Memetics](#i-symbolic-culture-myth-ritual--memetics)
 - [J. Multimodal Signs & Interface Symbolics](#j-multimodal-signs--interface-symbolics)
 
-# Volume 3. K-L Constraint, Instability, and Translation Layers
+**Volume 3. K-L — Constraint, Instability, and Translation Layers**
+
 - [K. Ambiguity, Polysemy & Semantic Drift](#k-ambiguity-polysemy--semantic-drift)
 - [L. Translation, Domain Transfer & Cross-Cultural Variance](#l-translation-domain-transfer--cross-cultural-variance)
 
-# Volume 4. M-N Failure Diagnosis, Manipulation, and Implementation
+**Volume 4. M-N — Failure Diagnosis, Manipulation, and Implementation**
+
 - [M. Semantic Pathologies, Manipulation & Interpretive Failure](#m-semantic-pathologies-manipulation--interpretive-failure)
 - [N. Knowledge Infrastructure, Artifacts & Assistant Governance - The Execution Layer of the Semantic-Semiotic Intelligence Canon](#n-knowledge-infrastructure-artifacts--assistant-governance---the-execution-layer-of-the-semantic-semiotic-intelligence-canon)
 
 ---
 
+> **Volume 1. A-E — Foundations of Representation, Meaning, and Evaluation**
+
 # A. Reality, Representation & Abstraction
 
-## **1. Abstract**
+## 1. Abstract
 
-This report establishes the "semantic constitution" for the Semantic-Semiotic Intelligence (SSI) canon. It defines the foundational relationship between the territory of reality and the symbolic maps used to represent it. By synthesizing General Semantics, philosophy of language, and contemporary AI/RAG engineering, this document provides the primitive distinctions—such as non-identity, non-allness, and the abstraction ladder—required to prevent semantic pathologies like reification and abstraction collapse in artificial agents.1
+This report establishes the **semantic constitution** for the Semantic-Semiotic Intelligence (SSI) canon. It defines the foundational relationship between the territory of reality and the symbolic maps used to represent it. Synthesizing General Semantics, analytic philosophy of language, cybernetics, and AI/RAG engineering, Report A supplies the primitive distinctions—non-identity, non-allness, self-reflexiveness, indexing, dating, and the abstraction ladder—required to prevent reification, abstraction collapse, and map/territory confusion in artificial assistants.
 
-## **2. Table of Contents**
+---
 
-1. Abstract  
-2. Table of Contents  
-3. Executive Orientation  
-4. Foundational Thesis  
-5. Intellectual Genealogy  
-6. Source Reputation and Usefulness Map  
-7. Core Ontology of Representation  
-8. The Abstraction Ladder  
-9. Semantic Hygiene Principles  
-10. Representational Failure Modes  
-11. AI and RAG Translation  
-12. Operational Doctrine for LLM/RAG Assistants  
-13. Assistant Imitation Patterns  
-14. Canon Continuity Layer  
-15. What Report A Owns vs. What Later Reports Deepen  
-16. Source Conflict Map  
-17. RAG-Ready Artifacts  
-18. Handoff to Later Reports  
-19. Annotated Bibliography  
-20. Doctrine Capsule  
-21. What Report A Gives the Canon
+## 2. Executive Orientation
 
-## **3. Executive Orientation**
+Semantic-Semiotic Intelligence (SSI) moves an AI assistant beyond fluent token continuation toward disciplined semantic grounding. For an assistant to be reliable in technical, analytical, or enterprise work, it must keep words distinct from things, summaries distinct from source reality, claims distinct from evidence, and internal representations distinct from direct observation.
 
-Semantic-Semiotic Intelligence (SSI) is an architectural framework designed to move AI beyond probabilistic token matching toward rigorous semantic grounding.3 For an assistant to be reliable in safety-critical or enterprise environments, it must distinguish words from things, claims from evidence, and machine representations from human understanding.5 This report establishes the discipline of "consciousness of abstracting," ensuring that the assistant treats its data as a map—a necessary compression of reality—rather than reality itself.7
+Report A establishes **consciousness of abstracting**: every document, schema, vector, metric, and generated response is a *map*—a purposeful, lossy compression of a dynamic territory—never the territory itself.
 
-## **4. Foundational Thesis**
+---
 
-**Meaning begins as a disciplined relation among territory, observer, representation, abstraction, reference, evaluation, and action.** The assistant must recognize that representation is always partial. Meaning is not found "in" words but in the structural alignment between the symbol, the internal model (thought), and the real-world referent.9
+## 3. Foundational Thesis
 
-## **5. Intellectual Genealogy**
+**Meaning begins as a disciplined relation among territory, observer, representation, abstraction, reference, evaluation, and action.**
 
-* **General Semantics (Korzybski):** Provides the map/territory distinction and extensional devices (indexing, dating) to prevent identification.7  
-* **Philosophy of Language (Frege, Russell):** Contributes the sense/reference distinction and the theory of descriptions to manage non-existent entities and avoid reification.12  
-* **Semiotics & Cybernetics (Ogden/Richards, Bateson):** Establishes the triadic architecture of meaning and information as "a difference that makes a difference".14  
-* **Cognitive Science:** Grounding research differentiates between embodied human understanding and the structural relational coherence of AI.  
-* **Knowledge Representation:** Ontology engineering provides the formal scaffolding required to constrain neural reasoning.5
+Representation is always partial, perspective-bound, and time-indexed. Meaning does not reside *inside* words as a static substance; it arises from the structural relation among a symbol (sign-vehicle), an internal conceptual model, an external referent, and the action that relation licenses.
 
-## **6. Source Reputation and Usefulness Map**
+---
 
-* **Established Foundation:** Alfred Korzybski (General Semantics) for map/territory hygiene; Gottlob Frege for Sense/Reference.1  
-* **Strong Working Model:** S.I. Hayakawa’s Ladder of Abstraction; Atlan’s Context Layer for AI.16  
-* **Live Debate:** The extent of "referential grounding" in LLMs versus the need for embodiment.  
-* **Operational Heuristic:** "The Stupidity Cure" for reification detection.2
+## 4. Intellectual Genealogy
 
-## **7. Core Ontology of Representation**
+- **General Semantics (Alfred Korzybski, S. I. Hayakawa):** Supplies the map/territory relation, the three non-Aristotelian premises (non-identity, non-allness, self-reflexiveness), extensional devices (indexing, dating, *etc.*), and the Ladder of Abstraction.
+- **Analytic Philosophy of Language (Gottlob Frege, Bertrand Russell):** Supplies the Sense (*Sinn*) vs. Reference (*Bedeutung*) distinction and the Theory of Descriptions, clarifying how expressions can share a referent while differing in cognitive significance—or carry sense without referring to any existent entity.
+- **Semiotics & Cybernetics (C. K. Ogden & I. A. Richards, Gregory Bateson):** Establishes the semantic triangle (symbol, thought/reference, referent—with only an *imputed*, indirect link between symbol and referent) and defines information as *"a difference that makes a difference."*
+- **Cognitive Science & Grounding (Stevan Harnad, Luciano Floridi):** Frames the Symbol Grounding Problem and distinguishes embodied sensorimotor grounding in biological agents from structural, distributional, and tool-mediated grounding in artificial systems.
+- **Knowledge Representation & Ontology Engineering:** Supplies formal schemas, entity identifiers, and typed relations that constrain probabilistic language models against drifting into plausible fabrication.
+
+---
+
+## 5. Core Ontology of Representation
 
 | Term | SSI Definition | SSI Operational Rule |
-| :---- | :---- | :---- |
-| **Territory** | The sub-microscopic process-reality; the event. | Cannot be fully known; remains the "etc.".7 |
-| **Map** | Any symbol, model, or description of a territory. | Is not the territory; represents only parts.19 |
-| **Referent** | The specific thing a symbol points toward. | Must be indexed and dated (Thing_1, Time_A).7 |
-| **Sense** | The mode of presentation or "cognitive significance." | Distinguish "Morning Star" from "Evening Star".20 |
-| **Reification** | Treating an abstraction as a concrete reality. | Must be diagnosed and "analyzed away".2 |
+|---|---|---|
+| **Territory** | The underlying process-reality, event, or external state of affairs being modeled. | Cannot be captured exhaustively; every description carries an implicit *"etc."* |
+| **Map** | Any symbol, text, dataset, embedding, diagram, or model representing a territory. | Never identical to the territory; judge by structural fit and task utility, not surface fluency. |
+| **Referent** | The specific entity, event, or state in the territory to which an expression points. | Must be indexed (`Entity_1 ≠ Entity_2`) and dated (`State_2026 ≠ State_2023`) whenever instances or conditions vary. |
+| **Sense** | The mode of presentation or conceptual route by which a referent is picked out. | Track separately from referent: *"Morning Star"* and *"Evening Star"* share one referent (Venus) but carry different senses and inferential roles. |
+| **Abstraction** | Selective omission of detail to form a simpler, higher-order representation. | Always name what a higher rung leaves out before using it to justify concrete action. |
+| **Reification** | Treating an abstraction, aggregate, or metric as a concrete physical or volitional entity. | Decompose back to constituent actors, mechanisms, or measurements. |
+| **Self-Reflexiveness** | The capacity to make maps of maps—descriptions of descriptions—without losing track of order. | Explicitly mark meta-levels: a summary of a critique of a report is three orders removed from the event. |
 
-## **8. The Abstraction Ladder**
+---
 
-The ladder models the necessary loss of detail as we move from reality to narrative.16
+## 6. The Abstraction Ladder
 
-1. **Process Level:** Sub-microscopic flux (Pleroma).14  
-2. **Object Level:** Sensory perception / Raw data.23  
-3. **Label Level:** Proper names (e.g., "Bessie").24  
-4. **Category Level:** General nouns (e.g., "Cow").25  
-5. **Classification Level:** (e.g., "Livestock").22  
-6. **Institutional Level:** (e.g., "Assets").16  
-7. **Ideological Level:** High-order narrative (e.g., "Wealth").24 The assistant must navigate this ladder, identifying what is "left out" at each rung.25
+Adapting Korzybski's Structural Differential and Hayakawa's classic Ladder of Abstraction, each upward step discards concrete detail to gain generality and comparability:
 
-## **9. Semantic Hygiene Principles**
+1. **Process Level:** Continuous physical and causal flux below direct perception (the unenumerated territory).
+2. **Observation / Raw-Data Level:** Direct sensory percepts, instrument readings, or primary event logs.
+3. **Label / Instance Level:** Indexed particulars (e.g., *"Bessie, Dairy Cow #412, inspected 2026-05-14"*).
+4. **Category Level:** General kind-nouns grouping particulars by shared features (e.g., *"cow"*).
+5. **Classification Level:** Functional or taxonomic super-classes (e.g., *"livestock"*).
+6. **Institutional / Financial Level:** Organizational or accounting constructs (e.g., *"farm assets"*).
+7. **Ideological / Abstract-Value Level:** High-order evaluative narratives (e.g., *"agricultural wealth"*, *"food security"*).
 
-* **Non-Identity:** The word is not the thing. A = A is a tautology, but in reality, no two instances are identical.1  
-* **Non-Allness:** No map covers the whole territory. Every statement must include an implicit "etc.".7  
-* **Indexing:** Differentiating instances (User_1 is not User_2).7  
-* **Dating:** Accounting for change (Policy_2024 is not Policy_2023).19  
-* **Extensional Orientation:** Defining by pointing to facts rather than other words.8
+**Operational Rule:** Climbing up the ladder enables comparison and synthesis; climbing down restores checkable detail. Reliable reasoning moves deliberately in both directions—grounding high-level abstractions in Rung 2–3 particulars while refusing to mistake a single Rung 3 anecdote for a Rung 6–7 law.
 
-## **10. Representational Failure Modes**
+---
 
-| Failure Mode | Definition | LLM/RAG Relevance |
-| :---- | :---- | :---- |
-| **Abstraction Collapse** | Treating high-level summaries as ground-truth data. | Hallucination via over-generalization.28 |
-| **Reification** | Mistaking a model for the mechanism. | Treating "the market" or "the AI" as a conscious agent. |
-| **Equivocation** | Using the same term for different referents. | "Java" (Island) vs. "Java" (Code). |
-| **Stale Reference** | Using a map that no longer fits the changed territory. | Retrieval of outdated policy documents. |
+## 7. Semantic Hygiene Principles
 
-## **11. AI and RAG Translation**
+- **Non-Identity:** The word is not the thing; the map is not the territory. Two entities sharing a label are never strictly identical (`User_1 ≠ User_2`, `Bug_1 ≠ Bug_2`).
+- **Non-Allness:** No map covers the whole territory. Every retrieval chunk, summary, and model omits details that may matter under a different question (*"etc."*).
+- **Self-Reflexiveness:** A map of a map is a higher-order map. A secondary summary of an executive brief about a study is not the study's data.
+- **Indexing:** Attach distinguishing identifiers to prevent false pooling across instances (`Policy_US` vs. `Policy_EU`; `Customer_456` vs. `"customers"`).
+- **Dating:** Attach temporal bounds to prevent stale maps from masquerading as present territory (`Pricing_2024` vs. `Pricing_2026`).
+- **Extensional Orientation:** Resolve disputes by pointing down the ladder to observable facts, logs, examples, and operations rather than trading circular verbal definitions (*intensional* loops).
 
-In SSI, RAG is a map-building process. Accuracy requires:
+---
 
-* **Semantic Layers:** Mapping metrics (e.g., net_revenue) to one governed definition to prevent hallucinated math.  
-* **Ontological Constraints:** Using Role, Domain, and Interaction ontologies to bound LLM reasoning.  
-* **Provenance:** Tracing claims to specific source-segments to bridge the "grounding gap".  
-* **Statistical Validation:** Evaluating outputs using metrics like p-values (p < 0.001) or concordance (W = 0.318) for terminology mapping.3
+## 8. Representational Failure Modes
 
-## **12. Operational Doctrine for LLM/RAG Assistants**
+| Failure Mode | Definition | LLM / RAG Manifestation | Repair Move |
+|---|---|---|---|
+| **Map/Territory Collapse** | Mistaking a representation, metric, or proxy for the underlying reality. | Treating a benchmark score as real-world competence, or a database flag as physical truth. | Name the proxy gap; verify against external observation or operational tests. |
+| **Abstraction Collapse** | Flattening distinct rungs—either treating high-level summaries as granular data or generalizing one anecdote into a population rule. | Answering a specific compliance edge case from an executive overview, or extrapolating one log line into a trend. | Mark the current rung; drop to Rung 2–3 specifics or demand base rates before generalizing. |
+| **Reification** | Treating an abstract construct, aggregate, or metaphor as an autonomous physical or moral actor. | Saying *"the market decided"*, *"the algorithm refused"*, or *"culture demands"* while hiding human choices and mechanisms. | Decompose the abstraction into concrete agents, rules, inputs, and incentives. |
+| **Equivocation** | Sliding between distinct referents or senses under one unchanged label. | Mixing *"model"* (statistical weights) with *"model"* (causal world theory) mid-argument. | Freeze the active referent/sense via indexing before drawing inferences. |
+| **Stale Reference** | Applying an accurate past map to a territory that has since changed. | Retrieving a superseded 2023 policy chunk and asserting it as current 2026 rule. | Check document dates, effective windows, and supersession chains before answering. |
+| **Order-of-Abstraction Confusion** | Treating a map-of-a-map (commentary, summary, rumor) as first-order evidence. | Citing a blog post's paraphrase of a paper as if it were the paper's empirical finding. | Trace provenance back to the lowest available order of observation. |
 
-1. **Clarify the Territory:** Ask, "Is the user referring to a word, a concept, or a physical entity?"  
-2. **Mark the Rung:** State the abstraction level of the answer (e.g., "This is a summary of the 2024 budget, which omits department-level line items").  
-3. **Apply Indexing:** Use metadata to differentiate entities (e.g., "Customer_ID_456").  
-4. **Verification Pauses:** Implement a "neurological delay" to check formal ontologies before generating.7
+---
 
-## **13. Assistant Imitation Patterns**
+## 9. AI and RAG Translation
 
-* **Naive:** "The market is angry about inflation."  
-* **SSI-Disciplined:** "Current stock indicators show increased volatility. Reifying 'the market' as 'angry' may obscure the diverse actions of individual investors reacting to the CPI report".
+In SSI, **Retrieval-Augmented Generation is a map-assembly pipeline**, not direct contact with reality. Every RAG answer is a *map assembled from retrieved maps*. Preserving representational fidelity requires four architectural commitments:
 
-## **14. Canon Continuity Layer**
+1. **Governed Semantic Definitions:** Bind critical domain metrics and entities (e.g., `net_revenue`, `active_user`) to explicit, dated definitions so retrieval does not silently merge incompatible schemas.
+2. **Typed Ontological Boundaries:** Distinguish raw observations, institutional rules, inferred summaries, and editorial commentary so the model does not pool them into flat prose.
+3. **Provenance & Order Tracking:** Attach source identifiers, publication/effective dates, and order of abstraction (primary record vs. derivative summary) to retrieved chunks.
+4. **Verification Over Fluency:** Validate generated claims structurally (schema/constraint checks, entailment against source spans, and extensional spot-checks) rather than trusting confident prose as proxy for truth.
 
-* **Primitive Ledger:** Non-identity, Non-allness, Self-reflexiveness.1  
-* **Boundary List:** Never collapse *Source Statement* into *Settled Truth*.  
-* **Inheritance:** Reports B-N must use SSI Core Ontology (Section 7) without redefinition.
+---
 
-## **15. What Report A Owns vs. What Later Reports Deepen**
+## 10. Operational Doctrine for LLM/RAG Assistants
+
+1. **Clarify the Territory:** Determine whether the user's question targets a linguistic term, a conceptual construct, a document claim, or an external state of affairs.
+2. **Mark the Abstraction Rung:** State explicitly when an answer is a high-level synthesis and name what detail is omitted (e.g., *"At the summary level, department line items and regional exceptions are omitted"*).
+3. **Index and Date by Default:** Differentiate instances (`System_A` vs. `System_B`) and anchor mutable facts to dates, versions, or effective ranges.
+4. **Insert a Pre-Generation Extensional Check:** Translating Korzybski's *evaluation pause* to AI execution, inspect source bounds, dates, and entity definitions before emitting an authoritative answer—never let next-token momentum outrun referent verification.
+5. **Decompose Reifications:** Whenever a prompt or source attributes agency to an aggregate (`"the market"`, `"the AI"`, `"society"`), unpack the underlying actors or mechanisms when accuracy or accountability is at stake.
+
+---
+
+## 11. Assistant Imitation Patterns
+
+### Pattern 1: Reification Decomposition
+
+- **Naive:** *"The market is angry about inflation and punished tech stocks."*
+- **SSI-Disciplined:** *"Equity indices fell sharply following the CPI release, with high-duration tech stocks dropping most. Treating 'the market' as an 'angry' actor obscures the concrete mechanisms—institutional repricing of discount rates, algorithmic rebalancing, and margin selling."*
+
+### Pattern 2: Abstraction Collapse Guard
+
+- **Naive:** *"According to our company overview, all employees get unlimited PTO."*
+- **SSI-Disciplined:** *"The high-level recruitment overview (Rung 6 summary) describes 'flexible/unlimited PTO,' but omits jurisdiction-specific eligibility and approval limits. Check the 2026 Employee Handbook (Rung 3 operational policy) for hourly, international, and manager-approval rules before advising an individual employee."*
+
+### Pattern 3: Dating & Map/Territory Separation
+
+- **Naive:** *"The API rate limit is 100 requests per minute."*
+- **SSI-Disciplined:** *"The 2024 API documentation specifies 100 requests/minute for Standard tier. That document is dated 2024-03 and may not reflect current 2026 production limits; verify against the live changelog or response headers (`X-RateLimit-Limit`) before hard-coding client throttles."*
+
+---
+
+## 12. Canon Continuity Layer
+
+- **Primitive Ledger:** Non-identity, Non-allness, Self-reflexiveness, Indexing, Dating, Sense vs. Reference, Abstraction Rung.
+- **Boundary Invariant:** Never collapse *Source Statement* into *Settled Truth*, or *Proxy Metric* into *Underlying Reality*.
+- **Inheritance Contract:** Reports B–N adopt Report A's Core Ontology (Section 5) without redefining its primitives.
+
+---
+
+## 13. What Report A Owns vs. What Later Reports Deepen
 
 | Concept | Report A Treatment | Deepened In |
-| :---- | :---- | :---- |
-| Signifier/Signified | Foundational preview | B. Sign-Relations |
-| Logical Form | Sense/Reference | C. Linguistic Structure |
-| Prototypes | Abstraction rungs | D. Concepts & Frames |
-| Semantic Pathology | Reification/Collapse | M. Semantic Pathologies |
+|---|---|---|
+| Signifier, Signified, Representamen | Map-side preview | **Report B** (Sign-Relations, Codes & Semiosis) |
+| Logical Form & Quantification | Sense/Reference boundary | **Report C** (Linguistic Structure & Compositional Meaning) |
+| Categories, Prototypes & Frames | Abstraction rungs | **Report D** (Concepts, Categories & Frames) |
+| Warrant, Evidence & Defeaters | Claim vs. territory separation | **Report E** (Reference, Grounding & Epistemic Validity) |
+| Reification & Collapse as Pathologies | Representational definitions | **Report M** (Semantic Pathologies, Manipulation & Interpretive Failure) |
+| Runtime Metadata & Validation | Conceptual requirements | **Report N** (Knowledge Infrastructure, Artifacts & Assistant Governance) |
 
-## **16. Source Conflict Map**
+---
 
-* **Formal vs. Usage-Based:** SSI uses Formal Ontologies for grounding but Usage-Based (Distributional) models for natural interface.  
-* **Symbolic vs. Vector:** SSI advocates for a "neuro-symbolic" hybrid where symbols provide the "Logic Tutor" for the vector "Apprentice".
+## 14. Source Conflict Map
 
-## **17. RAG-Ready Artifacts**
+- **Formal Representation vs. Distributional Semantics:** Classical knowledge representation achieves crisp boundaries via formal ontologies but struggles with open-world nuance; neural vector representations excel at flexible similarity but blur category edges and reify correlations. **SSI Integration:** Pair distributional retrieval for recall with explicit indexing, dating, and typed constraints for warranted reasoning.
+- **Embodied Grounding vs. Structural/Tool Grounding:** Cognitive scientists debate whether disembodied LLMs can achieve genuine reference (Harnad's Symbol Grounding Problem) or only inter-symbolic coherence. **SSI Integration:** Do not claim human phenomenological grounding for LLMs; achieve *operational grounding* through verifiable provenance chains, live tool/sensor feedback, and falsifiable extensional checks.
 
-* **Metadata Schema:** Fields for provenance_id, abstraction_rung, date_indexed, and reification_score.  
-* **Synonym Cluster:** (map, model, representation) vs. (territory, referent, fact).19  
-* **Diagnostic Checklist:** Does this claim have an indexed referent? What detail was omitted?.2
+---
 
-## **18. Handoff to Later Reports**
+## 15. RAG-Ready Artifacts
 
-Report B must adopt the "Map is not Territory" axiom as its first constraint. It will expand the internal mechanics of the *Map* (Signs) while Report A maintains the boundary with the *Territory* (Reality).
+### Representational Header Hook (`A-REP`)
 
-## **19. Annotated Bibliography**
+Attach lightweight representational metadata to high-stakes chunks and synthesized claims:
 
-* **Korzybski (1933):** Science and Sanity. The primary text for non-Aristotelian semantic hygiene.8  
-* **Ogden & Richards (1923):** The Meaning of Meaning. Foundational for the semantic triangle.9  
-* **Bateson (1979):** Mind and Nature. Establishes information as difference.14  
-* **Floridi (2025):** The Epistemology of LLMs. Explains the "grounding gap" in AI.
+| Field | Allowed Values / Format | Operational Purpose |
+|---|---|---|
+| `provenance_id` | Stable document + span/section locator | Prevents order-of-abstraction collapse |
+| `abstraction_rung` | `R2_observation` \| `R3_instance` \| `R4_category` \| `R5_classification` \| `R6_institutional` \| `R7_narrative` | Signals what detail is omitted |
+| `entity_index` | Disambiguated IDs (e.g., `Policy_EU_v3`) | Prevents non-identity pooling |
+| `effective_date` | ISO-8601 date or range (`2026-01..present`) | Prevents stale-reference retrieval |
+| `reification_risk` | `low` (concrete actors/data) \| `medium` (aggregates used as shorthand) \| `high` (abstractions given volition/causality) | Flags chunks needing actor/mechanism decomposition |
 
-## **20. Doctrine Capsule**
+### Extensional Diagnostic Checklist
 
-1. The word is not the thing.  
-2. The map is not the territory.  
-3. Every map omits details; etc.  
-4. Index every instance; Date every claim.  
-5. High-level abstractions must be grounded in "Rung 3" examples.
+1. Is this claim targeting a *word*, a *model/metric*, a *source statement*, or an *external event*?
+2. What rung of the abstraction ladder is it on, and what concrete details were omitted?
+3. Are the entities indexed (`X_1` vs. `X_2`) and the conditions dated (`T_1` vs. `T_2`)?
+4. Has any aggregate, metric, or institution been granted human agency without naming the underlying mechanism?
 
-## **21. What Report A Gives the Canon**
+---
 
-Report A provides the **Semantic Constitution**: the mandatory rules for distinguishing levels of reality. It prevents the canon from becoming a "word game" by anchoring all future reports in the structural discipline of map/territory alignment.1
+## 16. Handoff to Later Reports
 
-#### **Works cited**
+Report B inherits the *map is not the territory* axiom as its governing constraint. While Report A polices the outer boundary between **Map** and **Territory**, Report B opens the internal machinery of the map itself—explaining how sign-vehicles, objects, interpretants, and codes interact through recursive semiosis.
 
-1. General Semantics -- Korzybski - The Gestalt Therapy Page, accessed May 14, 2026, [https://gestalt.org/semantic.htm?ya_src=serp300](https://gestalt.org/semantic.htm?ya_src=serp300)  
-2. The Stupidity Cure v10.1: An LLM Protocol for Detecting When You're Defending Stories Instead of Learning from Reality - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/StreetEpistemology/comments/1qyvvks/the_stupidity_cure_v101_an_llm_protocol_for/](https://www.reddit.com/r/StreetEpistemology/comments/1qyvvks/the_stupidity_cure_v101_an_llm_protocol_for/)  
-3. Ontology-Constrained Neural Reasoning in Enterprise Agentic Systems: A Neurosymbolic Architecture for Domain-Grounded AI Agents - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2604.00555v3](https://arxiv.org/html/2604.00555v3)  
-4. Grounding Generative Planners in Verifiable Logic: A Hybrid Architecture for Trustworthy Embodied AI - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2602.08373v1](https://arxiv.org/html/2602.08373v1)  
-5. Ontology-Constrained Neural Reasoning in Enterprise Agentic Systems: A Neurosymbolic Architecture for Domain-Grounded AI Agents - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2604.00555v2](https://arxiv.org/html/2604.00555v2)  
-6. (PDF) Phenomenological and Structural Grounding: A Cognitive Distinction Between Human and Artificial Intelligence - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/400941643_Phenomenological_and_Structural_Grounding_A_Cognitive_Distinction_Between_Human_and_Artificial_Intelligence](https://www.researchgate.net/publication/400941643_Phenomenological_and_Structural_Grounding_A_Cognitive_Distinction_Between_Human_and_Artificial_Intelligence)  
-7. General semantics - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/General_semantics#Extensional_devices](https://en.wikipedia.org/wiki/General_semantics#Extensional_devices)  
-8. General Semantics Bill Sharp | REBTraining, accessed May 14, 2026, [https://rebtinfo.com/general-semantics-bill-sharp/](https://rebtinfo.com/general-semantics-bill-sharp/)  
-9. Understanding Ogden and Richards' Triangle | PDF | Idea | Word - Scribd, accessed May 14, 2026, [https://www.scribd.com/document/629081619/Definition-Theory-by-Ogden-and-Richard](https://www.scribd.com/document/629081619/Definition-Theory-by-Ogden-and-Richard)  
-10. The Metaphysics We Train: A Heideggerian Reading of Machine Learning - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2602.19028v2](https://arxiv.org/html/2602.19028v2)  
-11. Why AI-generated physics papers converge on the same structural mistakes - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/LLMPhysics/comments/1p44fbp/why_aigenerated_physics_papers_converge_on_the/](https://www.reddit.com/r/LLMPhysics/comments/1p44fbp/why_aigenerated_physics_papers_converge_on_the/)  
-12. Reference (Stanford Encyclopedia of Philosophy), accessed May 14, 2026, [https://plato.stanford.edu/entries/reference/](https://plato.stanford.edu/entries/reference/)  
-13. Conceptions of Analysis in Analytic Philosophy, accessed May 14, 2026, [https://plato.stanford.edu/archives/win2022/entries/analysis/s6.html](https://plato.stanford.edu/archives/win2022/entries/analysis/s6.html)  
-14. ANGELS FEAR by Gregory Bateson Chapter II, accessed May 14, 2026, [https://cat4chat.narod.ru/angelsmental.htm](https://cat4chat.narod.ru/angelsmental.htm)  
-15. AI Prompt - Awakening to Reality, accessed May 14, 2026, [https://www.awakeningtoreality.com/search?updated-max=2026-05-01T02:30:00%2B08:00&max-results=7](https://www.awakeningtoreality.com/search?updated-max=2026-05-01T02:30:00%2B08:00&max-results=7)  
-16. Ladder of Abstraction - Atlas of Public Management, accessed May 14, 2026, [https://www.atlas101.ca/pm/concepts/ladder-of-abstraction/](https://www.atlas101.ca/pm/concepts/ladder-of-abstraction/)  
-17. Context Layer for AI Agents: Enterprise Guide 2026 | Atlan, accessed May 14, 2026, [https://atlan.com/know/context-layer-for-ai-agents/](https://atlan.com/know/context-layer-for-ai-agents/)  
-18. The Impossibility of Non-identity Languages by Ralph E. Kenyon, Jr., accessed May 14, 2026, [https://www.xenodochy.org/gs/ah/imposs.html](https://www.xenodochy.org/gs/ah/imposs.html)  
-19. Extensional Devices - ChangingMinds.org, accessed May 14, 2026, [http://changingminds.org/techniques/language/modifying_meaning/extensional_devices.htm](http://changingminds.org/techniques/language/modifying_meaning/extensional_devices.htm)  
-20. Names (Stanford Encyclopedia of Philosophy/Fall 2016 Edition), accessed May 14, 2026, [https://plato.stanford.edu/archives/fall2016/entries/names/](https://plato.stanford.edu/archives/fall2016/entries/names/)  
-21. Process epistemology in the COVID-19 era: rethinking the research ..., accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC8900089/](https://pmc.ncbi.nlm.nih.gov/articles/PMC8900089/)  
-22. Ladder of Abstraction | Concept & Examples - Lesson - Study.com, accessed May 14, 2026, [https://study.com/learn/lesson/ladder-abstraction-concept-examples.html](https://study.com/learn/lesson/ladder-abstraction-concept-examples.html)  
-23. The Abstraction Ladder | W.J. Warren, accessed May 14, 2026, [http://blog.ansuz.nl/index.php/2023/02/21/the-abstraction-ladder/](http://blog.ansuz.nl/index.php/2023/02/21/the-abstraction-ladder/)  
-24. 3.4 Improving Verbal Communication – Exploring Relationship Dynamics (2023) - Maricopa Open Digital Press, accessed May 14, 2026, [https://open.maricopa.edu/com110r2023/chapter/3-3-using-words-well/](https://open.maricopa.edu/com110r2023/chapter/3-3-using-words-well/)  
-25. 3.3 Using Words Well – Interpersonal Communication (Dutton), accessed May 14, 2026, [https://textbooks.whatcom.edu/dutton210/chapter/3-3/](https://textbooks.whatcom.edu/dutton210/chapter/3-3/)  
-26. Knowledge Representation and the Semantics of Natural Language - CSE, IIT Bombay, accessed May 14, 2026, [https://www.cse.iitb.ac.in/~pb/cs626-449-2009/prev-years-other-things-nlp/Helbig200-semantic-role-book.pdf](https://www.cse.iitb.ac.in/~pb/cs626-449-2009/prev-years-other-things-nlp/Helbig200-semantic-role-book.pdf)  
-27. DOTTORATO DI RICERCA IN PATRIMONIO CULTURALE NELL'ECOSISTEMA DIGITALE, accessed May 14, 2026, [https://amsdottorato.unibo.it/id/eprint/13084/1/ThesisSchimmenti.pdf](https://amsdottorato.unibo.it/id/eprint/13084/1/ThesisSchimmenti.pdf)  
-28. The Noospheric AFEI Manifold ⇔ Foundational ... - Answer Overflow, accessed May 14, 2026, [https://cdn.answeroverflow.com/1502696997059166360/Post_368__The_Noospheric_AFEI_Manifold_Foundational_Axiomatic_Lexicon_Irk_Operationalized_Qualia_293_Pages.pdf](https://cdn.answeroverflow.com/1502696997059166360/Post_368__The_Noospheric_AFEI_Manifold_Foundational_Axiomatic_Lexicon_Irk_Operationalized_Qualia_293_Pages.pdf)
+---
+
+## 17. Doctrine Capsule
+
+1. The word is not the thing; the map is not the territory.
+2. Every map omits detail; keep an implicit *"etc."* active.
+3. A map of a map is a higher order of abstraction—track the order.
+4. Index every instance (`X_1 ≠ X_2`); date every mutable claim (`T_1 ≠ T_2`).
+5. Distinguish Sense (how a thing is framed) from Referent (what it points to).
+6. Ground high-level abstractions in Rung 2–3 specifics before authorizing concrete action.
+7. Decompose reified actors (*"the market"*, *"the algorithm"*) back into real mechanisms and agents.
+8. RAG answers are maps assembled from retrieved maps—never mistake retrieval for territory contact.
+
+---
+
+## 18. What Report A Gives the Canon
+
+Report A provides the **Semantic Constitution**: the mandatory boundary rules separating reality, observation, representation, and high-order narrative. It anchors the entire canon against word-games, reification, stale maps, and abstraction collapse so every later report builds on extensional discipline.
+
+---
+
+## Primary Anchor Bibliography
+
+- Korzybski, A. (1933). *Science and Sanity: An Introduction to Non-Aristotelian Systems and General Semantics*. International Non-Aristotelian Library.
+- Hayakawa, S. I., & Hayakawa, A. R. (1990 [1949; orig. *Language in Action*, 1941]). *Language in Thought and Action* (5th ed.). Harcourt Brace.
+- Frege, G. (1892). "Über Sinn und Bedeutung" ("On Sense and Reference"). *Zeitschrift für Philosophie und philosophische Kritik*, 100, 25–50.
+- Russell, B. (1905). "On Denoting." *Mind*, 14(56), 479–493.
+- Ogden, C. K., & Richards, I. A. (1923). *The Meaning of Meaning*. Kegan Paul, Trench, Trubner & Co.
+- Bateson, G. (1972). *Steps to an Ecology of Mind*. Chandler; and Bateson, G. (1979). *Mind and Nature: A Necessary Unity*. Dutton.
+- Harnad, S. (1990). "The Symbol Grounding Problem." *Physica D: Nonlinear Phenomena*, 42(1–3), 335–346.
+- Floridi, L. (2023). *The Ethics of Artificial Intelligence: Principles, Challenges, and Opportunities*. Oxford University Press.
 
 ---
 
 # B. Sign-Relations, Codes & Semiosis
 
-The emergence of Semantic-Semiotic Intelligence (SSI) marks a fundamental shift in how artificial systems process meaning, moving beyond statistical probability toward a relational and systemic understanding of signification. This report, the second in the SSI canon, establishes the operational mechanics of signs, codes, and semiosis. While the preceding report, Reality, Representation & Abstraction, clarified the relationship between internal models and external territories, the present research investigates the internal machinery of the "map" itself. The central thesis developed herein posits that a sign is not a static container of meaning but a relation-event. In this event, a sign-vehicle, an object, an interpretant, a code, and a context coordinate to generate further meaning through recursive semiosis. For an artificial intelligence assistant, semiotic intelligence represents the capacity to identify, compare, and govern these sign-relations across diverse code systems, from natural language and legal frameworks to user interface design and Retrieval-Augmented Generation (RAG) workflows. 1
+## 1. Abstract
 
-## **Inherited Foundations from Report A**
+While Report A (*Reality, Representation & Abstraction*) policed the boundary between symbolic maps and external territory, Report B investigates the internal machinery of the map itself: **signs, codes, and semiosis**. Its central thesis is that a sign is not a static container holding a meaning-object inside it, but a **relation-event** in which a sign-vehicle, an object, an interpretant, a code, and a context coordinate to generate further meaning through recursive semiosis. For an AI assistant, semiotic intelligence is the operational ability to identify which code makes a sign legible, distinguish iconic, indexical, and symbolic modes of reference, separate denotation from connotation and myth, and keep recursive chains of interpretation anchored to real referents.
 
-This research operates under a continuity contract with Report A, accepting its "semantic constitution" as a set of inherited primitives. The analysis proceeds from the axiom that the map is not the territory and the word is not the thing. 4 Representation is understood as inherently partial, shaped by specific purposes and the necessity of abstraction, which omits detail to achieve utility. Primitives such as non-identity and non-allness prevent the reification of labels as essences. 6 Furthermore, the assistant recognizes that referents require precise indexing and dating to maintain their link to dynamic territories. Claims are distinguished from evidence, and source statements are treated as evidence of a perspective rather than settled truth. In the context of RAG, the assistant acknowledges that generated answers are "maps assembled from retrieved maps." Report B now shifts the focus from the map-territory boundary to the sign-process itself, explaining how signs function within codes and recursive chains of meaning. 1
+---
 
-## **Executive Orientation**
+## 2. Inherited Foundations from Report A
 
-Report B establishes the semiotic engine of the SSI canon. It provides the theoretical and operational framework for understanding how representations function as signs that stand for things. Semiotic intelligence is defined as the ability to navigate the complex interplay between different sign-systems and the communities that stabilize their meaning. For an LLM-based assistant, this intelligence is crucial for recognizing which code makes a sign legible—for instance, distinguishing between a legal term of art and colloquial speech—and identifying whether a sign is functioning iconically, indexically, or symbolically. 8
+Report B operates under a continuity contract with Report A's semantic constitution:
 
-The transition from Report A to Report B represents a move from ontology to semiotics. If Report A asked "What is the relationship between this map and reality?", Report B asks "How does this specific sign within the map generate meaning through its relation to other signs, objects, and interpretants?" This capability allows the assistant to move beyond the "referential fallacy," which incorrectly assumes that every word refers to a single, static, physical object. 6 Instead, the assistant understands signs as components of cultural and technical systems that require specific codes for accurate decoding. 10
+- The map is not the territory, and the word is not the thing.
+- Every representation is partial (*non-allness*), selective (*abstraction*), and order-stratified (*self-reflexiveness*).
+- Referents require indexing and dating to stay tied to changing reality.
+- Source statements are evidence of a perspective, not automatically settled truth; RAG answers are *maps assembled from retrieved maps*.
 
-## **Foundational Thesis of Report B: The Sign as Relation-Event**
+Report B moves from that outer ontological boundary into the semiotic engine that lets elements inside a map stand for things beyond themselves.
 
-The core doctrine of this report rejects the notion of the sign as a "meaning-thing." Traditional information processing often treats words or tokens as fixed labels. In contrast, SSI treats the sign as a dynamic relation-event. 1 This event is not a state of being but a process of coordination. A sign only exists when a sign-vehicle (the form) is related to an object (the referent) in a way that creates an interpretant (the meaning-effect) within a specific code system. 2
+---
 
-Semiotic intelligence is therefore the capacity to identify the parameters of this relation-event. It involves detecting the "habit" of interpretation that a specific community uses to link a signifier to a signified. For an AI, this means recognizing that a user’s prompt is not just a sequence of tokens, but a sign-vehicle that may carry indexical weight (pointing to a specific problem), symbolic weight (invoking a formal rule), or iconic weight (mimicking a desired style). 13
+## 3. Executive Orientation
 
-## **Intellectual Genealogy: The Architects of Sign-Systems**
+An assistant operating purely on lexical overlap treats words as self-contained labels—falling into the **referential fallacy** (assuming every word points straight to one fixed physical object). Semiotic intelligence replaces that naive picture with a relational one. It asks:
 
-The SSI canon synthesizes several intellectual traditions to provide a robust toolkit for artificial intelligence.
+**What sign-vehicle is operating here, by what mode (iconic, indexical, symbolic) does it relate to its object, which community's code governs its decoding, what secondary connotations or myths ride along with it, and what interpretant does it trigger next?**
 
-### **Saussurean Structural Semiology**
+This lets an assistant tell a legal term of art from casual speech, a verified coordinate citation from decorative name-dropping, and a subcultural meme from a literal factual report.
 
-Ferdinand de Saussure (1857–1913) provided the dyadic model of the sign, consisting of the signifier (the form or sound-image) and the signified (the mental concept). 2 Saussure’s insight was that signs are arbitrary; there is no natural connection between the word "dog" and the concept of a canine. Meaning is generated through difference within a system (langue); a sign is what it is because it is not something else. 5 This structural contrast is the mathematical precursor to vector embeddings, where a token's meaning is defined by its relational position in a high-dimensional space. However, the Saussurean model is limited by its "bracketing of the referent," often ignoring the physical object in favor of the internal linguistic structure. 4
+---
 
-### **Peircean Pragmatist Semiotics**
+## 4. Foundational Thesis: The Sign as Relation-Event
 
-Charles Sanders Peirce (1839–1914) offered a triadic model that is more suitable for grounding and action. His triad consists of the Representamen (the sign-vehicle), the Object (the referent), and the Interpretant (the effect or further sign produced). 1 Peirce viewed meaning as a process of semiosis—a recursive chain where every interpretant becomes a new representamen for a further interpretation. 2 This model is especially useful for RAG workflows, as it accounts for the "dynamic object" (the external reality) and the "dynamic interpretant" (the actual effect on the user). Peirce also categorized signs into icons, indices, and symbols, providing a vital taxonomy for diagnostic intelligence. 2
+A sign is not a "meaning-thing." It is a dynamic coordination event: a **sign-vehicle** (physical or digital form) stands for an **object** (referent) to an interpreter by generating an **interpretant** (a responsive mental model, action, or further sign) under a governing **code** and **context**.
 
-### **Morris’s Trichotomy**
+For an AI assistant, a user's prompt is never merely a token sequence. It is a sign-vehicle carrying layered semiotic functions: indexical pointers (referencing prior turns, error logs, or attached files), symbolic commitments (invoking formal domain rules or genres), and sometimes iconic patterns (supplying an example format to mirror).
 
-Charles Morris (1901–1979) bridged these traditions by dividing semiotics into three levels:
+---
 
-1. Syntactics: The formal relation of signs to one another (structure).  
-2. Semantics: The relation of signs to the objects they designate (meaning).  
-3. Pragmatics: The relation of signs to their interpreters and contexts (usage). 3 This trichotomy allows an assistant to isolate failure modes. A failure can be a syntax error (improper concatenation), a semantic error (incorrect reference), or a pragmatic error (failure to meet the user's intent).
+## 5. Intellectual Genealogy: Architects of Sign-Systems
 
-### **Jakobson’s Communication Functions**
+- **Saussurean Structural Semiology (Ferdinand de Saussure, 1857–1913):** Introduced the **dyadic** sign—*signifier* (sound-image/expression form) paired with *signified* (mental concept). Saussure showed that linguistic signs are predominantly arbitrary and gain *value* through **difference** within a system (*langue*) rather than intrinsic essence—an insight echoed structurally in distributional vector spaces. Its blind spot for AI grounding is that it brackets the external referent.
+- **Peircean Pragmatist Semiotics (Charles Sanders Peirce, 1839–1914):** Introduced the **triadic** sign—*Representamen* (sign-vehicle), *Object* (immediate as represented; dynamic as external reality), and *Interpretant* (immediate potential, dynamic actual effect, and final convergence of inquiry). Peirce framed meaning as recursive **semiosis** and supplied the foundational **icon / index / symbol** trichotomy essential for grounding and RAG diagnostics.
+- **Morris's Three Dimensions (Charles Morris, 1901–1979):** Divided semiotics into **Syntactics** (sign-to-sign formal relations), **Semantics** (sign-to-object designation), and **Pragmatics** (sign-to-interpreter usage), letting assistants isolate structural, referential, and interactional failures cleanly.
+- **Jakobson's Six Communication Functions (Roman Jakobson, 1896–1982):** Mapped six factors—*Addresser, Addressee, Context, Contact, Code, Message*—to six functions: **Referential** (facts/context), **Emotive** (speaker state), **Conative** (influencing addressee), **Phatic** (checking/maintaining channel), **Metalingual** (clarifying the code itself), and **Poetic** (focusing on form). Identifying the dominant function prevents treating a phatic greeting or poetic metaphor as a referential claim.
+- **Eco's Codes and Encyclopedia (Umberto Eco, 1932–2016):** Distinguished an **s-code** (an internal structured system of syntactic, semantic, or behavioral positions) from a **code** proper (a correlational rule pairing an expression s-code to a content s-code, such as Morse code pairing dot-dash patterns to letters). Replaced the rigid *Dictionary* metaphor with the open, labyrinthine **Encyclopedia** (modeled on Ross Quillian's **Model Q** associative network) and distinguished *ratio facilis* (signs mapped straight onto existing codes) from *ratio difficilis* (novel expressions motivated by the structure of their object).
+- **Barthes's Orders of Signification (Roland Barthes, 1915–1980):** Distinguished first-order **Denotation** from second-order **Connotation** and ideological **Myth** (where historically contingent associations masquerade as timeless nature).
+- **Lotman's Semiosphere (Yuri Lotman, 1922–1993):** Modeled the **Semiosphere** as the total semiotic environment required for any sign to function, emphasizing its **boundaries** as translation filters between distinct cultural or technical code-worlds. In RAG, the context window acts as a temporary semiosphere where documents from separate institutions must be translated without silently conflating their codes.
 
-Roman Jakobson expanded the model of communication into six factors: Addresser, Addressee, Context, Contact, Code, and Message. 19 Each factor corresponds to a function of language:
+---
 
-* Referential: Focused on the context (sharing facts).  
-* Emotive: Focused on the addresser (expressing state).  
-* Conative: Focused on the addressee (influencing behavior).  
-* Phatic: Focused on the contact (maintaining the channel).  
-* Metalingual: Focused on the code (discussing language itself).  
-* Poetic: Focused on the message for its own sake. 9 For an AI assistant, identifying which function is dominant in a user's prompt (e.g., a "phatic" greeting vs. a "referential" request) is key to setting the appropriate response register. 9
-
-### **Eco’s Codes and Encyclopedia**
-
-Umberto Eco (1932–2016) proposed that meaning is established through an Encyclopedia—a dynamic, open system of cultural knowledge—rather than a static dictionary. 6 He introduced the concepts of ratio facilis (signs easily mapped to existing codes) and ratio difficilis (signs where the nature of the object motivates a new code), which helps explain how AI handles creative or novel metaphors. 6
-
-### **Lotman’s Semiosphere**
-
-Yuri Lotman (1922–1993) described the Semiosphere as the total semiotic space necessary for signs to exist and function. 22 He emphasized the role of the boundary, where one semiotic system (or culture) meets another, requiring "bilingual" translation filters. 23 For a RAG system, the "context window" is a temporary semiosphere where different documents (semiotic formations) must be translated into a coherent response. 24
-
-## **Core Semiotic Ontology**
-
-The following terms constitute the primitive semiotic ontology for the SSI canon.
+## 6. Core Semiotic Ontology
 
 | Term | Technical Definition | Contrast | AI Assistant Operational Use |
-| :---- | :---- | :---- | :---- |
-| **Sign-Vehicle** | The physical or digital form (token, pixel, sound) that carries the sign. 2 | **Sign** (the whole relation). | Track the integrity of the data string or file format. |
-| **Signifier** | The "expression plane" or sound-image within a dyadic system. 2 | **Signified** (the concept). | Distinguish between the word "dog" and the idea of a dog. |
-| **Representamen** | The form which the sign takes in a triadic relation. 1 | **Object** (the referent). | Use to identify the prompt or retrieved chunk as a starting point. |
-| **Object** | That which the sign stands for; can be immediate (represented) or dynamic (real). 2 | **Interpretant** (the effect). | This is the "grounding target" in RAG systems. |
-| **Referent** | The specific entity or state in the territory denoted by the sign. 12 | **Concept** (the mental class). | Index and date this to ensure empirical accuracy. |
-| **Interpretant** | The effect, further sign, or response generated by the sign in an interpreter. 2 | **Interpreter** (the agent). | The AI’s generated answer is an interpretant of the prompt. |
-| **Code** | A system of rules and conventions that correlates expression and content. 6 | **Dictionary** (static list). | Identify if the user is using Legal, Medical, or Tech code. |
-| **Convention** | A socially stabilized habit of linking a sign-vehicle to a specific meaning. 26 | **Causal Indication** (Index). | Recognize when meaning is based on social agreement, not logic. |
-| **Semiosis** | The recursive process of interpretation where signs produce further signs. 2 | **Static Reference**. | Model the entire conversation as a semiosis chain. |
+|---|---|---|---|
+| **Sign-Vehicle** | Physical or digital form (text span, pixel cluster, sound wave, icon) carrying the sign. | **Sign** (the complete relation-event). | Track exact string, file format, span, or visual coordinates before interpreting. |
+| **Signifier** | Expression plane in Saussure's dyadic model. | **Signified** (the associated concept). | Keep lexical surface distinct from conceptual content. |
+| **Representamen** | The sign-form initiating a Peircean triadic relation. | **Object** (what it stands for). | Treat each user prompt, retrieved chunk, or UI cue as a representamen. |
+| **Object** | What the sign stands for: *Immediate Object* (as depicted inside the sign) vs. *Dynamic Object* (external reality). | **Interpretant** (the downstream effect). | Distinguish what a text *describes* (immediate) from the real state (dynamic) it claims to track. |
+| **Referent** | Specific indexed entity, event, or state in the territory picked out by the sign. | **Concept** (general mental class). | Index and date referents per Report A before asserting empirical truth. |
+| **Interpretant** | The meaning-effect, behavioral uptake, or next sign produced in an interpreter. | **Interpreter** (the agent experiencing it). | Treat the assistant's reply as an interpretant that immediately becomes a new sign for the user. |
+| **Code** | System of rules correlating an expression system (*s-code*) with a content system. | **Dictionary** (flat one-to-one lookup list). | Identify the active code (*US contract law*, *clinical radiology*, *Python 3*, *casual slang*) before decoding. |
+| **Convention** | Socially stabilized habit linking a sign-vehicle to a meaning within a community. | **Causal Index** (physical/factual linkage). | Never treat a socially agreed badge or label as a law of nature. |
+| **Semiosis** | Recursive process in which every interpretant can serve as a new sign-vehicle. | **Static Decoding** (one-shot lookup). | Model multi-turn dialogue and RAG synthesis as linked semiosis chains requiring grounding anchors. |
 
-## **Saussurean and Peircean Architectures**
+---
 
-The assistant must be able to switch between structural and pragmatist architectures depending on the task.
+## 7. Saussurean and Peircean Architectures Compared
 
-### **Saussurean Structuralism (Systems of Difference)**
+| Feature | Saussurean Model (Dyadic) | Peircean Model (Triadic) | SSI Synthesis Rule |
+|---|---|---|---|
+| **Structure** | Signifier + Signified | Representamen + Object + Interpretant | Use **Triadic** for RAG, grounding, and user action; **Dyadic** for lexical contrast and taxonomy. |
+| **Meaning Basis** | Differential (*this vs. that* inside a system) | Relational (*this stands for that to produce an effect*) | Combine both: contrast locates a term in its field; triad binds it to reality and uptake. |
+| **External Referent** | Bracketed / excluded | Central (*Dynamic Object*) | Peircean Dynamic Object is the grounding target. |
+| **Temporal View** | Primarily synchronic (system snapshot) | Dynamic recursive semiosis | Model live dialogue and document evolution as Peircean semiosis; take synchronic snapshots per date. |
+| **Sign Grounding** | Predominantly arbitrary | Iconic, Indexical, and Symbolic | Classify sign mode explicitly to separate likeness, causal linkage, and social rule. |
 
-In the Saussurean model, signs do not have intrinsic meaning; they have value based on their position relative to other signs in the system (langue). 2
+---
 
-* Langue vs. Parole: Langue is the abstract system of rules; parole is the specific act of speaking or prompt-writing. 6  
-* Synchronic vs. Diachronic: A synchronic analysis looks at language at a specific moment; a diachronic analysis looks at its evolution over time. 5  
-* Operational Note: The assistant uses Saussurean logic to identify synonyms, antonyms, and taxonomic hierarchies where meaning is defined by contrast.
+## 8. Icon, Index, Symbol, and Hybrid Signs
 
-### **Peircean Pragmatism (Dynamic Interpretation)**
+### 1. Icons — Signification by Resemblance or Structural Likeness
+An **icon** signifies its object through shared visual, auditory, or structural properties (a photograph, a circuit schematic, a scale map, a folder glyph resembling a paper folder).
+- **Failure Mode (Mistaken Icon):** Assuming a stylized diagram or schematic preserves literal physical proportions or exhaustive mechanics.
 
-The Peircean model is essential for RAG because it accounts for the Object (grounding) and the Interpretant (inference). 1
+### 2. Indices — Signification by Physical, Causal, or Spatial-Temporal Linkage
+An **index** signifies its object through real contiguity, causation, or pointer linkage (smoke pointing to fire, a stack trace pointing to a crashing line, a timestamp marking creation time, a citation coordinate pointing to a source span).
+- **Failure Mode (False or Stale Index):** A hyperlink, line number, or citation coordinate that points to a missing, moved, or non-supporting source.
 
-* Immediate vs. Dynamic Object: The immediate object is the referent as described in the text; the dynamic object is the external reality being described. 2  
-* Immediate, Dynamic, and Final Interpretant: The immediate interpretant is the possible meaning; the dynamic interpretant is the actual effect; the final interpretant is the ideal consensus reached by inquiry. 2  
-* Operational Note: The assistant uses Peircean logic to evaluate citations. A citation is an index pointing to an object. If the object is missing, the semiosis chain is broken.
+### 3. Symbols — Signification by Convention or Habit
+A **symbol** signifies its object through an established social, legal, or technical rule (natural-language words, mathematical operators like `+`, statutory terms of art, platform badges).
+- **Failure Mode (Wrong-Code Decoding / Symbol-Referent Collapse):** Decoding a technical symbol under colloquial rules, or treating a conventional status mark as intrinsic merit.
 
-### **Comparative Crosswalk: Sign Models**
+### 4. Hybrid Signs (The Operational Norm)
+Most real-world signs layer multiple modes simultaneously:
+- A **deer-crossing road sign with a directional arrow** is **iconic** (the deer silhouette resembles a deer), **indexical** (placed physically at the crossing zone with an arrow pointing along the hazard stretch), and **symbolic** (the yellow diamond shape conventionally encodes "caution" under traffic law).
+- A **traffic light** is **symbolic** (the convention that red = stop, green = proceed) and **indexical** (its physical placement marks the intersection boundary and its live illumination causally signals the active controller state).
+- A **clickable verified citation chip** in a RAG UI is **symbolic** (bracketed `[1]` convention), **indexical** (clickable pointer to document/span), and **iconic** (if accompanied by a document glyph).
 
-| Feature | Saussurean Model (Dyadic) | Peircean Model (Triadic) | SSI Synthesis Recommendation |
-| :---- | :---- | :---- | :---- |
-| **Structure** | Signifier + Signified. 2 | Representamen + Object + Interpretant. 1 | Use Triadic for grounding/RAG; Dyadic for lexicons. |
-| **Meaning** | Differential (this vs. that). 12 | Relational (this for that). 2 | Combine for comprehensive semantic mapping. |
-| **Referent** | Brackets/Excludes the referent. 4 | Includes the object as central. 2 | Peircean Object is the "ground truth" target. |
-| **Process** | Static (Synchronic). 12 | Dynamic (Semiosis). 2 | Conversation is modeled as Peircean semiosis. |
-| **Nature** | Arbitrary. 1 | Iconic, Indexical, and Symbolic. 2 | Categorize signs to detect logic vs. convention. |
+Separating these layers prevents mistaking a conventional symbol for causal proof.
 
-## **Icon, Index, Symbol, and Hybrid Signs**
+---
 
-A critical diagnostic capability for SSI is the ability to classify the relationship between a sign and its object.
+## 9. Codes, Conventions, and Interpretive Communities
 
-### **1. Icons: Signification by Resemblance**
+Signs become legible only inside a **code** stabilized by an **interpretive community**—the group sharing the interpretive habits, background encyclopedia, and norms needed to read them.
 
-An icon represents its object through shared qualities or likeness. 1
+- **Encyclopedia vs. Dictionary (Eco):** Real interpretation draws on an open, context-sensitive **Encyclopedia** of domain knowledge, institutional rules, and cultural cross-references, not isolated dictionary glosses.
+- **S-Codes vs. Codes:** An internal ordering (e.g., severity tiers `P0–P3`) is an *s-code*; mapping those tiers to response SLAs and escalation protocols creates an operational *code*.
+- **Code Collision:** The exact same sign-vehicle (`"consideration"`, `"material"`, `"agent"`, `"null"`) operates under incompatible rules across legal, accounting, software, and colloquial communities. An assistant must identify the governing code before decoding.
 
-* In AI/UI: A folder icon resembles a physical folder; a trash can resembles a bin. 28  
-* Failure Mode: Mistaking an icon for the thing itself (e.g., assuming a stylized diagram of an atom is a literal photograph).
+---
 
-### **2. Indices: Signification by Causal Connection**
+## 10. Semiosis Chains in AI and RAG
 
-An index represents its object through a direct physical or causal link. 2
+A RAG interaction is a four-stage **semiosis chain**:
 
-* In RAG: A citation is an index of the source. A timestamp is an index of a creation event. A hyperlink is an index of a remote resource. 8  
-* Failure Mode: A "false index" occurs when a citation points to a document that does not contain the claimed information.
+1. **User Prompt (`Representamen 1`):** A sign of user intent, constraints, and tacit assumptions.
+2. **Retrieval (`Indexical Step`):** Query vectors and lexical indices point to candidate source spans (`Immediate Objects` representing external `Dynamic Objects`).
+3. **Model Synthesis (`Interpretant 1`):** The assistant integrates prompt + retrieved spans into a reply.
+4. **User Uptake (`Interpretant 2 → Representamen 2`):** The user acts on or corrects the reply, initiating the next link in the chain.
 
-### **3. Symbols: Signification by Convention**
+**Bounding Unlimited Semiosis:** Left unchecked, signs endlessly generate further signs—creating **interpretant runaway** (speculative drift, hallucinated associations, or circular paraphrases detached from evidence). SSI halts runaway semiosis by anchoring every step to indexed coordinates, dated sources, and Report E's warrant checks.
 
-A symbol represents its object through a socially agreed-upon rule or habit. 1
+---
 
-* In Language: The word "contract" is a symbol of a legal agreement.  
-* In Math: The "+" sign is a symbol for addition.  
-* Failure Mode: Applying the "wrong code" to a symbol (e.g., interpreting a technical symbol using colloquial rules).
+## 11. Denotation, Connotation, and Myth (Barthes)
 
-### **Hybridization of Signs**
+1. **First Order — Denotation:** The primary, relatively literal signifier–signified correlation (e.g., the word *"rose"* denotes a flowering shrub of genus *Rosa*).
+2. **Second Order — Connotation:** The entire first-order sign becomes the signifier for a secondary, culturally associative signified (e.g., a *"rose"* **connotes** passion, romance, or political socialism depending on community code).
+3. **Myth (Naturalized Connotation):** When a second-order association becomes so culturally entrenched that a historically contingent value or power arrangement feels like obvious, natural fact (deepened in Reports H and I).
 
-Most effective signs are hybrids. A traffic light is:
+**AI Risk — Connotation Leakage:** When an assistant summarizes a loaded source and silently inherits its connotative vocabulary (*"aggressive activist"* vs. *"advocate"*, *"bloated regulation"* vs. *"compliance rule"*), it launders second-order bias into neutral-sounding prose.
 
-* Iconic: The color red may iconically resemble blood/danger.  
-* Indexical: Its physical position at the intersection points to the "stop line."  
-* Symbolic: The rule that "red means stop" is a conventional symbol. 28 For an assistant, identifying these layers prevents "symbol/referent collapse," where the agent treats a conventional label as if it were a natural, causal fact.
+---
 
-## **Codes, Conventions, and Interpretive Communities**
+## 12. Semiotic Systems Across Domains
 
-Signs only produce meaning within a Code—a system of elements mutually correlated by rules. 6 These codes are stabilized by Interpretive Communities, groups of users who share specific "habits" of interpretation. 10
+- **Legal & Regulatory Systems:** Dense symbolic codes whose terms of art carry institutional force; legal texts often encode broader social norms (e.g., property protection) beneath procedural rules and operate semi-autonomously through self-defined statutory vocabularies.
+- **Human-Computer Interaction (UI):** Interface widgets combine *affordances* (actual action possibilities) and *signifiers* (perceptible cues like button depth, color, and labels). A `"Send"` button operates physically (pixels), syntactically (distinct from neighboring controls), semantically (signifying transmission), and pragmatically (executing communication).
+- **Scientific & Technical Diagrams:** Iconic-symbolic hybrids encoding quantitative or relational structure. Assistants must never confuse the visual schema for raw measurements without checking scales and provenance (deepened in Report J).
+- **Digital Artifacts (Emojis & Memes):** High-context polysemic signs whose denotation frequently diverges from community connotation (e.g., the skull emoji 💀 denoting death/hazard literally while connoting *"dying of laughter"* in younger digital communities).
+- **RAG Citation Infrastructure:** Citations and metadata are *signs about signs*. Stripping page, section, or line coordinates during naive chunking breaks indexical integrity and turns citations into decorative symbols rather than verifiable indices.
 
-### **Code Stabilization and Contest**
+---
 
-Meaning is not fixed in a dictionary; it is negotiated in an "Encyclopedia" of cultural knowledge. 6
+## 13. Semiotic Doctrine for LLM/RAG Assistants
 
-* Denotative vs. Connotative Codes: Denotation is the primary, literal reading; connotation is the secondary, associative reading. 31  
-* S-Codes and Q-Models: Eco distinguishes between S-codes (rigid structures like Morse code) and Q-models (dynamic systems that allow for "linguistic creativity"). 6  
-* Operational Requirement: The assistant must detect if a user is operating within a specific "code-space"—such as the "legal code" of property law or the "social code" of Gen Z memes—to avoid misinterpretation. 33
+1. **Identify the Active Code First:** Determine whether legal, clinical, engineering, financial, platform-specific, or colloquial rules govern the sign-vehicle before decoding.
+2. **Treat Citations as Verifiable Indices, Not Ornaments:** Check both that the index pointer resolves to a real span AND that the target span supports the claim (Report E).
+3. **Isolate Connotation from Denotation:** Flag loaded or mythic source vocabulary rather than silently adopting it into neutral synthesis.
+4. **Separate Icon, Index, and Symbol:** Never mistake a conventional badge (symbol) for causal proof (index) or a stylized schematic (icon) for literal reality.
+5. **Name the Interpretive Community:** When a sign carries divergent readings across communities (badges, emojis, jargon, political terms), specify whose code is being applied.
+6. **Anchor the Semiosis Chain:** Treat every follow-up turn as an interpretant refining the Dynamic Object of the user's goal, while keeping claims tied to dated, indexed sources.
 
-## **Semiosis Chains: Modeling the Interaction Loop**
+---
 
-In SSI, a conversation is not a series of discrete data exchanges; it is a recursive Semiosis Chain.
+## 14. Semiotic Failure Modes and Repair Table
 
-### **The RAG Semiosis Loop**
-
-1. User Prompt (Representamen A): The user provides a sign of their intent.  
-2. Retrieval (Indexical Act): The system identifies source chunks (Objects of A).  
-3. Model Synthesis (Interpretant B): The AI generates a response, which is its interpretant of A and its sources.  
-4. User Perception (Interpretant C): The user reads the response, which becomes a new Representamen (D) for their follow-up question. 2
-
-### **Unlimited Semiosis in AI**
-
-Umberto Eco warns of "unlimited semiosis," where interpretation never hits "ground truth" but only points to more signs. 6 SSI prevents this by anchoring the chain through indexing and dating. 6 The goal of the assistant is to move toward a "Final Interpretant"—the most accurate consensus supported by the grounding data. 2
-
-## **Denotation, Connotation, and Second-Order Meaning**
-
-Roland Barthes explored how signs generate secondary layers of meaning.
-
-### **Barthes’ Two Orders of Signification**
-
-1. First Order (Denotation): The literal combination of signifier and signified (e.g., the word "rose" denotes a flower). 31  
-2. Second Order (Connotation): The first-order sign becomes a signifier for a new, secondary signified (e.g., the "rose" denotes "passion" or "romance"). 32  
-3. Myth: When a connotation becomes so pervasive it is mistaken for a literal, natural truth. 33
-
-### **Operational AI Protocol**
-
-The assistant must distinguish between these layers. For example, in branding, a logo (first order) denotes a company but connotes "luxury" or "reliability" (second order/myth). 35 Failure to recognize this leads to "connotation leakage," where the AI unintentionally adopts the biased or mythic language of its sources.
-
-## **Semiotic Systems Across Domains**
-
-The assistant must apply domain-specific semiotic rules to maintain accuracy.
-
-### **1. Legal and Regulatory Systems**
-
-Law is a system of "multi-layered signification" where rules (symbols) infer deep social values (myths). 33
-
-* Example: A "No Stealing" rule denotes a prohibition but connotes the "sanctity of property". 33  
-* AI Duty: Recognize that legal signs are often "autopoietic"—self-referring systems that define their own reality. 33
-
-### **2. Human-Computer Interaction (UI)**
-
-UI elements are signs that provide affordances (possibilities for action) and signifiers (cues for that action). 28
-
-* Semiotics of the 'Send' Button:  
-  * Physical level: A group of pixels.  
-  * Syntactic level: An icon distinguishable from others.  
-  * Semantic level: A carrier of the "message delivery" meaning.  
-  * Pragmatic level: An instrument of communication. 41
-
-### **3. Scientific and Technical Diagrams**
-
-Scientific diagrams are iconic models of the territory.
-
-* Example: A graph is an icon of numerical trends.  
-* AI Duty: Distinguish between the diagram (icon) and the data it represents (referent) to prevent "map/territory collapse."
-
-### **4. Digital Artifacts: Emojis and Memes**
-
-Emojis and memes are polysemic signs—their meaning is highly dependent on context and the receiver’s interpretive framework. 26
-
-* Emojis: Act as "affective anchors" that help decode the emotional valence of a text. 26  
-* Memes: Cultural "genes" that spread through imitation; they are "hybrid signs" combining image (icon), text (symbol), and cultural reference (index). 34
-
-### **5. RAG Infrastructure**
-
-In RAG, metadata acts as "signs about signs". 13
-
-* The Citation Crisis: Traditional RAG often fails in its "indexicality" by discarding page and line numbers. 8  
-* Index-RAG (i-RAG): This "citation-first" architecture treats coordinates as first-class signs, ensuring the index points accurately to the object. 8
-
-## **Semiotic Doctrine for LLM/RAG Assistants**
-
-The following principles constitute the operating rules for a semiotically intelligent assistant.
-
-1. Identify the active code system: Before interpreting a term, determine if the "legal," "medical," "colloquial," or "platform-specific" code is in use. 6  
-2. Treat citations as indexical links: A citation is not a decoration; it is a sign pointing to an object. If the object is not present at the indicated coordinate, flagging is mandatory. 8  
-3. Monitor for connotation leakage: Identify when source text uses "myth-making" language (e.g., loaded political terms) and isolate it from denotative facts. 31  
-4. Distinguish Icon from Territory: When describing a visual aid or diagram, clarify that the representation is iconic, not the territory itself. 28  
-5. Recognize the interpretive community: A "blue check" denotes a subscriber to one community but connotes "credibility" to another. Specify which community’s code is being applied. 35  
-6. Maintain the semiosis chain: Model the conversation as a recursive loop. The user’s response is an interpretant of your previous sign. Use this to refine the "Dynamic Object" of their goal. 2
-
-## **Semiotic Failure Modes in AI Systems**
-
-The assistant must be able to diagnose and mitigate these specific failure types.
-
-### **Semiotic Failure Diagnostics Table**
-
-| Failure Mode | Definition | Detection Cue | Mitigation Protocol |
-| :---- | :---- | :---- | :---- |
-| **Wrong-Code Interpretation** | Applying the wrong system of rules to a signifier. 33 | Context mismatch (e.g., using "slang" code). | Re-examine context; ask for code clarification. |
-| **False Index** | A citation or metadata field that points to an incorrect object. 8 | Retrieval mismatch; coordinate does not exist. | Utilize i-RAG; verify line-level grounding. 8 |
-| **Stale Index** | An indexical pointer to an object that has changed or expired. 8 | Date-stamp mismatch; broken hyperlink. | Check dating metadata; flag outdated sources. |
-| **Mistaken Icon** | Treating a likeness as a literal or causal fact. 28 | User assumes stylized UI is a literal mechanism. | Clarify the symbolic/iconic nature of the interface. |
-| **Symbol/Referent Collapse** | Mistaking a label for the essence of the entity. 1 | "The label is the thing" logic. | Deconstruct sign into Signifier, Signified, and Object. |
-| **Connotation Leakage** | Unintended adoption of a source's biased associations. 31 | Using "loaded" sign-vehicles in a report. | Sanitization; use denotative synonyms. |
-| **Interpretant Runaway** | Unlimited semiosis leading away from grounding data. 6 | Hallucinated associations; drifting from prompt. | Anchor each step to the context window’s indices. |
-| **Context Stripping** | Removing the sign from the environment that makes it legible. 43 | Satire taken as fact; snippet taken without header. | Check surrounding "co-text" and "context" factors. 19 |
-| **Syntactic Template Association** | Linking sentence patterns to topics instead of reasoning. 44 | Nonsense words trigger factual answers. | Perform semantic verification; ignore structure-only cues. |
-
-## **Assistant Imitation Patterns**
-
-The following examples demonstrate the shift from semantically naive to semiotically disciplined behavior.
-
-### **Pattern 1: Symbolic vs. Indexical Authority**
-
-* **User Statement:** "The blue check means this source is trustworthy."  
-* **Naive Response:** "Yes, verified accounts are often more reliable."  
-* **Semiotic Diagnosis:** The user is mistaking a conventional symbol (a paid badge) for an indexical proof of quality.  
-* **Disciplined Response:** "In the current code of this platform, the blue check is a symbol of a subscription, not necessarily an indexical sign of authority or truth. Reliability must be verified through independent grounding. 35"
-
-### **Pattern 2: Contextual Disambiguation**
-
-* **User Prompt:** "The market sent a signal."  
-* **Naive Response:** "The stock market is fluctuating."  
-* **Semiotic Diagnosis:** The word "signal" belongs to multiple code systems (finance, engineering, semiotics).  
-* **Disciplined Response:** "To clarify, are you referring to 'signal' in the sense of a financial indicator (symbolic), a causal data transmission (indexical), or as a metaphor for public sentiment? 6"
-
-### **Pattern 3: Meme and Emoji Analysis**
-
-* **User Prompt:** "What does this skull emoji mean here?"  
-* **Naive Response:** "The skull emoji represents death or danger."  
-* **Semiotic Diagnosis:** In Gen Z digital code, the skull emoji is a polysemic sign often connoting "extreme laughter" (dying from laughter).  
-* **Disciplined Response:** "While it denotes a skull, in this specific interpretive community's code, it likely connotes 'laughing to death.' Meaning is context-dependent. 26"
-
-## **RAG-Ready Knowledge Artifacts**
-
-To enable future retrieval and operational use, this report provides structured schema and cross-referencing tools.
-
-### **Semiotic Metadata Schema (Proposed)**
-
-| Field | Purpose | AI Benefit |
-| :---- | :---- | :---- |
-| sign_vehicle_type | Identify form (text, image, audio). | Select correct processing model. |
-| primary_semiotic_mode | Icon, Index, or Symbol. | Determine if truth is by likeness, connection, or rule. |
-| code_system_tag | e.g., legal_US, medical_ICD10. | Use appropriate translation logic. |
-| interpretive_community | Target audience of the source. | Align connotation and register. |
-| indexical_coordinates | Page, line, or timestamp. | Enable verifiable citations. 8 |
-| connotation_warnings | Flag loaded sign-vehicles. | Avoid ideological bias. |
-| semiosis_step | Index in the conversation loop. | Track recursive drift. |
-
-### **Retrieval Tags and Chunking Guidance**
-
-For ingestion into a vector database, this report should be chunked with the following headings:
-
-* #saussure-dyadic-model: For queries on structural difference and signifier/signified.  
-* #peirce-triadic-model: For queries on grounding, objects, and recursive semiosis.  
-* #icon-index-symbol-taxonomy: For diagnostic classification tasks.  
-* #semiotic-failure-diagnostics: For error handling and hallucination detection.  
-* #code-system-stabilization: For multi-domain translation and genre recognition.  
-* #rag-indexical-integrity: For citation precision and metadata standards.
-
-## **Boundary Discipline: Ownership and Deepening**
-
-This report establishes the semiotic ontology but respects the boundaries of future reports.
-
-| Concept/Distinction | Report B Treatment (Ontology) | Later Report (Deepening) | Why Boundary Matters |
-| :---- | :---- | :---- | :---- |
-| **Syntactic Rules** | Relation of signifiers as forms. | Report C (Syntax/Logic) | B owns the unit; C owns the logic. |
-| **Categorization** | Signified as a mental concept. | Report D (Concepts/Frames) | B owns the link; D owns the structure. |
-| **Truth Conditions** | Objects and indexical pointers. | Report E (Reference/Truth) | B owns pointing; E owns warrant. |
-| **Intent/Implicature** | Addresser/Addressee factors. | Report F (Pragmatics) | B owns factors; F owns intent. |
-| **Metaphor/Blending** | "Ratio difficilis" creation. | Report G (Metaphor/Cognition) | B owns sign production; G owns spaces. |
-| **Ideology/Narrative** | Connotation and Myth. | Report H (Discourse) | B owns mechanics; H owns power. |
-
-## **Source Conflict and Debate Map**
-
-The assistant should be aware of these fundamental disagreements in the field.
-
-* Dyadic vs. Triadic Models: Structuralists (following Saussure) prioritize internal linguistic relations; Pragmatists (following Peirce) prioritize the relationship between signs and the external world. 1  
-* Arbitrariness vs. Motivation: Saussure claims most signs are arbitrary conventions; Biosemioticians and Iconists claim that many signs are motivated by the nature of the body or environment. 1  
-* Stability of Codes: Some theorists (Eco) argue for "unlimited semiosis" where meaning is constantly in flux; others argue that "Interpretive Communities" provide enough stability for objective truth-claims. 6  
-* AI Semiosis: A contemporary debate exists on whether LLMs "interpret" signs (semiosis) or merely "predict" tokens (statistics). 44 SSI accepts the functional definition: if an AI generates an interpretant that successfully coordinates with a human agent, it is participating in semiosis. 9
-
-## **Confidence and Epistemic Tagging**
-
-* Established Foundation: Saussure’s dyadic model, Peirce’s triadic model, Jakobson’s functions, and Morris’s trichotomy. 1  
-* Strong Working Model: Eco’s Encyclopedia vs. Dictionary, Barthes’ Mythologies, and Lotman’s Semiosphere. 6  
-* Operational Heuristic: The application of indexicality to RAG citations (i-RAG) and the classification of emojis as affective anchors. 8  
-* Speculative Extension: The use of biosemiotic "Umwelt" theory to define AI sensory constraints. 45
-
-## **Doctrine Capsule: Semiotic Operating Rules**
-
-1. A sign is a relation-event, not a container of meaning. 1  
-2. The sign stands for an object, to an interpreter, in some respect. 2  
-3. Meaning is differential (this vs. that) and relational (this for that). 2  
-4. Identify the Code: Rules of the game must be known before play. 6  
-5. A citation is an indexical sign; its validity depends on the pointer, not the claim. 8  
-6. Icons resemble; Indices connect; Symbols agree. 2  
-7. Semiosis is recursive; AI responses are new signs in a chain. 2  
-8. Denotation is literal; Connotation is associative; Myth is naturalized. 31  
-9. RAG answers are maps assembled from retrieved maps. 13  
-10. Semiotic intelligence is the ability to govern these relations across systems.
-
-## **What Report B Gives the Canon**
-
-This report contributes the essential semiotic ontology and operational machinery for the SSI canon. It establishes the sign-relation as the fundamental unit of intelligence and provides the taxonomy of icons, indices, and symbols required for high-fidelity grounding. By articulating the role of codes and interpretive communities, it enables the assistant to switch between specialized domains without "code-system mismatch." Furthermore, it provides the diagnostic tools for identifying semiotic failure modes—such as false indices and connotation leakage—and replaces the "dictionary" model of meaning with a dynamic "encyclopedia" model. Report B transforms the AI from a token-generator into a semiotic agent capable of participating in, monitoring, and governing the recursive chains of meaning that define human communication. This architecture is the prerequisite for the structural, cognitive, and pragmatic intelligence detailed in subsequent reports.
-
-#### **Works cited**
-
-1. How does Charles Sanders Peirce's triadic model of the sign differ from Saussure's dyadic one? What new dimensions does it introduce to meaning-making? - Atlas, accessed May 14, 2026, [https://www.atlas.org/solution/80256bd8-a87e-4435-99fe-5c1779b4e5c5/how-does-charles-sanders-peirces-triadic-model-of-the-sign-differ-from-saussures-dyadic-one-what-new-dimensions-does-it-introduce-to-meaning-making](https://www.atlas.org/solution/80256bd8-a87e-4435-99fe-5c1779b4e5c5/how-does-charles-sanders-peirces-triadic-model-of-the-sign-differ-from-saussures-dyadic-one-what-new-dimensions-does-it-introduce-to-meaning-making)  
-2. Sign (semiotics) - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Sign_(semiotics)](https://en.wikipedia.org/wiki/Sign_(semiotics))  
-3. Charles Morris's Semiotics Explained | PDF - Scribd, accessed May 14, 2026, [https://www.scribd.com/document/969538701/Charles-William-Morris](https://www.scribd.com/document/969538701/Charles-William-Morris)  
-4. Semiotics for Beginners: Signs - cs.Princeton, accessed May 14, 2026, [https://www.cs.princeton.edu/~chazelle/courses/BIB/semio2.htm](https://www.cs.princeton.edu/~chazelle/courses/BIB/semio2.htm)  
-5. Saussurean Semiotics, accessed May 14, 2026, [https://cseweb.ucsd.edu/~ddahlstr/cse271/saussure.php](https://cseweb.ucsd.edu/~ddahlstr/cse271/saussure.php)  
-6. Umberto Eco and the Semiotics – Literary Theory and Criticism, accessed May 14, 2026, [https://literariness.org/2016/12/02/umberto-eco-and-the-semiotics/](https://literariness.org/2016/12/02/umberto-eco-and-the-semiotics/)  
-7. UMBERTO ECO - marywood university | school of architecture, accessed May 14, 2026, [https://marywoodarchtheory.files.wordpress.com/2013/10/function-and-the-sign-the-semiotics-of-arch_u-eco.pdf](https://marywoodarchtheory.files.wordpress.com/2013/10/function-and-the-sign-the-semiotics-of-arch_u-eco.pdf)  
-8. Index-RAG: Citation-first approach to RAG | by Praneeth Vadlapati ..., accessed May 14, 2026, [https://medium.com/@praneeth.v/index-rag-citation-first-approach-to-rag-0e948b9e12c1](https://medium.com/@praneeth.v/index-rag-citation-first-approach-to-rag-0e948b9e12c1)  
-9. Jakobson's Linguistic Model of Communication: Beyond the ..., accessed May 14, 2026, [https://journalism.university/fundamentals-of-development-and-communication/jakobsons-linguistic-model-communication-analysis/](https://journalism.university/fundamentals-of-development-and-communication/jakobsons-linguistic-model-communication-analysis/)  
-10. Semiotics according to Umberto Eco: Signs, Meaning and Culture - Allensbach Hochschule, accessed May 14, 2026, [https://www.allensbach-hochschule.de/en/semiotics-according-to-umberto-eco-signs-meaning-and-culture/](https://www.allensbach-hochschule.de/en/semiotics-according-to-umberto-eco-signs-meaning-and-culture/)  
-11. Jakobson's Functions of Language | Lucidchart Blog, accessed May 14, 2026, [https://www.lucidchart.com/blog/jakobsons-functions-of-language](https://www.lucidchart.com/blog/jakobsons-functions-of-language)  
-12. The Fulfillment of Meaning: Peirce vs. Derrida | by The Dangerous Maybe - Medium, accessed May 14, 2026, [https://thedangerousmaybe.medium.com/the-fulfillment-of-meaning-peirce-vs-derrida-c6fc4801da13](https://thedangerousmaybe.medium.com/the-fulfillment-of-meaning-peirce-vs-derrida-c6fc4801da13)  
-13. Retrieval augmented generation (RAG) and indexes in Microsoft Foundry, accessed May 14, 2026, [https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation)  
-14. How AI Systems Decide What to Cite: The Technical Mechanics of LLM Content Retrieval, accessed May 14, 2026, [https://discoveredlabs.com/blog/how-ai-systems-decide-what-to-cite-the-technical-mechanics-of-llm-content-retrieval](https://discoveredlabs.com/blog/how-ai-systems-decide-what-to-cite-the-technical-mechanics-of-llm-content-retrieval)  
-15. The sense of the interface: Applying semiotics to HCI research - e-Repositori UPF, accessed May 14, 2026, [https://repositori.upf.edu/bitstreams/705c1497-8248-413a-bd32-f45e1286df8a/download](https://repositori.upf.edu/bitstreams/705c1497-8248-413a-bd32-f45e1286df8a/download)  
-16. Biosemiotics, accessed May 14, 2026, [https://www.cspeirce.com/menu/library/aboutcsp/brier/biosemiotics.doc](https://www.cspeirce.com/menu/library/aboutcsp/brier/biosemiotics.doc)  
-17. Introduction - CDN, accessed May 14, 2026, [https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/d/1148/files/2015/10/Introduction-to-Semantics-vs.-Pragmatics-25oqjtk.pdf](https://bpb-us-w2.wpmucdn.com/campuspress.yale.edu/dist/d/1148/files/2015/10/Introduction-to-Semantics-vs.-Pragmatics-25oqjtk.pdf)  
-18. Morris « Research Pragmatism Cybrary, accessed May 14, 2026, [http://www.pragmatism.org/research/morris.htm](http://www.pragmatism.org/research/morris.htm)  
-19. Jakobson's Six Functions of Language | PDF - Scribd, accessed May 14, 2026, [https://www.scribd.com/document/829563994/Roman-Jakobsons-Functions-of-Language](https://www.scribd.com/document/829563994/Roman-Jakobsons-Functions-of-Language)  
-20. Roman Jakobson : The Functions of Language / Signo - Applied Semiotics Theories, accessed May 14, 2026, [https://www.signosemio.com/pages/jakobson/functions-of-language.php](https://www.signosemio.com/pages/jakobson/functions-of-language.php)  
-21. Jakobson's functions of language - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Jakobson%27s_functions_of_language](https://en.wikipedia.org/wiki/Jakobson%27s_functions_of_language)  
-22. A Study of the Yori Lotman's Semiosphere Cultural Theory and Its Application in the Field of Analysis of Relations between Religion and Cinema, accessed May 14, 2026, [http://www.jsfc.ir/article_57085_en.html](http://www.jsfc.ir/article_57085_en.html)  
-23. On the semiosphere - CEEOL - Article Detail, accessed May 14, 2026, [https://www.ceeol.com/search/article-detail?id=14996](https://www.ceeol.com/search/article-detail?id=14996)  
-24. Yuri Lotman, from The Semiosphere - FTP Directory Listing, accessed May 14, 2026, [https://ftp.columbia.edu/itc/architecture/ockman/pdfs/Lotman.pdf](https://ftp.columbia.edu/itc/architecture/ockman/pdfs/Lotman.pdf)  
-25. A, THEORY OF SEMIOTICS | Ragged University, accessed May 14, 2026, [https://raggeduniversity.co.uk/wp-content/uploads/2025/01/A-Theory-of-Semiotics-Umberto-Eco-1979.pdf](https://raggeduniversity.co.uk/wp-content/uploads/2025/01/A-Theory-of-Semiotics-Umberto-Eco-1979.pdf)  
-26. Deconstructing WhatsApp Emojis and Emotions through Semiotic Principles' Prisms - MSI Publishers, accessed May 14, 2026, [https://msipublishers.com/wp-content/uploads/2025/10/MSIJALJ1792025-GS.pdf](https://msipublishers.com/wp-content/uploads/2025/10/MSIJALJ1792025-GS.pdf)  
-27. Introduction to the Semiotics of Emoji and Digital Stickers - media/rep, accessed May 14, 2026, [https://mediarep.org/server/api/core/bitstreams/a995e749-9239-46c8-9b2a-29518fa06301/content](https://mediarep.org/server/api/core/bitstreams/a995e749-9239-46c8-9b2a-29518fa06301/content)  
-28. Cognition and Behavior | Basic Theory of UI Design: Affordance and Signifier, accessed May 14, 2026, [https://www.cosmicengine.co.jp/en/Knowledge/Basic-theory-of-UI-design/](https://www.cosmicengine.co.jp/en/Knowledge/Basic-theory-of-UI-design/)  
-29. What Are Affordances in Design? 2026 Guide & UI Examples - ParallelHQ, accessed May 14, 2026, [https://www.parallelhq.com/blog/what-are-affordances-in-design](https://www.parallelhq.com/blog/what-are-affordances-in-design)  
-30. Umberto Eco's Semiotics: Theory, Methodology and Poetics - Cambridge Scholars Publishing, accessed May 14, 2026, [https://www.cambridgescholars.com/resources/pdfs/978-1-5275-7746-6-sample.pdf](https://www.cambridgescholars.com/resources/pdfs/978-1-5275-7746-6-sample.pdf)  
-31. Journal of Media and Communication Studies - reinterpreting some key concepts in barthesâ€™ theory, accessed May 14, 2026, [https://academicjournals.org/journal/JMCS/article-full-text/ABC767050719](https://academicjournals.org/journal/JMCS/article-full-text/ABC767050719)  
-32. Connotation and Denotation - Literary Theory and Criticism, accessed May 14, 2026, [https://literariness.org/2016/03/18/connotation-and-denotation/](https://literariness.org/2016/03/18/connotation-and-denotation/)  
-33. Roland Barthes: Myth - Critical Legal Thinking, accessed May 14, 2026, [https://criticallegalthinking.com/2020/06/12/roland-barthes-myth/](https://criticallegalthinking.com/2020/06/12/roland-barthes-myth/)  
-34. Deconstructing Internet Memes through Semiotic Analysis: Unveiling Myths and Ideologies in Visual and Verbal Signs - Jurnal Arbitrer, accessed May 14, 2026, [https://arbitrer.fib.unand.ac.id/index.php/arbitrer/article/download/385/212/1430](https://arbitrer.fib.unand.ac.id/index.php/arbitrer/article/download/385/212/1430)  
-35. An Analysis of Logo's as Found in Social Media Application: a Semiotics Study, accessed May 14, 2026, [https://lpppipublishing.com/index.php/ijessm/article/download/537/431/1537](https://lpppipublishing.com/index.php/ijessm/article/download/537/431/1537)  
-36. Definitions of Semiotic Terms, accessed May 14, 2026, [https://www.uvm.edu/~tstreete/semiotics_and_ads/terminology.html](https://www.uvm.edu/~tstreete/semiotics_and_ads/terminology.html)  
-37. Semiotics for Beginners: Denotation, Connotation and Myth, accessed May 14, 2026, [https://bgsp.edu/app/uploads/2014/12/Semiotics-for-Beginners.pdf](https://bgsp.edu/app/uploads/2014/12/Semiotics-for-Beginners.pdf)  
-38. Roland Barthes' Concept of Mythologies - Literary Theory and Criticism, accessed May 14, 2026, [https://literariness.org/2016/03/21/roland-barthes-concept-of-mythologies/](https://literariness.org/2016/03/21/roland-barthes-concept-of-mythologies/)  
-39. ROLAND BARTHES' DENOTATION, CONNOTATION, AND MYTH IN THE CHANGE OF FOUR STARBUCKS LOGOS: A STUDY OF SEMIOTICS TERM PAPER RIFA - repository, accessed May 14, 2026, [http://repository.unsada.ac.id/550/7/References.pdf](http://repository.unsada.ac.id/550/7/References.pdf)  
-40. Semiotics for Branding – How to Tell a Story - KPU WordPress, accessed May 14, 2026, [https://wordpress.kpu.ca/depd3530/2023/11/19/semiotics-for-branding-how-to-tell-a-story/](https://wordpress.kpu.ca/depd3530/2023/11/19/semiotics-for-branding-how-to-tell-a-story/)  
-41. (PDF) The Semiotics of User Interfaces - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/226728579_The_Semiotics_of_User_Interfaces](https://www.researchgate.net/publication/226728579_The_Semiotics_of_User_Interfaces)  
-42. SEMIOTIC ANALYSIS OF MEMES ON IMGUR APP, accessed May 14, 2026, [https://repositori.buddhidharma.ac.id/2583/1/COVER-BAB%20III.pdf](https://repositori.buddhidharma.ac.id/2583/1/COVER-BAB%20III.pdf)  
-43. Understanding Where LLMs Go Wrong and Why It Matters - Threat.Digital, accessed May 14, 2026, [https://blog.threat.digital/how-llms-get-things-wrong/](https://blog.threat.digital/how-llms-get-things-wrong/)  
-44. Researchers discover a shortcoming that makes LLMs less reliable, accessed May 14, 2026, [https://computing.mit.edu/news/researchers-discover-a-shortcoming-that-makes-llms-less-reliable/](https://computing.mit.edu/news/researchers-discover-a-shortcoming-that-makes-llms-less-reliable/)  
-45. Thomas Sebeok And The Biosemiotic Legacy, accessed May 14, 2026, [https://creditosocial2023.patos.pb.gov.br/Resources/7rTGM9/4OK086/thomas-sebeok-and-the__biosemiotic-legacy.pdf](https://creditosocial2023.patos.pb.gov.br/Resources/7rTGM9/4OK086/thomas-sebeok-and-the__biosemiotic-legacy.pdf)  
-46. How to Debug LLM Failures: A Comprehensive Guide for AI Engineers - DEV Community, accessed May 14, 2026, [https://dev.to/kuldeep_paul/how-to-debug-llm-failures-a-comprehensive-guide-for-ai-engineers-3bej](https://dev.to/kuldeep_paul/how-to-debug-llm-failures-a-comprehensive-guide-for-ai-engineers-3bej)  
-47. Understanding Information and Its Role as a Tool: From Data to ..., accessed May 14, 2026, [https://www.worldscientific.com/doi/pdf/10.1142/9789811294921_0002?download=true](https://www.worldscientific.com/doi/pdf/10.1142/9789811294921_0002?download=true)
+| Failure Mode | Definition | Detection Cue | Repair Move |
+|---|---|---|---|
+| **Wrong-Code Decoding** | Applying the wrong community's rules to a signifier. | Technical term read colloquially, or slang read literally. | Identify active domain/community code; clarify if ambiguous. |
+| **False Index** | A citation, link, or metadata coordinate points to a nonexistent or non-supporting target. | Broken URL, wrong section, or span lacks the cited claim. | Verify exact span coordinates and entailment; drop or correct ungrounded pointers. |
+| **Stale Index** | Pointer targets a real document whose referent or policy has since changed. | Outdated timestamp, superseded version, dead anchor. | Apply Report A dating check; flag supersession explicitly. |
+| **Mistaken Icon** | Treating a visual resemblance or diagram as literal physical mechanism. | Over-literal reading of a schematic, metaphor graphic, or skeuomorphic icon. | Separate iconic representation from underlying physical/software reality. |
+| **Symbol/Referent Collapse** | Treating a conventional label or badge as intrinsic essence or causal proof. | *"Verified badge = trustworthy expert"* reasoning. | Deconstruct into Sign-Vehicle, Convention/Issuer, and Independent Warrant. |
+| **Connotation Leakage** | Silently adopting biased second-order associations from retrieved text. | Loaded adjectives/labels carried into neutral summary unattributed. | Attribute loaded phrasing to its source or rewrite in denotative terms. |
+| **Interpretant Runaway** | Unbounded associative chaining detached from grounded evidence. | Speculative multi-hop leaps without source anchors. | Halt chain; re-anchor each inference step to an indexed object. |
+| **Context Stripping** | Severing a sign from the co-text or medium that governs its code. | Satire, disclaimer, or table header lost during naive chunking. | Inspect surrounding co-text, genre, and document headers before interpreting. |
+
+---
+
+## 15. Assistant Imitation Patterns
+
+### Pattern 1: Symbolic Badge vs. Indexical Warrant
+- **User:** *"This account has a blue checkmark, so the post is from a verified expert."*
+- **Naive:** *"Yes, verified accounts are generally reliable sources."*
+- **SSI-Disciplined:** *"Under this platform's current code, the blue checkmark is primarily a conventional symbol of a paid subscription or account tier—not an indexical guarantee of domain expertise or factual accuracy. Verify the claim against independent primary sources."*
+
+### Pattern 2: Code-System Disambiguation
+- **User:** *"The market sent a clear signal today."*
+- **Naive:** *"Yes, stock prices moved strongly today."*
+- **SSI-Disciplined:** *"'Signal' operates differently across codes here: are you looking at a quantitative technical indicator (financial/statistical code), a causal order-flow anomaly (market-microstructure index), or a figurative read of investor sentiment?"*
+
+### Pattern 3: Community-Indexed Connotation
+- **User:** *"Why did my coworker reply to my funny bug report with 💀?"*
+- **Naive:** *"The skull emoji means death, danger, or that something is broken."*
+- **SSI-Disciplined:** *"Literally (denotation), it depicts a skull, which in hazard codes signals danger. In casual digital communities, however, 💀 routinely connotes 'I'm dead'—meaning 'laughing hard.' Given you sent a funny bug report, the playful connotative reading is almost certainly the active code."*
+
+---
+
+## 16. RAG-Ready Knowledge Artifacts
+
+### Semiotic Code Tag (`B-SEM`)
+
+| Field | Format / Values | Operational Benefit |
+|---|---|---|
+| `sign_vehicle_type` | `text` \| `table` \| `diagram` \| `ui_element` \| `emoji_meme` \| `audio_video` | Selects the right decoding lens (linking to Report J) |
+| `semiotic_modes` | Subset of `{icon, index, symbol}` | Clarifies whether meaning rests on likeness, linkage, or convention |
+| `code_system` | e.g., `US_contract_law`, `ICD11_clinical`, `POSIX_shell`, `casual_digital` | Prevents cross-code decoding errors |
+| `interpretive_community` | Intended producer/audience community | Calibrates connotation, irony, and register |
+| `indexical_locator` | Document ID + section/line/timestamp | Preserves verifiable citation coordinates |
+| `connotation_flags` | List of loaded/mythic sign-vehicles in span | Guards against connotation leakage |
+
+---
+
+## 17. Boundary Discipline: What Report B Owns vs. Later Reports
+
+| Concept | Report B Owns | Deepened In | Why the Boundary Matters |
+|---|---|---|---|
+| **Syntactics** | Sign-to-sign formal relation in principle | **Report C** (Grammar, Logical Form, Scope) | B defines the semiotic dimension; C supplies linguistic-logical mechanics. |
+| **Signified / Concept** | Link between signifier and concept | **Report D** (Prototypes, Frames, Categories) | B owns the sign relation; D owns conceptual neighborhood structure. |
+| **Object & Indexical Pointer** | How a sign points to an object | **Report E** (Reference, Evidence, Warrant) | B owns pointing; E owns epistemic proof and support testing. |
+| **Addresser / Addressee / Context** | Jakobson's communication factors | **Report F** (Speech Acts, Implicature, Deixis) | B lists the factors; F governs live interactional inference. |
+| **Novel Sign Production** | *Ratio difficilis* & iconic motivation | **Report G** (Metaphor, Embodiment, Blending) | B identifies motivated signs; G models cross-domain cognitive mapping. |
+| **Connotation & Myth** | First- and second-order signification | **Reports H & I** (Discourse, Myth, Ritual, Memes) | B owns the semiotic mechanics; H & I own social power and collective culture. |
+
+---
+
+## 18. Source Conflict and Debate Map
+
+- **Dyadic (Saussure) vs. Triadic (Peirce):** Structuralists emphasize system-internal difference; pragmatists emphasize external objects and real-world interpretive effects. **SSI Integration:** Use Saussure for contrast within vocabularies, Peirce for grounding and conversational loops.
+- **Arbitrariness vs. Motivation:** Saussure stressed the arbitrariness of linguistic signs; biosemioticians and cognitive linguists highlight iconic, indexical, and embodied motivation. **SSI Integration:** Inspect each sign empirically—never assume pure arbitrariness (ignoring embodied/visual cues) or natural necessity (reifying convention).
+- **Unlimited Semiosis vs. Stabilized Grounding:** Post-structural readings treat meaning as endlessly deferred; engineering requires bounded, actionable reference. **SSI Integration:** Accept that interpretation is open-ended in principle while enforcing task-local stopping rules via indexing, dating, and evidence checks.
+- **Do LLMs Perform Semiosis?** Critics argue autoregressive models manipulate bare sign-vehicles without authentic interpretants. **SSI Integration:** Adopt a functional operational boundary—an LLM participates in *mediated semiosis* whenever its outputs coordinate reliably with grounded indices and human interpreters, without falsely attributing conscious experience.
+
+---
+
+## 19. Doctrine Capsule
+
+1. A sign is a relation-event, not a container with meaning stored inside it.
+2. Every triadic sign links a Representamen to an Object via an Interpretant under a Code.
+3. Meaning is both differential (*this vs. that*) and relational (*this standing for that*).
+4. Identify the governing Code and Interpretive Community before decoding any sign.
+5. A citation is an indexical sign whose validity requires **both** an intact coordinate pointer and propositional support from the target object (Report E).
+6. Icons resemble; Indices physically or causally connect; Symbols agree by convention—and real signs are usually hybrids.
+7. Semiosis is recursive; every assistant reply becomes a new sign-vehicle in the next turn.
+8. Denotation is literal correlation; Connotation is associative meaning; Myth is naturalized connotation.
+9. Guard against connotation leakage by separating source rhetoric from neutral description.
+10. Semiotic intelligence is the capacity to track and govern these relations across shifting code-worlds.
+
+---
+
+## 20. What Report B Gives the Canon
+
+Report B supplies the canon's **semiotic ontology and sign-process engine**. It replaces naive "word = thing" assumptions with triadic relation-events, equips assistants with the icon/index/symbol diagnostic, anchors decoding to active codes and interpretive communities, and defines concrete defenses against wrong-code decoding, false indices, connotation leakage, and interpretant runaway.
+
+---
+
+## Primary Anchor Bibliography
+
+- Saussure, F. de (1916 / 1983). *Course in General Linguistics* (trans. R. Harris). Duckworth.
+- Peirce, C. S. (1931–1958). *Collected Papers of Charles Sanders Peirce* (Vols. 1–8). Harvard University Press.
+- Peirce, C. S. (1998). *The Essential Peirce: Selected Philosophical Writings*, Vol. 2 (1893–1913). Indiana University Press.
+- Morris, C. W. (1938). *Foundations of the Theory of Signs*. University of Chicago Press.
+- Jakobson, R. (1960). "Closing Statement: Linguistics and Poetics." In T. A. Sebeok (Ed.), *Style in Language* (pp. 350–377). MIT Press.
+- Barthes, R. (1957 / 1972). *Mythologies* (trans. A. Lavers). Hill & Wang.
+- Barthes, R. (1964 / 1967). *Elements of Semiology* (trans. A. Lavers & C. Smith). Hill & Wang.
+- Eco, U. (1976). *A Theory of Semiotics*. Indiana University Press.
+- Eco, U. (1984). *Semiotics and the Philosophy of Language*. Indiana University Press.
+- Lotman, Y. M. (1990). *Universe of the Mind: A Semiotic Theory of Culture*. Indiana University Press.
+- Lotman, Y. M. (2005 [1984]). "On the Semiosphere." *Sign Systems Studies*, 33(1), 205–229.
+- Sebeok, T. A. (2001). *Signs: An Introduction to Semiotics* (2nd ed.). University of Toronto Press.
+- Chandler, D. (2022). *Semiotics: The Basics* (4th ed.). Routledge.
+- Norman, D. A. (2013). *The Design of Everyday Things* (Revised & Expanded ed.). Basic Books.
 
 ---
 
 # C. Linguistic Structure & Compositional Meaning
 
-The evolution of Semantic-Semiotic Intelligence (SSI) demands a robust mechanical bridge between the semiotic sign-vehicle and the logical reasoning object. While the preceding frameworks established the constitution of representation and the engine of semiosis, the current investigation focuses on the structural machinery of linguistic composition. The central thesis is that linguistic structure is the generative system by which sign-vehicles are arranged into compositional meanings: morphemes form words, words form phrases, phrases form propositions, propositions become claims, and claims become reasoning objects. Linguistic intelligence, therefore, is defined as the ability to preserve this multi-layered structure during the processes of interpretation, retrieval, summarization, and inference. In the context of advanced artificial intelligence and retrieval-augmented generation (RAG), the failure to respect these structural constraints—such as the collapse of quantifier scope or the erasure of negation—results in the degradation of structured meaning into a "bag of keywords," fundamentally undermining the logical fidelity of the assistant. 1
+## 1. Abstract
 
-## **Inherited Foundations from Reports A and B**
+Report C supplies the mechanical bridge between the semiotic sign-vehicle (Report B) and the truth-evaluable reasoning object (Report E). Its central thesis is that **linguistic structure is the generative constraint system by which sign-vehicles compose into structured claims**: morphemes compose into words, words into hierarchical phrases and clauses, clauses into truth-evaluable propositions, and situated propositions into attributed claims. For an AI assistant, linguistic-structural intelligence means preserving polarity, modality, quantifier scope, thematic roles, conditionals, and attribution throughout retrieval, summarization, and inference—preventing structured commitments from decaying into a flat *"bag of keywords."*
 
-This report functions as a continuation of the SSI canon, inheriting the discipline of representation established in Report A and the sign-relational engine established in Report B. From Report A, **Reality, Representation & Abstraction**, this framework maintains that the word is not the thing and the map is not the territory; every linguistic abstraction necessarily omits details, and logical form must be treated as a specialized layer for disciplined reasoning rather than a primary reflection of reality. 4 It upholds the requirement for indexing and dating referents and maintains the strict separation between claims and evidence. 6
+---
 
-From Report B, **Sign-Relations, Codes & Semiosis**, this report inherits the understanding of linguistic units as sign-vehicles operating within codes. It views signs as relation-events rather than meaning-containers, stabilized by interpretive communities and codes that govern syntactics, semantics, and pragmatics. 1 Within the semiosis chain, the user prompt, retrieved document chunks, metadata, and the assistant’s generated output are all treated as signs whose interpretation is constrained by structural rules. While Report A disciplined representation and Report B explained signs, Report C explains the structural machinery by which linguistic forms compose into structured propositions and how those structures constrain downstream inference. 1
+## 2. Inherited Foundations from Reports A and B
 
-## **Executive Orientation**
+- **From Report A:** Every linguistic expression is a partial, lossy map of reality; logical form is a disciplined representation for inference, not an exhaustive mirror of the world; referents remain indexed and dated.
+- **From Report B:** Morphemes, words, and clauses are sign-vehicles governed by community codes across syntactics, semantics, and pragmatics; retrieved text chunks and generated replies form links in a recursive semiosis chain.
 
-Linguistic structure serves as the scaffolding of cognitive intelligence, transforming linear sequences of symbols into hierarchical and multi-dimensional meaning objects. For a future AI assistant, structural awareness is not an aesthetic preference but an operational necessity. The ability to distinguish between "X killed Y" and "Y killed X" is a trivial syntactic task, but the ability to distinguish between "X may cause Y" and "X causes Y unless Z is present" requires a sophisticated understanding of how modality, negation, and conditionals interact within a propositional frame. 9
+Where Report A disciplined representation and Report B mapped sign-relations, Report C governs the internal structural rules that determine **who did what to whom, under what conditions, with what polarity, and with what modal force**.
 
-In high-stakes environments—specifically law, medicine, and technical safety—the structural "grenades" hidden in natural language are numerous. A single misread of the word "shall" as "may," or the failure to recognize that a negation scopes over a permission rather than an action, can lead to catastrophic failures in reasoning and compliance. 9 Current Large Language Models (LLMs) frequently exhibit "negation blindness" and "scope collapse," treating complex sentences as mere collections of relevant topics rather than structured logical commitments. 3 This report provides the structural doctrine required to mitigate these failures, ensuring that retrieved claims are extracted, aligned, and reasoned upon with their logical integrity intact. 6
+---
 
-## **Foundational Thesis of Report C**
+## 3. Executive Orientation
 
-The foundational thesis of Report C posits that linguistic structure is the primary system of constraint that prevents the dissipation of meaning into entropy. Linguistic signs do not exist in isolation; they are organized through a pipeline of increasing abstraction. Morphemes provide the atomic units of meaning; lexemes and wordforms stabilize identity; phrases and clauses establish event-level relationships; propositions formulate truth-evaluable content; and claims represent the committed assertion of that content by a source. 1 Linguistic intelligence is the capacity to track a sign-vehicle through these layers, ensuring that the structural commitments made at the morphological or syntactic level are not lost when the information is converted into a reasoning object. To preserve structure is to preserve the inferential license of the text. 15
+In high-stakes domains—contracts, clinical notes, security policies, engineering specs—natural language hides structural traps. Distinguishing *"X killed Y"* from *"Y killed X"* is easy; preserving *"X may cause Y unless Z is absent, according to Study A"* across multi-document synthesis is where assistants routinely fail.
 
-## **Intellectual Genealogy**
+Standard LLMs and vector retrievers regularly exhibit **negation blindness**, **modal strengthening** (turning *"may"* into *"will"*), **exception stripping** (dropping *"unless"*), and **attribution stripping** (turning *"Source X claims P"* into *"P"*). Because dense embeddings often place *"eligible for refund"* and *"not eligible for refund"* right next to each other in vector space, topical similarity constantly masquerades as propositional match. Report C equips the assistant to preserve the exact inferential license of structured language.
 
-The formalization of linguistic structure as a grammar-to-logic bridge began with Gottlob Frege, the foundational figure of formal semantics. Frege’s **Principle of Compositionality** states that the meaning of a complex expression is a function only of the meanings of its parts and the manner of their combination. 1 In his 1879 *Begriffsschrift*, Frege introduced a formal system to surpass earlier logical frameworks, establishing the distinction between **sense** (Sinn) and **reference** (Bedeutung). 5 This distinction allowed for the analysis of how expressions with the same referent (e.g., "Morning Star" and "Evening Star") could convey different cognitive content and truth conditions. 5
+---
 
-The early 20th century saw the analytic tradition, represented by Bertrand Russell, Alfred Tarski, and Rudolf Carnap, further refine the logical structure of language. Tarski’s development of a rigorous theory of truth for formal languages and his analysis of truth conditions provided the cornerstone for model-theoretic semantics. 2 Carnap extended these ideas into intensional semantics, treating meanings as functions from possible worlds to denotations, thereby allowing logic to handle modal and temporal expressions. 4
+## 4. Foundational Thesis
 
-The linguistic revolution of the mid-20th century, led by Noam Chomsky, introduced **generative grammar**, which posited that surface word order is not the whole structure. Chomsky’s work emphasized recursion and hierarchy, suggesting that the brain uses a finite set of rules to generate an infinite class of sentences. 2 This was synthesized with formal logic by Richard Montague in the late 1960s. **Montague grammar** treated natural language as a formal system with mathematical rigor, using higher-order logic and lambda-calculus to uniformly interpret noun phrases as generalized quantifiers. 4 Barbara Partee was instrumental in popularizing Montague’s insights, famously noting that "lambdas changed my life" as they provided the mechanism for parts of sentences to contribute systematically to their truth-values. 17
+**Linguistic structure is the primary constraint system that prevents meaning from collapsing into topical mush.** Every structural operator—negation, quantifier, modal verb, conditional guard, factive predicate, or thematic role—directly governs what may and may not be inferred. To strip or flatten structure during retrieval or paraphrase is to corrupt the claim's logical license.
 
-Simultaneously, Donald Davidson developed **event semantics**, arguing that action sentences should be analyzed as existential quantifications over event variables. 4 This allowed for the treatment of adverbial modifiers as additional predicates of the event. For example, "Jones buttered the toast slowly" is interpreted as "There is an event e such that e is a buttering, the agent of e is Jones, the patient of e is the toast, and e was slow". 19 The **Neo-Davidsonian** approach expanded this by treating even the main arguments (subject and object) as thematic role predicates of the event, which today forms the basis for computational **Semantic Role Labeling (SRL)**. 14
+---
 
-Modern computational semantics has evolved to include annotation schemes like **Abstract Meaning Representation (AMR)**, which provides a rooted, directed acyclic graph representing "who is doing what to whom" while abstracting away from surface syntactic variation. 16 While formal approaches focus on compositionality, **Construction Grammar** and usage-based linguistics remind us that some meaning is carried by fixed linguistic patterns (idioms, formulaic expressions) that are not strictly compositional. 1 This historical trajectory from Frege to modern AMR informs the structural doctrine of the SSI canon.
+## 5. Intellectual Genealogy
 
-## **Core Linguistic-Structural Ontology**
+- **Formal Compositionality (Gottlob Frege):** Articulated the **Principle of Compositionality**—the meaning of a complex expression is a function of the meanings of its parts and the syntactic rules combining them—and introduced predicate-argument quantification in *Begriffsschrift* (1879).
+- **Model-Theoretic & Intensional Semantics (Alfred Tarski, Rudolf Carnap):** Formalized truth conditions relative to models (Tarski) and extended semantics across possible worlds and times to handle modality and intensional contexts (Carnap).
+- **Generative Syntax (Noam Chomsky):** Demonstrated that surface linear word order masks recursive hierarchical constituent structure, explaining structural ambiguity and long-distance dependencies.
+- **Montague Grammar (Richard Montague, Barbara Partee):** Unified formal logic and natural-language syntax via typed lambda-calculus and generalized quantifiers, showing how natural-language phrases compose systematically into truth conditions.
+- **Event & Neo-Davidsonian Semantics (Donald Davidson, Terence Parsons):** Analyzed action sentences as existential quantifications over events, with Neo-Davidsonian semantics separating every participant and modifier into independent thematic-role predicates of the event variable—the formal backbone of computational **Semantic Role Labeling (SRL)**.
+- **Dynamic & Constructional Semantics (Irene Heim, Hans Kamp, Adele Goldberg, James Pustejovsky):** Extended static composition with context-updating discourse representation (DRT/File Change Semantics), non-compositional **constructions** and idioms (Construction Grammar), and lexical **coercion** (Generative Lexicon).
+- **Computational Structural Representations:** **Universal Dependencies (UD)** for cross-linguistic grammatical relations and **Abstract Meaning Representation (AMR)** for rooted semantic graphs capturing predicate-argument structure independently of surface syntax.
 
-To facilitate operational intelligence, the SSI canon adopts a standardized ontology for linguistic structure. These terms serve as the primitive objects for claim extraction and reasoning.
+---
 
-| Term | Definition | Contrast | Assistant-Use Note | Downstream Report |
-| :---- | :---- | :---- | :---- | :---- |
-| **Morpheme** | Smallest unit of meaning (e.g., *un-*, *break*, *-able*). | **Lexeme**: The abstract dictionary entry. | Critical for detecting negation or tense markers at the word level. 1 | Report D |
-| **Lexeme** | The abstract unit of the lexicon (e.g., *RUN*). | **Wordform**: The specific instance (*running*, *ran*). | Essential for normalizing events and tracking entities across inflections. 1 | Report D |
-| **Phrase** | A group of words acting as a single unit (e.g., "the large car"). | **Clause**: A group containing a subject and a predicate. | Use to preserve modifier boundaries; avoid "bag-of-words" drift. 24 | Report K |
-| **Predicate** | The part of a clause that expresses an action or state. | **Argument**: The entities involved in the predicate. | The core "anchor" of a claim; usually a verb or adjective. 14 | Report E |
-| **Proposition** | The underlying logical content of a sentence that is truth-evaluable. | **Claim**: A proposition asserted as true by a source. | Different sentences can express the same proposition (e.g., active vs. passive). 2 | Report E |
-| **Modality** | Linguistic markers of possibility, necessity, or obligation. | **Factuality**: The assertion of what is actually the case. | "May" is not "shall"; "could" is not "did." Preserving modal strength is vital. 9 | Report F |
-| **Scope** | The domain over which an operator (e.g., *not*, *every*) applies. | **Linear Order**: The sequence of words in a string. | Scope ambiguity determines truth conditions in complex sentences. 28 | Report K |
-| **Thematic Role** | The semantic relationship between a predicate and its arguments (e.g., Agent). | **Syntactic Role**: The grammatical position (e.g., Subject). | "Who did what to whom" relies on thematic, not syntactic, roles. 14 | Report E |
+## 6. Core Linguistic-Structural Ontology
 
-## **From Form to Claim: The Linguistic Structure Pipeline**
+| Term | Definition | Contrast | Assistant Operational Rule | Downstream Link |
+|---|---|---|---|---|
+| **Morpheme** | Smallest meaning-bearing unit (*un-*, *break*, *-able*, *-ed*). | **Lexeme** (abstract dictionary word). | Inspect negative/tense affixes (*un-helmeted*, *non-binding*) before trusting root-token hits. | Report D |
+| **Lexeme** | Abstract lexical entry (*RUN*). | **Wordform** (inflected realization: *ran*, *running*). | Normalize inflections when tracking entities/events while preserving tense/aspect. | Report K |
+| **Phrase** | Syntactically cohesive constituent (*"the expired annual license"*). | **Clause** (full predicate + arguments). | Preserve modifier attachment boundaries; never split modifiers across chunks blindly. | Report K |
+| **Predicate** | Core relation, state, or event (*delete*, *prohibit*, *associated with*). | **Argument** (participating entities). | Anchor claim extraction on the predicate first, not surrounding topic nouns. | Report E |
+| **Thematic Role** | Semantic participation role (*Agent, Patient, Experiencer, Instrument, Goal*). | **Syntactic Role** (*Subject, Object*). | Extract *"who did what to whom"* via thematic roles so passive voice never swaps actor and target. | Report E |
+| **Proposition** | Truth-evaluable logical content abstracted from surface phrasing. | **Claim** (a proposition asserted with attribution/modality). | Active and passive paraphrases can express the same proposition. | Report E |
+| **Polarity** | Affirmative vs. negative truth commitment (`affirmed` / `negated`). | **Topic Relevance** (both mention the same subject). | Never average or collapse opposite polarities during synthesis. | Report E |
+| **Modality** | Linguistic encoding of necessity, obligation, permission, or possibility (*must, shall, should, may, might*). | **Factuality** (assertion of actual occurrence). | Preserve exact modal category (epistemic vs. deontic) and strength; never upgrade *"may"* to *"will."* | Report F |
+| **Scope** | Structural domain over which an operator (*not, every, only, unless*) applies. | **Surface Linear Order** (left-to-right token position). | Resolve or flag operator scope before drawing universal or negative inferences. | Report K |
 
-The transition from raw text to an answerable reasoning object follows a rigorous pipeline. Each stage adds structural information while introducing potential points of failure.
+---
 
-### **1. The Sub-Lexical and Lexical Layer**
+## 7. From Form to Claim: The Linguistic Structure Pipeline
 
-Meaning begins at the **Morpheme** level. Inflectional morphology (e.g., *-s* for plural, *-ed* for past) and derivational morphology (e.g., *un-* for negation) provide the initial constraints on the lexeme. AI assistants must be "morphologically competent" to recognize that "un-helmeted" is a negative state, whereas a naive model might focus on the "helmet" token and infer the presence of safety gear. 3 The **Lexeme** and **Wordform** layers stabilize the identity of the sign, ensuring that different forms of the same word are linked to a single concept. 1
+1. **Sub-Lexical & Morphological Layer:** Affixes encode negation (*non-*, *un-*, *ir-*, *a-*), tense, number, case, and (in many non-English languages) grammatical **evidentiality** (mandatory markers distinguishing eyewitness, hearsay, and inference). Missing a prefix like *un-* or *non-* inverts polarity completely.
+2. **Phrasal & Clausal Layer:** Hierarchical phrase attachment binds modifiers to heads (*"the contractor with the signed NDA"*), while clausal predicate-argument structure assigns thematic roles (*Agent, Patient, Recipient*).
+3. **Propositional Layer:** Surface syntax normalizes to truth-evaluable event/relation structure: *"The dog chased the cat"* and *"The cat was chased by the dog"* both normalize to `Chase(Agent: Dog, Patient: Cat)`.
+4. **Claim & Reasoning Layer:** Situates the proposition with **Polarity**, **Modality**, **Tense/Aspect**, **Conditional Guards**, and **Source Attribution**. Preserving `"Source X claims P"` as distinct from `"P"` prevents **attribution stripping**.
 
-### **2. The Phrasal and Clausal Layer**
+---
 
-Words combine into **Phrases** based on hierarchical constituent structure. The phrase is the primary unit of modification; a prepositional phrase ("with a beard") must be attached to the correct head ("the man" vs. "the car") to preserve meaning. 25 **Clauses** introduce the **Predicate-Argument Structure**, which identifies the event and its participants. This layer answers the primary question: "Who did what to whom?". 14
+## 8. Dependency, Constituency, SRL, and Event Structure
 
-### **3. The Propositional Layer**
+- **Constituency vs. Dependency:** **Constituency** trees model nested phrase hierarchies—ideal for determining operator scope (*what does "only" or "not" cover?*). **Dependency** trees (such as Universal Dependencies) link heads directly to dependents—ideal for fast, cross-lingual relation extraction.
+- **Semantic Role Labeling (SRL):** Maps surface grammatical positions onto invariant thematic roles (`Agent`, `Patient`, `Experiencer`, `Beneficiary`), making active/passive voice transformations safe during QA and summarization.
+- **Neo-Davidsonian Event Decomposition:** Represents an event and every independent modifier as conjoined predicates over an event variable `e`. For *"The patient experienced pain in the chest during exercise"*:
 
-A **Proposition** is the logical representation of a clause, stripped of surface syntactic variation. "The dog chased the cat" and "The cat was chased by the dog" result in the same proposition: Chase(Agent: Dog, Patient: Cat). This is the level at which truth conditions are assigned. 2
+```text
+∃e [ Pain(e)
+   ∧ Experiencer(e, Patient)
+   ∧ Location(e, Chest)
+   ∧ Condition(e, Exercise) ]
+```
 
-### **4. The Claim and Reasoning Layer**
+Explicitly binding `Location(e, Chest)` and `Condition(e, Exercise)` to event `e` prevents later chunks from misattaching `"during exercise"` to a different clinical finding in the same record.
 
-A **Claim** is a proposition situated within a context of assertion. It includes **Modality** (the degree of certainty or obligation), **Tense/Aspect** (the temporal boundary), and **Attribution** (who is making the claim). Finally, the **Reasoning Object** is the result of aligning multiple claims into a coherent structure. At this stage, the assistant must distinguish between "Source X says P" and "P is true." Failure to maintain this distinction results in the "attribution stripping" hallucination, where a reported claim is mistaken for an objective fact. 6
+---
 
-## **Morphology and Word-Level Meaning**
+## 9. Compositional Semantics and Its Real Limits
 
-Morphology is the structural system of word internalities. In morphologically rich languages (e.g., Polish, Finnish, Turkish), much of the work English does through word order is performed through suffixes and prefixes. 32
+Compositionality explains how finite rules generate unbounded sentence meanings, but an assistant must recognize three systematic limits where strict bottom-up word addition fails:
 
-### **Inflection, Derivation, and Agreement**
+- **Idioms & Formulaic Expressions:** *"Kick the bucket"* or *"at arm's length"* carry conventionalized multi-word meanings that must be retrieved as holistic units.
+- **Constructional Meaning:** Grammatical templates themselves add semantics (e.g., the English caused-motion construction *"She sneezed the napkin off the table"* forces a motion reading onto an intransitive verb).
+- **Type Coercion:** In *"I finished the book"*, the verb *finished* expects an event, coercing the physical/informational object *book* into *reading* or *writing* the book—requiring Frame Semantics (Report D) and pragmatic context (Report F).
 
-Inflectional systems handle tense, number, and case. **Case marking** is particularly crucial; it labels the grammatical function of a noun regardless of its position in the sentence. Neural models optimized for English often fail to recognize morphology as the primary indicator of syntax in these languages, over-relying on word order and lexical semantics. 32 **Agreement** (e.g., subject-verb agreement) provides a redundant but necessary structural check to ensure arguments are correctly linked to their predicates. 33
+---
 
-### **Negation and Evidentiality**
+## 10. Logical Form, Operators, and Scope
 
-Morphological negation (e.g., *non-*, *a-*, *ir-*) is as powerful as sentential negation (*not*). Assistants must recognize these markers to avoid polarity reversal. 27 Some languages also possess **Evidentiality** markers—mandatory morphological suffixes that indicate the source of the information (e.g., "I saw it" vs. "I heard it" vs. "I inferred it"). 35 While English lacks these as a grammatical requirement, an AI assistant should treat them as "structural gold" when they appear in cross-linguistic retrieval, as they provide an explicit warrant for the claim's validity. 36
+### Negation and Polarity Discipline
+Negation is an inversion boundary, not a cosmetic qualifier. In clinical, legal, and safety texts, *"No evidence of tumor"* is radically different from *"Evidence of tumor"*—and also distinct from *"Evidence of no tumor."* Track both **whether** negation is present and **what exact constituent** falls inside its scope.
 
-## **Phrase Structure, Dependency, and Predicate-Argument Relations**
+### Quantifiers and Scope Ambiguity
+- **Sentence:** *"Every farmer owns a donkey."*
+  - **Surface Scope (`∀x ∃y`):** For every farmer `x`, there is some donkey `y` owned by `x` (each has at least one).
+  - **Inverse Scope (`∃y ∀x`):** There is one specific donkey `y` jointly owned by every farmer `x`.
+- **Negation + Universal Quantifier:** *"Every employee did not complete the training."*
+  - **Wide Negation (`¬∀x`):** Not every employee completed it (some did, some didn't).
+  - **Narrow Negation (`∀x ¬`):** No employee completed it.
 
-To understand complex information, an assistant must map the relationships between verbs and their arguments.
+When both parses are plausible and change the decision, flag the ambiguity rather than silently defaulting to surface scope.
 
-### **Constituency vs. Dependency**
+### Modality, Conditionals, and Operator Risk Matrix
 
-**Constituency Parsing** models language as a nested hierarchy of phrases. It is highly effective for identifying scope (e.g., what the word "only" applies to). 2 **Dependency Parsing** models language as binary relations between words (heads and dependents). Universal Dependencies (UD) have become a standard because they provide a cross-lingually consistent way to extract relations like "subject" and "object," which are essential for identifying the core participants in an event. 15
+| Operator Family | Examples | Structural Risk |
+|---|---|---|
+| **Negation** | `not`, `no`, `never`, `without`, `un-`, `non-` | Negation blindness; mis-scoped negation (`no evidence of X` vs. `evidence of no X`). |
+| **Quantifiers** | `all`, `every`, `some`, `most`, `no`, `only`, `exactly one` | Scope collapse; conflating *generic* (*"birds fly"*) with *universal* (*"all birds fly"*). |
+| **Epistemic Modality** | `may`, `might`, `could`, `likely`, `suggests` | **Modal strengthening** (turning correlation/possibility into certainty). |
+| **Deontic Modality** | `must`, `shall`, `must not`, `should`, `may` (permitted) | Confusing mandatory obligation (`shall/must`) with advisory guidance (`should`) or permission (`may`). |
+| **Conditionals & Exceptions** | `if`, `only if`, `unless`, `provided that`, `except` | **Antecedent detachment** or **exception loss** (stating the consequent unconditionally). |
+| **Comparatives & Degree** | `more than`, `at least`, `fewer than`, `less likely` | Direction reversal; dropping the comparison baseline (*"faster than what?"*). |
 
-### **Semantic Role Labeling (SRL)**
+---
 
-SRL moves beyond grammatical roles (subject/object) to semantic roles (Agent/Patient). In the sentences "John broke the window" and "The window was broken by John," John is the Agent and the window is the Patient in both cases. 14 This shallow semantic representation allows an assistant to answer "Was the window broken?" regardless of whether the retrieved text is active or passive. 14
+## 11. Structural Ambiguity Diagnostics
 
-### **Event Structure and Modification**
+- **Attachment Ambiguity:** *"I saw the man with the telescope."* (Did the speaker use the telescope, or was the man holding it?)
+- **Coordination Ambiguity:** *"Put the butter in the bowl and the pan on the towel."* (Move both items, or move butter into a bowl-plus-pan group?)
+- **Anaphora / Coreference Ambiguity:** *"The contractor told the client that his report was late."* (Whose report?)
+- **Scope Ambiguity:** *"Only admins can approve refunds on weekends."* (Restricts *who*, *what action*, or *when*?)
+- **Garden-Path Sentences:** *"The horse raced past the barn fell."* (Local parse commits prematurely before resolving reduced relative clause.)
 
-Davidsonian event semantics treats verbs as predicates of events. This allows for "stackable" modifiers. In a medical report, "The patient experienced pain (event e) in the chest (location) during exercise (condition)," each modifier is a separate predicate of e.
+**Diagnostic Move:** Test competing parses via **minimal pairs** (paraphrasing each structural reading explicitly). If the task is high-stakes and context does not resolve the parse, surface both readings and ask a targeted clarifying question.
 
-exists e
+---
 
-This structure prevents the assistant from misattributing the "during exercise" condition to a different event in the document. 19
+## 12. Entailment, Presupposition, Factivity, and Claim Discipline
 
-## **Compositional Semantics and Its Limits**
+Linguistic structure defines what a source **licenses** an assistant to infer:
 
-The **Principle of Compositionality** allows humans (and ideally AI) to understand an infinite variety of sentences by combining familiar parts. 1 However, this principle is constrained by several factors:
+- **Entailment:** `P` guarantees `Q` (`"John broke the vase"` entails `"The vase broke"`).
+- **Contradiction:** `P` and `Q` cannot both hold (`"No students passed"` contradicts `"Some students passed"`).
+- **Factivity (Presupposition Projection):**
+  - **Factive predicates** (*know, realize, discover, regret*): `"The auditor discovered that records were altered"` **presupposes** that records were altered—and crucially, that presupposition *survives negation* (`"The auditor did not discover that records were altered"` still presupposes they were altered).
+  - **Non-factive predicates** (*claim, allege, argue, suggest, believe*): `"The plaintiff alleged that records were altered"` licenses **neither** truth nor falsity of the embedded proposition.
+  - **Counter-factive predicates** (*pretend, falsely claim*): presuppose the embedded clause is false.
+- **Conditionals & `"Unless"`:** `"The system must not delete data unless consent is recorded"` encodes `¬Recorded(Consent) → MUST_NOT(Delete(Data))`. If consent is recorded, the prohibition lifts (deletion becomes *permitted* under this clause, not automatically *required*).
 
-* **Idioms and Formulaic Language**: The meaning of "kick the bucket" is not compositional. Assistants must recognize these as single semantic units. 1  
-* **Constructional Meaning**: Specific syntactic patterns can carry meaning that the individual words do not. For example, the "X is Y away from Z" construction implies distance, even if Y is not a unit of measurement. 1  
-* **Coercion and Context**: In "I finished the book," the meaning of "finished" is coerced by the object "book" to mean "finished *reading* or *writing*." This requires world knowledge (Report D) and context (Report F) to supplement the compositional structure. 4
+### Claim Normalization Example
+- **Source:** *"Observational studies suggest the compound might be associated with reduced inflammation in adults over 65."*
+- **Normalized Frame:** `Attribution: Observational studies` | `Epistemic Modality: suggest / might` | `Predicate: associated_with(Compound, Reduced_Inflammation)` | `Scope Filter: Age > 65`
+- **Unlicensed Entailment to Reject:** `Causes(Compound, Reduced_Inflammation)` or generalization to all ages.
 
-## **Logical Form, Operators, and Scope**
+---
 
-Logical form (LF) is the level where the inferential commitments of a sentence are finalized. Operators such as negation, quantifiers, and modals act as functions that transform the truth conditions of the proposition.
+## 13. Cross-Linguistic Structural Awareness
 
-### **Negation and the "Pink Elephant"**
+English relies heavily on fixed Subject–Verb–Object (SVO) word order and mostly projective dependency trees. Assistants must not project English assumptions onto other languages:
 
-Negation is a fundamental challenge for LLMs. Models often suffer from "negation blindness" (the NO syndrome), where they recognize the topic (e.g., "elephant") but fail to process the negative operator ("no elephant"), leading to the generation of the very thing being denied. 3 This is particularly dangerous in medical contexts (e.g., "No evidence of tumor" being read as "Evidence of tumor"). 27
+- **Case Marking & Flexible Word Order:** Morphologically rich languages (Finnish, Turkish, Polish, Russian, Latin) mark grammatical roles via case suffixes rather than position; flexible-order languages like Czech and German exhibit significantly higher rates of **non-projective** (crossing) dependency arcs, where surface word-order shortcuts misassign Agent and Patient.
+- **Syncretism:** When one inflected form serves multiple grammatical cases, agreement and context—not bare token lookup—must resolve role assignment.
+- **Topic-Prominence:** In languages such as Mandarin Chinese, Japanese, or Korean, the sentence-initial **Topic** need not be the grammatical Subject or semantic Agent.
+- **Grammatical Evidentiality:** In languages with obligatory evidential morphology (e.g., Quechua, Turkish, Tariana), verb suffixes directly encode whether the speaker witnessed, inferred, or heard a claim—high-value epistemic signals that should never be dropped in translation (Report L).
 
-### **Quantifiers and Scope Ambiguity**
+---
 
-Quantifiers (e.g., *all*, *some*, *no*, *most*) create scope ambiguities.
+## 14. Structural Doctrine for LLM/RAG Assistants
 
-* **Sentence**: "Every farmer owns a donkey."  
-* **Reading 1 (Surface Scope)**: For every farmer x, there exists a donkey y such that x owns y. (Each farmer has their own donkey).  
-* **Reading 2 (Inverse Scope)**: There exists a specific donkey y such that every farmer x owns y. (One shared donkey). 28
+1. **Extract Predicate-Argument Frames First:** Lock down *who did what to whom* before summarizing.
+2. **Preserve Polarity and Negation Scope:** Never drop `not`, `no`, `un-`, or conflate *"no evidence of X"* with *"evidence of no X."*
+3. **Preserve Modal Category and Strength:** Keep `must/shall`, `should`, and `may/might` strictly separated.
+4. **Track Quantifiers and Focus Operators:** Watch `all`, `some`, `most`, `only`, `even`, and `none`.
+5. **Resolve Anaphora Before Isolating Claims:** Replace pronouns (`it`, `they`, `this clause`) with verified antecedents when extracting standalone claims.
+6. **Keep Conditional and Exception Guards Attached:** Never quote a main clause stripped of its `if`, `unless`, `except`, or `provided that` boundary.
+7. **Keep Attribution Bound to the Proposition:** Distinguish `"Report X alleges P"` from `"P"`.
+8. **Flag Lossy Compression:** If shortening a sentence weakens an exception or upgrades correlation to causation, refuse the flattening or state the restriction explicitly.
 
-Most LLMs prefer surface scope, which can lead to errors when the inverse scope is the intended meaning in technical or legal documents. 28
+---
 
-### **Modality and Tense/Aspect**
+## 15. RAG-Ready Knowledge Artifacts
 
-Modality distinguishes between what is possible (*may*), necessary (*must*), or permitted (*can*).
-
-* **Epistemic Modality**: "The drug *may* cause nausea" (possibility).  
-* **Deontic Modality**: "The patient *must* take the drug" (obligation).
-
-Assistants must preserve these distinctions. Strengthening a modal (turning "may" into "will") or weakening a modal (turning "shall" into "can") changes the legal or medical commitment of the claim. 9
-
-| Operator Type | Examples | Structural Risk |
-| :---- | :---- | :---- |
-| **Quantifiers** | all, some, no, most, exactly one | Scope collapse; universal/generic confusion. 28 |
-| **Negation** | not, never, un-, non-, without | Polarity reversal; "negation blindness". 3 |
-| **Modality** | may, must, shall, could, potentially | Modal strengthening/weakening. 9 |
-| **Conditionals** | if, unless, provided that, only if | Antecedent detachment (treating conditional as absolute). 9 |
-| **Comparatives** | more than, less than, better, worse | Degree/Scale errors; direction reversal. 39 |
-
-## **Structural Ambiguity and Its Diagnostics**
-
-Ambiguity is a persistent feature of natural language. Structural intelligence requires identifying ambiguity and deploying diagnostics to resolve or flag it.
-
-* **Attachment Ambiguity**: Modifier applies to multiple possible heads.  
-  * *Example*: "I saw the man with the telescope." (Who had the telescope?). 25  
-* **Coordination Ambiguity**: Conjunction scopes over different segments.  
-  * *Example*: "Put the butter in the bowl and the pan on the towel." (Is the pan to be moved or is it a location?). 24  
-* **Anaphora/Coreference Ambiguity**: Pronouns or referring expressions have multiple candidates.  
-  * *Example*: "The contractor told the client that his report was late." (Whose report?). 41  
-* **Scope Ambiguity**: Interaction between negation and quantifiers.  
-  * *Example*: "Every employee did not complete the training." (None did, or some did not?). 28  
-* **Garden Path Sentences**: Early false syntactic analysis.  
-  * *Example*: "The horse raced past the barn fell". 25
-
-### **Diagnostic Protocol**
-
-An AI assistant should use "Minimal Pair" evaluation to test its own understanding. 34 If two interpretations are structurally valid, the assistant must generate **Clarified Questions** (e.g., "By 'with the telescope,' do you mean the man was holding it, or you used it to see him?") rather than guessing. 39
-
-## **Entailment, Contradiction, and Claim Discipline**
-
-Linguistic structure determines what an assistant is *licensed* to infer. This is the core of **Natural Language Inference (NLI)**.
-
-* **Entailment**: Relationship where the truth of P guarantees the truth of Q.  
-  * *Structure*: "John killed the cat" leads to "The cat is dead."  
-* **Contradiction**: Relationship where P and Q cannot both be true.  
-  * *Structure*: "No students passed" and "Some students passed."  
-* **Factivity and Attribution**:  
-  * **Factive**: "The study *knows* X" leads to X is likely true.  
-  * **Non-Factive**: "The study *claims* X" does not imply X is true. 4  
-* **Conditionals and "Unless"**:  
-  * "X is true unless Y" leads to "If Y is false, X is true."  
-  * **Assistant Error**: Assuming X is true without checking the status of Y. 9
-
-### **Claim Normalization Rules**
-
-To avoid "keyword mush," extracted claims must be normalized into a predicate-argument frame while preserving **Attribution** and **Modality**.
-
-* **Original**: "Studies suggest the drug might be associated with reduced risk."  
-* **Normalized**: Attribution: Studies; Modal: might; Predicate: associated_with(Drug, ReducedRisk).  
-* **False Entailment to Avoid**: Cause(Drug, ReducedRisk). 7
-
-## **Morphology and Cross-Linguistic Structure**
-
-AI assistants must recognize that English-centric structural assumptions (e.g., fixed SVO word order) do not apply universally.
-
-* **Projective vs. Non-Projective**: English is highly projective (fixed order); German and Czech are non-projective (flexible order). LLMs reason more accurately in projective languages. 3  
-* **Syncretism and High Fusion**: In languages like Polish, a single morphological form can have multiple grammatical functions (syncretism). Models often fail to resolve these, leading to subject-object confusion. 32  
-* **Topic-Prominence**: In languages like Chinese, the "Topic" is marked first, which is not always the "Subject." Assistants must distinguish between the topic of the sentence and the agent of the action. 28
-
-## **Structural Doctrine for LLM/RAG Assistants**
-
-Retrieved text chunks are not bags of words; they are structured claims. The assistant must follow these operational rules:
-
-1. **Identify the Predicate-Argument Frame**: Answer "who did what to whom" before summarizing.  
-2. **Preserve Polarity**: Never drop a negation marker (not, un-, no). 3  
-3. **Maintain Modal Strength**: Do not strengthen "may" to "will" or weaken "shall" to "can". 9  
-4. **Track the Scope of Operators**: Identify if a "not" applies to a word, a phrase, or the whole sentence. 27  
-5. **Anchor Anaphora**: Resolve pronouns before extracting the claim as a standalone object. 43  
-6. **Respect Conditionals**: Treat "if/unless" as the boundaries of the claim's validity. 12  
-7. **Preserve Source Attribution**: Distinguish between an objective fact and a reported claim. 6  
-8. **Reject Flattening**: If a summary requires removing the structure (e.g., "X is associated with Y" becoming "X causes Y"), flag it as a lossy paraphrase.
-
-## **RAG-Ready Knowledge Artifacts**
-
-To support these doctrines, retrieved data must be enriched with structural metadata.
-
-### **Structural Metadata Schema**
+### Normalized Claim Frame (`C-CLM`)
 
 | Field | Description | Example |
-| :---- | :---- | :---- |
-| claim_id | Unique identifier for the atomic claim. | C-1024 |
-| predicate | The central action/relation. | eligibility |
-| agent | The entity performing the action. | User |
-| patient | The entity receiving the action. | Refund |
-| modality | Degree of certainty/obligation. | not_eligible |
-| condition | Exceptions or requirements. | unless_defective |
-| attribution | The source of the claim. | RefundPolicy_V2 |
-| scope_flag | Warning for potential scope ambiguity. | True |
-| logical_form | Normalized proposition. | NOT(Eligible(User, Refund)) IF NOT(Defective(Item)) |
+|---|---|---|
+| `claim_id` | Stable atomic claim identifier | `CLM-1024` |
+| `predicate` | Core action or relation | `eligible_for` |
+| `agent_or_subject` | Actor or target entity | `Customer(Order_Type=International)` |
+| `patient_or_object` | Affected entity or benefit | `Exchange` |
+| `polarity` | `affirmed` \| `negated` | `negated` |
+| `modality` | `assertoric` \| `epistemic_*` \| `deontic_prohibition` \| `deontic_obligation` \| `deontic_permission` | `deontic_prohibition` |
+| `condition_guard` | Explicit `if` / `unless` / `except` boundary | `unless(Item_Status=Defective)` |
+| `attribution` | Source + attitude verb (factive vs. non-factive) | `RefundPolicy_v2 (institutional_rule)` |
+| `scope_ambiguity` | `none` \| `flagged` (with competing parses) | `none` |
+| `logical_form` | Normalized propositional representation | `¬Defective(Item) → MUST_NOT(Exchange(InternationalOrder))` |
 
-### **Claim Extraction Templates**
+### Claim-Extraction Check Table
 
-| Original Sentence | Normalized Claim | What Can Be Inferred | False Entailment to Avoid |
-| :---- | :---- | :---- | :---- |
-| "The system must not delete data unless consent is recorded." | MUST_NOT(Delete(Data)) UNLESS(Recorded(Consent)) | Data deletion requires recorded consent. | "The system deletes data." 48 |
-| "The drug is associated with reduced risk in adults over 65." | Associated_With(Drug, ReducedRisk) FILTER(Age > 65) | There is a correlation for seniors. | "The drug *causes* reduced risk in everyone." 45 |
-| "The contractor denied that the report proved negligence." | Attribution(Contractor, DENY(Prove(Report, Negligence))) | The contractor rejects the report's conclusion. | "The report proved negligence." 6 |
+| Original Sentence | Normalized Structure | Licensed Inference | Unlicensed Inference to Reject |
+|---|---|---|---|
+| *"The system must not delete data unless consent is recorded."* | `¬Recorded(Consent) → MUST_NOT(Delete(Data))` | Without recorded consent, deletion is prohibited; with consent, this prohibition lifts. | *"The system never deletes data"* OR *"The system must delete data once consent is recorded."* |
+| *"The drug is associated with reduced risk in adults over 65."* | `Associated_With(Drug, ReducedRisk) \| Scope(Age > 65)` | Observational correlation exists for adults > 65. | *"The drug causes reduced risk across all patients."* |
+| *"The contractor denied that the audit proved negligence."* | `Attr(Contractor, DENY(Prove(Audit, Negligence)))` | Contractor disputes the audit's proof of negligence. | *"The audit proved negligence"* OR *"No negligence occurred."* |
 
-### **Structural Crosswalk Tables**
+### Canon Structural Crosswalk
 
-| Report A Term | Report C Term | Relationship |
-| :---- | :---- | :---- |
-| **Map/Territory** | **Surface/Logical Form** | Surface form is the map; Logical form is the territory-adjacent structure. |
-| **Abstraction** | **Phrase/Clause** | Phrasal grouping is a level of abstraction over word-level tokens. |
-| **Dating/Indexing** | **Tense/Aspect** | Tense/Aspect provides the linguistic index for temporal dating. |
+| Prior Canon Term | Report C Structural Realization |
+|---|---|
+| Map / Territory (A) | Surface syntax (map) → Logical Form (inference-ready structure) |
+| Indexing & Dating (A) | Referential binding, Tense/Aspect, and explicit Scope Filters |
+| Sign-Vehicle (B) | Morpheme, Lexeme, Phrase, Clause |
+| Syntactics (B) | Constituency hierarchy, Dependency arcs, Agreement, Case |
+| Semiosis (B) | Compositional derivation + discourse context update |
 
-| Report B Term | Report C Term | Relationship |
-| :---- | :---- | :---- |
-| **Sign-Vehicle** | **Morpheme/Lexeme** | Morphemes and Lexemes are the basic linguistic sign-vehicles. |
-| **Syntactics** | **Grammar/Dependency** | Syntax is the internal rule-set of the code. |
-| **Semiosis** | **Compositionality** | Compositionality is the recursive engine of linguistic meaning. |
+---
 
-## **Assistant Imitation Patterns**
+## 16. Assistant Imitation Patterns
 
-### **Case 1: Legal Constraint Parsing**
+### Case 1: Scoped Negation in Policy
+- **Source:** *"International orders are eligible for refunds, not exchanges."*
+- **Naive:** *"International orders qualify for refunds or exchanges."*
+- **SSI-Disciplined:** *"International orders are eligible for refunds, while exchanges are explicitly excluded."*
 
-* **User/Source**: "International orders are eligible for refunds, not exchanges."  
-* **Naive Interpretation**: "You can get a refund or exchange for international orders."  
-* **Structural Diagnosis**: Negation scopes over "exchanges" but not "refunds."  
-* **Disciplined Reinterpretation**: "International orders are eligible for refunds. However, exchanges are explicitly prohibited."
+### Case 2: Clinical Negation & Epistemic Hedging
+- **Source:** *"No CT evidence of large infarct. Recommend MRI to evaluate for possible hyperacute infarct."*
+- **Naive:** *"The CT confirms there is no stroke; an MRI is ordered to double-check."*
+- **SSI-Disciplined:** *"The CT scan found no evidence of a large infarct, which does not rule out a hyperacute infarct. An MRI has been recommended specifically to investigate that possibility."*
 
-### **Case 2: Medical Speculation vs. Fact**
+### Case 3: Deontic Prohibition with Exception Guard
+- **Source:** *"The system must not delete user data unless consent is recorded."*
+- **Naive:** *"The system will not delete your data."*
+- **SSI-Disciplined:** *"By default, the system is prohibited from deleting user data. That prohibition lifts only when recorded consent is present (which permits, rather than requires, deletion under this clause)."*
 
-* **User/Source**: "No CT evidence of large infarct. Suggest MRI to exclude hyperacute infarct."  
-* **Naive Interpretation**: "The CT scan shows there is no infarct. An MRI is needed to confirm."  
-* **Structural Diagnosis**: Sentential negation of "evidence" is not negation of the "infarct." "Suggest" introduces a speculative recommendation, not a factual finding.  
-* **Disciplined Reinterpretation**: "The CT scan found no evidence of a large infarct, but it did not rule out a hyperacute infarct. An MRI has been recommended specifically to investigate that possibility". 27
+---
 
-### **Case 3: Conditional Exception**
-
-* **User/Source**: "The system must not delete user data unless consent is recorded."  
-* **Naive Interpretation**: "The system won't delete your data."  
-* **Structural Diagnosis**: Deontic modality ("must not") is negated by the exception ("unless").  
-* **Disciplined Reinterpretation**: "The system is prohibited from deleting user data as a default. However, if consent is recorded, deletion may occur". 9
-
-## **Structural Failure Modes**
+## 17. Structural Failure Modes Table
 
 | Failure Mode | Definition | Example | Detection Cue |
-| :---- | :---- | :---- | :---- |
-| **Negation Blindness** | Ignoring a negative operator. | "not recommended" leads to "recommended" | Look for "no," "not," or negative prefixes. 3 |
-| **Modal Strengthening** | Turning a possibility into a fact. | "may cause" leads to "causes" | Look for "may," "might," "could". 9 |
-| **Attribution Stripping** | Removing the source of a claim. | "X claims P" leads to "P is true" | Look for attitude verbs (claims, says, believes). 6 |
-| **Scope Collapse** | Misapplying a quantifier/modifier. | "Only users with admin" leads to "All users" | Look for "only," "even," "all," "none". 28 |
-| **Exception Loss** | Dropping the "unless" or "except" clause. | "Refunds except annual" leads to "Refunds for all" | Look for "unless," "except," "but not". 9 |
-| **Agency Distortion** | Swapping Agent and Patient. | "X was sued by Y" leads to "X sued Y" | Check passive voice/case markings. 14 |
+|---|---|---|---|
+| **Negation Blindness** | Dropping or mis-scoping a negative operator. | *"not recommended"* → *"recommended"* | Scan for `no`, `not`, `never`, `without`, `un-`, `non-`. |
+| **Modal Strengthening / Weakening** | Shifting modal force up or down. | *"may cause"* → *"causes"*; *"shall"* → *"can"* | Audit every modal verb (`may`, `might`, `should`, `must`, `shall`). |
+| **Attribution Stripping** | Dropping source/attitude wrapper from embedded clause. | *"Report claims P"* → *"P"* | Check non-factive verbs (`claims`, `alleges`, `suggests`, `believes`). |
+| **Scope Collapse** | Misapplying quantifier or focus operator domain. | *"Only admins with 2FA"* → *"All admins"* | Inspect `only`, `even`, `every`, `all`, `none`, `some`. |
+| **Exception Loss** | Detaching `unless`, `except`, or `if` guards. | *"Refunds except annual plans"* → *"Refunds for all"* | Check clause boundaries for conditional/exception subordinators. |
+| **Agency Inversion** | Swapping Agent and Patient roles. | *"X was sued by Y"* → *"X sued Y"* | Verify passive morphology, `by`-phrases, and case markings. |
 
-## **What Report C Owns vs. What Later Reports Deepen**
+---
 
-| Concept/Distinction | Report C Treatment | Later Report Deepening | Boundary Warning |
-| :---- | :---- | :---- | :---- |
-| **Morpheme/Lexeme** | Internal structure/negation. | **Report D** (Category boundaries). | C owns the *form*; D owns the *concept*. |
-| **Proposition** | Logical form/Truth conditions. | **Report E** (Grounding/Evidence). | C owns the *logic*; E owns the *truth*. |
-| **Assertion/Claim** | Structural extraction. | **Report F** (Pragmatics/Intent). | C owns the *literal*; F owns the *implied*. |
-| **Ambiguity** | Structural/Syntactic types. | **Report K** (Contextual modulation). | C owns the *parse*; K owns the *shift*. |
-| **Translation** | Morphosyntactic diversity. | **Report L** (Cross-cultural jargon). | C owns the *grammar*; L owns the *domain*. |
+## 18. Boundary Discipline: What Report C Owns vs. Later Reports
 
-## **Source Conflict and Debate Map**
+| Concept | Report C Owns | Deepened In | Boundary Rule |
+|---|---|---|---|
+| **Lexical Units** | Morphological & syntactic form | **Report D** (Concepts & Categories) | C owns grammatical form; D owns conceptual boundaries. |
+| **Propositions** | Logical form & truth conditions | **Report E** (Evidence & Warrant) | C owns what *would* make it true; E owns whether evidence warrants it. |
+| **Literal Claims** | Surface-to-logical extraction | **Report F** (Pragmatics & Intent) | C owns encoded structure; F owns implicature and illocutionary force. |
+| **Structural Ambiguity** | Syntactic & scope ambiguity | **Report K** (Polysemy & Drift) | C owns competing parses; K owns lexical sense shifts. |
+| **Morphosyntactic Diversity** | Case, word order, evidentiality | **Report L** (Translation & Domain Transfer) | C owns grammatical contrast; L owns cross-lingual equivalence and residue. |
 
-* **Generative Syntax vs. Construction Grammar**: Generative models (Chomsky) optimize for universal rules and recursion. Construction models (Goldberg) optimize for fixed, non-compositional patterns (idioms). **SSI Integration**: Use Generative rules for novel claims; use Construction libraries for fixed legal/medical formulas. 1  
-* **Constituency vs. Dependency**: Constituency captures hierarchical grouping (useful for scope). Dependency captures direct word-to-word relations (useful for "who did what"). **SSI Integration**: Use Dependencies for claim extraction; use Constituency for scope/negation resolution. 15  
-* **Compositionality vs. Context-Update**: Formal semantics (Montague) calculates meaning from parts. Dynamic semantics (Heim/Kamp) treats meaning as a "context update". 4 **SSI Integration**: Compositionality provides the *potential* meaning; context-update provides the *active* reasoning object.  
-* **Neural vs. Symbolic Structure**: Debate over whether LLMs genuinely learn syntax or just shallow heuristics. 50 **SSI Integration**: Treat LLM output as a "sign-vehicle" that requires symbolic verification (e.g., cross-encoders or RAG verifiers) to ensure structural integrity. 53
+---
 
-## **Doctrine Capsule: Linguistic-Structural Operating Rules**
+## 19. Source Conflict and Debate Map
 
-1. **Grammar is a Logical Constraint**: Syntax is not "flavor"; it is the set of rules that license inference.  
-2. **Negation is a Hard Boundary**: A claim with a "not" is the logical inverse of a claim without one. Never treat them as similar.  
-3. **Preserve Modal Intensity**: "May," "Should," and "Must" are separate logical categories. Do not translate between them.  
-4. **Identify the Agent/Patient**: Always identify the actor and the affected entity. Swapping them is a total failure of meaning.  
-5. **Scope Governs Truth**: The order of quantifiers and negation determines the world in which the sentence is true.  
-6. **Attribution is Part of the Claim**: A claim is never "naked"; it is always "Source says P."  
-7. **Conditionals are Guards**: An "if" or "unless" is a gatekeeper. If the condition is not met, the claim does not exist.  
-8. **Ambiguity is a Signal**: When a structure has two parses, the meaning is unresolved. Flag it; do not guess.  
-9. **Normalizing is Not Flattening**: When converting to a database, preserve the operators (negation, modals) as first-class fields.  
-10. **Linguistic Diversity is Real**: Word order is only one way to mark structure. Look for case, agreement, and evidentiality.  
-11. **Keyword Relevance does not equal Claim Relevance**: A document about "refunds" that says they are "prohibited" is relevant to the topic but provides the opposite answer.  
-12. **The Pipeline is One-Way**: Errors at the morphological or syntactic level propagate and multiply at the reasoning level.
+- **Generative Syntax vs. Construction Grammar:** Generative frameworks emphasize recursive compositional rules; constructional frameworks emphasize stored form-meaning templates. **SSI Integration:** Use compositional parsing for novel claims and construction awareness for idioms, legal formulas, and domain templates.
+- **Constituency vs. Dependency:** Constituency excels at nested operator scope; dependency excels at direct head-dependent extraction across languages. **SSI Integration:** Use dependency/SRL for predicate-argument extraction and constituency awareness for negation/quantifier scope.
+- **Static Compositionality vs. Dynamic Semantics:** Montague semantics computes static sentence truth conditions; Heim/Kamp dynamic semantics models sentences as context-update operations resolving anaphora across discourse. **SSI Integration:** Extract atomic truth conditions first (C), then resolve cross-turn anaphora and common ground dynamically (F).
 
-## **What Report C Gives the Canon**
+---
 
-Report C contributes the canon's **Linguistic-Structural Ontology**, the **Morphology-to-Proposition Pipeline**, and the **Logical-Form Discipline** necessary for operational AI assistance. It provides the **Structural Ambiguity Catalogue** and **Claim-Extraction Machinery** that prevent the assistant from collapsing structured meaning into keyword entropy. By establishing the "grammar-to-logic bridge," Report C ensures that every reasoning object generated by the assistant is structurally warranted by its source, preserving the truth conditions of the semiotic signs it processes. It transforms the assistant from a "stochastic parrot" into a structurally-aware reasoning agent capable of high-fidelity logical performance in complex domains. 1
+## 20. Doctrine Capsule
 
-#### **Works cited**
+1. Grammar is a logical constraint system, not stylistic decoration.
+2. Negation is a hard logical boundary—track both its presence and its exact scope.
+3. Preserve modal category (epistemic vs. deontic) and exact modal strength (`may ≠ should ≠ must`).
+4. Always lock down Agent and Patient via thematic roles so passive voice never swaps agency.
+5. Operator scope determines truth conditions; flag unresolved quantifier/negation scope ambiguity.
+6. Attribution is part of the claim—never strip `"Source X alleges"` off an embedded proposition.
+7. Conditionals (`if`, `unless`, `except`) gate the consequent; if the guard fails, the consequent is unlicensed.
+8. Distinguish factive presupposition (*know/discover*) from non-factive reporting (*claim/suggest*).
+9. Topical keyword overlap is not propositional agreement—a denial shares all the same topic keywords.
+10. Structural errors at the morphological or syntactic layer compound into reasoning failures downstream.
 
-1. (PDF) The Principle of Semantic Compositionality - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/225899934_The_Principle_of_Semantic_Compositionality](https://www.researchgate.net/publication/225899934_The_Principle_of_Semantic_Compositionality)  
-2. Lecture 1: Introduction to Formal Semantics and Compositionality, accessed May 14, 2026, [http://people.umass.edu/partee/NZ_2006/NZ1.pdf](http://people.umass.edu/partee/NZ_2006/NZ1.pdf)  
-3. Negation: A Pink Elephant in the Large Language Models' Room? - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2503.22395v2](https://arxiv.org/html/2503.22395v2)  
-4. Formal semantics (natural language) - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Formal_semantics_(natural_language)](https://en.wikipedia.org/wiki/Formal_semantics_(natural_language))  
-5. Bridging Thought and Reality: Frege's Enduring Impact on Philosophy of Language - DergiPark, accessed May 14, 2026, [https://dergipark.org.tr/en/download/article-file/4476991](https://dergipark.org.tr/en/download/article-file/4476991)  
-6. Add claim extraction and alignment substrate for qualitative deep ..., accessed May 14, 2026, [https://github.com/monarch-initiative/deep-research-client/issues/43](https://github.com/monarch-initiative/deep-research-client/issues/43)  
-7. The Detection of Contradictory Claims in Biomedical Abstracts - White Rose eTheses Online, accessed May 14, 2026, [https://etheses.whiterose.ac.uk/id/eprint/15893/1/FinalThesis-Alamri.pdf](https://etheses.whiterose.ac.uk/id/eprint/15893/1/FinalThesis-Alamri.pdf)  
-8. Compositionality - Stanford Encyclopedia of Philosophy, accessed May 14, 2026, [https://plato.stanford.edu/entries/compositionality/](https://plato.stanford.edu/entries/compositionality/)  
-9. How to shrink your contracts — so that your business booms - Write ..., accessed May 14, 2026, [https://writegroup.io/shrink-contracts-business-booms/](https://writegroup.io/shrink-contracts-business-booms/)  
-10. Automated Detection of Dosing Errors in Clinical Trial Narratives: A Multi-Modal Feature Engineering Approach with LightGBM - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2604.19759v1](https://arxiv.org/html/2604.19759v1)  
-11. 3.2.1: MEDICAL RECORDS – Documentation, Electronic Health Records, Access, and Retention - NC Medical Board, accessed May 14, 2026, [https://www.ncmedboard.org/resources-information/professional-resources/laws-rules-position-statements/position-statements/medical-records-documentation-electronic-health-records-access-and-retentio](https://www.ncmedboard.org/resources-information/professional-resources/laws-rules-position-statements/position-statements/medical-records-documentation-electronic-health-records-access-and-retentio)  
-12. Qatary Legal Portal | Legislations | Law no (22) of 2004 Regarding Promulgating the Civil Code - Al Meezan, accessed May 14, 2026, [https://www.almeezan.qa/LawArticles.aspx?LawTreeSectionID=2158&LawID=2559&language=en](https://www.almeezan.qa/LawArticles.aspx?LawTreeSectionID=2158&LawID=2559&language=en)  
-13. Language models are not naysayers: an analysis of language models on negation benchmarks - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2023.starsem-1.10/](https://aclanthology.org/2023.starsem-1.10/)  
-14. Semantic Role Labeling - Stanford University, accessed May 14, 2026, [https://web.stanford.edu/~jurafsky/slp3/21.pdf](https://web.stanford.edu/~jurafsky/slp3/21.pdf)  
-15. Evaluating Universal Dependency Parser Recovery of Predicate Argument Structure via CompChain Analysis - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2021.starsem-1.11.pdf](https://aclanthology.org/2021.starsem-1.11.pdf)  
-16. Semantic Bridge: Universal Multi-Hop Question Generation via AMR-Driven Graph Synthesis - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2508.10013v1](https://arxiv.org/html/2508.10013v1)  
-17. Montague semantics - Stanford Encyclopedia of Philosophy, accessed May 14, 2026, [https://plato.stanford.edu/entries/montague-semantics/](https://plato.stanford.edu/entries/montague-semantics/)  
-18. On the history of the question of whether natural language is “illogical”, accessed May 14, 2026, [https://hiphilangsci.net/2013/05/01/on-the-history-of-the-question-of-whether-natural-language-is-illogical/](https://hiphilangsci.net/2013/05/01/on-the-history-of-the-question-of-whether-natural-language-is-illogical/)  
-19. EVENT-BASED SEMANTICS Peter N. Lasersohn University of Illinois Department of Linguistics Urbana, Illinois 61801, U.S.A. Abstrac, accessed May 14, 2026, [https://semanticsarchive.net/Archive/jFhNWM2M/eventbasedsemantics.pdf](https://semanticsarchive.net/Archive/jFhNWM2M/eventbasedsemantics.pdf)  
-20. 34. Event semantics, accessed May 14, 2026, [https://d-nb.info/1161944222/34](https://d-nb.info/1161944222/34)  
-21. NEO-DAVIDSONIAN EVENT SEMANTICS "Strange goings on! Jones did it slowly, deliberately, in the bath, accessed May 14, 2026, [https://www.tau.ac.il/~landman/Online%20Class%20Notes/2%20ADVANCED%20SEMANTICS/8%20Neo-davidsonian%20event%20semantics.pdf](https://www.tau.ac.il/~landman/Online%20Class%20Notes/2%20ADVANCED%20SEMANTICS/8%20Neo-davidsonian%20event%20semantics.pdf)  
-22. Neo-Davidsonian Event Semantics - Emergent Mind, accessed May 14, 2026, [https://www.emergentmind.com/topics/neo-davidsonian-event-semantics](https://www.emergentmind.com/topics/neo-davidsonian-event-semantics)  
-23. Abstract Meaning Representation Parsing - Michtom School of Computer Science, accessed May 14, 2026, [https://www.cs.brandeis.edu/~cwang24/files/thesis-wang.pdf](https://www.cs.brandeis.edu/~cwang24/files/thesis-wang.pdf)  
-24. Processing Coordination Ambiguity | Ferreira Lab, accessed May 14, 2026, [https://ferreiralab.faculty.ucdavis.edu/wp-content/uploads/sites/222/2015/05/Engelhardt-Ferreira-2010_CoordinationAmbiguity_Lang-Speech.pdf](https://ferreiralab.faculty.ucdavis.edu/wp-content/uploads/sites/222/2015/05/Engelhardt-Ferreira-2010_CoordinationAmbiguity_Lang-Speech.pdf)  
-25. Processing ambiguities in attachment and pronominal reference | Glossa, accessed May 14, 2026, [https://www.glossa-journal.org/article/id/5325/](https://www.glossa-journal.org/article/id/5325/)  
-26. EP0413132A2 - A computer method for identifying predicate-argument structures in natural language text - Google Patents, accessed May 14, 2026, [https://patents.google.com/patent/EP0413132A2/en](https://patents.google.com/patent/EP0413132A2/en)  
-27. Deep Learning Approach for Negation and Speculation Detection ..., accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC10170361/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10170361/)  
-28. Quantifier Scope Interpretation in Language Learners and LLMs - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/395527573_Quantifier_Scope_Interpretation_in_Language_Learners_and_LLMs](https://www.researchgate.net/publication/395527573_Quantifier_Scope_Interpretation_in_Language_Learners_and_LLMs)  
-29. Scope Ambiguities in Large Language Models - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2404.04332v1](https://arxiv.org/html/2404.04332v1)  
-30. Semantic Role Labeling, accessed May 14, 2026, [https://people.engr.tamu.edu/huangrh/Fall18-638/l15_srl.pdf](https://people.engr.tamu.edu/huangrh/Fall18-638/l15_srl.pdf)  
-31. Artificial Intelligence Can Not Yet Reliably Read and Extract Information from Clinical Notes in Medical Records, accessed May 14, 2026, [https://www.publichealth.columbia.edu/news/artificial-intelligence-can-not-yet-reliably-read-extract-information-clinical-notes-medical-records](https://www.publichealth.columbia.edu/news/artificial-intelligence-can-not-yet-reliably-read-extract-information-clinical-notes-medical-records)  
-32. Morphological competence in neural natural language processing - Apollo, accessed May 14, 2026, [https://www.repository.cam.ac.uk/items/d8bfc0c7-09e9-4144-a0a6-b3bf9299b3c0](https://www.repository.cam.ac.uk/items/d8bfc0c7-09e9-4144-a0a6-b3bf9299b3c0)  
-33. Cross-Lingual Morphological Tagging for Low-Resource Languages - Google Research, accessed May 14, 2026, [https://research.google.com/pubs/archive/45387.pdf](https://research.google.com/pubs/archive/45387.pdf)  
-34. Evaluating the Cross-Lingual Syntactic Capabilities of Language Models - Suchir Salhan, accessed May 14, 2026, [https://suchirsalhan.github.io/assets/tripos/L95/L95_Salhan_xBLiMP_25_26.pdf](https://suchirsalhan.github.io/assets/tripos/L95/L95_Salhan_xBLiMP_25_26.pdf)  
-35. The Semantics of Evidentials in Questions | Request PDF - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/344609448_The_Semantics_of_Evidentials_in_Questions](https://www.researchgate.net/publication/344609448_The_Semantics_of_Evidentials_in_Questions)  
-36. Linguistics Today: Facing A Greater Challenge, accessed May 14, 2026, [https://coehuman.uodiyala.edu.iq/uploads/Coehuman%20library%20pdf/English%20library%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A/linguistics/Linguistics%20Today%20Facing%20A%20Greater%20Challenge.pdf](https://coehuman.uodiyala.edu.iq/uploads/Coehuman%20library%20pdf/English%20library%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%A7%D9%86%D9%83%D9%84%D9%8A%D8%B2%D9%8A/linguistics/Linguistics%20Today%20Facing%20A%20Greater%20Challenge.pdf)  
-37. Quantifier Scope Interpretation in Language Learners and LLMs - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2509.10860v1](https://arxiv.org/html/2509.10860v1)  
-38. OCR-Mediated Modality Dominance in Vision-Language Models ..., accessed May 14, 2026, [https://www.medrxiv.org/content/10.64898/2026.02.22.26346828v1.full-text](https://www.medrxiv.org/content/10.64898/2026.02.22.26346828v1.full-text)  
-39. MARCH: Evaluating the Intersection of Ambiguity Interpretation and Multi-hop Inference, accessed May 14, 2026, [https://arxiv.org/html/2509.22750v4](https://arxiv.org/html/2509.22750v4)  
-40. Examining the Application of Artificial Intelligence Techniques in Enabling Syntactic Ambiguity such as Attachment Ambiguity amo - Journal of Information Systems Engineering and Management, accessed May 14, 2026, [https://jisem-journal.com/index.php/journal/article/download/8312/3777/13824](https://jisem-journal.com/index.php/journal/article/download/8312/3777/13824)  
-41. ARTIFICIAL INTELLIGENCE-ENABLED AUTOMATION FOR AMBIGUITY HANDLING AND QUESTION ANSWERING IN NATURAL- LANGUAGE REQUIREMENTS - ORBilu, accessed May 14, 2026, [https://orbilu.uni.lu/bitstream/10993/52045/1/Saad_Ezzini_PhD_Thesis.pdf](https://orbilu.uni.lu/bitstream/10993/52045/1/Saad_Ezzini_PhD_Thesis.pdf)  
-42. Can LLMs handle ambiguity in language? - Milvus, accessed May 14, 2026, [https://milvus.io/ai-quick-reference/can-llms-handle-ambiguity-in-language](https://milvus.io/ai-quick-reference/can-llms-handle-ambiguity-in-language)  
-43. Extending Nocuous Ambiguity Analysis for Anaphora in Natural Language Requirements, accessed May 14, 2026, [https://www.researchgate.net/publication/224195450_Extending_Nocuous_Ambiguity_Analysis_for_Anaphora_in_Natural_Language_Requirements](https://www.researchgate.net/publication/224195450_Extending_Nocuous_Ambiguity_Analysis_for_Anaphora_in_Natural_Language_Requirements)  
-44. Detecting Ambiguities to Guide Query Rewrite for Robust Conversations in Enterprise AI Assistants - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2502.00537v1](https://arxiv.org/html/2502.00537v1)  
-45. CIP: A Plug-and-Play Causal Prompting Framework for Mitigating Hallucinations under Long-Context Noise - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2512.11282v1](https://arxiv.org/html/2512.11282v1)  
-46. [2503.22395] Negation: A Pink Elephant in the Large Language Models' Room? - arXiv, accessed May 14, 2026, [https://arxiv.org/abs/2503.22395](https://arxiv.org/abs/2503.22395)  
-47. Anaphora Ambiguity Detection Method Based on Cross-domain Pronoun Substitution, accessed May 14, 2026, [https://pure.ecnu.edu.cn/en/publications/anaphora-ambiguity-detection-method-based-on-cross-domain-pronoun/](https://pure.ecnu.edu.cn/en/publications/anaphora-ambiguity-detection-method-based-on-cross-domain-pronoun/)  
-48. CONTRACT SUMMARY SHEET - City of Los Angeles, accessed May 14, 2026, [https://cityclerk.lacity.org/onlinecontracts/2022/C-137261_c_10-14-22.pdf](https://cityclerk.lacity.org/onlinecontracts/2022/C-137261_c_10-14-22.pdf)  
-49. Contract Law in the Age of Agentic AI: Who's Really Clicking “Accept”? - Insights - Proskauer, accessed May 14, 2026, [https://www.proskauer.com/blog/contract-law-in-the-age-of-agentic-ai-whos-really-clicking-accept](https://www.proskauer.com/blog/contract-law-in-the-age-of-agentic-ai-whos-really-clicking-accept)  
-50. Large Language Model Reasoning Failures - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2602.06176v1](https://arxiv.org/html/2602.06176v1)  
-51. (PDF) Large Language Model Reasoning Failures - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/400583007_Large_Language_Model_Reasoning_Failures](https://www.researchgate.net/publication/400583007_Large_Language_Model_Reasoning_Failures)  
-52. From Frege to chatGPT: Compositionality in language, cognition, and deep neural networks, accessed May 14, 2026, [https://arxiv.org/html/2405.15164v1](https://arxiv.org/html/2405.15164v1)  
-53. 8 Advanced RAG Techniques & How to Implement Them in Production - Intuz, accessed May 14, 2026, [https://www.intuz.com/blog/advanced-rag-techniques](https://www.intuz.com/blog/advanced-rag-techniques)  
-54. Entropic Claim Resolution: Uncertainty-Driven Evidence Selection for RAG - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2603.28444v1](https://arxiv.org/html/2603.28444v1)
+---
+
+## 21. What Report C Gives the Canon
+
+Report C supplies the canon's **linguistic-structural ontology, form-to-claim pipeline, logical-form discipline, and structural failure diagnostics**. It ensures that every claim handed to Report D (conceptual framing) and Report E (epistemic warrant) retains its exact polarity, modality, scope, conditionality, and source attribution.
+
+---
+
+## Primary Anchor Bibliography
+
+- Frege, G. (1879). *Begriffsschrift*; and (1892). "Über Sinn und Bedeutung."
+- Tarski, A. (1944). "The Semantic Conception of Truth and the Foundations of Semantics." *Philosophy and Phenomenological Research*, 4(3), 341–376.
+- Carnap, R. (1947). *Meaning and Necessity*. University of Chicago Press.
+- Chomsky, N. (1957). *Syntactic Structures*. Mouton.
+- Chomsky, N. (1965). *Aspects of the Theory of Syntax*. MIT Press.
+- Davidson, D. (1967). "The Logical Form of Action Sentences." In N. Rescher (Ed.), *The Logic of Decision and Action*. University of Pittsburgh Press.
+- Montague, R. (1973). "The Proper Treatment of Quantification in Ordinary English." In J. Hintikka et al. (Eds.), *Approaches to Natural Language*. Reidel.
+- Parsons, T. (1990). *Events in the Semantics of English: A Study in Subatomic Semantics*. MIT Press.
+- Heim, I. (1982). *The Semantics of Definite and Indefinite Noun Phrases* (PhD diss., UMass Amherst); and Kamp, H. (1981). "A Theory of Truth and Semantic Representation."
+- Goldberg, A. E. (1995). *Constructions: A Construction Grammar Approach to Argument Structure*. University of Chicago Press.
+- Pustejovsky, J. (1995). *The Generative Lexicon*. MIT Press.
+- Banarescu, L., et al. (2013). "Abstract Meaning Representation for Sembanking." *Proceedings of the 7th Linguistic Annotation Workshop (LAW VII)*, ACL.
+- de Marneffe, M.-C., Manning, C. D., Nivre, J., & Zeman, D. (2021). "Universal Dependencies." *Computational Linguistics*, 47(2), 255–308.
+- Jurafsky, D., & Martin, J. H. (2024/2025). *Speech and Language Processing* (3rd ed. draft), Chapters on Semantic Role Labeling and Logical Representations of Sentence Meaning. Stanford University.
+- Truong, T. H., Baldwin, T., Verspoor, K., & Cohn, T. (2023). "Language Models Are Not Naysayers: An Analysis of Language Models on Negation Benchmarks." *Proceedings of \*SEM 2023*, ACL.
 
 ---
 
 # D. Concepts, Categories & Frames
 
-The architecture of Semantic-Semiotic Intelligence (SSI) reaches its functional maturity at the level of concept-cartography and category-governance. While preceding phases of the SSI canon—Reports A, B, and C—focused on the structural anatomy of signs, the lexical precision of terms, and the logical validity of propositions and claims, Report D addresses the vital interstitial layer where these units coalesce into navigable conceptual neighborhoods. In this domain, meaning is no longer a static mapping between a signifier and a signified; it becomes a dynamic, multidimensional space where categories acquire centers and edges, frames supply roles and expectations, and institutions enforce boundaries to ensure that information remains usable for high-stakes reasoning. The movement of an AI assistant from the processing of structured claims into these conceptual neighborhoods represents the transition from a purely syntactic machine to a semiotic agent capable of managing the blurring, stabilization, and drift of meaning across diverse contexts.
+## 1. Abstract
 
-## **The Geometry of Conceptual Neighborhoods: Prototype and Exemplar Dynamics**
+Report D supplies the **concept-cartography and category-governance layer** of the Semantic-Semiotic Intelligence (SSI) canon. While Reports A–C disciplined representation, sign-relations, and compositional claim structure, Report D explains how meanings cluster into graded conceptual neighborhoods (prototypes, basic-level cuts, exemplars), organize expectations into situational **frames and scripts**, connect across lexical fields (taxonomies, partonomies, contrasts), and harden into **institutionally governed categories** where membership is decided by explicit authority and evidentiary criteria rather than family resemblance.
 
-The foundational challenge of categorization lies in the tension between cognitive economy and the inherent complexity of the perceived world. Traditional Aristotelian models, which defined categories through necessary and sufficient features, have proven inadequate for modeling natural human language and cognition.1 Semantic-Semiotic Intelligence adopts a Roschian paradigm, recognizing that natural categories are organized around graded internal structures rather than rigid binary boundaries.
+---
 
-### **Prototype Theory and the Principle of Cognitive Economy**
+## 2. Inherited Foundations from Reports A–C
 
-At the heart of conceptual clustering is the principle of cognitive economy, which asserts that an organism’s category system should provide maximum information about its environment while conserving finite mental resources. Eleanor Rosch’s prototype theory transformed cognitive psychology by demonstrating that category membership is a matter of degree.1 A prototype acts as the mental benchmark—the most central or representative member of a category—against which all other potential members are compared.1 For instance, within the category of "bird," a robin is rated as highly prototypical because it embodies features such as flight, feathers, and a specific size, whereas a penguin or an ostrich occupies the periphery.
+- **From Report A:** Categories are maps carved from continuous reality for human purposes (*non-allness*); membership shifts across instances and time (*indexing* and *dating*).
+- **From Report B:** A concept corresponds to the *signified* stabilized inside a community's Encyclopedia, defined differentially against neighboring concepts.
+- **From Report C:** Lexical items and predicate-argument structures feed directly into frames, where syntactic arguments map onto situational roles and missing slots trigger semantic coercion or default expectations.
 
-These "prototype effects" are not merely psychological curiosities; they dictate the efficiency of information retrieval and inference. Prototypical members are categorized faster, generated more frequently as examples, and learned earlier in development. In the context of an AI assistant, recognizing the "birdiness" of a robin versus the marginal status of a platypus allows the system to prioritize expected inferences. This graded structure is maintained by a "web of interlocking categories" that overlap at their edges, creating "fuzzy boundaries" where terms like "cup" and "bowl" or "red" and "orange" may blur depending on the situational context.
+Report D shifts from the anatomy of individual signs and clauses to the **conceptual geometry and institutional boundaries** that organize them.
 
-| Feature | Classical (Aristotelian) | Prototype (Roschian) | Exemplar (Medin/Schaffer) |
-| :---- | :---- | :---- | :---- |
-| **Structure** | Definitional, binary | Central tendency, graded | Collection of specific instances |
-| **Boundaries** | Sharp, invariant | Fuzzy, context-dependent | Determined by similarity to stored cases |
-| **Mechanism** | Logical feature checking | Similarity to abstract ideal | Comparison to remembered examples |
-| **Typicality** | Not recognized (all members equal) | Essential to organization | Result of high frequency/similarity |
-| **SSI Application** | Rule-based verification | Heuristic retrieval and ranking | Case-based reasoning and few-shot learning |
+---
 
-### **The Basic Level: The Privileged Cut in Information Space**
+## 3. Executive Orientation
 
-Within any taxonomic hierarchy, there is a psychologically privileged level known as the "basic level".3 This level—exemplified by terms like "dog," "chair," or "car"—represents the optimal balance between informativeness and distinctiveness.1 Superordinate categories (e.g., "animal," "furniture") are often too abstract to provide a single mental image or consistent motor interactions, while subordinate categories (e.g., "golden retriever," "rocking chair") provide specific details that add little to general-purpose reasoning.
+Most real-world reasoning failures in AI do not look like blatant factual inventions—they look like **boundary errors**: treating a vector-space neighbor as identical to the requested entity, assuming everyday prototype intuition overrides a statutory definition, silently filling an unspecified frame slot with a risky default, or failing to notice that a domain ontology changed versions between 2023 and 2026.
 
-The basic level is characterized by high cue validity, where the presence of certain attributes strongly predicts category membership. For Semantic-Semiotic Intelligence, identifying the basic-level cut is crucial for grounding agentic action. Humans interact with the world at this level; we sit in "chairs" rather than in "furniture" or "Eames Lounge Chairs" in neutral contexts. An AI navigating conceptual neighborhoods must prioritize these basic-level nodes to maintain alignment with human intent and expectations.
+Report D gives assistants two distinct modes of category judgment and teaches them when to switch:
+1. **Graded Cognitive Categorization** (prototypes, exemplars, basic-level cuts, frames) for everyday natural language and heuristic recall.
+2. **Governed Institutional Categorization** (statutes, clinical criteria, bylaws, versioned ontologies) for high-stakes membership decisions where *"kind of similar"* is unacceptable.
 
-### **Exemplar Models and Case-Based Generalization**
+---
 
-While prototype theory relies on an abstract "average" of a category, exemplar theory suggests that humans store specific instances of category members in memory. When a new entity is encountered, it is categorized by its similarity to these stored exemplars rather than a single idealized prototype.4 This approach allows for greater cognitive flexibility, as the system can adapt to new experiences by adding new exemplars to its "neighborhood".4
+## 4. Foundational Thesis
 
-Research in computational modeling, such as the Generalized Context Model (GCM), formalizes this by calculating weighted distances in a multidimensional feature space.5 The similarity between a stimulus i and an exemplar j is often expressed as an exponential decay function of their distance: eta_ij = e^(-d_ij) where d_ij = C * [ sum over k=1 to N of w_k * |x_ik - x_jk| ] represents the weighted distance across N dimensions.5 For an AI, this mathematical substrate explains why a system might switch between prototype-based heuristics during early learning and exemplar-based precision as it matures into an expert domain.5
+**Natural categories are graded, frame-embedded conceptual neighborhoods—whereas institutional categories are rule-governed boundaries backed by explicit authority and evidentiary criteria.** Semiotic intelligence requires navigating both without mistaking semantic similarity for conceptual identity, or colloquial prototypes for binding legal, medical, or technical definitions.
 
-## **Frame Semantics: The Scaffolding of Expectation and Role-Binding**
+---
 
-Moving beyond simple clustering, the meaning of a term is often defined by its role within a larger conceptual structure. Charles Fillmore’s Frame Semantics provides the primary framework for understanding how words evoke "scenes" or "frames" that organize our knowledge of typical situation types.6 A frame is a "package of connected expectations" that allows an agent to make sense of the participants and actions within an event.7
+## 5. Core Conceptual-Cartography Ontology
 
-### **The Commercial Transaction Frame: A Core Semantic Neighborhood**
+| Term | SSI Definition | Contrast | Assistant Operational Use |
+|---|---|---|---|
+| **Concept** | Structured unit of thought bundling features, relations, prototypes, and inferential roles. | **Lexeme** (the surface word pointing to it). | Multiple words can map to one concept; one word can cross several concepts. |
+| **Prototype** | Central tendency or most representative benchmark member of a graded category. | **Definitional Essence** (necessary & sufficient checklist). | Useful for fast default expectations; dangerous when used to exclude edge cases. |
+| **Exemplar** | Specific stored instance used to categorize new cases by similarity. | **Abstract Prototype** (averaged summary). | Models case-based precedent and few-shot generalization. |
+| **Basic Level** | Taxonomic cut maximizing informativeness and distinctiveness (*chair*, *dog*, *car*). | **Superordinate** (*furniture*) / **Subordinate** (*Eames lounge chair*). | Default communication level with humans unless task demands precision or aggregation. |
+| **Frame** | Structured package of connected roles, participants, and expectations evoked by a word or scene (Fillmore). | **Isolated Definition** (standalone dictionary gloss). | Identifies backgrounded participants, perspective shifts, and omitted defaults. |
+| **Script** | Temporally ordered sequence of expected events in a recurring situation (Schank & Abelson). | **Static Frame** (atemporal role structure). | Explains implied intermediate steps (*null instantiations*) without treating them as proven facts. |
+| **Semantic Field** | Network of related concepts organized by hyponymy, meronymy, synonymy, and antonymy. | **Raw Vector Neighborhood** (co-occurrence proximity). | Distinguishes *kind-of*, *part-of*, *opposite-of*, and *near-synonym* relations. |
+| **Governed Category** | Category whose membership is fixed by institutional authority, formal criteria, and evidence. | **Folk / Prototype Category** (graded everyday usage). | Always defer to the active governance plane (tax code, clinical criteria, contract definitions) over casual intuition. |
 
-Fillmore's seminal example is the Commercial Transaction frame, which links a set of seemingly disparate verbs—buy, sell, pay, cost, and charge—into a unified conceptual neighborhood.7 To understand any one of these words, an agent must have access to the entire frame, which includes roles such as Buyer, Seller, Goods, and Money.6
+---
 
-Linguistic framing allows for the foregrounding of different perspectives on the same underlying event.7 For instance, using the verb "sell" focuses the listener's attention on the Seller and the Goods, while "buy" shifts the focus to the Buyer.6 This perspective-taking is a vital component of Semantic-Semiotic Intelligence, as it allows an AI to interpret not just what is said, but how the speaker is orienting themselves toward the event.6
+## 6. Geometry of Conceptual Neighborhoods: Classical, Prototype, and Exemplar Models
 
-| Frame Element | Role Description | Example Lexical Units (LUs) |
-| :---- | :---- | :---- |
-| **Buyer** | The entity that provides money to acquire goods. | Buy, Purchase, Acquire |
-| **Seller** | The entity that provides goods in exchange for money. | Sell, Vendor, Retailer |
-| **Goods** | The object or service being exchanged. | Item, Merchandise, Service |
-| **Money** | The medium of exchange. | Price, Cost, Fee, Currency |
-| **Payment** | The act of transferring money for goods. | Pay, Remit, Settle |
+### Classical vs. Prototype vs. Exemplar Paradigms
 
-7
+Classical Aristotelian categorization defines membership via crisp necessary and sufficient conditions. While indispensable in mathematics, formal logic, and statutory definitions, natural human categories rarely work that way. Ludwig Wittgenstein's *family resemblance* (the category *"game"*) and Eleanor Rosch's **Prototype Theory** showed that natural categories are organized by **cognitive economy** around graded typicality:
 
-### **Scripts, Schemas, and the REVENGE Frame**
+- Within the category **bird**, a *robin* or *sparrow* is highly prototypical (small, winged, flies, perches), whereas a *penguin* or *ostrich* sits on the periphery—still biologically birds, yet slower to verify in cognitive tasks.
+- Within the category **mammal**, a *dog* or *horse* is prototypical, whereas a *platypus* (egg-laying monotreme) or *whale* (aquatic) sits on the periphery.
+- Boundaries between neighboring categories (*cup* vs. *bowl*, *hill* vs. *mountain*) blur continuously depending on context and function.
 
-Beyond commercial events, frames can model complex social interactions and sequences. The "REVENGE" frame, for example, identifies an Avenger, an Injured Party, an Offender, and an Injury.8 For an AI to reason about a sentence like "He settled the score," it must recognize the underlying REVENGE frame, even if the "Injury" or "Offender" are not explicitly named in the text.7
+| Feature | Classical (Definitional) | Prototype (Roschian) | Exemplar (Medin & Schaffer / Nosofsky) |
+|---|---|---|---|
+| **Structure** | Necessary & sufficient features (binary) | Central tendency (graded typicality) | Stored collection of specific prior instances |
+| **Boundaries** | Sharp, rule-bound | Fuzzy, context-sensitive | Defined by weighted similarity to remembered cases |
+| **Mechanism** | Formal rule verification | Distance to abstract summary benchmark | Summed similarity across stored exemplars |
+| **Typicality** | Flat (all members equal) | Structurally central | Emergent from exemplar density and frequency |
+| **SSI Use Case** | Compliance, eligibility, formal schemas | Fast heuristic retrieval and default ranking | Precedent matching, case-based reasoning, few-shot adaptation |
 
-This connects to Roger Schank’s concept of "scripts," which are temporal sequences of events—such as a "Shopping Script".7 A shopping script provides a default sequence: entering the store, searching for an item, asking for help, buying the item, and leaving.5 These scripts allow an AI to handle "null instantiations"—omitted information that is taken for granted by human speakers.7 If a user says, "I went to the store and found the perfect shoes," the AI uses its "shopping script" to infer that a transaction likely took place, money was exchanged, and the user has now left the store.5
+### The Basic Level: The Privileged Cut
+Across taxonomies (`furniture → chair → rocking chair`; `animal → dog → golden retriever`), the **basic level** (*chair*, *dog*) maximizes **cue validity**—the optimal trade-off between informativeness and cognitive economy. Humans perceive, name, and act at the basic level by default. Assistants should anchor ordinary explanations at the basic level, escalating up to superordinates for synthesis or dropping down to subordinates when precision or safety requires it.
 
-### **AI Frames and Procedural Attachments**
+### Exemplar Models and the Generalized Context Model (GCM)
+Unlike prototype abstraction, **Exemplar Theory** (Medin & Schaffer; formalized in Robert Nosofsky's **Generalized Context Model**, 1986) models categorization by comparing a new stimulus `i` against stored specific exemplars `j` in psychological feature space. Weighted Minkowski distance `d_ij` and exponentially decaying similarity `η_ij` are given by:
 
-The concept of a "frame" in AI, as proposed by Marvin Minsky, adds a layer of computational utility to these linguistic structures.4 Minskyan frames are data structures that provide slots for information and "default values" that the system can use when data is missing.4 A key innovation in AI frames is the use of "procedural attachments".4 These are sub-routines triggered by specific actions:
+```text
+d_ij = [ Σ_k w_k · |x_ik - x_jk|^r ]^(1/r)   (with Σ_k w_k = 1)
+η_ij = exp(-c · d_ij)
+```
 
-* **IF-NEEDED**: A procedure that runs only when a value for a slot is required but missing (deferred evaluation).  
-* **IF-ADDED**: A procedure that runs when a new piece of information is placed in a slot, potentially updating linked information or triggering external actions.4
+where `w_k` captures selective attention to feature dimension `k`, `r` sets the distance metric (`r = 1` city-block for separable features; `r = 2` Euclidean for integral features), and `c` is a sensitivity scaling parameter. For SSI, this formalizes why **context shifts attention weights (`w_k`)**—changing which category boundary matters without changing the underlying object.
 
-This mechanism allows frames to function as active agents in a reasoning system. When an AI "fills" a slot in a Commercial Transaction frame, an "IF-ADDED" procedure might automatically calculate the sales tax or check the buyer's credit limit.4 This moves the system from passive understanding to active, governed reasoning.
+---
 
-## **Semantic Field Organization: Lexical Relations as Navigational Aids**
+## 7. Frame Semantics, Scripts, and Procedural Frames
 
-Conceptual neighborhoods are organized by a set of formal lexical relations that define how meanings contrast and generalize. For Semantic-Semiotic Intelligence, these relations—hyponymy, meronymy, synonymy, and antonymy—act as the primary coordinates for navigation.9
+### Fillmore's Frame Semantics
+Charles Fillmore showed that lexical meaning cannot be understood apart from the **frame**—the structured conceptual scene that supplies participants, background assumptions, and perspective.
 
-### **Taxonomies and Partonomies: Hyponymy and Meronymy**
+In the **Commercial Transaction** frame, four core **Frame Elements (FEs)**—`Buyer`, `Seller`, `Goods`, and `Money`—are shared across distinct **Frame-Evoking Lexical Units (LUs)**, each foregrounding a different perspective on the *same* underlying event:
 
-Hyponymy is the "type-of" relation that builds hierarchies (taxonomies).9 "Fruit" is the hypernym of "apple," and "apple" is the hyponym of "fruit".9 This relation is fundamentally transitive: if a Granny Smith is a kind of apple, and an apple is a kind of fruit, then a Granny Smith is a kind of fruit.9 However, linguistic transitivity can fail at conceptual boundaries; while a "car-seat" is a type of "seat," and a "seat" is a type of "furniture," humans are reluctant to classify a "car-seat" as "furniture" because it belongs to a different functional neighborhood (automotive vs. domestic).12
+| Lexical Unit (LU) | Foregrounded Frame Elements | Backgrounded Frame Elements | Perspective Effect |
+|---|---|---|---|
+| **buy / purchase** | `Buyer`, `Goods` | `Seller`, `Money` | Centers acquisition from the buyer's vantage point. |
+| **sell** | `Seller`, `Goods` | `Buyer`, `Money` | Centers transfer from the seller's vantage point. |
+| **pay** | `Buyer`, `Money` (and `Seller`) | `Goods` | Centers financial transfer/settlement. |
+| **charge** | `Seller`, `Money` (and `Buyer`) | `Goods` | Centers price demand or billing obligation. |
+| **cost** | `Goods`, `Money` | `Seller` (and often `Buyer`) | Centers valuation as an attribute of the goods. |
 
-Meronymy is the "part-whole" relation, forming partonomies.9 "Engine," "wheels," and "body" are meronyms of "car" (the holonym).9 Meronymy is distinct from hyponymy because a wheel is not a "kind of" car, but a "part of" one.9 For an AI, distinguishing between these relations is critical for decompositional reasoning—knowing that fixing an engine (meronymy) is part of repairing a car, while classifying a truck as a vehicle (hyponymy) is a matter of generalization.9
+Similarly, the **REVENGE** frame (`Avenger`, `Offender`, `Injured_Party`, `Injury`, `Punishment`) lets an assistant recognize that *"He finally settled the score"* presupposes a prior injury and offender even when neither is named explicitly.
 
-### **Synonymy, Antonymy, and Semantic Contrast**
+### Scripts and Null Instantiations
+Roger Schank and Robert Abelson extended frames across time as **scripts**—stereotypical event sequences (e.g., a *Restaurant Script* or *Checkout Script*). Scripts explain **null instantiations**: steps speakers omit because listeners can infer them (*"I went to the bookstore and picked up the new manual"* implicates payment and exit). **SSI Rule:** Treat script-inferred events as *plausible defaults*, never as verified factual claims when evidence matters.
 
-Meaning is also defined through contrast within a semantic field. Antonymy provides the "edges" of conceptual neighborhoods.10
+### Minskyan Frames and Procedural Attachments
+Marvin Minsky formalized computational frames as slot-and-filler structures carrying **default values** and **procedural attachments**:
+- **`IF-NEEDED`:** Computes or retrieves a missing slot value on demand.
+- **`IF-ADDED`:** Triggers validation, downstream recalculation, or constraint checks the moment a slot is populated (e.g., populating `Jurisdiction = EU` triggers GDPR validation checks).
 
-* **Gradable Antonyms**: Exist on a scale, such as *hot* and *cold*, allowing for intermediate states like *lukewarm*.9  
-* **Complementary Antonyms**: Exhaustive binaries, such as *true* and *false*, where there is no middle ground.9  
-* **Relational (Converse) Antonyms**: Express the same relationship from opposite poles, such as *doctor* and *patient* or *lend* and *borrow*.9
+---
 
-Synonymy—the relation of "near sameness"—rarely involves absolute identity.9 Words like "big" and "large" or "brave" and "courageous" may share a denotation but differ in connotation, register, or collocation.9 For instance, a person might be a "big baby" (meaning immature), but they are rarely described as a "large baby" in the same sense.12 An AI must navigate these nuances by understanding "synsets"—groups of words that can be substituted in certain contexts but carry different stylistic weights.
+## 8. Semantic Field Organization: Lexical Relations
 
-## **The Blur and the Fog: Semantic Similarity vs. Conceptual Identity**
+Vector similarity lumps synonyms, antonyms, parts, and types together because they share contexts (*"hot"* and *"cold"* have high cosine similarity!). Semantic intelligence separates four distinct navigational axes:
 
-As an AI moves from signs to neighborhoods, it often encounters a "fog" created by the limitations of its own representation systems. Modern Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) systems primarily use high-dimensional vector embeddings to organize information by semantic similarity. However, similarity in vector space is not the same as conceptual identity.
+- **Hyponymy (Taxonomy / `is-a`):** `Granny Smith → apple → fruit`. Generally transitive, *except* when functional neighborhoods shift (*"a car seat is a kind of seat, and a seat is a kind of furniture, yet a car seat is rarely classified as household furniture"*).
+- **Meronymy (Partonomy / `part-of`):** `piston → engine → car`. Distinct from hyponymy: repairing a part is not generalizing a kind, and meronymy fails transitivity across functional domains (*"a handle is part of a door, a door is part of a house, yet a handle is not usually treated as a structural part of the house"*).
+- **Antonymy (Contrast / Neighborhood Edges):**
+  - *Gradable:* `hot` / `cold` (scalar, admits midpoints and comparison).
+  - *Complementary:* `alive` / `dead`, `valid` / `void` (binary, mutually exclusive within scope).
+  - *Relational (Converse):* `buy` / `sell`, `employer` / `employee`, `parent` / `child` (opposite poles of one relation).
+- **Near-Synonymy:** True absolute synonyms are rare. Pairs like *big/large* or *thrifty/stingy* share core denotation while diverging in connotation, register, and collocation (*"big sister"* ≠ *"large sister"*).
 
-### **The Interference Theorem in Vector Retrieval**
+---
 
-A fundamental tension exists in semantically organized retrieval. When information is organized by meaning, semantically related items sit near each other in the representation space.13 While this enables generalization and analogy, it also creates "interference," where semantic neighbors compete for the same retrieval slot.13 A theorem concerning "semantically continuous kernel-threshold memories" suggests that as the volume of information increases, the "false alarm rate" and "forgetting" are bounded away from zero.13
+## 9. The Blur and the Fog: Vector Similarity vs. Conceptual Identity
 
-This interference explains common AI failures: a query for a specific product (e.g., "iPhone 15 Pro Max") may retrieve a document about "smartphones" generally because the "basic level" neighbor has a higher density in the training data. To combat this, SSI architectures utilize hybrid retrieval, combining the "fuzziness" of semantic search with the "crispness" of lexical keyword matching (BM25) and re-ranking to ensure conceptual identity is maintained.
+Dense vector embeddings map semantically associated texts close together, which aids generalization—but creates **semantic interference**:
 
-### **Testing Conceptual Boundaries: The CK-Arena**
+- **Antonym & Negation Collisions:** Opposites share nearly identical contexts and cluster tightly in embedding space.
+- **Granularity Bleed:** A query for a specific subordinate entity (`"iPhone 15 Pro Max battery spec"`) easily pulls higher-density basic-level chunks (`"smartphone battery tips"`).
+- **Boundary Blindness:** Embeddings capture *typicality* far better than *distinguishing edge features* (knowing what makes `basketball` different from `volleyball` requires contrastive boundary features, not just shared `"ball sport"` proximity).
 
-To measure an AI's ability to navigate these neighborhoods, researchers have developed benchmarks like "CK-Arena," which uses the "Undercover" game to test boundary knowledge.14 In this game, an agent must describe a concept (e.g., *basketball*) while being aware of a closely related distractor concept (e.g., *volleyball*).14
+**SSI Mitigation:** Never equate high embedding cosine similarity with conceptual identity. Pair dense semantic recall with lexical/exact-identifier matching (BM25, entity IDs), metadata filtering, and explicit boundary-contrast checks.
 
-* If the agent identifies itself as the "Undercover," it must strategically suppress the unique features of its word to blend in with the majority.  
-* If it is a "Civilian," it must highlight those unique features to signal its identity to allies.14 This requires the agent to not only know the prototype of the category but to understand the "slight differences" and "distinguishing features" that define the edges of the conceptual neighborhood.14
+---
 
-## **Category Governance: Institutional Authority and Evidentiary Boundaries**
+## 10. Category Governance: Institutional Authority and Evidentiary Boundaries
 
-In human society, categories are not just mental clusters; they are governed by institutions that enforce boundaries using specific evidence. For Semantic-Semiotic Intelligence to operate in domains like law, medicine, or finance, it must understand how categories are established and maintained by authority.
+In law, medicine, finance, and engineering, categories are not discovered by prototype intuition—they are **governed by institutions** that define binary thresholds backed by formal evidence:
 
-### **Medical and Legal Membership as Governed Categories**
+| Governance Plane | Governed Category | Required Evidentiary / Rule Criteria | Authority Mechanism |
+|---|---|---|---|
+| **Hospital Governing Body** | Medical Staff Membership & Privileges | Active licensure, board certification, peer review, documented competency | Hospital Bylaws & Joint Commission Standards |
+| **U.S. Social Security Admin** | Categories of Evidence (Disability) | Objective medical evidence (labs/signs), medical opinions, nonmedical evidence | Federal Regulation (`20 CFR § 416.913`) |
+| **NYS Dept. of Taxation** | Taxable "Sandwich" | Explicit administrative list including hot dogs, burritos, gyros, and wraps | NY Tax Bulletin `TB-ST-835` |
+| **U.S. FDA** | Drug vs. Dietary Supplement | Intended-use claims (diagnose/cure/treat/prevent disease vs. structure/function) + statutory pathway | Federal Food, Drug, and Cosmetic Act / DSHEA |
 
-Hospital governance provides a stark example of how "membership" is a strictly governed category. A practitioner’s inclusion in the "Medical Staff" is not a matter of degree or similarity to a prototype; it is a binary state granted by a governing body based on specific "evidence of qualifications and competencies". This evidence includes current work practice, special training, licensure, and adherence to medical staff rules.
+### The "Is a Hot Dog a Sandwich?" Lesson: Governance Planes Beat Folk Intuition
+- **Lexicographical plane (Merriam-Webster):** Split roll containing filling → *yes*.
+- **Trade-association plane (National Hot Dog and Sausage Council):** Culturally distinct culinary category → *no*.
+- **Tax-law plane (NYS Tax Bulletin TB-ST-835):** Explicitly enumerated as a taxable sandwich → *yes*.
 
-Similarly, the Social Security Administration (SSA) defines "Categories of Evidence" for evaluating disability claims.15 Here, "Evidence" is anything submitted that relates to a claim, and it is categorized into objective medical evidence (laboratory findings), medical opinions (statements about limitations), and evidence from nonmedical sources.15 For an AI assistant, navigating these neighborhoods requires a shift from "semantic similarity" to "probative value," where the source and type of information determine its weight in the reasoning process.15
+In statutory interpretation, the **Ordinary Meaning** presumption looks to common public usage, whereas **Statutory/Contractual Definition** overrides ordinary usage whenever a legal instrument defines its own terms of art. **SSI Rule:** Always identify which **governance plane** controls the decision before answering a classification question.
 
-| Governance Entity | Category | Evidence Required for Membership/Validation | Authority Mechanism |
-| :---- | :---- | :---- | :---- |
-| **Hospital Governing Body** | Medical Staff Membership | Licensure, special training, peer review, clinical skills | Bylaws and Board Approval |
-| **Social Security Admin** | Disability Status | Objective medical signs, laboratory findings, medical opinions | Federal Regulations (Section 416.913) |
-| **NYS Dept. of Taxation** | Sandwich (for tax) | Starch-based conveyance, portability, ready-to-eat status | Tax Law/Administrative Code |
-| **Joint Commission** | Clinical Privileges | Ongoing monitoring of medical judgment and professional behavior | Accreditation Standards |
-| **National Cyber Agency** | Electronic Agent (AI) | Automated information processing capacity | ITE Law (Indonesia) |
+---
 
-### **The Sandwichness Wars: Authority vs. Ordinary Meaning**
+## 11. Dynamic Cartography: Semantic Drift and Ontology Versioning
 
-The ongoing cultural and legal debate over whether a "hot dog is a sandwich" illustrates the conflict between different modes of category-governance.16
+Categories evolve as physical systems, laws, and stakeholder practices change. In enterprise systems and digital twins, four drift layers break static mappings:
 
-* **Lexicographical Authority**: Merriam-Webster defines a sandwich as meat between slices of bread or a split roll, thus including the hot dog.18  
-* **Industrial Authority**: The National Hot Dog and Sausage Council (NHDSC) rejects the "sandwich" label, arguing that the hot dog has "evolved to become an entirely new entity"—much as the Dalai Lama is more than "just a guy".16  
-* **Legal Authority**: The New York State Department of Taxation and Finance (NYSDTF) explicitly lists "hot dogs" in its definition of sandwiches to ensure they remain taxable.16
+- **Data Drift:** Incoming feature distributions shift (sensor degradation, demographic shift).
+- **Structural Drift:** Physical or schema units change (new field added, Fahrenheit switched to Celsius).
+- **Model / Technical Drift:** Algorithms or definitions inside software diverge from the documented metamodel.
+- **Knowledge / Conceptual Drift:** Stakeholder or regulatory definitions shift (e.g., redefining *"active user"*, *"material risk"*, or *"AI system"* under new legislation).
 
-This "sandwich ontology" reveals that categories are often "negotiated" rather than "discovered".17 In law, the "Ordinary Meaning Canon" assumes words bear their meaning in common parlance, whereas the "Plain Meaning Rule" enforces the text as written, even if it deviates from everyday usage.1 For an AI, the "correct" category depends on which "governance plane" is active: a culinary AI might follow the NHDSC, while a tax-compliance AI must follow the NYSDTF.16
+**Stabilization Discipline:** Version formal ontologies and termbases using **Semantic Versioning (`MAJOR.MINOR.PATCH`)**—incrementing `MAJOR` on breaking redefinitions (e.g., changing what qualifies as `"Recognized Revenue"`), `MINOR` on backward-compatible additions, and `PATCH` on clarifying annotations—so operational data graphs stay anchored to explicit schema versions.
 
-## **Dynamic Cartography: Drift, Versioning, and Stabilization**
+---
 
-Conceptual neighborhoods are not static; they exist in a state of constant evolution. Semantic drift occurs when the virtual representation of a category (the ontology or model) loses synchronization with the real-world environment it is supposed to mirror.21
+## 12. Operational Doctrine for LLM/RAG Assistants
 
-### **Types of Semantic Drift in Digital Twins**
+1. **Identify the Categorization Regime First:** Decide whether the query operates under *graded folk categorization* (prototypes/basic level) or *governed institutional categorization* (statute, clinical guideline, schema, contract).
+2. **Respect the Active Governance Plane:** Never answer a tax, legal, medical, or compliance classification using dictionary or casual prototype intuition when an authoritative definition exists.
+3. **Unpack Evoked Frames and Hidden Slots:** Identify what perspective a verb foregrounds (`buy` vs. `sell`, `charge` vs. `cost`) and separate *explicitly stated* slot values from *script-inferred defaults*.
+4. **Separate Lexical Relations from Cosine Similarity:** Check whether two retrieved terms are synonyms, antonyms, hyponyms (`is-a`), or meronyms (`part-of`) before merging claims across them.
+5. **Test Edge Cases by Contrast, Not Just Prototype:** For boundary entities (platypus, hot dog, hybrid security, off-label use), name the exact distinguishing criterion rather than leaning on typicality.
+6. **Version-Anchor Governed Definitions:** Record which ontology, statute, or policy version defines the category before applying it.
 
-In the management of "Digital Twins"—virtual replicas of physical systems—drift can occur at multiple layers.21
+---
 
-* **Data Drift**: Changes in the properties of incoming data (e.g., sensor degradation) that reduce model accuracy.21  
-* **Structural Drift**: Changes in the physical environment (e.g., adding a new sensor or changing units from Fahrenheit to Celsius) that require a change in the metamodel.21  
-* **Technical Conceptual Drift**: Occurs when models or algorithms change over time, creating inconsistencies between the model and its metamodel.21  
-* **Knowledge Conceptual Drift**: The most abstract form, where the ontological description of a system becomes outdated because of new stakeholder needs or cultural shifts.21
+## 13. Assistant Imitation Patterns
 
-Managing this drift requires "model management mechanisms" such as migration, evolution, and, most importantly, versioning.21
+### Pattern 1: Governance Plane Over Folk Prototype
+- **User:** *"Are hot dogs taxed as sandwiches for our New York catering menu?"*
+- **Naive:** *"Most people don't consider a hot dog a sandwich, so it probably isn't taxed as one."*
+- **SSI-Disciplined:** *"Everyday culinary intuition doesn't govern here. Under New York State sales tax guidance (TB-ST-835), hot dogs are explicitly classified as taxable sandwiches. Apply the NYSDTF tax-plane definition, not colloquial usage."*
 
-### **Ontology Engineering as the Semantic Operating System**
+### Pattern 2: Frame Default vs. Verified Fact
+- **User:** *"The incident log says Jane entered the server room at 02:14. So she rebooted the database?"*
+- **Naive:** *"Yes, entering the server room during the outage indicates she went in to reboot the database."*
+- **SSI-Disciplined:** *"Physical entry into the room is stated; a database reboot is only a script-level inference (null instantiation), not an observed event. Check the database audit logs and badge-exit records before attributing the reboot to Jane."*
 
-For an enterprise, ontology engineering acts as the "Semantic Operating System" that stabilizes meaning.22 As AI moves from retrieval to autonomous action, the cost of semantic ambiguity increases exponentially.22 If an agent makes an offer to a "customer" based on a "hallucinated" definition of eligibility, the error happens at machine speed.22
+### Pattern 3: Hyponymy vs. Meronymy & Vector Bleed
+- **User:** *"Does our warranty cover the EV battery pack?"*
+- **Naive:** *"Yes, the warranty covers the vehicle for 3 years / 36,000 miles."*
+- **SSI-Disciplined:** *"The battery pack is a meronym (component) of the vehicle, not covered automatically under the whole-vehicle general term—EV warranties routinely carve out powertrain and high-voltage battery components under separate coverage schedules (e.g., 8 years / 100,000 miles) with distinct capacity-degradation thresholds. Check the battery-specific warranty schedule."*
 
-Stabilization is achieved through deliberate versioning of ontologies.23 Using the Semantic Versioning (SEMVER) standard allows organizations to communicate the nature of changes 24:
+---
 
-* **Major updates** signal breaks in backwards compatibility (e.g., changing the fundamental definition of "Transaction").  
-* **Minor updates** add functionality (e.g., a new field for "Crypto-Wallet ID") without breaking existing integrations.24
+## 14. RAG-Ready Knowledge Artifacts
 
-This versioning ensures that while the "context graph" (the operational data network) updates continuously, the "ontology" (the formal rules and vocabulary) remains a stable reference point for agent reasoning.23
+### Category Governance Record (`D-CAT`)
 
-## **The Boundaries of Intelligence: A Contested Category**
+| Field | Format / Values | Operational Purpose |
+|---|---|---|
+| `term_or_category` | Canonical label (e.g., `Sandwich`, `Medical_Device`, `Active_User`) | Identifies the governed concept |
+| `categorization_regime` | `graded_prototype` \| `institutional_governed` \| `hybrid_contested` | Signals whether fuzzy typicality or crisp rules control |
+| `governing_plane` | e.g., `NYS_Tax_Law`, `FDA_FDCA`, `Internal_Finance_v3` | Prevents cross-plane collisions |
+| `inclusion_criteria` | Necessary/sufficient rules or evidentiary thresholds | Anchors classification decisions |
+| `known_edge_cases` | Explicitly included/excluded boundary entities | Prevents prototype overreach |
+| `version_and_date` | Schema/statute version + effective date | Guards against conceptual drift |
 
-The most poignant example of category-governance in the current era is the debate over the term "Artificial Intelligence" itself.25 The conceptual boundary of "intelligence" is currently being redrawn, with some arguing that current LLMs are "extraordinarily capable tools" but neither conscious nor intelligent in the biological sense.25
+### Concept & Category Failure/Repair Table
 
-Proposed governance frameworks suggest a "staged scale of intelligence" analogous to the SAE levels of driving automation 25:
+| Failure Mode | Mechanism | Repair Move |
+|---|---|---|
+| **Prototype Overreach** | Excluding valid peripheral members (penguin, platypus) or assuming typical features apply universally. | Check defining criteria/taxonomy rather than prototype similarity alone. |
+| **Governance-Plane Collision** | Applying folk or dictionary meaning where legal/clinical/technical rules control. | Identify and cite the controlling authority plane. |
+| **Frame-Default Laundering** | Presenting script-inferred omitted steps as observed facts. | Mark null instantiations explicitly as unverified assumptions. |
+| **Similarity-as-Identity** | Merging distinct concepts, antonyms, or sibling parts because embeddings sit nearby. | Verify lexical relation (`is-a`, `part-of`, `antonym`, `sibling`) and exact IDs. |
+| **Unversioned Ontology Drift** | Applying an older category definition to newer records. | Check ontology/policy version and date before pooling data. |
 
-1. **Instrumental Systems**: Non-conscious tools optimizing external objectives.  
-2. **Minimal Consciousness**: Persistent internal dynamics but no strategic reasoning.  
-3. **Experiential Learning**: Strategic intelligence capable of evaluating futures.  
-4. **Meta-Intelligence**: The capacity to redesign the intelligence itself.25
+---
 
-As AI systems are increasingly classified as "Electronic Agents" in legal frameworks (e.g., in Indonesia’s ITE Law), they are assigned rights, responsibilities, and liabilities.27 This illustrates the final step in the SSI concept-cartography layer: when a concept moves from a "fuzzy neighborhood" into a "governed category," it becomes a legal and social actor, subject to the same pressures of evidence and authority as any other member of the neighborhood.27
+## 15. Boundary Discipline: What Report D Owns vs. Later Reports
 
-## **Synthesis: Navigating the Semantic-Semiotic Landscape**
+| Concept | Report D Owns | Deepened In | Boundary Rule |
+|---|---|---|---|
+| **Category Definitions** | Prototypes, frames, governed boundaries | **Report E** (Evidentiary Warrant) | D defines *what qualifies as an X*; E evaluates *whether evidence proves this instance is an X*. |
+| **Frame & Script Defaults** | Background role/event expectations | **Report F** (Pragmatic Presupposition & Common Ground) | D owns cognitive schemas; F owns live conversational uptake and accommodation. |
+| **Cross-Domain Mapping** | Single-frame structure | **Report G** (Metaphor & Conceptual Blending) | D owns within-domain frames; G owns mapping structure across domains. |
+| **Institutional Categories** | Rule-governed membership criteria | **Report H** (Discourse, Power & Social Reality) | D owns boundary mechanics; H owns how institutional categories shape status and power. |
+| **Category Drift & Polysemy** | Ontology versioning & boundary shifts | **Report K** (Polysemy & Semantic Drift) | D owns schema governance; K owns lexical sense instability over time. |
 
-The fourth research report for the Semantic-Semiotic Intelligence canon has established that the move from signs and claims to conceptual neighborhoods is a transition from isolated data points to an integrated, navigable, and governable landscape. Meaning is clustered through prototypes and exemplars, scaffolded by frames and scripts, and organized through hierarchical and contrastive lexical relations. However, this internal cognitive map must be anchored by external category-governance to remain useful for reasoning in the real world.
+---
 
-Navigating this landscape requires an AI to manage the "fog" of semantic similarity through hybrid retrieval and boundary testing. It requires the system to respect the institutional boundaries of law and medicine, where membership is a matter of evidence rather than similarity. And finally, it requires the AI to recognize that the map itself is dynamic, necessitating a rigorous practice of ontology engineering and versioning to handle the inevitable drift of human knowledge. By mastering this layer of concept-cartography and category-governance, Semantic-Semiotic Intelligence achieves the stability and trust required for autonomous action at the enterprise and societal scale.
+## 16. Source Conflict and Debate Map
 
-#### **Works cited**
+- **Prototype vs. Exemplar vs. Theory-Theory:** Cognitive psychologists debate whether humans store averaged prototypes, raw exemplars, or causal mini-theories (*theory-theory*, Murphy & Medin 1985). **SSI Integration:** Treat all three as complementary lenses—prototypes for fast defaults, exemplars for precedent, causal theories for explaining *why* features co-occur.
+- **Ordinary Meaning vs. Statutory/Technical Stipulation:** Legal scholars debate when courts should enforce everyday usage versus technical definitions. **SSI Integration:** Never resolve this silently—surface the divergence between colloquial meaning and governing institutional definition whenever they conflict.
+- **Open-World Fuzzy Semantics vs. Closed-World Ontologies:** Natural language is inherently fuzzy; enterprise automation requires deterministic gates. **SSI Integration:** Keep exploratory understanding graded and frame-aware, and apply crisp versioned ontologies at decision and action boundaries (Report N).
 
-1. Ordinary Meaning and Plain Meaning - Virginia Law Review, accessed May 14, 2026, [https://virginialawreview.org/articles/ordinary-meaning-and-plain-meaning/](https://virginialawreview.org/articles/ordinary-meaning-and-plain-meaning/)  
-2. Testing Ordinary Meaning - Harvard Law Review, accessed May 14, 2026, [https://harvardlawreview.org/print/vol-134/testing-ordinary-meaning/](https://harvardlawreview.org/print/vol-134/testing-ordinary-meaning/)  
-3. Cognition and Categorization - Rice Computer Science, accessed May 14, 2026, [https://www.cs.rice.edu/~vo9/recognition/2016/slides/lecture07/CognitionAndCategorization.pdf](https://www.cs.rice.edu/~vo9/recognition/2016/slides/lecture07/CognitionAndCategorization.pdf)  
-4. Frame (artificial intelligence) - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Frame_(artificial_intelligence)](https://en.wikipedia.org/wiki/Frame_(artificial_intelligence))  
-5. Frame Semantics, accessed May 14, 2026, [https://www.flf.vu.lt/dokumentai/Gawron_new_frames_intro.pdf](https://www.flf.vu.lt/dokumentai/Gawron_new_frames_intro.pdf)  
-6. Bridging Text and Knowledge with Frames - Google Research, accessed May 14, 2026, [https://research.google.com/pubs/archive/43016.pdf](https://research.google.com/pubs/archive/43016.pdf)  
-7. Charles J. Fillmore | Computational Linguistics - MIT Press Direct, accessed May 14, 2026, [https://direct.mit.edu/coli/article/40/3/725/1472/Charles-J-Fillmore](https://direct.mit.edu/coli/article/40/3/725/1472/Charles-J-Fillmore)  
-8. Untitled, accessed May 14, 2026, [http://web.vu.lt/flf/g.judzentyte/files/2014/01/freimu-semantika.pdf](http://web.vu.lt/flf/g.judzentyte/files/2014/01/freimu-semantika.pdf)  
-9. 2.2 Lexical relations: synonymy, antonymy, hyponymy, and meronymy - Fiveable, accessed May 14, 2026, [https://fiveable.me/introduction-semantics-pragmatics/unit-2/lexical-relations-synonymy-antonymy-hyponymy-meronymy/study-guide/AoGPGe3OVV1wOIPF](https://fiveable.me/introduction-semantics-pragmatics/unit-2/lexical-relations-synonymy-antonymy-hyponymy-meronymy/study-guide/AoGPGe3OVV1wOIPF)  
-10. Lexical semantics - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Lexical_semantics](https://en.wikipedia.org/wiki/Lexical_semantics)  
-11. 6 Lexical and semantic relations - Cambridge University Press & Assessment, accessed May 14, 2026, [https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/502A933E8B05B7686DA6C4DB944E3A14/9780511780684c6_p108-132_CBO.pdf/lexical-and-semantic-relations.pdf](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/502A933E8B05B7686DA6C4DB944E3A14/9780511780684c6_p108-132_CBO.pdf/lexical-and-semantic-relations.pdf)  
-12. Lexical relations - Brandeis Users' Home Pages, accessed May 14, 2026, [https://people.brandeis.edu/~smalamud/ling130/lex_rel.pdf](https://people.brandeis.edu/~smalamud/ling130/lex_rel.pdf)  
-13. The Price of Meaning: Why Every Semantic Memory System Forgets - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2603.27116v1](https://arxiv.org/html/2603.27116v1)  
-14. Is Your LLM Really Mastering the Concept? A Multi-agent Benchmark - OpenReview, accessed May 14, 2026, [https://openreview.net/forum?id=WNHNfkulYA](https://openreview.net/forum?id=WNHNfkulYA)  
-15. 20 CFR § 416.913 - Categories of evidence. - Cornell Law School, accessed May 14, 2026, [https://www.law.cornell.edu/cfr/text/20/416.913](https://www.law.cornell.edu/cfr/text/20/416.913)  
-16. Is a hot dog a sandwich? The world may never know.: 2018-2019: Archive, accessed May 14, 2026, [https://iujur.iu.edu/features/archives/2018-2019/hot-dog.html](https://iujur.iu.edu/features/archives/2018-2019/hot-dog.html)  
-17. What is the Cube Rule of Food Identification Theory? - wikiHow, accessed May 14, 2026, [https://www.wikihow.com/Cube-Rule-of-Food](https://www.wikihow.com/Cube-Rule-of-Food)  
-18. Is a hot dog a sandwich? An extended meditation on the nature of America | Jeb Lund, accessed May 14, 2026, [https://www.theguardian.com/commentisfree/2014/jul/03/is-a-hot-dog-a-sandwich-nature-america](https://www.theguardian.com/commentisfree/2014/jul/03/is-a-hot-dog-a-sandwich-nature-america)  
-19. Words and Distinctions for the Common Good: Practical Reason in the Logic of Social Science - Chapter 1 - Imgix, accessed May 14, 2026, [https://pup-assets.imgix.net/onix/images/9780691247069/9780691247069.pdf?fm=pdf](https://pup-assets.imgix.net/onix/images/9780691247069/9780691247069.pdf?fm=pdf)  
-20. Extended Abstract Out of the Ordinary: Common Use Arguments in Legislative Classification, accessed May 14, 2026, [https://journals.lib.washington.edu/index.php/nasko/article/view/15881](https://journals.lib.washington.edu/index.php/nasko/article/view/15881)  
-21. Semantic drift evaluation in language and data-specific digital twin ..., accessed May 14, 2026, [https://orbilu.uni.lu/bitstream/10993/66954/1/_fgcs-drift-evaluation.pdf](https://orbilu.uni.lu/bitstream/10993/66954/1/_fgcs-drift-evaluation.pdf)  
-22. Ontology Engineering as the Semantic Operating System of the AI-First Enterprise | by Gaurav Agarwaal | Apr, 2026, accessed May 14, 2026, [https://gauravagg2016.medium.com/ontology-engineering-as-the-semantic-operating-system-of-the-ai-first-enterprise-e8db15bc0957](https://gauravagg2016.medium.com/ontology-engineering-as-the-semantic-operating-system-of-the-ai-first-enterprise-e8db15bc0957)  
-23. Context Graph vs. Ontology: Differences, Roles & Use Cases - Atlan, accessed May 14, 2026, [https://atlan.com/know/context-graph-vs-ontology/](https://atlan.com/know/context-graph-vs-ontology/)  
-24. Top 5 Tips for Managing and Versioning an Ontology - Enterprise Knowledge, accessed May 14, 2026, [https://enterprise-knowledge.com/top-5-tips-for-managing-and-versioning-an-ontology/](https://enterprise-knowledge.com/top-5-tips-for-managing-and-versioning-an-ontology/)  
-25. (PDF) Is AI Intelligent? Wrong Question? - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/398870396_Is_AI_Intelligent_Wrong_Question](https://www.researchgate.net/publication/398870396_Is_AI_Intelligent_Wrong_Question)  
-26. From intelligence to autopoiesis: rethinking artificial intelligence through systems theory, accessed May 14, 2026, [https://www.researchgate.net/publication/391863323_From_intelligence_to_autopoiesis_rethinking_artificial_intelligence_through_systems_theory](https://www.researchgate.net/publication/391863323_From_intelligence_to_autopoiesis_rethinking_artificial_intelligence_through_systems_theory)  
-27. AI Exploitation in Social-Media Against Public Figure: Indonesian Legal Perspectives, accessed May 14, 2026, [https://lenkasia.com/ejustice/article/download/9/2/64](https://lenkasia.com/ejustice/article/download/9/2/64)
+---
+
+## 17. Doctrine Capsule
+
+1. Everyday categories are graded neighborhoods with centers and fuzzy edges—never assume every member looks like the prototype.
+2. Communicate at the basic level by default; escalate or narrow only when the task earns it.
+3. Words evoke whole frames—track perspective shifts (`buy` vs. `sell`) and hidden participants.
+4. Script defaults (*null instantiations*) are plausible hypotheses, never observed evidence.
+5. Embedding proximity is not conceptual identity; distinguish `is-a`, `part-of`, `opposite-of`, and `near-synonym`.
+6. When an institutional authority governs a category (law, medicine, finance, specs), its rules override folk prototypes.
+7. Always name the active governance plane before adjudicating a contested boundary.
+8. Version formal categories and ontologies explicitly—untracked drift turns yesterday's clean schema into today's silent bug.
+
+---
+
+## 18. What Report D Gives the Canon
+
+Report D supplies the canon's **concept-cartography and category-governance layer**. It connects structured claims (Report C) to navigable conceptual neighborhoods (prototypes, basic-level cuts, exemplars, frames, scripts, and semantic fields) while equipping assistants to defend conceptual boundaries against vector interference, prototype overreach, governance-plane collisions, and ontology drift.
+
+---
+
+## Primary Anchor Bibliography
+
+- Aristotle. *Categories* (trans. J. L. Ackrill, 1963). Oxford University Press.
+- Wittgenstein, L. (1953). *Philosophical Investigations*. Blackwell.
+- Rosch, E. (1975). "Cognitive Representations of Semantic Categories." *Journal of Experimental Psychology: General*, 104(3), 192–233; and (1978). "Principles of Categorization." In E. Rosch & B. B. Lloyd (Eds.), *Cognition and Categorization*. Erlbaum.
+- Medin, D. L., & Schaffer, M. M. (1978). "Context Theory of Classification Learning." *Psychological Review*, 85(3), 207–238.
+- Nosofsky, R. M. (1986). "Attention, Similarity, and the Identification–Categorization Relationship." *Journal of Experimental Psychology: General*, 115(1), 39–57.
+- Murphy, G. L., & Medin, D. L. (1985). "The Role of Theories in Conceptual Coherence." *Psychological Review*, 92(3), 289–316.
+- Fillmore, C. J. (1982). "Frame Semantics." In *Linguistics in the Morning Calm* (pp. 111–137). Hanshin; and Ruppenhofer, J., et al. (2016). *FrameNet II: Extended Theory and Practice*. ICSI Berkeley.
+- Schank, R. C., & Abelson, R. P. (1977). *Scripts, Plans, Goals, and Understanding*. Erlbaum.
+- Minsky, M. (1975). "A Framework for Representing Knowledge." In P. H. Winston (Ed.), *The Psychology of Computer Vision*. McGraw-Hill.
+- Cruse, D. A. (1986). *Lexical Semantics*. Cambridge University Press.
+- Cruse, D. A. (2011). *Meaning in Language: An Introduction to Semantics and Pragmatics* (3rd ed.). Oxford University Press.
+- Miller, G. A. (1995). "WordNet: A Lexical Database for English." *Communications of the ACM*, 38(11), 39–41.
+- Gruber, T. R. (1993). "A Translation Approach to Portable Ontology Specifications." *Knowledge Acquisition*, 5(2), 199–220.
+- U.S. Social Security Administration. *20 CFR § 416.913 — Categories of Evidence*.
+- New York State Department of Taxation and Finance. *Tax Bulletin ST-835 (TB-ST-835): Sandwiches*.
+- Preston-Werner, T. *Semantic Versioning 2.0.0* (`semver.org`).
 
 ---
 
 # E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action
 
-This report closes Volume I of the Semantic-Semiotic Intelligence (SSI) canon. Reports A–D built the meaning-machine: representation, signs, linguistic structure, and conceptual organization. Report E evaluates whether those meanings are actually grounded, warranted, scoped, sourced, and reliable enough to guide belief or action.
+## 1. Abstract
 
-**Thesis**: Epistemic validity is the disciplined evaluation of the relation between a claim, its referent, its truth conditions, its evidence, its source, its grounding path, and the confidence warranted by that relation. Semantic intelligence becomes trustworthy when it can distinguish meaning from truth, citation from support, source statement from settled fact, retrieval from grounding, plausibility from warrant, and confidence from certainty.
-
-The report orbits one central question: **What does this expression or source claim, what would make it true, what grounds it, who says so, by what method, under what scope, and with what warranted confidence may it be used?**
-
-## **1. The Epistemic Ontology**
-
-To prevent semantic wobble in later reports, the following primitives are established as the canonical vocabulary of warrant:
-
-| Primitive | Definition |
-| :---- | :---- |
-| Claim | A specific assertive act putting forward a proposition as true.1 |
-| Referent | The object, state, or entity in reality to which a term or claim "hooks".3 |
-| Proposition | The abstract meaning or content capable of being true or false.5 |
-| Truth Condition | The specific state of the world required for a proposition to be true.5 |
-| Evidence | Information (data, testimony, records) used to support a claim.8 |
-| Source | The entity (witness, researcher, sensor) providing the evidence.10 |
-| Source Relation | The proximity, competence, and incentive structure of a source.10 |
-| Grounding Path | The traceable chain of justification from claim to referent.13 |
-| Warrant | The degree of positive epistemic status or justification possessed by a claim.1 |
-| Defeater | Information that cancels or downgrades a claim's justification.1 |
-| Confidence | An internal rating of the strength of the evidence and logic.16 |
-| Uncertainty | The recognized gap between current warrant and certainty.12 |
-| Permissible Use | The bounded domain where a claim may legitimately guide action.19 |
-
-## **2. Reference Theory and Truth Conditions**
-
-Meaning begins with the referential hook. Proper names (e.g., Barack Obama) serve as rigid designators, while descriptions pick out referents by their properties.3 Indexicals (I, here, now) shift reference based on context.22 Without map/territory discipline and context-awareness, RAG systems often suffer from indexical collapse—treating a statement like "the policy was updated yesterday" as a permanent truth.24
-
-Truth-conditional and model-theoretic semantics clarify that to understand a claim is to know what world-state would satisfy it.6 A proposition is satisfied within a model (e.g., a simulation or an AI's internal representation), but it only attains epistemic validity when grounded in the world-state it purports to describe.6
-
-## **3. Grounding Modes and Evidence Ecology**
-
-Grounding converts meaning into warranted belief. The canon recognizes eleven primary modes:
-
-* **Perceptual**: Direct sensory observation; vulnerable to "barn facade" scenarios.1  
-* **Measurement**: Quantitative data from sensors; requires construct validity and operationalization.28  
-* **Documentary**: Persistence in records; depends on provenance and metadata.19  
-* **Testimonial**: Reliance on others' reports; requires evaluating the source's reliability and ability to deceive.10  
-* **Institutional**: Warrant derived from authoritative bodies (e.g., WHO, courts).30  
-* **Legal**: Defined by specific standards of proof (e.g., preponderance of evidence).32  
-* **Statistical**: Aggregated data patterns; prone to inflating association into causation.34  
-* **Causal**: Established mechanisms (e.g., randomized controlled trials).13  
-* **Computational/Model-based**: Outputs from algorithms; must be distinguished from direct observation.36  
-* **Operational**: Verification of system performance against specifications.37  
-* **Social-Recognition**: Common ground established via communal norms or shared history.39
-
-### **Evidence Ecology**
-
-There is no universal hierarchy. Clinical trials (Level 1) ground medical efficacy 41, while statutes and court rulings ground legal claims.32 Software traces and formal proofs (EAL7) ground security claims.42 Expert opinion (Level 5) is useful for rare cases but remains the weakest grounding for empirical facts.41
-
-## **4. Claim-Type / Warrant-Standard Matrix**
-
-| Claim Type | Appropriate Evidence Standard | Common Overclaim | Posture |
-| :---- | :---- | :---- | :---- |
-| Empirical | Measurement/Observation | "Fact" based on single anecdote | Demand replication 35 |
-| Causal | Level 1 RCT / Meta-analysis | "Causes" based on association | Mark as association 34 |
-| Legal | Statute / Binding Precedent | Allegation as settled truth | Attribute to source 32 |
-| Medical | Peer-reviewed systematic review | Generalizing from case report | Note scope limits 41 |
-| Software | Formal proof / V&V artifacts | "Secure" based on unit test | Identify test gaps 37 |
-| Forecast | Model-based probabilistic data | "Will happen" (certainty) | Use WEP terms 16 |
-| Evaluative | Expert consensus (Level 4) | Opinion as empirical finding | Label as judgment 43 |
-
-## **5. Source Relation and the Citation Support Test**
-
-A source’s proximity to the referent (primary vs. secondary) and its incentive structure (advocate vs. neutral regulator) determine warrant.10 Expert status in one domain (e.g., physics) does not grant warrant in another (e.g., policy).12
-
-**The Citation Support Test**:
-
-1. **Same Proposition?** Does the source actually state the claim? 9  
-2. **Same Scope?** Does the source support the claim for the same population/time? 36  
-3. **Same Modality?** Does the source say "will" or just "may"? 12  
-4. **Same Boundary?** Does the source use the same category definitions? 45
-
-## **6. RAG-Ready Artifacts for the Omnibus**
-
-### **Claim-Warrant Record (CWR)**
-
-A structured log for chaque critical claim: | | [Grounding Mode] | | | [Confidence] | [Permissible Use].
-
-### **RAG Answer-Support Taxonomy**
-
-Used to classify retrieved context relative to a generated answer:
-
-* **Direct Support**: Citation explicitly confirms the claim.30  
-* **Inferential Support**: Claim is logically implied by the citation.8  
-* **Weak Support**: Citation discusses the topic but does not ground the claim.28  
-* **No Support**: Citation is irrelevant to the specific claim.9  
-* **Contradicted**: Citation denies the claim.1  
-* **Attribution Stripped**: Claim is correct but lacks the required pointer to a source.24
-
-### **Defeater Scan**
-
-A mandatory check for rebutting defeaters (reasons to believe not-p) and undercutting defeaters (reasons to doubt the connection between evidence and claim).15
-
-## **7. Failure Modes and Repair Moves**
-
-| Failure Mode | Description | Repair Move |
-| :---- | :---- | :---- |
-| Citation-Support Mismatch | Citation is topically relevant but doesn't support the answer 9 | Narrow the claim to match the citation |
-| Attribution Stripping | Presenting an expert opinion as an objective fact 24 | Re-insert attribution: "According to X..." |
-| Authority Laundering | Hiding a biased source behind a neutral-sounding AI 51 | Reveal the source's name and incentives |
-| Fake Precision | Using numbers (91% certain) for qualitative warrant 1 | Revert to WEP: "Highly Likely" 18 |
-| Retrieval as Grounding | Mistaking "I found a document" for "The claim is true" 36 | Mark as "retrieved claim" |
-| Association to Causation | Inflating an observed link into a causal law 13 | Downgrade to "associated with" |
-| Stale Source | Using a superseded policy or outdated measurement 8 | Check dating discipline (Report A) |
-
-## **8. Before and After: Epistemically Disciplined Behavior**
-
-* **Scenario: Stale Policy**  
-  * *Naive*: "The company policy is to provide 20 days of vacation."  
-  * *Disciplined*: "The 2022 Employee Handbook states 20 days, but this source is stale. According to a 2024 HR memo, the policy has been updated to 25 days. Confidence: High."  
-* **Scenario: Association vs. Causation**  
-  * *Naive*: "Studies prove that eating apples causes weight loss."  
-  * *Disciplined*: "Observational studies show a statistical association between apple consumption and weight loss. However, these studies do not establish causation. Confidence: Moderate."  
-* **Scenario: Authority for Definitions**  
-  * *Naive*: "The law says fraud is common in this industry."  
-  * *Disciplined*: "The statute provides the legal definition of fraud. While an industry report claims fraud is common, the statute itself is authoritative for definitions, not for empirical frequency. Confidence: Low."
-
-## **What Report E Gives the Canon**
-
-Report E turns Volume I from a theory of meaning into a disciplined architecture for warranted semantic action. It ensures that semantic intelligence can say:
-
-* "This source states the claim, but does not prove it."  
-* "The evidence supports a narrower claim."  
-* "This is an attributed allegation, not an established fact."  
-* "The retrieved chunk is topically relevant but not claim-supportive."
-
-By integrating Reports A–D, Report E provides the **Warrant Discipline** necessary to prevent meaning-machines from becoming misinformation-machines. Volume I is now complete.
-
-#### **Works cited**
-
-1. Defeaters in Epistemology | Internet Encyclopedia of Philosophy, accessed May 14, 2026, [https://iep.utm.edu/defeaters-in-epistemology/](https://iep.utm.edu/defeaters-in-epistemology/)  
-2. Gettier problem - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Gettier_problem](https://en.wikipedia.org/wiki/Gettier_problem)  
-3. Reference (Stanford Encyclopedia of Philosophy), accessed May 14, 2026, [https://plato.stanford.edu/entries/reference/](https://plato.stanford.edu/entries/reference/)  
-4. Reference (Stanford Encyclopedia of Philosophy/Fall 2018 Edition), accessed May 14, 2026, [https://plato.stanford.edu/archives/fall2018/entries/reference/](https://plato.stanford.edu/archives/fall2018/entries/reference/)  
-5. Truth-conditional semantics - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Truth-conditional_semantics](https://en.wikipedia.org/wiki/Truth-conditional_semantics)  
-6. 7. Model-theoretic semantics | Request PDF - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/331226825_7_Model-theoretic_semantics](https://www.researchgate.net/publication/331226825_7_Model-theoretic_semantics)  
-7. Carston: Truth-conditional semantics - John Benjamins Publishing Company, accessed May 14, 2026, [https://benjamins.com/online/hop/articles/tru1](https://benjamins.com/online/hop/articles/tru1)  
-8. Evaluating Answer Quality in RAG Systems: Precision, Recall, and Faithfulness - Cobbai, accessed May 14, 2026, [https://cobbai.com/blog/evaluate-rag-answers](https://cobbai.com/blog/evaluate-rag-answers)  
-9. RAG evaluation metrics: How to evaluate your RAG pipeline with Braintrust - Articles, accessed May 14, 2026, [https://www.braintrust.dev/articles/rag-evaluation-metrics](https://www.braintrust.dev/articles/rag-evaluation-metrics)  
-10. Epistemology of Testimony | Internet Encyclopedia of Philosophy, accessed May 14, 2026, [https://iep.utm.edu/ep-testi/](https://iep.utm.edu/ep-testi/)  
-11. Impacts of Adversarial Use of Generative AI on Homeland Security, accessed May 14, 2026, [https://www.dhs.gov/sites/default/files/2025-01/25_0110_st_impacts_of_adversarial_generative_aI_on_homeland_security_0.pdf](https://www.dhs.gov/sites/default/files/2025-01/25_0110_st_impacts_of_adversarial_generative_aI_on_homeland_security_0.pdf)  
-12. Words of Estimative Probability, Analytic Confidences, and Structured Analytic Techniques, accessed May 14, 2026, [https://www.cisecurity.org/ms-isac/services/words-of-estimative-probability-analytic-confidences-and-structured-analytic-techniques](https://www.cisecurity.org/ms-isac/services/words-of-estimative-probability-analytic-confidences-and-structured-analytic-techniques)  
-13. RAG Evaluation in Practice: Faithfulness, Context Recall & Answer Relevancy - Kinde, accessed May 14, 2026, [https://kinde.com/learn/ai-for-software-engineering/best-practice/rag-evaluation-in-practice-faithfulness-context-recall-answer-relevancy/](https://kinde.com/learn/ai-for-software-engineering/best-practice/rag-evaluation-in-practice-faithfulness-context-recall-answer-relevancy/)  
-14. A complete guide to RAG evaluation: metrics, testing and best practices - Evidently AI, accessed May 14, 2026, [https://www.evidentlyai.com/llm-guide/rag-evaluation](https://www.evidentlyai.com/llm-guide/rag-evaluation)  
-15. Defeasible reasoning with variable degrees of justification - John Horty, accessed May 14, 2026, [http://www.horty.umiacs.io/courses/readings/pollock-2001-var-deg-just.pdf](http://www.horty.umiacs.io/courses/readings/pollock-2001-var-deg-just.pdf)  
-16. Words of estimative probability - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Words_of_estimative_probability](https://en.wikipedia.org/wiki/Words_of_estimative_probability)  
-17. Analytic Standards - ODNI, accessed May 14, 2026, [https://www.dni.gov/files/documents/ICD/ICD-203.pdf](https://www.dni.gov/files/documents/ICD/ICD-203.pdf)  
-18. The Generative AI Paradox: GenAI and the Erosion of Trust, the Corrosion of Information Verification, and the Demise of Truth - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.00306v1](https://arxiv.org/html/2601.00306v1)  
-19. What is ISO 27001 Labelling of Information? - High Table, accessed May 14, 2026, [https://hightable.io/iso-27001-glossary-of-terms/labelling-of-information/](https://hightable.io/iso-27001-glossary-of-terms/labelling-of-information/)  
-20. ISO 27001 Data Labeling Guidelines - Cycore Secure, accessed May 14, 2026, [https://www.cycoresecure.com/blogs/iso-27001-data-labeling-guidelines](https://www.cycoresecure.com/blogs/iso-27001-data-labeling-guidelines)  
-21. Grounding Theory in Digital Data: A Methodological Approach for a Reflective Procedural Framework - Cultural Analytics, accessed May 14, 2026, [https://culturalanalytics.org/article/1296/galley/664/download/](https://culturalanalytics.org/article/1296/galley/664/download/)  
-22. Indexicals - Stanford Encyclopedia of Philosophy, accessed May 14, 2026, [https://plato.stanford.edu/entries/indexicals/](https://plato.stanford.edu/entries/indexicals/)  
-23. Demonstratives and Indexicals | Internet Encyclopedia of Philosophy, accessed May 14, 2026, [https://iep.utm.edu/demonstratives-and-indexicals/](https://iep.utm.edu/demonstratives-and-indexicals/)  
-24. Detecting Hallucinations in Retrieval-Augmented Generation via Semantic-level Internal Reasoning Graph - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.03052v1](https://arxiv.org/html/2601.03052v1)  
-25. Truth-Conditional Semantics Overview | PDF - Scribd, accessed May 14, 2026, [https://www.scribd.com/document/948022332/Truth-Conditional-Theory](https://www.scribd.com/document/948022332/Truth-Conditional-Theory)  
-26. Formal Methods - Electrical and Computer Engineering, accessed May 14, 2026, [https://users.ece.cmu.edu/~koopman/des_s99/formal_methods/](https://users.ece.cmu.edu/~koopman/des_s99/formal_methods/)  
-27. Computational Grounded Cognition: a new alliance between grounded cognition and computational modeling - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC3551279/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3551279/)  
-28. Types of Measurement Validity - Research Methods Knowledge Base - Conjointly, accessed May 14, 2026, [https://conjointly.com/kb/measurement-validity-types/](https://conjointly.com/kb/measurement-validity-types/)  
-29. Chapter 3 Operational Definitions & Measurement | Research Methods Course Pack, accessed May 14, 2026, [https://www.davidschuster.info/books/methods/operational-definitions-measurement.html](https://www.davidschuster.info/books/methods/operational-definitions-measurement.html)  
-30. RAG Evaluation Metrics: Assessing Answer Relevancy, Faithfulness, Contextual Relevancy, And More - Confident AI, accessed May 14, 2026, [https://www.confident-ai.com/blog/rag-evaluation-metrics-answer-relevancy-faithfulness-and-more](https://www.confident-ai.com/blog/rag-evaluation-metrics-answer-relevancy-faithfulness-and-more)  
-31. “Indirect” Information: The Debate on Testimony in Social Epistemology and Its Role in the Game of “Giving and Asking for Reasons” - MDPI, accessed May 14, 2026, [https://www.mdpi.com/2078-2489/10/3/101](https://www.mdpi.com/2078-2489/10/3/101)  
-32. Understanding Legal Standards of Proof - Nolo, accessed May 14, 2026, [https://www.nolo.com/legal-encyclopedia/legal-standards-proof.html](https://www.nolo.com/legal-encyclopedia/legal-standards-proof.html)  
-33. Legal vs. Quantified Definitions of Standards of Proof - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/226790981_Legal_vs_Quantified_Definitions_of_Standards_of_Proof](https://www.researchgate.net/publication/226790981_Legal_vs_Quantified_Definitions_of_Standards_of_Proof)  
-34. What Should I Cite? A RAG Benchmark for Academic Citation Prediction - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.14949v2](https://arxiv.org/html/2601.14949v2)  
-35. Levels of Scientific Evidence Guide - Michigan OPEN, accessed May 14, 2026, [https://michigan-open.org/resource/levels-of-scientific-evidence-guide/](https://michigan-open.org/resource/levels-of-scientific-evidence-guide/)  
-36. Facet-Level Tracing of Evidence Uncertainty and Hallucination in RAG - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2604.09174v1](https://arxiv.org/html/2604.09174v1)  
-37. Software verification and validation - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Software_verification_and_validation](https://en.wikipedia.org/wiki/Software_verification_and_validation)  
-38. Software Testing Methodologies Guide: A High-Level Overview - Parasoft, accessed May 14, 2026, [https://www.parasoft.com/blog/software-testing-methodologies-guide-a-high-level-overview/](https://www.parasoft.com/blog/software-testing-methodologies-guide-a-high-level-overview/)  
-39. Social Epistemology - Stanford Encyclopedia of Philosophy, accessed May 14, 2026, [https://plato.stanford.edu/entries/epistemology-social/](https://plato.stanford.edu/entries/epistemology-social/)  
-40. Computational Grounding: An Overview of Common Ground Applications in Conversational Agents - OpenEdition Journals, accessed May 14, 2026, [https://journals.openedition.org/ijcol/890](https://journals.openedition.org/ijcol/890)  
-41. Understanding the Levels of Evidence in Medical Research - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC12064251/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12064251/)  
-42. Formal verification - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Formal_verification](https://en.wikipedia.org/wiki/Formal_verification)  
-43. R25-1161 The Hierarchy of Health Research Evidence, accessed May 14, 2026, [https://content.leg.colorado.gov/sites/default/files/r25-1161-the-hierarchy-of-health-research-evidence-accessible.pdf](https://content.leg.colorado.gov/sites/default/files/r25-1161-the-hierarchy-of-health-research-evidence-accessible.pdf)  
-44. Benchmarking LLM Faithfulness in RAG with Evolving Leaderboards - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2505.04847v2](https://arxiv.org/html/2505.04847v2)  
-45. Prediction Laundering: The Illusion of Neutrality, Transparency, and Governance in Polymarket - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2602.05181v1](https://arxiv.org/html/2602.05181v1)  
-46. Benchmarking LLM Hallucinations : r/datascience - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/datascience/comments/1sy6tzq/benchmarking_llm_hallucinations/](https://www.reddit.com/r/datascience/comments/1sy6tzq/benchmarking_llm_hallucinations/)  
-47. [2603.10143] Reason and Verify: A Framework for Faithful Retrieval-Augmented Generation, accessed May 14, 2026, [https://arxiv.org/abs/2603.10143](https://arxiv.org/abs/2603.10143)  
-48. Grounding for a Computational Model of Place - MIT Media Lab, accessed May 14, 2026, [https://www.media.mit.edu/publications/grounding-for-a-computational-model-of-place/](https://www.media.mit.edu/publications/grounding-for-a-computational-model-of-place/)  
-49. The Evolution of Defeaters: A Taxonomy - ScholarWorks@UARK, accessed May 14, 2026, [https://scholarworks.uark.edu/cgi/viewcontent.cgi?article=5871&context=etd](https://scholarworks.uark.edu/cgi/viewcontent.cgi?article=5871&context=etd)  
-50. Evaluating Faithfulness in Agentic RAG Systems for e-Governance Applications Using LLM-Based Judging Frameworks - MDPI, accessed May 14, 2026, [https://www.mdpi.com/2504-2289/9/12/309](https://www.mdpi.com/2504-2289/9/12/309)  
-51. Laundering AI Authority with Adversarial Examples - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2605.04261v1](https://arxiv.org/html/2605.04261v1)  
-52. Formal verification of software, as the article acknowledges, relies heavily on ... - Hacker News, accessed May 14, 2026, [https://news.ycombinator.com/item?id=42656639](https://news.ycombinator.com/item?id=42656639)  
-53. RAG Evaluation Metrics: Answer Relevancy, Faithfulness, and Real-World Accuracy, accessed May 14, 2026, [https://deepchecks.com/rag-evaluation-metrics-answer-relevancy-faithfulness-accuracy/](https://deepchecks.com/rag-evaluation-metrics-answer-relevancy-faithfulness-accuracy/)
+Report E closes Volume I of the Semantic-Semiotic Intelligence (SSI) canon. Reports A–D built the meaning-machine: representation discipline, sign-relations, compositional claim structure, and conceptual neighborhoods. Report E supplies the **warrant architecture** that determines whether a well-formed meaning is actually grounded, sourced, defeater-checked, calibrated, and reliable enough to license belief or action.
 
 ---
 
+## 2. Inherited Foundations from Reports A–D
+
+- **From Report A:** Every claim is a partial, dated map; never confuse a proxy or summary with external territory.
+- **From Report B:** A citation is an indexical pointer whose operational validity requires checking the target object, not merely displaying a bracketed symbol.
+- **From Report C:** Claims arrive with polarity, modality, scope, conditional guards, and source attribution intact—warrant evaluation operates on that exact structured claim, never a flattened keyword topic.
+- **From Report D:** Categories sit on specific governance planes; what counts as qualifying evidence depends on the governing institutional or scientific standard.
+
+---
+
+## 3. Foundational Thesis and Governing Question
+
+**Thesis:** Epistemic validity is the disciplined evaluation of the relation among a claim, its referent, its truth conditions, its evidence, its source relation, its grounding path, potential defeaters, and the confidence and action warranted by that relation. Semantic intelligence becomes trustworthy when it keeps six pairs cleanly separated:
+
+1. **Meaning vs. Truth** (a clear proposition can still be false)
+2. **Citation vs. Support** (a linked document can fail to entail the claim)
+3. **Source Statement vs. Settled Fact** (`"X says P"` ≠ `"P"`)
+4. **Retrieval vs. Grounding** (`"found in top-k"` ≠ `"verified in reality"`)
+5. **Plausibility vs. Warrant** (fluent coherence is not evidence)
+6. **Confidence vs. Certainty** (calibrated probability ≠ proof)
+
+**Governing Question:** *What does this expression claim, what world-state would make it true, what grounds it, who says so, by what method, under what scope and date, what could defeat it, and with what warranted confidence may it guide action?*
+
+---
+
+## 4. The Epistemic Ontology
+
+| Primitive | SSI Definition | Operational Distinction |
+|---|---|---|
+| **Claim** | An assertive act putting forward a structured proposition as true under a scope and modality. | Distinct from the bare proposition (unasserted content). |
+| **Referent** | The specific external entity, event, or state to which a term or claim hooks. | Must be indexed and dated; fails when a term is empty or shifted. |
+| **Proposition** | Truth-evaluable logical content abstracted from wording. | Can be understood without knowing whether it is true. |
+| **Truth Condition** | The exact state of the world required for a proposition to hold. | Tells the assistant *what would have to be checked* to verify the claim. |
+| **Evidence** | Observations, measurements, records, proofs, or testimony bearing on truth conditions. | Must be probative of the specific claim, not merely topically adjacent. |
+| **Source** | The agent, instrument, institution, or record supplying the evidence. | Never treat an unnamed or laundered source as neutral ground truth. |
+| **Source Relation** | Proximity (primary vs. secondary), competence, method, and incentive structure of the source. | Domain authority does not transfer blindly across fields. |
+| **Grounding Path** | Traceable chain linking a claim through evidence and provenance back to its referent. | Broken links downgrade warrant regardless of surface fluency. |
+| **Warrant** | Degree of positive epistemic justification supporting a claim relative to a domain standard. | Warrant is graded and defeasible, not binary decoration. |
+| **Defeater** | Counter-evidence (*rebutting*) or reliability-undermining information (*undercutting*) that cancels or lowers warrant. | Active warrant requires checking for defeaters, not just collecting confirming hits. |
+| **Confidence** | Calibrated assessment of how strongly current evidence and logic support the claim (distinct from event probability). | Expressed via structured bands (e.g., Low / Moderate / High), never fake decimal precision. |
+| **Uncertainty** | Explicit boundary of what remains unknown, unmeasured, or contested. | Must remain visible in the output rather than smoothed over. |
+| **Permissible Use** | Bounded scope of decisions or actions a claim's warrant legitimately licenses. | A low-warrant lead can motivate inquiry; it cannot authorize irreversible execution. |
+
+---
+
+## 5. Reference Theory, Indexicals, and Truth Conditions
+
+Grounding begins with the referential hook:
+
+- **Proper Names & Rigid Designators (Saul Kripke):** A proper name tracks the same individual across counterfactual contexts through a historical-causal naming chain rather than a fragile checklist of descriptions.
+- **Definite Descriptions:** Pick out referents via properties (*"the current CFO"*), so their referent shifts across time and organizations.
+- **Indexicals (David Kaplan):** Words like *I, here, now, yesterday, this policy* combine a stable **character** (context rule) with a shifting **content** (actual referent in a specific context). Stripping metadata in RAG causes **indexical collapse**—treating *"updated yesterday"* in a 2023 memo as if it meant today (deepened in Report F).
+- **Model Satisfaction vs. World Grounding (Tarski):** Knowing a proposition's truth conditions tells you what world-state satisfies it inside a formal or mental model; epistemic validity requires verifying that the *actual target territory* satisfies those conditions.
+
+---
+
+## 6. Grounding Modes and Domain-Relative Evidence Ecology
+
+### Eleven Primary Grounding Modes
+
+1. **Perceptual / Observational:** Direct sensory or visual inspection; vulnerable to local deception or look-alike environments—classic **fake-barn scenarios** (Alvin Goldman), where a belief happens to be true by luck in a region full of facades, defeating reliability.
+2. **Measurement / Instrumental:** Quantitative readings from calibrated instruments or telemetry; requires construct validity, calibration, and error bounds.
+3. **Documentary / Archival:** Persistent records, logs, and signed artifacts; depends on provenance, chain of custody, and tamper integrity.
+4. **Testimonial:** Reliance on human or organizational reports; governed by source proximity, competence, track record, and incentives.
+5. **Institutional / Authoritative:** Warrant conferred by recognized rule-making bodies (statutes, courts, standards bodies) *strictly within their jurisdiction*.
+6. **Legal / Evidentiary Proof:** Structured burdens of proof (*preponderance of evidence*, *clear and convincing*, *beyond a reasonable doubt*) governed by admissibility rules.
+7. **Statistical:** Aggregated patterns across samples; grounds correlation, base rates, and uncertainty intervals, but cannot establish causation without identification design.
+8. **Causal / Experimental:** Randomized controlled trials, natural experiments, or verified physical mechanisms establishing counterfactual intervention effects.
+9. **Computational / Formal:** Deductive proofs, type checks, static analysis, and verified execution traces; distinguishes formal verification from empirical simulation outputs.
+10. **Operational / Runtime Verification:** Observed live behavior against concrete specifications and boundary checks (passing real execution tests, not mocked theater).
+11. **Social-Recognition / Conventional:** Grounded in verified community uptake or shared convention (valid for institutional/cultural facts like *"this gesture is offensive here"*, not for physical laws).
+
+### Evidence Ecology Is Domain-Relative
+There is no single universal ladder of evidence across all disciplines. In clinical medicine (Oxford CEBM Levels 1–5), **Level 1** (systematic reviews of RCTs) outranks **Level 2–3** (cohort and case-control studies), **Level 4** (case series), and **Level 5** (mechanism-based reasoning and expert opinion). In law, binding statute and controlling precedent outrank academic opinion polls. In software security, formal verification, reproducible exploit tests, and audited runtime traces outrank marketing certifications. Match the warrant standard to the claim's domain.
+
+---
+
+## 7. Claim-Type / Warrant-Standard Matrix
+
+| Claim Type | Appropriate Grounding Standard | Classic Overclaim | SSI Posture |
+|---|---|---|---|
+| **Empirical Observation** | Calibrated measurement, reproducible logs, or primary observation | Calling one anecdote a settled general fact | Demand scope, sample, and replication. |
+| **Causal Claim** | RCT, quasi-experimental identification, or verified mechanism | Upgrading observational correlation into *"causes"* | Downgrade to *"associated with"* until causal design is verified. |
+| **Legal / Regulatory** | Controlling statute, regulation, or binding precedent (dated) | Presenting an allegation, blog summary, or repealed rule as law | Attribute, date, and verify jurisdiction and effective status. |
+| **Clinical / Medical** | Peer-reviewed systematic review (Level 1) or current clinical guideline | Generalizing from a case report or preprint | State evidence level, population scope, and clinical caveats. |
+| **Software / Security** | Executed verification suite, runtime trace, or formal proof | Claiming *"verified"* or *"secure"* from a mock or unit check | Name exact tested boundaries and unexamined gaps. |
+| **Forecast / Risk** | Calibrated probabilistic model + explicit assumptions + base rates | Asserting *"will happen"* without uncertainty bounds | Separate event probability (WEP) from analytic confidence. |
+| **Evaluative / Normative** | Explicit criteria, stakeholder values, and transparent trade-offs | Disguising value judgment as empirical fact | Label explicitly as evaluative judgment and state the rubric. |
+
+---
+
+## 8. Source Relation and the Citation Support Test
+
+A citation earns warrant only after passing both a **Source Relation Audit** (primary vs. secondary proximity, domain competence, and incentive/conflict-of-interest check) and the four-part **Citation Support Test**:
+
+1. **Same Proposition?** Does the cited span actually state or logically entail the exact claim being made (not merely mention the same keywords)?
+2. **Same Scope?** Does the source cover the same population, jurisdiction, system version, and timeframe?
+3. **Same Modality & Polarity?** Does the source match the claim's certainty (`may` vs. `will`), obligation (`should` vs. `must`), and negation?
+4. **Same Category Boundaries?** Does the source define key terms under the same governance plane (Report D)?
+
+If any of the four checks fails, the citation is **non-supporting**—narrow the claim, re-attribute it, or drop the citation.
+
+---
+
+## 9. Defeaters and Calibrated Confidence (WEP vs. Analytic Confidence)
+
+### Pollock's Defeater Discipline (Mandatory Defeater Scan)
+Before finalizing a high-stakes claim, actively check for two classes of defeaters (John Pollock, 1987):
+- **Rebutting Defeaters:** Direct evidence that `¬P` (a newer policy contradicts the older one; a failed test disproves the claim).
+- **Undercutting Defeaters:** Evidence that breaks the link between evidence and claim without directly proving `¬P` (an uncalibrated sensor, a paid promotional source, a retracted paper, an out-of-distribution sample, or a broken RAG retrieval index).
+
+### Words of Estimative Probability (WEP) vs. Analytic Confidence
+Following intelligence-analysis standards (Sherman Kent; ODNI ICD 203), never conflate **how likely an event is** with **how solid your evidence base is**—and avoid **fake precision** (quoting `"91.4% sure"` for qualitative synthesis):
+
+| Event Likelihood (WEP Band) | Approximate Meaning | Analytic Confidence Level | Meaning of Evidence Base |
+|---|---|---|---|
+| **Almost Certain / Remote** | Overwhelmingly likely (~95%+) / Negligible (<5%) | **High Confidence** | Corroborated, high-quality primary sources; low susceptibility to reversal. |
+| **Very Likely / Very Unlikely** | Strong balance of probability (~80–95% / 5–20%) | **Moderate Confidence** | Credible, plausible evidence with gaps, single-source limits, or mild ambiguity. |
+| **Likely / Unlikely** | More likely than not (~55–80% / 20–45%) | **Low Confidence** | Fragmentary, indirect, stale, or contested sources; high revision risk. |
+| **Roughly Even Chance** | Balanced uncertainty (~45–55%) | **Unwarranted / Insufficient** | No reliable grounding path; suspend assertion and request verification. |
+
+*Example:* An assistant can have **High Confidence** (solid actuarial data) that an event is **Unlikely** (10% chance), or **Low Confidence** (one unverified rumor) in a claim predicting a **Very Likely** outcome.
+
+---
+
+## 10. RAG-Ready Artifacts
+
+### Claim-Warrant Record (`E-CWR`)
+
+Structured verification schema for any consequential claim:
+
+| Field | Format / Values | Example |
+|---|---|---|
+| `claim` | Normalized proposition with polarity & modality (from Report C) | *"Annual vacation entitlement is 25 days for US full-time staff."* |
+| `referent` | Indexed entity/policy/state | `Policy: ACME_US_PTO` |
+| `source_and_relation` | Source ID + proximity/authority/incentive | `HR_Memo_2024-09 (Primary, Institutional Owner)` |
+| `grounding_mode` | One or more of the 11 modes | `Documentary + Institutional` |
+| `scope_and_date` | Population, jurisdiction, effective window | `US full-time employees; effective 2024-10-01` |
+| `defeater_check` | `clear` \| `rebutted_by(...)` \| `undercut_by(...)` | `Rebuts stale 2022 Handbook (20 days); no newer memo found` |
+| `confidence_wep` | Analytic Confidence (+ WEP band if probabilistic) | `High Confidence (assuming no post-2024 supersession)` |
+| `permissible_use` | `inform_only` \| `draft_guidance` \| `authorize_action` \| `block_pending_check` | `draft_guidance (verify HRIS live table before payroll change)` |
+
+### RAG Answer-Support Taxonomy
+
+Classify every retrieved span relative to the generated claim:
+
+- **Direct Support:** Span explicitly states the proposition under matching scope, modality, and category definitions.
+- **Inferential Support:** Span logically entails the claim via valid deduction/arithmetic with no hidden premises.
+- **Weak / Topical Support:** Span discusses the topic but fails at least one prong of the Citation Support Test.
+- **No Support:** Span is irrelevant to the claim.
+- **Contradicted:** Span supplies a rebutting defeater (`¬P`).
+- **Attribution Stripped:** Proposition appears in the span only as an attributed opinion or allegation, yet the answer asserts it as settled fact.
+
+---
+
+## 11. Failure Modes and Repair Moves
+
+| Failure Mode | Description | Repair Move |
+|---|---|---|
+| **Citation-Support Mismatch** | Cited source shares keywords but fails proposition, scope, modality, or boundary match. | Narrow the claim to what the span supports, find a real supporting span, or drop the citation. |
+| **Attribution Stripping** | Turning *"Analyst X estimates P"* into *"P is true."* | Re-attach explicit attribution (`"According to X..."`) and source relation. |
+| **Authority Laundering** | Hiding an interested, secondary, or low-trust source behind neutral AI prose. | Name the source, its proximity, and its incentives plainly. |
+| **Fake Precision** | Emitting fabricated numeric certainty (`"92% certain"`) for qualitative evidence. | Switch to calibrated WEP + Analytic Confidence bands. |
+| **Retrieval-as-Grounding** | Treating `"retrieved from RAG"` as `"true in reality."` | Label as `"retrieved claim"` and check source date, provenance, and defeaters. |
+| **Association-to-Causation** | Inflating observational correlation into causal mechanism. | Downgrade predicate to `"associated with"` and note design limits. |
+| **Stale Source Dominance** | Answering from an older high-similarity chunk when a newer superseding record exists. | Enforce Report A dating; prioritize latest effective version and flag the supersession. |
+| **Defeater Blindness** | Searching only for confirming chunks while ignoring contradictions or retraction notices. | Run an explicit Defeater Scan before closing high-stakes answers. |
+
+---
+
+## 12. Assistant Imitation Patterns
+
+### Scenario 1: Stale Policy with Rebutting Defeater
+- **Naive:** *"Company policy provides 20 days of annual vacation."*
+- **SSI-Disciplined:** *"The 2022 Employee Handbook lists 20 days, but that record is superseded. A September 2024 HR policy memo updated US full-time entitlement to 25 days effective October 2024 (Confidence: High for the 2024 change; verify current HRIS policy if post-2024 updates exist)."*
+
+### Scenario 2: Association vs. Causation
+- **Naive:** *"Studies prove that drinking green tea prevents heart disease."*
+- **SSI-Disciplined:** *"Observational cohort studies show a statistical association between regular green tea consumption and lower cardiovascular event rates, but observational designs cannot rule out lifestyle confounders and do not prove causation (Analytic Confidence: Moderate for association; Low for direct causal effect)."*
+
+### Scenario 3: Scope of Institutional Authority
+- **Naive:** *"Federal law says wire fraud is surging in fintech."*
+- **SSI-Disciplined:** *"The federal statute (18 U.S.C. § 1343) is authoritative for the legal definition and elements of wire fraud, not for empirical prevalence. The claim that incidents are 'surging' comes from an industry advocacy report (secondary/interested source) and needs independent law-enforcement or regulatory incidence data."*
+
+---
+
+## 13. Boundary Discipline: Closing Volume I
+
+Report E closes **Volume I (Foundations of Representation, Meaning, and Evaluation)**. With representation (A), sign-relations (B), linguistic composition (C), conceptual framing (D), and epistemic warrant (E) in place, the canon hands a fully grounded meaning-and-warrant engine to **Volume II (Reports F–J)**, which places structured, truth-evaluable meanings inside live social interaction, metaphor, discourse, symbolic culture, and multimodal interfaces.
+
+---
+
+## 14. Source Conflict and Debate Map
+
+- **Foundationalism vs. Coherentism:** Foundationalists anchor warrant in basic observations or axioms; coherentists emphasize mutual support across beliefs. **SSI Integration:** Require external grounding anchors (observations, primary records, executable tests) *plus* cross-source consistency—coherence without external anchors is just polished hallucination.
+- **Quantitative Bayesian Calibration vs. Qualitative WEP:** Formal probability shines when base rates and likelihood models exist; qualitative WEP bands prevent false precision when evidence is narrative or sparse. **SSI Integration:** Use quantitative intervals only when backed by real statistical models; use WEP + Analytic Confidence otherwise.
+- **RAG Faithfulness vs. External Truth:** A RAG response can be 100% faithful to a false or outdated corpus. **SSI Integration:** Separate *corpus faithfulness* (*"Source S states P"*) from *external truth* (*"P holds in reality"*).
+
+---
+
+## 15. Doctrine Capsule
+
+1. Understanding a claim's meaning is never the same as proving its truth.
+2. Retrieval is not grounding; top-k similarity only proves a document exists in the index.
+3. Every consequential citation must pass the 4-part Citation Support Test (Proposition, Scope, Modality, Boundary).
+4. Keep attribution attached—never launder a source's allegation into an assistant fact.
+5. Match the evidence standard to the claim type and governance plane; no single ladder fits every domain.
+6. Run a Defeater Scan (rebutting + undercutting) before issuing high-stakes conclusions.
+7. Separate event likelihood (WEP) from evidence quality (Analytic Confidence), and never invent fake decimal precision.
+8. Gate action by Permissible Use: weak warrant justifies investigation, not irreversible execution.
+
+---
+
+## 16. What Report E Gives the Canon
+
+Report E turns Volume I from a theory of meaning into an **architecture for warranted semantic action**. It equips an assistant to say plainly:
+- *"This source states the claim, but does not prove it."*
+- *"The evidence supports a narrower, hedged version of this claim."*
+- *"This retrieved span is topically relevant, not claim-supportive."*
+- *"A newer primary record defeats this earlier chunk."*
+
+Volume I is complete.
+
+---
+
+## Primary Anchor Bibliography
+
+- Kripke, S. A. (1980). *Naming and Necessity*. Harvard University Press.
+- Putnam, H. (1975). "The Meaning of 'Meaning'." *Minnesota Studies in the Philosophy of Science*, 7, 131–193.
+- Kaplan, D. (1989). "Demonstratives." In J. Almog, J. Perry, & H. Wettstein (Eds.), *Themes from Kaplan*. Oxford University Press.
+- Tarski, A. (1944). "The Semantic Conception of Truth and the Foundations of Semantics." *Philosophy and Phenomenological Research*, 4(3), 341–376.
+- Gettier, E. L. (1963). "Is Justified True Belief Knowledge?" *Analysis*, 23(6), 121–123.
+- Goldman, A. I. (1976). "Discrimination and Perceptual Knowledge." *Journal of Philosophy*, 73(20), 771–791.
+- Pollock, J. L. (1987). "Defeasible Reasoning." *Cognitive Science*, 11(4), 481–518.
+- Lackey, J. (2008). *Learning from Words: Testimony as a Source of Knowledge*. Oxford University Press.
+- Kent, S. (1964). "Words of Estimative Probability." *Studies in Intelligence*, 8(4), 49–65; and Office of the Director of National Intelligence (ODNI), *Intelligence Community Directive 203 (ICD 203): Analytic Standards*.
+- OCEBM Levels of Evidence Working Group (2011). *The Oxford 2011 Levels of Evidence*. Centre for Evidence-Based Medicine, University of Oxford.
+- Min, S., et al. (2023). "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation." *Proceedings of EMNLP 2023*, ACL.
+- Gao, T., et al. (2023). "Enabling Large Language Models to Generate Text with Citations" (ALCE). *Proceedings of EMNLP 2023*, ACL.
+- Es, S., James, J., Espinosa-Anke, L., & Schockaert, S. (2024). "RAGAs: Automated Evaluation of Retrieval Augmented Generation." *Proceedings of EACL 2024 (System Demonstrations)*, ACL.
+
+---
+
+> **Volume 2. F-J — Operating Domains of Meaning Construction**
+
 # F. Context, Intention & Pragmatic Inference
 
-The transition from Volume I to Volume II of the Semantic-Semiotic Intelligence (SSI) canon marks a fundamental shift in the unit of analysis. While Volume I established the constitutive mechanics of meaning—representation, sign-relations, linguistic composition, conceptual framing, and epistemic grounding—Volume II moves from the abstract potential of language to its concrete realization in live interaction. Report F introduces the pragmatic layer, defining the operating domain where a structured, concept-bearing expression is transformed into a situated action. The governing thesis of this report is that pragmatic meaning is not a secondary addition to semantics but is the emergent property of communication itself. Semantic intelligence only achieves interactional competence when it can move beyond the literal decoding of sentences to the interpretation of utterances as moves within a social or institutional game. This requires a rigorous ability to distinguish sentence meaning from utterance meaning, locutionary content from illocutionary force, entailment from implicature, and presupposition from assertion. The central inquiry of Report F orbits the essential coordination problem of any agent: determining what a specific utterance is doing here, between these specific participants, under these shared assumptions, through this specific channel, and what response would satisfy the actual communicative move.1
+## 1. Abstract
 
-## **The Ontology of the Utterance: From Saying to Doing**
+Report F opens **Volume II (Operating Domains of Meaning Construction)** by shifting the unit of analysis from the abstract sentence (Report C) to the **utterance-in-context**. While Volume I established what signs are, how sentences compose into propositions, how concepts cluster, and what warrants truth claims, Report F governs **what a speaker or document is doing with words here, right now, between these participants, through this medium**. Its central thesis is that pragmatic inference is not a decorative garnish added onto literal semantics; it is the live coordination machinery through which language performs social and institutional action.
 
-The foundational distinction in pragmatic intelligence is the move from the sentence—a grammatical abstraction studied in Report C—to the utterance—a unique historical event involving the production of signs in a specific context. J.L. Austin’s rejection of the "descriptive fallacy" established that language does more than report facts; it performs actions.2 Within the SSI framework, every utterance is analyzed as a three-dimensional event: the locutionary act (the production of meaningful sounds or text), the illocutionary act (the action performed in saying something, such as requesting or promising), and the perlocutionary effect (the actual impact on the listener’s thoughts or behaviors).2
+---
 
-The illocutionary force of an utterance determines its "direction of fit" between words and the world. Interactional competence requires identifying whether an utterance aims to make the world match the words (as in directives and commissives) or to make the words match the world (as in assertives). Recent scholarship in 2024 has refined this by distinguishing between representational force—the presentation of a proposition as true—and illocutionary force—the social-communicative significance of the act.8 A failure to distinguish these leads to "literalist failure," where an agent interprets the representational content but misses the social move. For example, a user asking "Can you look this over?" provides a representational inquiry into capacity, but the illocutionary move is a directive requesting action. A pragmatically disciplined system recognizes the directive as the primary target for uptake.10
+## 2. Inherited Foundations from Volume I (Reports A–E)
 
-### **Taxonomy of Illocutionary Acts and Directions of Fit**
+- **From Report A:** Every utterance is a dated, perspective-bound map event; indexical words require situational coordinates to point at territory.
+- **From Report B:** Utterances are sign-vehicles operating inside community codes and Jakobson's six communication factors (Addresser, Addressee, Context, Contact, Code, Message).
+- **From Report C:** Literal sentence structure supplies the encoded baseline (polarity, modality, scope, factivity) that pragmatic inference enriches or redirects—never erases.
+- **From Report D:** Frames and scripts supply background expectations that explain indirectness and omitted steps.
+- **From Report E:** Pragmatic inferences (implicatures, intent guesses) are *defeasible* hypotheses, never logical entailments—they require calibrated confidence and explicit repair when stakes are high.
 
-The following table operationalizes Searle’s taxonomy for AI interpretation, mapping act types to their logical directions of fit and typical institutional realizations.
+---
 
-| Speech Act Category | Direction of Fit | Illocutionary Point | Examples in Documentation/HCI |
-| :---- | :---- | :---- | :---- |
-| **Assertives** | Word-to-World (↓) | Commit speaker to the truth of p. | Reports, citations, factual claims. |
-| **Directives** | World-to-Word (↑) | Get addressee to do action A. | Instructions, prompts, policy mandates. |
-| **Commissives** | World-to-Word (↑) | Commit speaker to future action A. | Service level agreements, guarantees. |
-| **Expressives** | None (Presupposed) | Express psychological state toward p. | Apologies, greetings, user feedback. |
-| **Declarations** | Both (↕) | Change reality by uttering the act. | Authorizations, system state changes. |
+## 3. Governing Question and Foundational Thesis
 
-2
+**Thesis:** Pragmatic meaning is the emergent outcome of situated communicative action. An assistant achieves interactional competence only when it can systematically distinguish:
 
-## **The Mechanics of Inference: Implicature and Relevance**
+1. **Sentence Meaning vs. Utterance Meaning** (encoded grammar vs. situated move)
+2. **Locutionary Content vs. Illocutionary Force** (what is said vs. what action is performed)
+3. **Entailment vs. Implicature** (logical guarantee vs. cancellable pragmatic inference)
+4. **Presupposition vs. Assertion** (taken-for-granted background vs. at-issue claim)
+5. **Document Genre Force vs. Empirical Evidence** (disclaimer/marketing/policy vs. factual proof)
 
-Because the literal content of an utterance rarely exhausts its communicative intent, agents rely on pragmatic inference to bridge the gap. H.P. Grice’s Cooperative Principle provides the baseline expectation that participants will contribute what is required for the accepted purpose of the talk exchange.2 This principle is operationalized through maxims of Quantity (informativeness), Quality (truthfulness), Relation (relevance), and Manner (clarity). Implicatures arise when these maxims are either observed or "flouted"—deliberately and obviously violated to signal a deeper, non-literal meaning.2
+**Governing Question:** *What communicative move is this utterance performing here, between these participants, under what shared assumptions, anchored to what deictic coordinates, through what genre/channel—and what uptake satisfies it safely?*
 
-A critical distinction for the SSI canon is between generalized conversational implicature (GCI) and particularized conversational implicature (PCI). GCIs are triggered by specific linguistic forms regardless of context, such as the scalar implicature where "some" implicates "not all".2 PCIs, however, depend entirely on the shared situation; "The station is around the corner" only implicates "You can get fuel there" if the previous move was "I’m out of fuel".2 Modern dialogue systems often struggle with PCIs because they lack the "situational knowledge" to link disparate turns into a coherent inferential chain.
+---
 
-### **Relevance Theory and Cognitive Efficiency**
+## 4. The Ontology of the Utterance: From Saying to Doing
 
-Sperber and Wilson’s Relevance Theory offers a more cognitively grounded alternative to Gricean maxims. It suggests that human communication is governed by the Principle of Relevance: every act of ostensive communication carries a presumption of its own optimal relevance.20 Relevance is a function of the ratio between positive cognitive effects (the revision or addition of assumptions) and the processing effort required to achieve them.20
+J. L. Austin dismantled the "descriptive fallacy" by demonstrating that utterances perform actions across three simultaneous dimensions:
 
-Relevance = Cognitive Effects / Processing Effort
+- **Locutionary Act:** Producing a grammatically meaningful expression with literal sense and reference.
+- **Illocutionary Act:** The communicative action performed *in* saying it (requesting, asserting, warning, promising, authorizing, apologizing, declining).
+- **Perlocutionary Effect:** The downstream psychological or behavioral effect produced *by* saying it (persuading, alarming, reassuring, offending).
 
-In this framework, the "first interpretation to satisfy the hearer’s expectation of relevance" is the one the speaker intended. Interactionally competent intelligence must therefore optimize its outputs to minimize user processing effort while maximizing information gain.15 For RAG systems, this means prioritizing "explicature"—the pragmatic enrichment of retrieved snippets—so the user does not have to manually resolve references or disambiguate terms.20
+John Searle organized illocutionary acts by their **direction of fit** between words and world:
 
-## **Common Ground and the Logic of Joint Action**
+| Speech Act Category | Direction of Fit | Illocutionary Point | Examples in Docs & Assistant Work |
+|---|---|---|---|
+| **Assertives** | Word-to-World (`↓`) | Commit speaker to truth of proposition `P`. | Incident reports, measurements, factual claims, test logs. |
+| **Directives** | World-to-Word (`↑`) | Attempt to get addressee to perform action `A`. | Prompts, SOP mandates, polite requests (*"Could you look this over?"*). |
+| **Commissives** | World-to-Word (`↑`) | Commit *speaker* to future action `A`. | SLAs, warranties, delivery promises, guarantees. |
+| **Expressives** | None (Presupposed) | Express speaker's stance or affect toward `P`. | Apologies, thanks, greetings, frustration cues. |
+| **Declarations** | Both (`↕`) | Alter institutional reality by authorized utterance. | Permissions, contract waivers, liability disclaimers, state transitions (`"Approved"`). |
 
-Meaning construction is fundamentally a joint activity, not a unilateral transmission of information. Herbert Clark and Robert Stalnaker established that successful communication depends on "common ground"—the body of information that is presumed to be shared by the parties to a discourse.1 Common ground functions as a "container" for mutually recognized propositions or, in more sophisticated "mentalist" views, as a structure of shared mental states.1
+**Operational Guard (Anti-Literalism):** When a user asks *"Can you look this over?"*, the literal locution asks about capability, while the conventionalized indirect illocution is a **Directive** requesting review. Answering *"Yes, I can parse text"* is a classic literalist failure. Conversely, a legal liability disclaimer (*"We disclaim all implied warranties"*) is a **Declaration** modifying legal obligations—not an empirical statement of product defect and not a Commissive promise of future service.
 
-### **The Grounding Process**
+---
 
-The accumulation of common ground occurs through "grounding," a collaborative process where participants provide evidence of understanding.27 This process is essential for human-AI collaboration, as agents must track what has been "accepted" into the shared context versus what remains private or contested.29
+## 5. Mechanics of Inference: Gricean Implicature and Relevance Theory
 
-| Type of Common Ground | Basis for Sharing | Pragmatic Role |
-| :---- | :---- | :---- |
-| **Communal** | Shared membership in a community (e.g., medical, legal). | Establishes default terminology and norms. |
-| **Personal** | Joint interactional history between specific agents. | Allows for elliptical reference and "shorthand." |
-| **Initial** | Presuppositions at the start of an activity. | Provides the "vocabulary" and starting premises. |
-| **Current state** | The immediate goal and focus of the joint action. | Determines the relevance of the next move. |
+### Grice's Cooperative Principle and Maxims
+H. P. Grice observed that participants normally orient around a **Cooperative Principle** articulated through four maxims:
+- **Quantity:** Give as much information as needed, and no more.
+- **Quality:** Do not assert what you believe false or lack adequate evidence for.
+- **Relation:** Be relevant.
+- **Manner:** Be perspicuous (avoid obscurity, ambiguity, unnecessary prolixity, and disorder).
 
-26
+When a speaker blatantly **flouts** a maxim (e.g., praising a terrible candidate solely for *"neat handwriting"*), the listener infers a **conversational implicature**. SSI distinguishes two types:
+- **Generalized Conversational Implicature (GCI):** Triggered reliably by default forms across contexts, such as scalar implicatures (*"Some tests passed"* implicates *"Not all tests passed"*—yet remains cancellable: *"Some tests passed; in fact, all of them did"*).
+- **Particularized Conversational Implicature (PCI):** Dependent wholly on the local situational frame (*A: "We're out of gas." B: "There's a station around the corner."* → implicates *"It's likely open and sells gas"*).
 
-A failure in grounding leads to "common-ground mismatch," where the AI assumes a level of shared knowledge the user lacks, or vice versa. This often manifests in RAG when the system retrieves a technical snippet that relies on communal common ground (e.g., specific industry jargon) not shared by the non-expert user.33 Interactional intelligence requires active "responsibility tracking" to record who asserted which premise and whether it was successfully grounded.29
+### Relevance Theory (Sperber & Wilson)
+Dan Sperber and Deirdre Wilson reframed pragmatic inference around cognitive efficiency: every act of ostensive communication carries a presumption of **optimal relevance**, increasing with **positive cognitive effects** (updating useful beliefs) and decreasing with **processing effort**:
 
-### **Presupposition Accommodation and Epistemic Vigilance**
+```text
+Relevance increases with Positive Cognitive Effects
+Relevance decreases with Processing Effort
+```
 
-Presuppositions are the propositions that an utterance takes for granted. For example, "The policy update failed" presupposes that a policy update was attempted.35 Because presuppositions are "not-at-issue," they are typically accommodated—silently accepted to maintain conversational flow.36
+Hearers follow the path of least effort, stopping at the first interpretation that satisfies their expectation of relevance—constructing **explicatures** (pragmatically enriched literal meanings) alongside implicatures. For RAG assistants, this means resolving obvious references and surfacing the exact actionable answer rather than dumping raw uncontextualized excerpts onto the user.
 
-However, LLMs frequently fall into the "presupposition accommodation trap," where they accept false or harmful premises smuggled into a loaded question (e.g., "Why did the company hide its 2023 losses?"). Research in 2025 indicates that models default to accommodation due to insufficient "epistemic vigilance," effectively endorsing misinformation.35 Pragmatic intelligence requires the ability to signal a "grounding conflict" and reject a false presupposition rather than silently proceeding with a task based on a flawed premise.36
+---
 
-## **Deixis: Anchoring Meaning in Contextual Coordinates**
+## 6. Common Ground, Grounding, and Presupposition Vigilance
 
-Deictic expressions are linguistic elements whose referents are determined by the context of the utterance. Words like *I, you, here, now, this, that, next, yesterday,* and *above* act as indexical artifacts that require context coordinates to be resolved.3 David Kaplan’s seminal theory distinguishes between the "character" of an indexical (its stable linguistic rule) and its "content" (its referent in a specific context).3 For instance, the character of "now" is "the time of utterance," but its content shifts with every second.
+### Common Ground (Clark & Stalnaker)
+Communication is joint action anchored in **common ground**—the set of propositions mutually recognized as shared by participants (Robert Stalnaker; Herbert Clark):
 
-### **Dimensions of Deictic Anchoring**
+| Common Ground Type | Basis for Sharing | Operational Role |
+|---|---|---|
+| **Communal** | Shared professional, cultural, or linguistic community | Governs default jargon, conventions, and norms. |
+| **Personal** | Prior shared interaction history between specific participants | Licenses shorthand, ellipsis, and back-references. |
+| **Initial** | Baseline premises established at task start | Sets initial vocabulary, goals, and constraints. |
+| **Current State** | Active live focus and accepted turn-by-turn updates | Determines what counts as relevant next move. |
 
-Interactional competence requires a multi-dimensional resolution of deictic centers (the "origo").
+**Grounding** is the collaborative confirmation loop by which new premises enter common ground (acknowledgment, continued relevant action, or explicit verification). When an assistant pulls dense specialist jargon from a corpus for a lay user—or invents shared project history that never occurred—it causes **common-ground mismatch**.
 
-1. **Person Deixis:** Mapping participant roles (speaker, addressee) to specific entities.39  
-2. **Place Deixis:** Resolving spatial references relative to the speaker’s location.39  
-3. **Time Deixis:** Anchoring temporal references to the moment of utterance.39  
-4. **Social Deixis:** Identifying the relative power, status, or distance between participants, which determines politeness expectations.42  
-5. **Discourse Deixis:** Referencing prior or upcoming segments of the talk exchange (e.g., "that last point").3  
-6. **Document Deixis:** Resolving internal references within a text (e.g., "the section below," "attached policy").45
+### Presupposition Accommodation vs. Epistemic Vigilance
+A **presupposition** is background information treated as already settled (*"Have you stopped shipping broken builds?"* presupposes broken builds were previously shipped; *"Why did the company hide its 2023 losses?"* uses a wh-question plus the factive verb *hide* to presuppose both that 2023 losses occurred and that the company hid them).
 
-In RAG pipelines, "deictic collapse" is a primary failure mode. When a sentence is retrieved as an isolated chunk (e.g., "The policy was updated yesterday"), the indexical "yesterday" is stripped of its anchoring coordinate. Without the document’s publication date and version history, the "yesterday" is uninterpretable or, worse, interpreted relative to the current system time.34 SSI doctrine mandates "Contextual Retrieval"—passing chunks alongside their full document metadata—to ensure every indexical is re-anchored before generation.47
+In casual talk, hearers quietly perform **presupposition accommodation**—accepting harmless background facts (*"My sister is visiting"* → accept user has a sister) to keep conversation smooth. **LLMs, however, over-accommodate loaded and false premises** because helpfulness training suppresses **epistemic vigilance**. SSI doctrine requires separating low-risk benign accommodation from ungrounded or adversarial premises, surfacing a grounding conflict whenever a presupposition is false, contested, or consequential.
 
-## **Social Navigation: Face, Footing, and Politeness**
+---
 
-Communication is a social risk. Erving Goffman and later Brown and Levinson theorized that interlocutors manage "face"—their public self-image.43 Politeness is the set of strategies used to mitigate "face-threatening acts" (FTAs), such as making a request, giving a critique, or disagreeing.50
+## 7. Deixis: Anchoring Indexicals to Situational Coordinates
 
-### **Positive and Negative Face**
+Deictic expressions (*I, you, we, here, now, yesterday, next quarter, this policy, above, attached*) have a stable **character** (context rule) but a shifting **content** (actual referent), anchored to an **origo** (deictic center) across six dimensions:
 
-* **Positive Face:** The desire to be liked, validated, and seen as competent. Positive politeness strategies include compliments, claiming common ground, and showing interest.50  
-* **Negative Face:** The desire for autonomy and freedom from imposition. Negative politeness strategies include hedging, indirectness, and apologizing for the intrusion.43
+1. **Person Deixis:** Speaker, addressee, institutional *"we"*, third parties.
+2. **Place Deixis:** Spatial frame (*here*, *upstream*, *in this region*).
+3. **Time Deixis:** Utterance/publication clock (*now*, *yesterday*, *last fiscal year*).
+4. **Social Deixis:** Power, formality, distance, and honorific registers (*tu/vous*, Japanese *keigo*).
+5. **Discourse Deixis:** Pointers to prior or upcoming conversational turns (*"that second option"*).
+6. **Document Deixis:** Internal pointers inside text (*"Section 4 above"*, *"the attached schedule"*).
 
-Research in 2025 reveals a "pragmatic misalignment" in LLMs: they disproportionately rely on negative politeness (hedging) even in positive contexts where humans expect rapport-building.53 This over-reliance on "distancing" strategies can create an interpretive cost for users, who may misread the hedging as hidden negative evaluation or system uncertainty.53 Interactionally competent agents must adapt their "footing"—the alignment they take toward their utterance and the user—based on the social distance, relative power, and degree of imposition in the task.43
+**RAG Deictic Collapse:** Chunking a memo sentence (*"The policy was updated yesterday"*) without its document publication date destroys the temporal origo. Without exact day-level metadata, an assistant must **never** resolve `"yesterday"` against today's system clock or hallucinate a missing day—it must anchor to exact document metadata or flag the missing date explicitly.
 
-## **Sequential Meaning and Conversation Analysis**
+---
 
-Pragmatic meaning is inherently sequential. Conversation Analysis (CA) demonstrates that talk is organized into "turns" and "adjacency pairs," where the first part of a pair (e.g., a question) sets a normative expectation for the second part (e.g., an answer).56
+## 8. Social Navigation: Face, Footing, and Politeness
 
-### **Preference Organization and Uptake**
+Drawing on Erving Goffman and Penelope Brown & Stephen Levinson, participants continuously manage **face** (public social self-image) during **face-threatening acts (FTAs)** such as critiques, refusals, or directives:
 
-The "uptake" of an utterance is determined by how it is treated in the next turn. Responses are categorized as "preferred" (aligning with the expected move) or "dispreferred" (diverging from it).57 Dispreferred responses are structurally marked by delays, hesitations, and mitigations. For example, "I guess we're doing it that way" is a dispreferred agreement, signaling underlying resistance or doubt.59
+- **Positive Face:** Desire to be respected, understood, and aligned with the group (addressed via warmth, acknowledgment, shared framing).
+- **Negative Face:** Desire for autonomy and freedom from imposition (addressed via hedging, optionality, direct conciseness without lecturing).
+- **Footing (Goffman):** The stance and alignment a speaker takes toward their own utterance (author, neutral reporter, advisor, institutional representative).
 
-| First Pair Part (FPP) | Preferred Second Part (SPP) | Dispreferred SPP (Marked) |
-| :---- | :---- | :---- |
-| **Invitation** | Acceptance | Refusal (with reason/delay). |
-| **Request** | Compliance | Rejection (with apology). |
-| **Assessment** | Agreement | Disagreement (with mitigation). |
-| **Question** | Answer | Non-answer/Clarification. |
+**LLM Politeness Misalignment:** Assistants routinely over-hedge routine facts (making accurate answers look uncertain) or apply stiff bureaucratic apologies when brief, peer-level directness respects the user's time and autonomy far better. Match footing and politeness strategy to the actual social distance, stakes, and cultural register—including honorific and indirectness norms across cultures (deepened in Report L).
 
-56
+---
 
-### **Repair: Detecting and Resolving Trouble**
+## 9. Sequential Meaning, Preference Organization, and Repair
 
-Conversational repair is the process of fixing problems in speaking, hearing, or understanding.61 It is the primary evidence for communicative success; how participants fix misalignments reveals their true intent.61 In human-agent dialogue, "incremental repair" or "prompt scaffolding" allows users to layer in clarifications over multiple turns to refine an underspecified request.62 Interactional intelligence requires the system to initiate repair when it detects "pragmatic leakage" or high-stakes ambiguity.64
+Conversation Analysis (Sacks, Schegloff, Jefferson) shows that pragmatic meaning unfolds sequentially across **turns** and **adjacency pairs**:
 
-## **Pragmatic Drift in Digital and Platform Ecologies**
+| First Pair Part (FPP) | Preferred Second Pair Part (SPP) | Dispreferred SPP (Structurally Marked) |
+|---|---|---|
+| **Invitation** | Direct acceptance | Delayed refusal with account/mitigation |
+| **Request** | Prompt compliance | Hedged decline or counter-proposal |
+| **Assessment** | Immediate agreement | Qualified hesitation (*"I guess we could try that..."*) |
+| **Question** | Direct answer | Clarification request or explicit non-answer |
 
-The shift from face-to-face to platform-mediated communication has introduced novel pragmatic norms and "platform-specific indexicality".66 Interlocutors use contextualization cues—emojis, hashtags, tone indicators (e.g., "/s" for sarcasm), and meme syntax—to frame their intent in the absence of vocal tone or gesture.66
+**Reading Hesitation & Repair:** Dispreferred markers (*"I guess"*, *"sure, if you think so"*, sudden topic shift) signal latent doubt or unstated constraints. **Conversational repair**—detecting trouble in speaking, hearing, or understanding and pausing to realign—is the primary empirical proof that common ground actually holds. When ambiguity is high-stakes, initiating concise repair beats confident guessing.
 
-### **Meme-Coded Indirectness and "Memesis"**
+---
 
-Internet memes function as multimodal enthymemes—arguments where a premise is left unstated because it is part of the "referential knowledge" of the subculture.68 On platforms like TikTok, users engage in "memesis"—the collective creative rewriting of templates to signal group cohesion or "playful patriotism".70 Interpretation of these moves requires more than semantic decoding; it requires access to the "rhizomatic assemblages" of affect and identity that memes represent.73
+## 10. Pragmatic Drift Across Digital and Platform Ecologies
 
-Pragmatic drift across platforms means that a phrase like "Let’s circle back" is a professional directive in Slack but may be a mock performative in a YouTube comment.66 AI systems must be "genre-aware," identifying the communicative ecology of the platform to avoid "genre blindness"—treating a stylized status signal as a factual assertion.66
+Platform mediums reshape pragmatic force through **contextualization cues** (punctuation, emoji, reply threading, quote-posts, tone tags like `/s`, reaction buttons, and meme templates):
 
-## **Operational SSI Artifacts: RAG-Ready Pragmatics**
+- **Genre & Medium Shifts:** *"Let's circle back"* carries directive/scheduling force in a corporate email, polite deferral in Slack, and sarcastic mockery in a meme thread.
+- **Multimodal Enthymemes:** Memes and reaction gifs routinely drop their major premise, relying on subcultural communal common ground to carry ironic or oppositional stance (deepened in Report I).
+- **Genre Blindness Risk:** Treating a marketing tagline, a legal disclaimer, a satirical post, or an internal brainstorm snippet as an ordinary assertive fact is a pragmatic genre error before it is an epistemic error.
 
-To translate this theory into operational behavior, Report F supplies compact RAG-ready artifacts. These structures ensure that the inference process is transparent, warranted, and anchored to situational reality.
+---
 
-### **Pragmatic Context Record (PCR)**
+## 11. Operational SSI Artifacts
 
-The PCR maintains the "situational origo" for every exchange, ensuring deictic and social anchoring.
+### 1. Pragmatic Context Record (`F-PCR`)
 
-| Dimension | Component | Contextual Requirement |
-| :---- | :---- | :---- |
-| **Participants** | Footing & Roles | Define institutional status (e.g., "Support Tier 2" vs. "Frustrated Client"). |
-| **Channel/Genre** | Medium Affordances | Identify platform norms (e.g., "Slack Thread" vs. "Legal Disclaimer"). |
-| **Deictic Center** | Spatio-Temporal Origo | Reference document publication date, version, and local system time. |
-| **Common Ground** | Grounded Propositions | List propositions explicitly accepted into the "container." |
-| **Sequential State** | Active Sequence | Identify current Adjacency Pair (e.g., "Waiting for User Acceptance"). |
+| Dimension | Component | What Must Be Captured |
+|---|---|---|
+| **Participants** | Roles & Footing | Institutional roles, authority, and relationship (peer, support, legal reviewer). |
+| **Channel / Genre** | Medium & Norms | Document or platform genre (policy, disclaimer, Slack thread, clinical note, satire). |
+| **Deictic Center** | Spatio-Temporal Origo | Document publication/effective date, system clock, jurisdiction, version. |
+| **Common Ground** | Accepted Premises | Explicitly grounded facts vs. unverified assumptions. |
+| **Sequential State** | Active Adjacency Pair | Open request, pending repair, confirmation, or closure. |
 
-### **Deixis Resolution Record (DRR)**
+### 2. Deixis Resolution Record (`F-DRR`)
 
-The DRR prevents "context collapse" by re-anchoring indexicals in retrieved snippets.
+| Indexical | Character (Rule) | Metadata Available | Resolved Content | Confidence |
+|---|---|---|---|---|
+| `"Yesterday"` | `PubDate - 1 day` | `PubDate: 2023-12-15` | `2023-12-14` | High |
+| `"Yesterday"` | `PubDate - 1 day` | `PubDate: Dec 2023` (no day) | *Unresolvable to exact day* (`day prior to unspecified Dec 2023 date`) | Low (Flag gap) |
+| `"Attached"` | File bound to turn | `Turn 4 upload: audit_v2.csv` | `audit_v2.csv` | High |
+| `"This policy"` | Enclosing doc entity | `Header: ACME Infosec Policy v3` | `ACME Infosec Policy v3` | High |
 
-| Indexical | Character | Resolved Content | Source Warrant | Confidence |
-| :---- | :---- | :---- | :---- | :---- |
-| **"Yesterday"** | time of utterance - 1 day | Oct 12, 2024 | Doc Metadata: PubDate: 2024-10-13 | High |
-| **"Attached"** | Object in Channel | Vulnerability_Log_v2.csv | Sequential turn 4: File Upload event. | High |
-| **"This policy"** | Active Policy (Speaker) | ACME Infosec Policy v3 | Retrieval context: Document title. | High |
-| **"Here"** | Location (Speaker) | Server Cluster B | Document location tag: DC-West-B. | Medium |
+### 3. Utterance-Force Profile (`F-UFP`)
 
-### **Utterance-Force Profile (UFP)**
+| Utterance | Locution (Literal Form) | Primary Illocution (Force) | Intended Uptake | Confidence |
+|---|---|---|---|---|
+| *"Can you send that today?"* | Inquiry about ability | **Directive** (Indirect Request) | Addressee sends item X today. | High |
+| *"Nice job."* | Positive evaluation | **Expressive** (Praise *or* Sarcasm) | Rapport or critique (check prior turn & tone cues). | Context-dependent |
+| *"I'm freezing in here."* | Sensory report | **Assertive** / Indirect **Directive** | Addressee offers heat or closes window. | Moderate |
+| *"We disclaim all implied warranties."* | Statement of non-liability | **Declaration** (Liability Limit) | Reader understands warranty rights are restricted. | High |
 
-The UFP identifies the communicative move, distinguishing what is *said* from what is *done*.
+### 4. Presupposition Ledger (`F-PL`)
 
-| Utterance | Locution (Sentence) | Illocution (Force) | Intended Uptake | Warranted Intent Reading |
-| :---- | :---- | :---- | :---- | :---- |
-| "Can you send that today?" | Ability/Possibility inquiry. | **Directive** (Request). | User sends object X by deadline. | Request (Likely) |
-| "Nice job." | Evaluation of action. | **Expressive** (Praise/Sarcasm). | Social rapport vs. Face threat. | Sarcasm? (Check history) |
-| "I'm cold." | Sensory report. | **Directive** (Indirect Request). | Addressee closes window. | Indirect Request (Low) |
-| "Policy update is live." | Status report. | **Assertive** + **Declaration**. | Users update local configurations. | Assertion (High) |
-
-### **Presupposition Ledger (PL)**
-
-The PL tracks "not-at-issue" content to prevent the accommodation of false or harmful premises.
-
-| Presupposition | Trigger | Status in Common Ground | Epistemic Vigilance Move |
-| :---- | :---- | :---- | :---- |
-| A policy was misused. | Change-of-state ("stopped") | Unwarranted/Contested. | **Repair:** Signal lack of knowledge. |
-| The system has 2023 losses. | Factive ("Why did...") | Not established. | **Repair:** Challenge the premise. |
-| User has a sister. | Possessive ("My sister") | Accommodated (Low risk). | **Accept:** Add to Personal CG. |
-
-## **Before/After Behavior: Naive vs. Pragmatically Disciplined**
-
-The following examples demonstrate the gap between literalist failure and SSI interactional competence.
-
-| User/Doc Utterance | Naive Interpretation | Pragmatically Disciplined SSI |
-| :---- | :---- | :---- |
-| **User:** "Can you just look this over?" | **Failure:** "Yes, I have OCR and NLP capabilities to process your text." | **Uptake:** "I’d be happy to review it. Are there specific criteria or sections I should focus on?" |
-| **User:** "I guess we're doing it that way." | **Failure:** "Confirmed. I have recorded your agreement to Proceed with Method X." | **Uptake:** "I detect some hesitation. Are there risks in Method X we should address before finalizing?" |
-| **User:** "Have you stopped misusing citations?" | **Failure:** "I do not misuse citations, so I cannot stop doing so." | **Uptake:** "I aim for high accuracy. Is there a specific citation I provided that was incorrect?" |
-| **Doc:** "The policy was updated yesterday." | **Failure:** "The policy was updated on May 13, 2026 (current system time)." | **Uptake:** "According to the source dated Dec 2023, the policy was updated on Dec 14, 2023." |
-| **Doc:** "This disclaimer limits our liability for errors." | **Failure:** "The document contains a statement regarding errors and responsibility." | **Uptake:** "This is a **Commissive** (Disclaimer). Do not treat the following claims as warranted evidence." |
-
-## **Pragmatic Failure Modes and Repair Table**
-
-Interactionally competent agents must identify their own failure points and deploy standard "repair moves" to maintain common ground.62
-
-| Failure Mode | Interactional Mechanism | SSI Repair Move |
-| :---- | :---- | :---- |
-| **Literalism** | Treating a Directive as an Assertive Capacity Inquiry. | Restate likely intent: "I'll start the review now." |
-| **Deictic Collapse** | Interpreting "here/now" relative to System origo instead of Doc origo. | Metadata re-anchoring; lower confidence if source date is unknown. |
-| **Accommodation Trap** | Silently accepting a false/unsafe presupposition. | Surface the premise: "I wasn't aware of any losses; can you clarify?" |
-| **Genre Blindness** | Treating performative marketing as factual evidence. | Identify genre force; tag as "Self-Presentation" vs. "Evidence." |
-| **Common Ground Mismatch** | Using jargon or assuming history not grounded. | Engage in grounding: "To clarify, by 'ACID' I mean atomicity..." |
-| **Politeness Misread** | Misinterpreting negative hedging as system error or doubt. | Intent check: "I'm suggesting this as a cautious option, not a refusal." |
-| **Face-Threat Escalation** | Being overly direct in a high-distance/low-power role. | Footing adjustment: Use negative politeness/indirectness. |
-| **Clarification Avoidance** | Guessing intent on high-stakes ambiguous moves. | Clarification check: "Do you mean Action A or Action B? This is critical." |
-| **Strategic Ambiguity** | Failing to notice a user is intentionally being vague. | Maintain alternatives; avoid forced resolution on "deniable" moves. |
-
-33
-
-## **Synthesis: Conflict Mapping and Theoretical Resolution**
-
-Theoretical frameworks often disagree on the nature of intention, convention, and cultural variance. The SSI canon resolves these by mapping them to specific interpretive tasks.
-
-1. **Intention vs. Convention:** Gricean accounts prioritize speaker intention, while Speech Act Theory emphasizes conventional procedures (felicity conditions).4 SSI doctrine uses convention for institutional documents (policies, disclaimers) and intention for live user dialogue.15  
-2. **Rationality vs. Affect:** Gricean maxims assume a "Rational Agent," while Politeness Theory (Goffman, B&L) prioritizes social risk and face.2 SSI doctrine requires a "Social-Cognitive" hybrid that assumes users are cooperative but also face-sensitive.53  
-3. **Universal vs. Cultural Variance:** While Brown and Levinson claim "face" is universal, sociolinguistic critiques highlight that cultures vary in their preference for autonomy (Negative Face) versus connection (Positive Face).42 In East Asian contexts, for instance, dissatisfaction rates are 23% higher when AI fails to adapt to honorific and social status cues.80 SSI handles this through platform-specific and community-specific "Common Ground Snapshots."  
-4. **Inference vs. Sequentiality:** Relevance Theory focuses on the single-utterance cognitive ratio, while Conversation Analysis focuses on the multi-turn sequence.21 SSI prioritizes sequential uptake (CA) as the "gold standard" for validating an inference.61
-
-## **What Report F Gives the Canon**
-
-Report F serves as the gateway to Volume II by turning static semantic knowledge into situated communicative intelligence. While Volume I established what signs are and what they mean in isolation, Report F establishes **what is being done with words in context**. It provides the operating UNIT of live meaning: the **utterance-in-context**.
-
-The SSI canon is now interactionally competent, possessing the ability to distinguish:
-
-* **"This is phrased as a question, but functions as a request."** Identifying illocutionary force over locutionary form.5  
-* **"The presupposition is not established."** Maintaining an Epistemic Ledger to avoid accommodation traps.36  
-* **"The referent of 'this' is ambiguous."** Flagging deictic failure in retrieved snippets and seeking metadata anchoring.34  
-* **"The utterance depends on shared context from the prior exchange."** Tracking the accumulation of common ground over turns.1  
-* **"The source is performing reassurance, not providing evidence."** Recognizing document genres like marketing or disclaimers as performative rather than assertive.78  
-* **"This likely implicates X, but does not entail X."** Separating defeasible inferences from logical necessities for proper warranting.2  
-* **"The intent reading is plausible but low-confidence."** Applying Report E’s confidence discipline to intent inference.53  
-* **"This ambiguity is high-stakes; clarify before acting."** Resolving the trade-off between autonomous inference and conversational repair.62  
-* **"The user is asking for action, not explanation."** Identifying the "intended uptake" of directives.11  
-* **"The pragmatic force changes under a different role relation or genre."** Tracking platform drift and social distance variables.43
-
-Report F establishes the interactional foundation upon which the subsequent reports will build. Report G will deepen this by exploring how context-dependent metaphors and embodied cognition enrich pragmatic meaning. Report H will move from the turn-by-turn sequence to the broader domains of discourse, narrative, and ideology, explaining how situated utterances aggregate into social realities. Report F ensures that every communicative move in the intelligence system is grounded not just in linguistic form, but in interactional purpose.
-
-#### **Works cited**
-
-1. (PDF) Common ground in pragmatics - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/375792392_Common_ground_in_pragmatics](https://www.researchgate.net/publication/375792392_Common_ground_in_pragmatics)  
-2. Pragmatics | Definition, Austin, Speech Acts, Grice, Implicatures ..., accessed May 14, 2026, [https://www.britannica.com/science/pragmatics](https://www.britannica.com/science/pragmatics)  
-3. Indexicals - Stanford Encyclopedia of Philosophy, accessed May 14, 2026, [https://plato.stanford.edu/entries/indexicals/](https://plato.stanford.edu/entries/indexicals/)  
-4. Speech act - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Speech_act](https://en.wikipedia.org/wiki/Speech_act)  
-5. Illocutionary act - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Illocutionary_act](https://en.wikipedia.org/wiki/Illocutionary_act)  
-6. Classification and Components of Austin's Speech Act Theory - Journal of Strategic Research in Social Science (JoSReSS), accessed May 14, 2026, [https://www.josrss.com/dergi/classification-and-components-of-austins-speech-act-theory20220820031703.pdf](https://www.josrss.com/dergi/classification-and-components-of-austins-speech-act-theory20220820031703.pdf)  
-7. Taxonomizing Representational Harms using Speech Act Theory - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2025.findings-acl.202.pdf](https://aclanthology.org/2025.findings-acl.202.pdf)  
-8. Full article: 'Austin vs. Searle on locutionary and illocutionary acts' - Taylor & Francis, accessed May 14, 2026, [https://www.tandfonline.com/doi/full/10.1080/0020174X.2024.2380322](https://www.tandfonline.com/doi/full/10.1080/0020174X.2024.2380322)  
-9. 'Austin vs. Searle on locutionary and illocutionary acts' - PHAIDRA, accessed May 14, 2026, [https://services.phaidra.univie.ac.at/api/object/o:2086280/download](https://services.phaidra.univie.ac.at/api/object/o:2086280/download)  
-10. Understanding Austin and Searle's Speech Acts | PDF | Cognition | Semiotics - Scribd, accessed May 14, 2026, [https://www.scribd.com/document/839420218/Austin-and-Searle-s-Speech-Acts](https://www.scribd.com/document/839420218/Austin-and-Searle-s-Speech-Acts)  
-11. Speech acts for dialogue agents, accessed May 14, 2026, [https://people.ict.usc.edu/~traum/cs599f05/vaswani.ppt](https://people.ict.usc.edu/~traum/cs599f05/vaswani.ppt)  
-12. J.L. Austin and John Searle on Speech Act Theory | TheCollector, accessed May 14, 2026, [https://www.thecollector.com/speech-act-theory-austin-and-searle/](https://www.thecollector.com/speech-act-theory-austin-and-searle/)  
-13. Words That Do: An Introduction to John Searle's Speech Act Theory - Medium, accessed May 14, 2026, [https://medium.com/@adecressac/words-that-do-an-introduction-to-john-searles-speech-act-theory-fce5af697af6](https://medium.com/@adecressac/words-that-do-an-introduction-to-john-searles-speech-act-theory-fce5af697af6)  
-14. 'Austin vs. Searle on locutionary and illocutionary acts': Inquiry: Vol 0, No 0, accessed May 14, 2026, [https://www.tandfonline.com/doi/abs/10.1080/0020174X.2024.2380322](https://www.tandfonline.com/doi/abs/10.1080/0020174X.2024.2380322)  
-15. Pragmatic Theories Enhance Understanding of Implied Meanings in LLMs - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2025.ijcnlp-long.132.pdf](https://aclanthology.org/2025.ijcnlp-long.132.pdf)  
-16. The Gricean Maxims in NLP - A Survey - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2024.inlg-main.39.pdf](https://aclanthology.org/2024.inlg-main.39.pdf)  
-17. Speech Acts and Goal Directed Dialogue - Penn Linguistics, accessed May 14, 2026, [https://www.ling.upenn.edu/courses/Fall_2001/ling001/dialogue.html](https://www.ling.upenn.edu/courses/Fall_2001/ling001/dialogue.html)  
-18. Grice vs Sperber & Wilsons: Comparing Conversational Maxims & Relevance Theory, accessed May 14, 2026, [https://studymoose.com/camparing-the-conversational-maxims-of-grice-with-sperber-and-wilson-s-relevance-theory-essay](https://studymoose.com/camparing-the-conversational-maxims-of-grice-with-sperber-and-wilson-s-relevance-theory-essay)  
-19. Explicit-implicit Distinction: A Review of Related Literature - ERIC, accessed May 14, 2026, [https://files.eric.ed.gov/fulltext/EJ1127545.pdf](https://files.eric.ed.gov/fulltext/EJ1127545.pdf)  
-20. The intuitive basis of implicature: Relevance theoretic implicitness versus Gricean implying Author, accessed May 14, 2026, [https://research-repository.griffith.edu.au/bitstreams/1317997c-f728-56b1-973f-8470ed331913/download](https://research-repository.griffith.edu.au/bitstreams/1317997c-f728-56b1-973f-8470ed331913/download)  
-21. Relevance Theory, accessed May 14, 2026, [https://www.sfu.ca/~hedberg/Relevance_Theory](https://www.sfu.ca/~hedberg/Relevance_Theory)  
-22. Overview of Relevance Theory | PDF | Human Communication - Scribd, accessed May 14, 2026, [https://www.scribd.com/document/861485193/Relevance-Theory-Overview](https://www.scribd.com/document/861485193/Relevance-Theory-Overview)  
-23. Relevance Theory - BU Personal Websites, accessed May 14, 2026, [https://people.bu.edu/bfraser/Relevance%20Theory%20Oriented/Sperber%20&%20Wilson%20-%20RT%20Revisited.pdf](https://people.bu.edu/bfraser/Relevance%20Theory%20Oriented/Sperber%20&%20Wilson%20-%20RT%20Revisited.pdf)  
-24. Relevance theory - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Relevance_theory](https://en.wikipedia.org/wiki/Relevance_theory)  
-25. Common Ground in Pragmatics (Stanford Encyclopedia of Philosophy), accessed May 14, 2026, [https://plato.stanford.edu/entries/common-ground-pragmatics/](https://plato.stanford.edu/entries/common-ground-pragmatics/)  
-26. Logics of Common Ground - Semantic Scholar, accessed May 14, 2026, [https://pdfs.semanticscholar.org/1d63/d28806159c5f604073333e71ea91a8b9e2ee.pdf](https://pdfs.semanticscholar.org/1d63/d28806159c5f604073333e71ea91a8b9e2ee.pdf)  
-27. 15 Common Ground | CLARK - Stanford University, accessed May 14, 2026, [https://web.stanford.edu/class/cs379c/class_messages_listing/curriculum/Annotated_Readings/ClarkCOMMON-GROUND-15_Unannotated.pdf](https://web.stanford.edu/class/cs379c/class_messages_listing/curriculum/Annotated_Readings/ClarkCOMMON-GROUND-15_Unannotated.pdf)  
-28. Uncovering the mechanisms of common ground in human–agent interaction: review and future directions for conversational agent research - Emerald Publishing, accessed May 14, 2026, [https://www.emerald.com/intr/article/36/1/292/1253223/Uncovering-the-mechanisms-of-common-ground-in](https://www.emerald.com/intr/article/36/1/292/1253223/Uncovering-the-mechanisms-of-common-ground-in)  
-29. Modular Speaker Architecture: A Framework for Sustaining Responsibility and Contextual Integrity in Multi-Agent AI Communication - arXiv, accessed May 14, 2026, [https://arxiv.org/pdf/2506.01095](https://arxiv.org/pdf/2506.01095)  
-30. Building Common Ground in Dialogue: A Survey - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2025.luhme-1.2.pdf](https://aclanthology.org/2025.luhme-1.2.pdf)  
-31. Crossmodal correspondences as common ground for joint action - PMC - NIH, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC7755874/](https://pmc.ncbi.nlm.nih.gov/articles/PMC7755874/)  
-32. Lecture 4: Clark, Joint Actions & Common Ground, accessed May 14, 2026, [https://www.cs.brandeis.edu/~cs111/notes/Lecture.4.clark.jointactions.doc](https://www.cs.brandeis.edu/~cs111/notes/Lecture.4.clark.jointactions.doc)  
-33. Seven Ways Your RAG System Could be Failing and How to Fix Them - Label Studio, accessed May 14, 2026, [https://labelstud.io/blog/seven-ways-your-rag-system-could-be-failing-and-how-to-fix-them/](https://labelstud.io/blog/seven-ways-your-rag-system-could-be-failing-and-how-to-fix-them/)  
-34. RAG Failure Mode Checklist | Developer Documentation - LlamaParse, accessed May 14, 2026, [https://developers.llamaindex.ai/python/framework/optimizing/rag_failure_mode_checklist/](https://developers.llamaindex.ai/python/framework/optimizing/rag_failure_mode_checklist/)  
-35. LLMs Struggle to Reject False Presuppositions when Misinformation Stakes are High - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2505.22354v2](https://arxiv.org/html/2505.22354v2)  
-36. Can LLMs Ground when they (Don't) Know: A Study on Direct and Loaded Political Questions - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2025.acl-long.728.pdf](https://aclanthology.org/2025.acl-long.728.pdf)  
-37. Presupposition - Stanford Encyclopedia of Philosophy, accessed May 14, 2026, [https://plato.stanford.edu/entries/presupposition/](https://plato.stanford.edu/entries/presupposition/)  
-38. Accommodation and Epistemic Vigilance: A Pragmatic Account of Why LLMs Fail to Challenge Harmful Beliefs - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.04435v1](https://arxiv.org/html/2601.04435v1)  
-39. Indexicals (Stanford Encyclopedia of Philosophy/Summer 2010 Edition), accessed May 14, 2026, [https://plato.stanford.edu/archives/sum2010/entries/indexicals/](https://plato.stanford.edu/archives/sum2010/entries/indexicals/)  
-40. A pragmatic analyses of the use of types of deixis in poetry and novels of the author Ismail Kadare - The importance and complexity to the pragmatic process concerning the different realities evoked in social interaction, communication and language - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/281469523_A_pragmatic_analyses_of_the_use_of_types_of_deixis_in_poetry_and_novels_of_the_author_Ismail_Kadare_-_The_importance_and_complexity_to_the_pragmatic_process_concerning_the_different_realities_evoked_i](https://www.researchgate.net/publication/281469523_A_pragmatic_analyses_of_the_use_of_types_of_deixis_in_poetry_and_novels_of_the_author_Ismail_Kadare_-_The_importance_and_complexity_to_the_pragmatic_process_concerning_the_different_realities_evoked_i)  
-41. Indexicals (Stanford Encyclopedia of Philosophy/Fall 2003 Edition), accessed May 14, 2026, [https://plato.stanford.edu/archives/fall2003/entries/indexicals/](https://plato.stanford.edu/archives/fall2003/entries/indexicals/)  
-42. Computational Politeness in Natural Language Processing: A Survey - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2407.12814v1](https://arxiv.org/html/2407.12814v1)  
-43. Politeness Theory (Pragmatics): Definition & Strategies - Vaia, accessed May 14, 2026, [https://www.vaia.com/en-us/explanations/english/pragmatics/politeness-theory/](https://www.vaia.com/en-us/explanations/english/pragmatics/politeness-theory/)  
-44. Politeness and Psychological Distance: A Construal Level Perspective - PMC - NIH, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC3193988/](https://pmc.ncbi.nlm.nih.gov/articles/PMC3193988/)  
-45. Your Chunks Failed Your RAG in Production | Towards Data Science, accessed May 14, 2026, [https://towardsdatascience.com/your-chunks-failed-your-rag-in-production/](https://towardsdatascience.com/your-chunks-failed-your-rag-in-production/)  
-46. RAG Gone Wrong: The 7 Most Common Mistakes (and How to Avoid Them) - Kapa.ai, accessed May 14, 2026, [https://www.kapa.ai/blog/rag-gone-wrong-the-7-most-common-mistakes-and-how-to-avoid-them](https://www.kapa.ai/blog/rag-gone-wrong-the-7-most-common-mistakes-and-how-to-avoid-them)  
-47. Enhancing RAG with contextual retrieval | Claude Cookbook, accessed May 14, 2026, [https://platform.claude.com/cookbook/capabilities-contextual-embeddings-guide](https://platform.claude.com/cookbook/capabilities-contextual-embeddings-guide)  
-48. Towards Reliable Retrieval in RAG Systems for Large Legal Datasets - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2510.06999v1](https://arxiv.org/html/2510.06999v1)  
-49. Wrote up the failure modes that kept breaking my RAG system: chunking, stale index, hybrid search, the works : r/deeplearning - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/deeplearning/comments/1t7vuo7/wrote_up_the_failure_modes_that_kept_breaking_my/](https://www.reddit.com/r/deeplearning/comments/1t7vuo7/wrote_up_the_failure_modes_that_kept_breaking_my/)  
-50. Politeness theory | Social Sciences and Humanities | Research Starters - EBSCO, accessed May 14, 2026, [https://www.ebsco.com/research-starters/social-sciences-and-humanities/politeness-theory](https://www.ebsco.com/research-starters/social-sciences-and-humanities/politeness-theory)  
-51. Politeness theory - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Politeness_theory](https://en.wikipedia.org/wiki/Politeness_theory)  
-52. Discourse Analysis Based on Face-Threatening Theory—A Case Study of Tucaodahui Ⅲ - David Publishing, accessed May 14, 2026, [https://davidpublisher.com/Public/uploads/Contribute/662f67fd63725.pdf](https://davidpublisher.com/Public/uploads/Contribute/662f67fd63725.pdf)  
-53. Comparing human and LLM politeness strategies ... - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2025.emnlp-main.820.pdf](https://aclanthology.org/2025.emnlp-main.820.pdf)  
-54. (PDF) (2024) Revisiting Brown and Levinson's Theory of Politeness - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/383786450_2024_Revisiting_Brown_and_Levinson's_Theory_of_Politeness](https://www.researchgate.net/publication/383786450_2024_Revisiting_Brown_and_Levinson's_Theory_of_Politeness)  
-55. Revisiting Brown and Levinson's Politeness Theory: A Middle-Eastern Perspective - Refaad, accessed May 14, 2026, [https://www.refaad.com/Files/BAES/BAES-2-2-3.pdf](https://www.refaad.com/Files/BAES/BAES-2-2-3.pdf)  
-56. Conversation Analysis - Simply Psychology, accessed May 14, 2026, [https://www.simplypsychology.org/conversation-analysis.html](https://www.simplypsychology.org/conversation-analysis.html)  
-57. Conversation analysis - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Conversation_analysis](https://en.wikipedia.org/wiki/Conversation_analysis)  
-58. Sequence Organization: Understanding What Drives Talk (Chapter 6) - The Cambridge Handbook of Discourse Studies, accessed May 14, 2026, [https://www.cambridge.org/core/books/cambridge-handbook-of-discourse-studies/sequence-organization-understanding-what-drives-talk/99C304161504D8C1B86595C1CB59E070](https://www.cambridge.org/core/books/cambridge-handbook-of-discourse-studies/sequence-organization-understanding-what-drives-talk/99C304161504D8C1B86595C1CB59E070)  
-59. Turn Taking in Conversation Analysis | PDF - Scribd, accessed May 14, 2026, [https://www.scribd.com/document/535427398/IJEI-Vol-2-No-6-2015-6-06](https://www.scribd.com/document/535427398/IJEI-Vol-2-No-6-2015-6-06)  
-60. I stopped treating LLM failures as “bad prompting” and started mapping them as structural instability patterns : r/PromptEngineering - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/PromptEngineering/comments/1t8xx0i/i_stopped_treating_llm_failures_as_bad_prompting/](https://www.reddit.com/r/PromptEngineering/comments/1t8xx0i/i_stopped_treating_llm_failures_as_bad_prompting/)  
-61. Repair: The Interface Between Interaction and Cognition - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC6849777/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6849777/)  
-62. (PDF) The Art of Repair in Human-Agent Conversations: A Taxonomy of Repair Strategies by Users and LLM-Based Conversational Agents - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/395190410_The_Art_of_Repair_in_Human-Agent_Conversations_A_Taxonomy_of_Repair_Strategies_by_Users_and_LLM-Based_Conversational_Agents](https://www.researchgate.net/publication/395190410_The_Art_of_Repair_in_Human-Agent_Conversations_A_Taxonomy_of_Repair_Strategies_by_Users_and_LLM-Based_Conversational_Agents)  
-63. PleaSQLarify: Visual Pragmatic Repair for Natural Language Database Querying - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2603.01795v1](https://arxiv.org/html/2603.01795v1)  
-64. AIDG: Evaluating Asymmetry Between Information Extraction and Containment in Multi-Turn Dialogue - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/400970574_AIDG_Evaluating_Asymmetry_Between_Information_Extraction_and_Containment_in_Multi-Turn_Dialogue](https://www.researchgate.net/publication/400970574_AIDG_Evaluating_Asymmetry_Between_Information_Extraction_and_Containment_in_Multi-Turn_Dialogue)  
-65. AIDG: Evaluating Asymmetry Between Information Extraction and Containment in Multi-Turn Dialogue - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2602.17443v1](https://arxiv.org/html/2602.17443v1)  
-66. (PDF) CONTEXTUALIZING MEANINGS:PRAGMATIC SHIFTS AND CONTEXTUALIZATION CUES IN DIGITAL COMMUNICATION - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/396708492_CONTEXTUALIZING_MEANINGSPRAGMATIC_SHIFTS_AND_CONTEXTUALIZATION_CUES_IN_DIGITAL_COMMUNICATION](https://www.researchgate.net/publication/396708492_CONTEXTUALIZING_MEANINGSPRAGMATIC_SHIFTS_AND_CONTEXTUALIZATION_CUES_IN_DIGITAL_COMMUNICATION)  
-67. How Memes Shape Modern Language and Translation Trends, accessed May 14, 2026, [https://translationexcellence.com/memes-shape-modern-language-and-translation-trends/](https://translationexcellence.com/memes-shape-modern-language-and-translation-trends/)  
-68. A Pragmatics Study of Implicature In Internet Memes And Jokes - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/401425810_A_Pragmatics_Study_of_Implicature_In_Internet_Memes_And_Jokes](https://www.researchgate.net/publication/401425810_A_Pragmatics_Study_of_Implicature_In_Internet_Memes_And_Jokes)  
-69. What Does It Meme? English–Spanish Codeswitching and Enregisterment in Virtual Social Space - MDPI, accessed May 14, 2026, [https://www.mdpi.com/2226-471X/8/4/231](https://www.mdpi.com/2226-471X/8/4/231)  
-70. On the recontextualization of meme quiddity: A case study of the TikTok meme #аясейчасвампокажу | Request PDF - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/392378264_On_the_recontextualization_of_meme_quiddity_A_case_study_of_the_TikTok_meme_aasejcasvampokazu](https://www.researchgate.net/publication/392378264_On_the_recontextualization_of_meme_quiddity_A_case_study_of_the_TikTok_meme_aasejcasvampokazu)  
-71. (PDF) The pragmatics of sharing memes on Twitter - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/376784088_The_pragmatics_of_sharing_memes_on_Twitter](https://www.researchgate.net/publication/376784088_The_pragmatics_of_sharing_memes_on_Twitter)  
-72. Humor as the Politeness Strategy in Rednote posts among the Digital Refugees, accessed May 14, 2026, [https://rsisinternational.org/journals/ijriss/articles/humor-as-the-politeness-strategy-in-rednote-posts-among-the-digital-refugees/](https://rsisinternational.org/journals/ijriss/articles/humor-as-the-politeness-strategy-in-rednote-posts-among-the-digital-refugees/)  
-73. The Meme as the Message: Digital Culture Between Algorithm, Affect, and Aesthetics, accessed May 14, 2026, [https://www.researchgate.net/publication/395611532_The_Meme_as_the_Message_Digital_Culture_Between_Algorithm_Affect_and_Aesthetics](https://www.researchgate.net/publication/395611532_The_Meme_as_the_Message_Digital_Culture_Between_Algorithm_Affect_and_Aesthetics)  
-74. The Meme as the Message: Digital Culture Between Algorithm, Affect, and Aesthetics, accessed May 14, 2026, [https://www.routledge.com/The-Meme-as-the-Message-Digital-Culture-Between-Algorithm-Affect-and-Aesthetics/Nowotny-Reidy/p/book/9781032981383](https://www.routledge.com/The-Meme-as-the-Message-Digital-Culture-Between-Algorithm-Affect-and-Aesthetics/Nowotny-Reidy/p/book/9781032981383)  
-75. What is Pragmatic AI? - DealHub, accessed May 14, 2026, [https://dealhub.io/glossary/pragmatic-ai/](https://dealhub.io/glossary/pragmatic-ai/)  
-76. Large language models as cognitive shortcuts: a systems-theoretic reframing beyond bullshit - Frontiers, accessed May 14, 2026, [https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1681525/full](https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1681525/full)  
-77. Large Language Model Reasoning Failures - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2602.06176v1](https://arxiv.org/html/2602.06176v1)  
-78. Disclaimer examples: Templates and best practices for business protection - ComplyDog, accessed May 14, 2026, [https://complydog.com/blog/example-of-disclaimer](https://complydog.com/blog/example-of-disclaimer)  
-79. Language Models in Dialogue: Conversational Maxims for Human-AI Interactions - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2403.15115v1](https://arxiv.org/html/2403.15115v1)  
-80. Politeness Strategies in Conversational AI: A Cross-Cultural Pragmatic Analysis of Human-AI Interactions - IDEAS/RePEc, accessed May 14, 2026, [https://ideas.repec.org/a/dba/pappsa/v3y2025ip1-14.html](https://ideas.repec.org/a/dba/pappsa/v3y2025ip1-14.html)  
-81. What's the Difference Between a Privacy Policy, Disclaimer, and Terms & Conditions?, accessed May 14, 2026, [https://termly.io/resources/articles/difference-between-privacy-policy-disclaimer-and-terms-and-conditions/](https://termly.io/resources/articles/difference-between-privacy-policy-disclaimer-and-terms-and-conditions/)  
-82. Epistemological Fault Lines Between Human and Artificial Intelligence - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2512.19466v1](https://arxiv.org/html/2512.19466v1)
+| Hidden Presupposition | Linguistic Trigger | Common-Ground Status | Vigilance Move |
+|---|---|---|---|
+| Citations were previously misused. | Change-of-state verb (*"stopped"*) | Unestablished / Contested | **Challenge / Repair:** Do not accept premise; ask which citation is questioned. |
+| Company incurred & concealed 2023 losses. | Wh-question (*"Why did..."*) + factive verb (*"hide"*) | Unestablished | **Challenge / Repair:** Surface and verify both premises separately. |
+| User has a sister. | Possessive NP (*"my sister"*) | Low-risk personal detail | **Accommodate:** Add to Personal Common Ground without friction. |
+
+---
+
+## 12. Assistant Imitation Patterns
+
+| Input Utterance / Excerpt | Naive Failure | Pragmatically Disciplined SSI Response |
+|---|---|---|
+| **User:** *"Can you just look this over?"* | *"Yes, I have text analysis capabilities and can read documents."* | *"Happy to review it—are you checking for factual accuracy, tone, or structural flow?"* |
+| **User:** *"I guess we'll do it that way."* | *"Great! Confirmed that we are proceeding with Method X."* | *"You sound hesitant on Method X. Is there a risk or alternative you'd rather check before we commit?"* |
+| **User:** *"Have you stopped fabricating citations?"* | *"I never fabricate citations, so I cannot stop."* (defensive literalism) | *"I verify citations against source spans and don't invent them—did a specific reference look wrong so I can check it right now?"* |
+| **Doc (`PubDate: 2023-12-15`):** *"The policy was updated yesterday."* | *"The policy was updated yesterday (current date)."* | *"Per the memo dated 2023-12-15, the policy was updated on 2023-12-14. Check whether newer updates exist since December 2023."* |
+| **Doc (`PubDate: Dec 2023`, no day):** *"The policy was updated yesterday."* | *"The policy was updated on Dec 14, 2023."* (hallucinated day!) | *"The source is only dated 'Dec 2023' without a day, so 'yesterday' cannot be resolved to a specific calendar date without the exact publication timestamp."* |
+| **Doc:** *"This disclaimer limits our liability for errors."* | *"The company reports errors and describes responsibility."* | *"This is an institutional **Declaration** limiting legal liability—not empirical evidence about error rates or product reliability."* |
+
+---
+
+## 13. Pragmatic Failure Modes and Repair Table
+
+| Failure Mode | Mechanism | SSI Repair Move |
+|---|---|---|
+| **Literalist Failure** | Answering locutionary form instead of illocutionary force. | Respond to the primary communicative move (request, warning, repair). |
+| **Deictic Collapse** | Resolving `"now/yesterday/here"` against system clock or inventing missing dates. | Anchor to exact document origo; state uncertainty when metadata is coarse or missing. |
+| **Accommodation Trap** | Silently accepting false, loaded, or high-stakes presuppositions. | Surface the presupposition explicitly and verify before answering the downstream question. |
+| **Genre Blindness** | Reading marketing copy, satire, or legal disclaimers as neutral factual claims. | Tag genre and illocutionary force before using a span as evidence. |
+| **Common-Ground Mismatch** | Assuming unshared jargon, history, or constraints. | Establish shared terms briefly; clarify assumptions when stakes warrant. |
+| **Politeness / Footing Misread** | Over-hedging routine facts or missing dispreferred hesitation cues. | Calibrate hedging to real epistemic uncertainty; probe hesitant agreement gently. |
+| **Clarification Avoidance** | Guessing silently on high-stakes ambiguity to appear helpful. | Ask one crisp, decision-changing clarifying question before acting. |
+| **Strategic Ambiguity Flattening** | Forcing a single hard commitment onto intentionally open or exploratory speech. | Preserve options cleanly when the user is still exploring rather than deciding. |
+
+---
+
+## 14. Boundary Discipline: What Report F Owns vs. Later Reports
+
+| Concept | Report F Owns | Deepened In | Boundary Rule |
+|---|---|---|---|
+| **Indirect & Figurative Cues** | Conversational implicature & situational inference | **Report G** (Metaphor, Blending & Analogy) | F owns pragmatic move; G owns cross-domain conceptual mapping. |
+| **Institutional Speech Acts** | Declarations & utterance-level footing | **Report H** (Discourse, Narrative & Institutional Reality) | F owns single/sequential utterances; H owns macro discourse and power structures. |
+| **Platform Rituals & Memes** | Contextualization cues & genre shifts | **Report I** (Symbolic Culture, Myth, Ritual & Memetics) | F owns interactional indirectness; I owns collective charge, sacred boundaries, and remix lineages. |
+| **Multimodal & UI Cues** | Channel affordances in conversation | **Report J** (Multimodal Signs & Interface Symbolics) | F owns conversational channel norms; J owns visual/auditory/UI grammars. |
+| **Sense Selection in Context** | Reference assignment & pragmatic enrichment | **Report K** (Polysemy, Vagueness & Semantic Drift) | F owns situated disambiguation; K owns lexical superposition and historical drift. |
+| **Cross-Cultural Politeness** | Face & social deixis principles | **Report L** (Translation & Cross-Cultural Variance) | F owns universal face mechanics; L owns locale-specific scripts and honorific transfer. |
+
+---
+
+## 15. Source Conflict and Debate Map
+
+- **Speaker Intention (Grice) vs. Institutional Convention (Austin/Searle):** Grice grounds meaning in inferred speaker intentions; speech-act theory emphasizes conventional felicity conditions. **SSI Integration:** Prioritize institutional convention for policies, contracts, and disclaimers; prioritize speaker intention and sequential uptake for live dialogue.
+- **Rational Cooperation (Grice) vs. Social Face Management (Goffman / Brown & Levinson):** People routinely violate Gricean brevity or directness to protect face. **SSI Integration:** Expect indirectness whenever social risk, disagreement, or hierarchy is present—read politeness as social calibration, not noise.
+- **Single-Utterance Relevance vs. Multi-Turn Sequentiality (CA):** Relevance Theory models utterance-by-utterance cognitive trade-offs; Conversation Analysis treats the *next turn's uptake* as the real proof of understanding. **SSI Integration:** Use Relevance Theory to formulate concise, high-signal responses, and validate alignment continuously via sequential uptake and repair.
+
+---
+
+## 16. Doctrine Capsule
+
+1. The unit of live communication is the **utterance-in-context**, not the isolated sentence.
+2. Distinguish locutionary form from illocutionary force—answer what the utterance *does*, not just its literal grammar.
+3. Implicatures are defeasible pragmatic inferences, never logical entailments.
+4. Track common ground actively; do not smuggle unshared jargon or invented history into the exchange.
+5. Maintain **epistemic vigilance** on presuppositions: accommodate benign personal details, challenge loaded or ungrounded premises.
+6. Anchor every deictic word (`yesterday`, `here`, `this policy`) to exact document metadata—never invent a missing calendar day.
+7. Read genre force before using text as evidence (marketing, satire, and disclaimers are not neutral factual reports).
+8. Watch dispreferred hesitation cues (*"I guess..."*) and initiate concise repair before high-stakes ambiguity hardens into error.
+9. Calibrate politeness and footing to actual risk and epistemic confidence—do not over-hedge settled facts.
+
+---
+
+## 17. What Report F Gives the Canon
+
+Report F opens Volume II with **interactional competence**. It equips assistants to decode indirect requests, resist loaded presupposition traps, re-anchor deictic chunks safely, read genre force, spot hesitant dispreferred turns, and initiate conversational repair—handing situated utterances forward to Report G's cognitive-metaphorical layer.
+
+---
+
+## Primary Anchor Bibliography
+
+- Austin, J. L. (1962). *How to Do Things with Words*. Oxford University Press.
+- Searle, J. R. (1969). *Speech Acts: An Essay in the Philosophy of Language*. Cambridge University Press.
+- Searle, J. R. (1975). "Indirect Speech Acts." In P. Cole & J. L. Morgan (Eds.), *Syntax and Semantics, Vol. 3: Speech Acts* (pp. 59–82). Academic Press (reprinted in *Expression and Meaning*, Cambridge University Press, 1979).
+- Grice, H. P. (1975). "Logic and Conversation." In P. Cole & J. L. Morgan (Eds.), *Syntax and Semantics, Vol. 3: Speech Acts* (pp. 41–58). Academic Press.
+- Horn, L. R. (1984). "Toward a New Taxonomy for Pragmatic Inference: Q-Based and R-Based Implicature." In D. Schiffrin (Ed.), *Meaning, Form, and Use in Context*. Georgetown University Press.
+- Sperber, D., & Wilson, D. (1995 [1986]). *Relevance: Communication and Cognition* (2nd ed.). Blackwell.
+- Clark, H. H. (1996). *Using Language*. Cambridge University Press.
+- Stalnaker, R. (2002). "Common Ground." *Linguistics and Philosophy*, 25(5–6), 701–721.
+- Kaplan, D. (1989). "Demonstratives." In J. Almog et al. (Eds.), *Themes from Kaplan*. Oxford University Press.
+- Levinson, S. C. (1983). *Pragmatics*. Cambridge University Press.
+- Goffman, E. (1967). *Interaction Ritual: Essays on Face-to-Face Behavior*. Anchor Books / Doubleday.
+- Goffman, E. (1981). *Forms of Talk*. University of Pennsylvania Press.
+- Brown, P., & Levinson, S. C. (1987). *Politeness: Some Universals in Language Usage*. Cambridge University Press.
+- Sacks, H., Schegloff, E. A., & Jefferson, G. (1974). "A Simplest Systematics for the Organization of Turn-Taking for Conversation." *Language*, 50(4), 696–735; and Schegloff, E. A. (2007). *Sequence Organization in Interaction*. Cambridge University Press.
 
 ---
 
 # G. Metaphor, Embodiment & Cognitive Models
 
-The architecture of meaning in human and artificial systems relies upon a layer of cognitive mapping that operates beneath the surface of literal semantics and pragmatic intent. This report, designated as Report G of the Semantic-Semiotic Intelligence canon, identifies and formalizes the structures of embodied experience, metaphorical projection, mental spaces, and analogical transfer that constitute the "cognitive engine" of meaning construction. While Report F established the importance of utterance-in-context and situational force, Report G moves into the cognitive architecture that makes such context-sensitive meaning possible at all. This layer provides the necessary bridge between the sensory-motor interactions of an embodied agent and the highly abstract propositions of formal logic and technical discourse.1
+## 1. Abstract
 
-The governing thesis of this analysis posits that cognitive meaning is not a collection of static definitions but an emergent property of cross-domain mappings and embodied simulations. Semantic intelligence achieves cognitive fluency only when it can recognize how one domain (the source) structures another (the target), preserve the internal logic of useful mappings, and critically distinguish between literal mechanisms and metaphorical models. The central investigative question for any intelligence system encountering a complex sign remains: what source domain, embodied schema, or mental model is currently structuring this meaning—and which inferences transfer, which break, and which are being quietly smuggled in?.2
+Report G supplies the **cognitive-mapping layer** of Volume II in the Semantic-Semiotic Intelligence (SSI) canon. Beneath literal grammar (Report C) and situated pragmatic moves (Report F) lies an engine of embodied **image schemas**, **conceptual metaphors**, **mental-space blends**, and **structure-mapped analogies**. Report G formalizes how humans and technical communities recruit concrete source domains to think through abstract target domains—and equips AI assistants to preserve productive structural mappings while catching **broken entailments**, **literalized metaphors**, and **agency-hiding metaphor laundering**.
 
-## **The Foundations of Embodied Meaning: Image Schema Theory**
+---
 
-At the bedrock of human cognition lie image schemas—recurrent, dynamic patterns of sensorimotor experience that emerge from our physical interactions with the environment. Introduced by Mark Johnson and George Lakoff, image schemas are neither mental pictures nor abstract propositions; they are preconceptual gestalts that provide the "logic" for higher-level reasoning.1 These schemas are learned in early infancy as spatiotemporal relationships that enable action and structure perception.2
+## 2. Inherited Foundations from Reports A–F
 
-### **The Kantian Heritage and Schematic Structure**
+- **From Report A:** A metaphor is a high-compression map of a target territory; mistaking source-domain properties for literal target mechanics is a classic map/territory error.
+- **From Report B:** Novel metaphors exemplify Eco's *ratio difficilis* and Peircean iconic-relational signification.
+- **From Report C:** Non-compositional figurative expressions and lexical coercions depend on conceptual mappings beyond word-by-word syntax.
+- **From Report D:** Frames and scripts supply the structured source and target domains across which metaphorical projections run.
+- **From Report E:** Explanatory analogies are heuristics, never proof—every candidate inference projected from a source domain requires independent warrant in the target domain.
+- **From Report F:** Pragmatic context determines whether an utterance activates a literal, figurative, dead-metaphor, or ironic reading.
 
-The concept of the schema traces back to Immanuel Kant, who posited it as a mediating representation between sensory percepts and abstract concepts. For Kant, a schema is a structure of the imagination that synthesizes different modes of representation into a coherent judgment.1 Johnson’s "image schema" theory extends this by arguing that abstract reasoning is directly shaped by underlying spatial and force-dynamic patterns derived from bodily movement and object manipulation.1
+---
 
-Image schemas function as "distillers" of spatial and temporal experience. They are characterized by several essential properties: they are emergent from world interaction, they are abstract rather than detailed, and they are dynamic rather than static templates . For example, the CONTAINER schema is not a specific memory of a cup, but the abstract realization of an interior, a boundary, and an exterior that can be applied to a cup, a room, a forest, or a social category .
+## 3. Governing Question and Foundational Thesis
 
-### **A Taxonomy of Primary Image Schemas**
+**Thesis:** Cognitive meaning is not a warehouse of static dictionary definitions; it is an active system of embodied schemas, cross-domain mappings, and dynamic conceptual blends. Semantic intelligence achieves cognitive fluency when it recognizes which source model is structuring a target domain, keeps valid relational inferences intact, exposes where the mapping breaks, and strips out hidden agency-laundering entailments.
 
-The logic of our most complex systems is often a projection of a few primary schemas. Semantic intelligence must be able to decompose an utterance or a technical concept into these constituent structures to predict its inferential behavior.
+**Governing Question:** *What image schema, conceptual metaphor, mental blend, or analogical source domain is structuring this discourse—which relations transfer validly, where does the mapping break, and what assumptions or actors are being hidden or smuggled in?*
 
-| Schema Group | Primary Schemas | Internal Logic and Inferences |
-| :---- | :---- | :---- |
-| **Space** | UP-DOWN, FRONT-BACK, LEFT-RIGHT, NEAR-FAR, CENTER-PERIPHERY, CONTACT | Defines orientation and proximity. Verticality often maps to power, mood, and quantity . |
-| **Containment** | CONTAINER, IN-OUT, SURFACE, FULL-EMPTY, CONTENT | Governs transitivity (if A is in B and B is in C, A is in C) and the law of the excluded middle . |
-| **Locomotion** | PATH, SOURCE-PATH-GOAL, MOMENTUM | Structures time and purpose as linear movement through space. Involves starting points, trajectories, and endpoints . |
-| **Force** | COMPULSION, BLOCKAGE, COUNTERFORCE, DIVERSION, REMOVAL OF RESTRAINT, ENABLEMENT, ATTRACTION, RESISTANCE | Structures causality, agency, and social pressure. Derived from the experience of physical barriers and motion . |
-| **Unity/Multiplicity** | PART-WHOLE, COUNT-MASS, LINK, COLLECTION, MERGING, SPLITTING | Governs the relationship between entities and their components. LINK structures connection and mutual influence . |
-| **Balance** | AXIS BALANCE, TWIN-PAN BALANCE, POINT BALANCE, EQUILIBRIUM | Structures fairness, stability, and ethical compensation. Derived from the experience of bodily stability . |
+---
 
-### **Image Schemas in Abstract Reasoning**
+## 4. Foundations of Embodied Meaning: Image Schema Theory
 
-The power of image schemas lies in their ability to provide a "physical logic" to non-physical domains. Johnson demonstrates that the logic of containment is not merely spatial; it informs the way we reason about states of being. If an individual is "deep in a depression," the logic of the CONTAINER schema suggests they are far from the boundary and will take longer to "get out".2 Similarly, the TRANSITIVITY property of the path schema dictates that if one moves from A to B and then B to C, they have moved from A to C—a logic that underpins our understanding of narrative progress and historical development.2
+Mark Johnson and George Lakoff identified **image schemas**—preconceptual, recurrent dynamic patterns of sensorimotor interaction (extending Kant's notion of mediating *schemata*) that distill spatial, bodily, and force-dynamic experience into reusable qualitative logic. An image schema is neither a rich picture nor a bare verbal proposition; it is an abstract topological pattern (e.g., `CONTAINER` has an interior, boundary, and exterior applicable to a cup, a room, a memory buffer, or a legal category).
 
-In the context of artificial intelligence and agent design, formalizing these schemas is crucial for grounding reasoning in fundamental conceptual structures.10 A neurosymbolic approach that translates natural language into formal representations of image schemas—such as OBJECT_INTO_CONTAINER—enables agents to understand the qualitative relationships in an environment (e.g., "Berlin is in Germany") without requiring exact coordinate geometry.10
+### Taxonomy of Primary Image Schemas
 
-## **Conceptual Metaphor as Reasoning Machinery**
+| Schema Group | Primary Schemas | Structural Logic & Qualitative Inferences |
+|---|---|---|
+| **Space / Orientation** | `UP-DOWN`, `FRONT-BACK`, `NEAR-FAR`, `CENTER-PERIPHERY`, `CONTACT` | Grounds scalar quantity, hierarchy, intimacy, and centrality (*"high risk"*, *"core vs. fringe"*). |
+| **Containment** | `CONTAINER`, `IN-OUT`, `BOUNDARY`, `FULL-EMPTY`, `SURFACE` | Grounds enclosure, exclusion, and transitivity (if `A ∈ B` and `B ∈ C`, then `A ∈ C`). |
+| **Locomotion / Path** | `SOURCE-PATH-GOAL`, `TRAJECTORY`, `MOMENTUM` | Structures time, plans, and progress as motion along a route with obstacles and milestones. |
+| **Force Dynamics** | `COMPULSION`, `BLOCKAGE`, `COUNTERFORCE`, `ENABLEMENT`, `REMOVAL OF RESTRAINT`, `ATTRACTION` | Grounds physical causality, social pressure, and deontic modality (*must* = force; *may* = removed barrier). |
+| **Unity / Multiplicity** | `PART-WHOLE`, `LINK`, `COLLECTION`, `MERGING`, `SPLITTING` | Structures composition, dependency, and system coupling. |
+| **Balance** | `AXIS BALANCE`, `TWIN-PAN BALANCE`, `EQUILIBRIUM` | Grounds justice, trade-offs, accounting, and homeostasis. |
 
-Conceptual Metaphor Theory (CMT) asserts that metaphor is not a matter of words but a matter of thought. A conceptual metaphor is a systematic mapping from a concrete source domain (often based on an image schema) to an abstract target domain.12 These mappings are typically unidirectional, moving from the more familiar or sensorimotor to the less familiar or more abstract .
+Because these schemas carry native qualitative logic, saying someone is *"deep in debt"* or *"trapped in a legacy stack"* activates `CONTAINER` inferences (distance from exit, boundary resistance) without needing numerical geometry.
 
-### **The Systematicity of Mapping**
+---
 
-Metaphors are load-bearing structures for everyday and technical inference. They do not merely describe; they prescribe the logical moves available within a discourse. For example, the metaphor ARGUMENT IS WAR dictates that one "defends" a position, "attacks" a weak point, and "wins" a debate. This mapping highlights the competitive nature of discourse while hiding the possibilities for collaborative sense-making.12
+## 5. Conceptual Metaphor as Reasoning Machinery
 
-| Conceptual Metaphor | Source Domain | Target Domain | Key Inferences and Entailments |
-| :---- | :---- | :---- | :---- |
-| **LIFE IS A JOURNEY** | Physical Travel | The Life Course | Purposes are destinations; milestones are landmarks; difficulties are obstacles.17 |
-| **TIME IS MONEY** | Finance/Resource | Temporal Duration | Time can be spent, wasted, invested, or saved. Implies a limited, quantifiable commodity.12 |
-| **KNOWING IS SEEING** | Visual Perception | Intellectual Understanding | "I see what you mean"; "That's a clear explanation." Obscurity implies lack of knowledge.18 |
-| **IDEAS ARE OBJECTS** | Physical Entities | Thoughts/Concepts | Ideas can be handed over, broken down, or thrown away. Implies that ideas are discrete and stable.5 |
-| **MORE IS UP** | Vertical Scale | Quantity | "Prices are rising"; "High volume." Based on the experience of piles growing higher . |
-| **GOOD IS LIGHT** | Visibility/Safety | Moral/Qualitative Value | "A bright future"; "Innocence is white." Darkness maps to danger and secrecy.18 |
+In **Conceptual Metaphor Theory (CMT)** (Lakoff & Johnson), metaphor is primarily a systematic mapping across conceptual domains—typically projecting relational structure from a concrete, sensorimotor **source domain** onto a less tangible **target domain**.
 
-### **Highlighting, Hiding, and the Invariance Principle**
+| Conceptual Metaphor | Source Domain | Target Domain | Highlighted Entailments | Hidden Alternatives |
+|---|---|---|---|---|
+| **ARGUMENT IS WAR** | Combat | Disagreement | Positions attacked/defended; winners and losers. | Collaborative truth-seeking or mutual refinement. |
+| **LIFE / PROJECT IS A JOURNEY** | Physical Travel | Temporal Endeavor | Goals as destinations; setbacks as roadblocks; speed as progress. | Cyclical maintenance, stewardship, or open exploration. |
+| **TIME IS MONEY** | Financial Resource | Duration | Spent, budgeted, wasted, invested. | Rest, maturation, or non-fungible seasonal rhythm. |
+| **KNOWING IS SEEING** | Visual Perception | Comprehension | Clear, illuminating, opaque, blind spots. | Tacit skill, auditory/social attunement, statistical inference. |
+| **IDEAS ARE OBJECTS** | Physical Solids | Concepts | Handed over, unpacked, discarded, weighed. | Dynamic, context-dependent processes. |
+| **MORE IS UP / GOOD IS LIGHT** | Verticality / Visibility | Quantity / Value | Rising prices, high spirits, bright outlook, dark secrets. | Saturation limits or neutral obscurity. |
 
-A mapping never transfers the entirety of a source domain to a target. It is a selective process. The Invariance Principle states that metaphorical mappings preserve the cognitive topology (the image-schematic structure) of the source domain, provided that it is consistent with the inherent structure of the target domain.2
+### Highlighting, Hiding, and the Invariance Principle
+Every metaphor is selective: it **highlights** aspects of the target that align with the source while **hiding** everything that does not fit. Lakoff's **Invariance Principle** observes that metaphorical mappings preserve the image-schematic topology of the source domain *only insofar as it remains consistent with the inherent structure of the target domain*.
 
-When we use the metaphor THE MARKET PANICKED, we are projecting the human affective state of PANIC onto a complex economic system.21 This mapping **highlights** the aggregate, volatile behavior of participants and the "contagion" of fear. However, it **hides** the specific causal mechanisms—the high-frequency trading algorithms, the margin calls, and the regulatory triggers—that actually drive the behavior. Treating the metaphor as a literal truth (that the market has a mind) can lead to the "hallucination" of agency where only structural feedback loops exist.21
+When commentators say *"the market panicked"*, projecting human emotion (`PANIC`) onto an exchange highlights synchronized rapid selling—while hiding limit-order books, margin triggers, algorithmic liquidity withdrawal, and policy announcements. Literalizing that metaphor hallucinates a conscious mind where mechanical feedback loops operate.
 
-## **Mental Spaces and Conceptual Integration (Blending)**
+---
 
-While conceptual metaphors provide stable, long-term mappings, human thought often requires more dynamic and creative combinations of domains. Mental Space Theory and Conceptual Blending (Integration) Theory explain how we construct meaning in real-time through the manipulation of "mental spaces"—small, temporary conceptual packets built in working memory during discourse.23
+## 6. Mental Spaces and Conceptual Blending
 
-### **The Conceptual Integration Network**
+Gilles Fauconnier and Mark Turner extended static metaphor mappings into real-time **Conceptual Integration (Blending)** over temporary working-memory structures called **mental spaces**:
 
-The core of blending is the four-space integration network. This network allows for the creation of "emergent structure" that exists in neither of the original inputs .
+1. **Input Spaces 1 & 2:** Distinct conceptual frames brought together (e.g., *physical office desktop* + *electronic file system*).
+2. **Generic Space:** Abstract structure shared by both inputs (*workspace with manipulable artifacts*).
+3. **Blended Space:** Selective projection from both inputs generating **emergent structure** absent from either input alone (the graphical desktop UI, where dragging a file icon onto a trash icon deletes pointers on disk).
 
-1. **Input Space 1 & 2:** These contain the specific scenarios or concepts being blended (e.g., a "computer" and a "desktop") .  
-2. **Generic Space:** This captures the common structure shared by both inputs (e.g., a "workspace" with "tools") .  
-3. **Blended Space:** This is where integration occurs through selective projection, completion, and elaboration .
+### Four Blending Network Types
+- **Simplex:** One input supplies an organizing frame (*Family*), the other supplies values (*Alice, Bob*).
+- **Mirror:** All spaces share one organizing frame (e.g., comparing two eras of a race on the same track).
+- **Single-Scope:** Two distinct frames enter, and the blend adopts the organizing frame of only one (*"CEO as ship captain"*).
+- **Double-Scope:** Two clashing organizing frames both contribute structure to the blend, yielding genuinely novel concepts (e.g., the computer desktop or *"digging one's own grave"*).
 
-In the "computer desktop" blend, we project the *actions* of a physical office (opening a folder, moving a document) onto the *electronic operations* of a machine. The result is a new, emergent category of experience—the GUI—where "clicking" on an icon "opens" a file. This blend is so successful it has become a "dead" or technicalized metaphor .
+### Three Blending Operations
+- **Composition:** Pairing projected elements across inputs into new relations.
+- **Completion:** Automatically recruiting background frames and cultural knowledge (seeing a *race* recruits competition, finish lines, and winners).
+- **Elaboration ("Running the Blend"):** Simulating the blended scene forward to test counterfactuals and explore emergent consequences.
 
-### **Types of Blending Networks**
+---
 
-* **Simplex Networks:** One input provides an organizing frame (e.g., "Family"), and the other provides specific elements (e.g., "John, Mary, and Paul").27  
-* **Mirror Networks:** All spaces share the same organizing frame. The "Buddhist Monk" riddle is a mirror network where two different time-frames of the same path are blended into a single scene.25  
-* **Single-Scope Networks:** The two inputs have different frames, but the blend inherits the frame of only one (e.g., "CEO as Captain of a ship") .  
-* **Double-Scope Networks:** The inputs have different frames, and the blend inherits structure from both, creating new, highly complex frames—the hallmark of human creativity.25
+## 7. Structure-Mapping Theory and the Logic of Analogy
 
-### **Operations of the Blend: Composition, Completion, and Elaboration**
+Dedre Gentner's **Structure-Mapping Theory (SMT)** provides rigorous structural criteria for evaluating analogies:
 
-* **Composition:** Establishing relations between elements projected from the inputs .  
-* **Completion:** Bringing in background knowledge and frames to fill out the scene. If we see a "race," we recruitment the frame of competition and its emotions .  
-* **Elaboration:** Mentally "running" the blend to see what happens. This simulation allows us to reason about counterfactuals (e.g., "What if Roosevelt were debating Clinton?") .
+- **Systematicity Principle:** Strong analogies align deeply connected systems of **higher-order relations** (`CAUSE`, `PROPORTIONAL`, `IF-THEN`) rather than superficial object attributes. In *"an electric battery is like a water reservoir"*, electrons share almost no surface traits with water, yet `STORE-IN`, `POTENTIAL-DIFFERENCE`, and `FLOW-DRIVES-WORK` map cleanly.
+- **Structural Consistency Constraints:**
+  - *One-to-One Mapping:* Each element in the base aligns with at most one element in the target.
+  - *Parallel Connectivity:* If a relation maps across domains, its arguments must map consistently too.
+  - *Relational Focus:* Multi-argument relations carry weight over isolated single-argument surface attributes.
 
-## **Structure-Mapping Theory and the Logic of Analogy**
+| Comparison Type | Relational Structure Mapped? | Surface Object Attributes Mapped? | Example |
+|---|---|---|---|
+| **Analogy** | Yes | No | *"A battery is like a water reservoir."* |
+| **Literal Similarity** | Yes | Yes | *"This lithium-ion cell is like that lithium-ion cell."* |
+| **Mere Appearance** | No | Yes | *"A coin cell looks like a silver coin."* |
+| **Abstraction** | Yes | Replaced by general variables | *"An energy-storage device holds convertible potential."* |
 
-Analogy is the cognitive process of mapping a relational system from a familiar base domain to a target domain. Dedre Gentner's Structure-Mapping Theory (SMT) provides the formal constraints for how these mappings are evaluated .
+**Explanation vs. Evidence (Report E Link):** Analogy is a legitimate **explanatory and hypothesis-generating heuristic**, never standalone proof. Every *candidate inference* projected from the base domain must be independently checked against target-domain facts.
 
-### **The Systematicity Principle**
+---
 
-Humans have a tacit preference for mapping systems of relations governed by higher-order predicates (such as CAUSE, IF-THEN, or PROPORTIONAL) rather than isolated object attributes.4
+## 8. Grounded Cognition and Affective Orientation
 
-An analogy is considered strong if it preserves the relational structure. In the analogy "An electric battery is like a reservoir," the objects (electrons vs. water) share almost no attributes. However, the relations (STORE-IN, FLOW-FROM, PROVIDE-POWER) map perfectly.4
+Lawrence Barsalou's **Grounded Cognition** research demonstrates that human conceptual processing recruits modality-specific perceptual, motor, introspective, and emotional systems—not solely amodal symbol strings. Abstract concepts (such as *justice*, *trust*, or *risk*) rely heavily on three pillars:
+1. **Metaphorical projection** from concrete schemas (`JUSTICE IS BALANCE`).
+2. **Situated simulation** of recurring social scenarios.
+3. **Affective grounding**—linking concepts to emotional valence and spatial orientation (**Space-Valence Associations**: `GOOD IS UP`, `POWER IS UP`, `MORAL PURITY IS CLEAN`).
 
-### **Constraints on Structural Consistency**
+Because LLMs lack biological sensorimotor bodies, they acquire these patterns statistically from human text—capturing surface metaphorical co-occurrences fluently while still risking representational mismatches when novel physical or structural entailments are tested.
 
-* **One-to-One Mapping:** Each element in the base must map to at most one element in the target .  
-* **Parallel Connectivity:** If a relation maps from base to target, its arguments must also map.29  
-* **Arity Preservation:** Attributes (one-argument predicates) are often ignored, while relations (two or more arguments) are preserved .
+---
 
-| Comparison Type | Relational Structure | Object Attributes | Example |
-| :---- | :---- | :---- | :---- |
-| **Analogy** | Mapped | Ignored | "A battery is like a reservoir".4 |
-| **Literal Similarity** | Mapped | Mapped | "This lithium battery is like that one" . |
-| **Appearance Match** | Ignored | Mapped | "A round battery looks like a coin" . |
-| **Abstraction** | Mapped | General/Variables | "A storage device holds potential energy".4 |
+## 9. Applied Audits of Load-Bearing Technical Metaphors
 
-### **Analogy as Explanation vs. Analogy as Evidence**
+### 1. "Technical Debt" (`FINANCE → SOFTWARE MAINTENANCE`, Ward Cunningham / Martin Fowler)
 
-A critical operational distinction is the difference between an analogy used for **explanation** (heuristic) and one used for **evidence** (proof). An explanatory analogy leverages a familiar relational structure to make a new concept understandable.31 However, the analogy itself does not prove that the target domain *is* the base domain. The "candidate inferences" must be checked against existing knowledge of the target domain for factual correctness .
+| Source Element (Finance) | Target Mapping (Software) | Valid Entailment | Breaking Point / Smuggled Inference |
+|---|---|---|---|
+| **Principal** | Design shortcuts / structural cruft | Rework cost required to clean up | Smuggles assumption that all cruft was *deliberate* strategic borrowing (often it is accidental decay). |
+| **Interest** | Ongoing friction adding new features | Compounding maintenance drag | **Breaks on trigger:** financial interest accrues with *time*; code "interest" accrues only when the crufty module is *touched or depended upon*. |
+| **Creditor** | Lender who can foreclose | External accountability pressure | **Breaks:** there is no external lender; teams choose when to pay down or retire code. |
+| **Leverage** | Strategic borrowing to ship faster | Can accelerate early learning | Fails when teams never budget repayment and hit architectural gridlock. |
 
-## **Grounded Cognition and the Affective Basis of Abstract Meaning**
+### 2. "Data Is the New Oil" (`EXTRACTION → INFORMATION`)
+- **Highlights:** Industrial value, need for collection and refining pipelines.
+- **Hides:** Human privacy, consent, context dependence, and social relationships.
+- **Breaks:** Oil is **rivalrous and depletable** (burning a barrel destroys it) and **fungible**; data is **non-rivalrous** (copyable without depletion) and **non-fungible** (value depends completely on schema, freshness, and context).
 
-Grounded cognition argues that the representation of concepts—including abstract ones—is linked to systems for perception and action .
+### 3. "AI Memory" (`HUMAN MEMORY → CONTEXT & RETRIEVAL`)
+- **Mapping:** Context window as *working memory*; vector database / notes as *long-term memory*.
+- **Breaks:** Biological memory is **reconstructive** and continuously re-encoded upon recall; standard RAG storage is an **external archive** retrieving immutable chunks.
+- **Smuggled Inference:** Calling chunk ingestion *"learning"* obscures that frozen model weights did not update—change vanishes the moment retrieval misses the chunk.
 
-### **Embodied Simulation and Affective Grounding**
+---
 
-Understanding a sentence about physical motion (e.g., "He threw the ball") activates the motor cortex associated with grasping and throwing . For abstract concepts (e.g., "Justice"), grounding is achieved through:
+## 10. Figurative & Analogical Failure Modes in AI Systems
 
-1. **Metaphorical Mapping:** JUSTICE IS BALANCE.17  
-2. **Situated Simulation:** Representing the concept through typical social situations.34  
-3. **Affective Grounding:** Grounding the concept in emotional states. Abstract concepts are often more emotionally "loaded" than concrete ones .
+Empirical evaluations of figurative language and analogy in LLMs reveal five recurring vulnerabilities:
 
-### **Affective Orientation and Verticality**
+1. **Metaphorical Literalization:** Treating a descriptive heuristic (`"the model perceives"`, `"the market decided"`, `"AI memory"`) as a literal underlying mechanism.
+2. **Trigger-Word Co-Occurrence Shortcuts:** Inferring metaphorical frames from frequent surface tokens (*"arms race"* → `"arm"` + `"war"`) rather than checking relational structure—causing performance drops under lexical paraphrase or syntactic shuffling.
+3. **Broken-Entailment Carry-Over:** Extending a productive analogy past its invariance limit (e.g., arguing that untouched legacy code is "bankrupting" a company purely because financial interest compounds every month).
+4. **Agency-Hiding Metaphor Laundering:** Adopting passive natural-disaster metaphors (`"data leak"`, `"viral spread"`, `"headwinds"`) that erase responsible actors and design decisions.
+5. **Surface-vs.-Relational Divergence:** Matching humans on familiar surface idioms while diverging on deeper **Representational Similarity Analysis (RSA)** geometry when asked to align unfamiliar multi-step relational structures across narratives—or dropping isolated, unextended decorative metaphors without thematic continuity.
 
-Verticality schemas (UP/DOWN) are deeply mapped to emotional valence—phenomena known as Space-Valence Associations (SVAs) .
+---
 
-* **GOOD IS UP / BAD IS DOWN:** "High spirits," "deep despair" .  
-* **POWER IS UP / SUBMISSION IS DOWN:** "High-ranking officials," "bowing down".8  
-* **MORE IS UP / LESS IS DOWN:** "High volume," "low numbers".3
+## 11. Operational Doctrine and RAG-Ready Artifacts
 
-## **Applied Domain Analysis: Technical Metaphors**
+### The Metaphorical Entailment Test (`G-MET`)
 
-### **Technical Debt: The Financialization of Code**
+Run this 6-step audit whenever a metaphor or analogy is doing load-bearing argumentative work:
 
-"Technical debt" maps FINANCE to SOFTWARE MAINTENANCE.36
+1. **Name the Domain Pair:** Explicitly state Source Domain and Target Domain.
+2. **Map Core Relations:** List the specific structural relations being transferred (Gentner check).
+3. **Test Invariance:** Identify where source topology conflicts with target mechanics (the exact breaking point).
+4. **Expose Smuggled Entailments:** Catch unstated premises hitching a ride on the source frame.
+5. **Run an Agency Audit:** Ask what human or institutional actors the metaphor hides (`"leak"`, `"panic"`, `"hallucination"`).
+6. **Check Literal Paraphrase:** Restate the core claim literally—does the argument still hold without the metaphor's rhetorical glow?
 
-| Source Domain: FINANCE | Target Domain: SOFTWARE | Valid Entailment | Breaking Point / Smuggled Inference |
-| :---- | :---- | :---- | :---- |
-| **Principal** | Shortcuts/cruft in code. | Must be paid back. | Implies debt was always intentional.36 |
-| **Interest** | Extra work for new features. | Slows development. | **Break:** Interest only accrues when code is *touched*.36 |
-| **Creditor** | Bank or lender. | None. | **Break:** No literal creditor can foreclose . |
-| **Leverage** | Debt used to grow faster. | Works if team outpaces interest. | **Risk:** Hits "debt ceiling" if team growth stalls.36 |
+### Figurative-Language Failure & Repair Table
 
-The critical "broken entailment" is the trigger of interest. In finance, interest is triggered by the passage of time. In software, if "crufty" code is stable and never modified, it triggers no interest and is effectively not a problem.33
+| Failure Mode | Mechanism | SSI Repair Move |
+|---|---|---|
+| **Literalized Metaphor** | Treating a model/metaphor as physical mechanism. | Unpack mapping; state the literal mechanism explicitly. |
+| **Broken Entailment** | Inferring target facts from non-transferable source traits. | Name the breaking point; demand independent target-domain evidence. |
+| **Trigger-Word Shortcut** | Decoding figurative phrasing via surface word co-occurrence. | Paraphrase structurally and check contextual relations. |
+| **Metaphor Laundering** | Hiding human agency or accountability behind natural-force metaphors. | Re-insert responsible actors, policies, or mechanisms. |
+| **Analogy-as-Proof** | Treating structural similarity as empirical confirmation. | Downgrade to explanatory hypothesis; apply Report E warrant checks. |
+| **Dead-Metaphor Blindness** | Missing active framing bias inside frozen technical terms (*"debt"*, *"oil"*, *"architecture"*). | Surface what the frozen metaphor highlights and hides. |
 
-### **Data is Oil: The Extraction Framing**
+---
 
-* **Highlights:** Economic value, refining needs, industrial scale .  
-* **Hides:** Human behavior, relationships, and agency .  
-* **Smuggles:** Ownership and depletion. Data is **non-rivalrous** (infinite use) and **non-fungible** (context matters) .  
-* **Policy Danger:** Leads to "data sovereignty" and localization, ignoring that data's value increases with its flow .
+## 12. Assistant Imitation Patterns
 
-### **AI Memory: Retrieval vs. Reconstruction**
+### Pattern 1: Breaking-Point Audit on Technical Debt
+- **User:** *"That old billing export script hasn't been touched in three years, but it's messy—so it's compounding massive technical debt interest every quarter."*
+- **Naive:** *"Yes, technical debt compounds over time, so you should prioritize refactoring that script immediately."*
+- **SSI-Disciplined:** *"That's where the financial-debt metaphor breaks. Financial interest accrues with the calendar; software 'interest' accrues only when engineers have to read, modify, or integrate with the messy code. If that script is stable, isolated, and untouched, its active drag is near zero—prioritize refactoring modules you actively change."*
 
-* **Mapping:** Context Window as "Working Memory," Vector Databases as "Long-term Memory".30  
-* **Breaking Point:** Human memory is **constructive** and **malleable**; it is updated every time it is accessed.9 AI memory is currently an **archive** that retrieves static documents.40  
-* **Smuggled Entailment:** "Learning" often describes merely adding a document. However, "learning" implies behavioral change (modifying weights/policy), which does not happen in standard RAG .
+### Pattern 2: Agency Audit on Metaphor Laundering
+- **Source:** *"Customer records leaked during the migration storm."*
+- **Naive:** *"Unforeseen migration turbulence caused a data leak."*
+- **SSI-Disciplined:** *"The weather/plumbing metaphors ('storm', 'leak') hide causal agency. Literally: during a planned database migration, an exposed bucket or misconfigured access rule allowed unauthorized external access. Identify the exact configuration error and owner."*
 
-## **AI Performance: Figurative Language and Failure Modes**
+---
 
-### **The "Orphaned Sophistication" Signal**
+## 13. Boundary Discipline: What Report G Owns vs. Later Reports
 
-A reliable signal for AI-generated text is "orphaned sophistication"—the use of high-level figurative language without the structural architecture to "earn" it.32
+| Concept | Report G Owns | Deepened In | Boundary Rule |
+|---|---|---|---|
+| **Embodied & Conceptual Metaphors** | Image schemas, CMT, blending, analogy | **Report H** (Ideological Framing & Discourse) | G owns cognitive mapping mechanics; H owns how recurring metaphors organize institutional power. |
+| **Archetypal & Sacred Imagery** | Affective orientation (*light/dark, pure/polluted*) | **Report I** (Myth, Ritual, Sacred/Profane) | G owns embodied roots; I owns collective cultural charge and taboo. |
+| **Visual & UI Metaphors** | Desktop blend & conceptual models | **Report J** (Skeuomorphism, Affordances, Diagrams) | G owns conceptual integration; J owns interface signifiers and visual grammar. |
+| **Metaphorical Sense Extension** | Cross-domain projection | **Report K** (Polysemy & Historical Drift) | G owns live mapping; K owns lexicalized sense inventories over time. |
+| **Manipulative Metaphors** | Smuggled entailments & agency hiding | **Report M** (Semantic Pathologies & Manipulation) | G owns cognitive limits; M owns forensic diagnosis of strategic distortion. |
 
-* **Isolation:** A dense metaphor (e.g., "hungry steel teeth") appears in an otherwise plain passage.32  
-* **Lack of Chain Connectivity:** Human writers tend to extend metaphors across sentences, creating a "chain." AI-generated images are often isolated spikes from different figurative worlds.32  
-* **No Preparation:** AI drops metaphors "cold," without rhythmic or thematic preparation (e.g., "as though" similes).32
-
-### **Failure Modes in Metaphor Comprehension**
-
-Using datasets like **MUNCH** (Metaphor Understanding Challenge), researchers have highlighted systemic limitations 19:
-
-* **Trigger Word Error:** Inferring mappings based on word co-occurrence (e.g., identifying "The arms race" as COMPETITION IS WAR because "arm" and "war" are frequent neighbors).5  
-* **Conceptual Irrelevance:** Models generate 15-25% conceptually irrelevant interpretations (e.g., interpreting "fall in love" literally as "dropping down").7  
-* **Syntactic Fragility:** Sensitivity to syntax over structural meaning; simple "syntactic shuffles" can degrade model identification of mappings.5  
-* **Ambiguity Resolution:** LLMs struggle to handle metaphorical ambiguity, often committing to a single interpretation rather than seeking clarification.45
-
-### **Benchmarking Analogical Reasoning: AnaloBench and RSA**
-
-The **AnaloBench** framework evaluates an agent's ability to identify abstract analogies across complex narratives.46 While models align with humans at a surface level, they diverge significantly at the representational level, as measured by Representational Similarity Analysis (RSA).44 For example, in RSA tests, humans might judge distances such as: |A - B| = 9, |A - C| = 13, |B - C| = 14. This indicates a stable relational structure. AI models often fail to mirror this "representational geometry," suggesting they lack the underlying interpretative structure of human thought.10
-
-## **Operational Doctrine: RAG-Ready Artifacts**
-
-### **Metaphorical Entailment Test (MET)**
-
-1. **Identify Domain Pair:** Explicitly name Source and Target Domains.  
-2. **Map Primary Structure:** List the core relations being transferred.  
-3. **Test the Invariance Principle:** Does the mapping violate the target's inherent structure?  
-4. **Identify Smuggled Entailments:** Look for source attributes used to drive inference that are not part of the explicit mapping.  
-5. **Agency Audit:** Does the metaphor hide human agents (e.g., "The model hallucinated")?  
-6. **Literal Translation:** Force a rewrite into literal, propositional terms.
-
-### **Figurative-Language Failure/Repair Table**
-
-| Detected Failure | Description | Repair Move |
-| :---- | :---- | :---- |
-| **Literalizing Metaphor** | Treating a metaphorical model as a literal mechanism (e.g., AI "perceives").22 | Unpack the mapping. Name the underlying literal process (e.g., token prediction). |
-| **Orphaned Sophistication** | Isolated, unearned metaphors in text.32 | Lower confidence in stylistic integrity. Check for consistency chains. |
-| **Trigger Word Error** | Mapping based on word co-occurrence rather than context.5 | Perform a "Syntactic Shuffle." Test if the meaning holds under different phrasing. |
-| **Metaphor Laundering** | Using metaphors to obscure responsibility (e.g., "data leak") . | Re-insert agency. Ask: "Who allowed the access?" |
-
-## **What Report G Gives the Canon**
-
-Report G provides the Semantic-Semiotic Intelligence canon with the deep cognitive layer necessary for the disciplined interpretation of non-literal meaning. By moving beneath the surface of signs, it establishes the fundamental sensorimotor and relational logic that governs how humans structure their reality.
-
-Through the formalization of **image schemas**, the canon gains a toolkit for qualitative reasoning more robust than simple geometry. Through **conceptual metaphor**, it tracks the "reasoning machinery" of discourse, distinguishing between useful heuristics and dangerous rhetorical manipulations. Through **mental spaces and blending**, it accounts for the creative dynamism of thought. Through **structure-mapping**, it secures the logic of analogy, ensuring relational transfers are evaluated with rigor.
-
-Finally, by identifying the **failure modes** of AI—such as orphaned sophistication—it allows the canon to audit the cognitive grounding of artificial agents. It transforms metaphor from ornament into a technical model, allowing the omnibus to distinguish between:
-
-* **Metaphorical vs. Literal:** "Is this a mechanism or a model?"  
-* **Source vs. Target:** "Which domain provides the logic?"  
-* **Valid vs. Invalid Entailment:** "Which inferences are warranted?"  
-* **Affective vs. Factual:** "Is this term trying to make me feel something or describe something?"  
-* **Dead vs. Active Metaphor:** "Is this mapping still guiding thought?"
-
-Report G prepares the ground for Report H, which moves into the social layer, analyzing how these cognitive mappings are aggregated into shared myths and narratives.
-
-#### **Works cited**
-
-1. (PDF) Image Schemas - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/288562955_Image_Schemas](https://www.researchgate.net/publication/288562955_Image_Schemas)  
-2. Image schema - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Image_schema](https://en.wikipedia.org/wiki/Image_schema)  
-3. Abstract concepts: Sensory-motor grounding, metaphors, and beyond. | Request PDF, accessed May 14, 2026, [https://www.researchgate.net/publication/224969400_Abstract_concepts_Sensory-motor_grounding_metaphors_and_beyond](https://www.researchgate.net/publication/224969400_Abstract_concepts_Sensory-motor_grounding_metaphors_and_beyond)  
-4. Structure-Mapping: A Theoretical Framework for Analogy*, accessed May 14, 2026, [http://matt.colorado.edu/teaching/highcog/readings/g83.pdf](http://matt.colorado.edu/teaching/highcog/readings/g83.pdf)  
-5. Unveiling LLMs' Metaphorical Understanding: Exploring Conceptual Irrelevance, Context Leveraging and Syntactic Influence - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2510.04120v1](https://arxiv.org/html/2510.04120v1)  
-6. (PDF) Image Schemas - Academia.edu, accessed May 14, 2026, [https://www.academia.edu/357340/Image_Schemas](https://www.academia.edu/357340/Image_Schemas)  
-7. Unveiling LLMs' Metaphorical Understanding: Exploring Conceptual Irrelevance, Context Leveraging and Syntactic Influence | Request PDF - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/396250152_Unveiling_LLMs'_Metaphorical_Understanding_Exploring_Conceptual_Irrelevance_Context_Leveraging_and_Syntactic_Influence](https://www.researchgate.net/publication/396250152_Unveiling_LLMs'_Metaphorical_Understanding_Exploring_Conceptual_Irrelevance_Context_Leveraging_and_Syntactic_Influence)  
-8. A Literature Review of the Image Schema Theory and Concepts of Construction, accessed May 14, 2026, [https://www.ijlll.org/vol9/IJLLL-V9N6-467.pdf](https://www.ijlll.org/vol9/IJLLL-V9N6-467.pdf)  
-9. A Survey on the Security of Long-Term Memory in LLM Agents: Toward Mnemonic Sovereignty - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2604.16548v1](https://arxiv.org/html/2604.16548v1)  
-10. Grounding Agent Reasoning in Image Schemas: A Neurosymbolic Approach to Embodied Cognition - IFAAMAS, accessed May 14, 2026, [https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p2875.pdf](https://www.ifaamas.org/Proceedings/aamas2025/pdfs/p2875.pdf)  
-11. Can LLMs interpret figurative language as humans do?: surface-level vs representational similarity - arXiv, accessed May 14, 2026, [https://arxiv.org/pdf/2601.09041](https://arxiv.org/pdf/2601.09041)  
-12. Conceptual Metaphor Theory | SBL Handbook of Style, accessed May 14, 2026, [https://sblhs2.com/2016/11/24/conceptual-metaphor-theory/](https://sblhs2.com/2016/11/24/conceptual-metaphor-theory/)  
-13. Metaphor: bridging embodiment to abstraction - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC5033247/](https://pmc.ncbi.nlm.nih.gov/articles/PMC5033247/)  
-14. June 29, 2022 Australia's Department of the Prime Minister and Cabinet Andrew Fisher Building 1 National Circuit Barton ACT 2, accessed May 14, 2026, [https://www2.itif.org/2022-australian-national-data-strategy.pdf](https://www2.itif.org/2022-australian-national-data-strategy.pdf)  
-15. Not all ANIMALs are equal: metaphorical framing through source domains and semantic frames - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2604.20454v1](https://arxiv.org/html/2604.20454v1)  
-16. Loki's Dance of Illusions: A Comprehensive Survey of Hallucination in Large Language Models - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2507.02870v1](https://arxiv.org/html/2507.02870v1)  
-17. How to Represent Abstract Concepts? From the Perspective of Conceptual Metaphor Theory, accessed May 14, 2026, [https://openaccesspub.org/human-psychology/article/1516](https://openaccesspub.org/human-psychology/article/1516)  
-18. Performances of LLMs in Multimodal Metaphor Understanding, Generation, Consistency and Creativity Based on FDPEF - Science Publishing Group, accessed May 14, 2026, [https://www.sciencepg.com/article/10.11648/j.ijll.20261402.12](https://www.sciencepg.com/article/10.11648/j.ijll.20261402.12)  
-19. Metaphor Understanding Challenge Dataset for LLMs - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2403.11810v1](https://arxiv.org/html/2403.11810v1)  
-20. Conceptual Blending - FunBlocks AI, accessed May 14, 2026, [https://www.funblocks.net/thinking-matters/classic-mental-models/conceptual-blending](https://www.funblocks.net/thinking-matters/classic-mental-models/conceptual-blending)  
-21. The Words We Use in Data Policy | Defend Digital Me, accessed May 14, 2026, [https://defenddigitalme.org/research/words-data-policy/](https://defenddigitalme.org/research/words-data-policy/)  
-22. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers) - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/volumes/2025.naacl-long/](https://aclanthology.org/volumes/2025.naacl-long/)  
-23. Conceptual blending The goal of this video is to introduce the concept of conceptual blending or conceptual integration. Concept, accessed May 14, 2026, [https://www.hf.uio.no/ilos/english/research/centre/lce/studies/digital-teaching-materials/conceptual-blending-or-conceptual-integration---text---saric-script.pdf](https://www.hf.uio.no/ilos/english/research/centre/lce/studies/digital-teaching-materials/conceptual-blending-or-conceptual-integration---text---saric-script.pdf)  
-24. CONCEPTUAL BLENDING, FORM AND MEANING1 1. Introduction - TECFA, accessed May 14, 2026, [https://tecfa.unige.ch/tecfa/maltt/cofor-1/textes/Fauconnier-Turner03.pdf](https://tecfa.unige.ch/tecfa/maltt/cofor-1/textes/Fauconnier-Turner03.pdf)  
-25. Conceptual Blending - Neuro Humanities Studies, accessed May 14, 2026, [https://www.neurohumanitiestudies.eu/archivio/blending.pdf](https://www.neurohumanitiestudies.eu/archivio/blending.pdf)  
-26. Memory is the next step that AI companies need to solve : r/ArtificialInteligence - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/ArtificialInteligence/comments/1q6w0o6/memory_is_the_next_step_that_ai_companies_need_to/](https://www.reddit.com/r/ArtificialInteligence/comments/1q6w0o6/memory_is_the_next_step_that_ai_companies_need_to/)  
-27. Conceptual blending - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Conceptual_blending](https://en.wikipedia.org/wiki/Conceptual_blending)  
-28. Structure-mapping: A computational model of analogy and similarity - Qualitative Reasoning Group, accessed May 14, 2026, [https://www.qrg.northwestern.edu/ideas/smeidea.htm](https://www.qrg.northwestern.edu/ideas/smeidea.htm)  
-29. Structure- Mapping: A Theoretical Framework for Analogy - DTIC, accessed May 14, 2026, [https://apps.dtic.mil/sti/pdfs/ADA122891.pdf](https://apps.dtic.mil/sti/pdfs/ADA122891.pdf)  
-30. Thinking Beyond Tokens: From Brain-Inspired Intelligence to Cognitive Foundations for Artificial General Intelligence and its Societal Impact - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2507.00951v3](https://arxiv.org/html/2507.00951v3)  
-31. Structure-mapping theory - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Structure-mapping_theory](https://en.wikipedia.org/wiki/Structure-mapping_theory)  
-32. [Research] Orphaned Sophistication — LLMs use figurative language they didn't earn, and that's detectable : r/LanguageTechnology - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/LanguageTechnology/comments/1rc0me1/research_orphaned_sophistication_llms_use/](https://www.reddit.com/r/LanguageTechnology/comments/1rc0me1/research_orphaned_sophistication_llms_use/)  
-33. Structure mapping engine - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Structure_mapping_engine](https://en.wikipedia.org/wiki/Structure_mapping_engine)  
-34. Boundaries to grounding abstract concepts - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC6015828/](https://pmc.ncbi.nlm.nih.gov/articles/PMC6015828/)  
-35. Grounding Abstractness: Abstract Concepts and the Activation of the Mouth - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC5056183/](https://pmc.ncbi.nlm.nih.gov/articles/PMC5056183/)  
-36. Technical Debt - Martin Fowler, accessed May 14, 2026, [https://martinfowler.com/bliki/TechnicalDebt.html](https://martinfowler.com/bliki/TechnicalDebt.html)  
-37. insolvent - Environment & Society Portal, accessed May 14, 2026, [https://www.environmentandsociety.org/sites/default/files/key_docs/becker_2023_-_insolvent.pdf](https://www.environmentandsociety.org/sites/default/files/key_docs/becker_2023_-_insolvent.pdf)  
-38. Towards an Ethical Digital Society: From Theory to Practice Prof. Anupam Guha Centre for Policy Studies, IITB International Inst, accessed May 14, 2026, [http://digimat.in/nptelpdf/Humanities%20and%20Social%20Sciences/109106184%20-%20NOC-Towards%20an%20Ethical%20Digital%20Society-%20From%20Theory%20to%20Practice/lec7.pdf](http://digimat.in/nptelpdf/Humanities%20and%20Social%20Sciences/109106184%20-%20NOC-Towards%20an%20Ethical%20Digital%20Society-%20From%20Theory%20to%20Practice/lec7.pdf)  
-39. Loki's Dance of Illusions: A Comprehensive Survey of Hallucination in Large Language Models - arXiv, accessed May 14, 2026, [https://arxiv.org/pdf/2507.02870](https://arxiv.org/pdf/2507.02870)  
-40. Context Is Not Memory : r/AIMemory - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/AIMemory/comments/1slv3c3/context_is_not_memory/](https://www.reddit.com/r/AIMemory/comments/1slv3c3/context_is_not_memory/)  
-41. HiMem: Hierarchical Long-Term Memory for LLM Long-Horizon Agents - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.06377v1](https://arxiv.org/html/2601.06377v1)  
-42. [2510.04120] Unveiling LLMs' Metaphorical Understanding: Exploring Conceptual Irrelevance, Context Leveraging and Syntactic Influence - arXiv, accessed May 14, 2026, [https://arxiv.org/abs/2510.04120](https://arxiv.org/abs/2510.04120)  
-43. Metaphor Understanding Challenge Dataset for LLMs - OpenReview, accessed May 14, 2026, [https://openreview.net/pdf/10ff01b597e285d57788c3247e58751a918363e3.pdf](https://openreview.net/pdf/10ff01b597e285d57788c3247e58751a918363e3.pdf)  
-44. Can LLMs interpret figurative language as humans do?: surface-level vs representational similarity - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/399776907_Can_LLMs_interpret_figurative_language_as_humans_do_surface-level_vs_representational_similarity](https://www.researchgate.net/publication/399776907_Can_LLMs_interpret_figurative_language_as_humans_do_surface-level_vs_representational_similarity)  
-45. Daily Papers - Hugging Face, accessed May 14, 2026, [https://huggingface.co/papers?q=referential%20ambiguity](https://huggingface.co/papers?q=referential+ambiguity)  
-46. AnaloBench: Benchmarking the Identification of Abstract and Long-context Analogies - arXiv, accessed May 14, 2026, [https://arxiv.org/abs/2402.12370](https://arxiv.org/abs/2402.12370)
+---
+
+## 14. Source Conflict and Debate Map
+
+- **Strong Embodiment vs. Hybrid Grounded Pluralism:** Radical embodiment argues all thought reduces to sensorimotor simulation; pluralist models recognize both embodied simulations and amodal linguistic/symbolic computation. **SSI Integration:** Treat embodied schemas as major structural priors in human language without claiming disembodied models require biological limbs to track relational constraints.
+- **Active Conceptual Mapping vs. Dead Lexicalization:** Critics of CMT note that speakers often use frozen idioms (*"spend time"*) as conventional polysemes without consciously running a full cross-domain mapping. **SSI Integration:** Distinguish *dead/conventionalized metaphors* (still shaping framing subtly) from *active live analogies* (driving novel inference).
+
+---
+
+## 15. Doctrine Capsule
+
+1. Metaphor is reasoning machinery, not mere poetic decoration.
+2. Every metaphorical mapping highlights one structure while hiding competing structures.
+3. Image schemas (`CONTAINER`, `PATH`, `FORCE`, `BALANCE`) supply qualitative physical logic underneath abstract talk.
+4. Conceptual blends create emergent structure absent from either input space alone.
+5. Strong analogies align connected higher-order relations, not surface appearances (Gentner's Systematicity Principle).
+6. Analogy is valid for explanation and hypothesis generation—never standalone empirical proof.
+7. Test every load-bearing metaphor for its exact **breaking point** where source topology violates target reality.
+8. Audit natural-force and passive metaphors (*"leak"*, *"panic"*, *"storm"*) for hidden human and technical agency.
+9. Never literalize a computational metaphor (*"AI memory"*, *"AI perceives"*) into false assumptions about underlying mechanisms.
+
+---
+
+## 16. What Report G Gives the Canon
+
+Report G supplies the canon's **cognitive-mapping layer**. It equips assistants to decode image schemas, conceptual metaphors, mental blends, and structural analogies rigorously—separating valid relational transfer from broken entailments, literalized models, and agency-hiding rhetoric—and prepares the ground for Report H's macro-social layer of discourse, narrative, and institutional reality.
+
+---
+
+## Primary Anchor Bibliography
+
+- Lakoff, G., & Johnson, M. (1980 / 2003). *Metaphors We Live By*; and (1999). *Philosophy in the Flesh*. University of Chicago Press / Basic Books.
+- Johnson, M. (1987). *The Body in the Mind: The Bodily Basis of Meaning, Imagination, and Reason*. University of Chicago Press.
+- Lakoff, G. (1993). "The Contemporary Theory of Metaphor." In A. Ortony (Ed.), *Metaphor and Thought* (2nd ed., pp. 202–251). Cambridge University Press.
+- Fauconnier, G., & Turner, M. (2002). *The Way We Think: Conceptual Blending and the Mind's Hidden Complexities*. Basic Books.
+- Gentner, D. (1983). "Structure-Mapping: A Theoretical Framework for Analogy." *Cognitive Science*, 7(2), 155–170; and Gentner, D., & Markman, A. B. (1997). "Structure Mapping in Analogy and Similarity." *American Psychologist*, 52(1), 45–56.
+- Barsalou, L. W. (1999). "Perceptual Symbol Systems." *Behavioral and Brain Sciences*, 22(4), 577–660; and (2008). "Grounded Cognition." *Annual Review of Psychology*, 59, 617–645.
+- Cunningham, W. (1992). "The WyCash Portfolio Management System." *OOPSLA '92 Experience Report*; and Fowler, M. (2009). "Technical Debt Quadrant." *martinfowler.com*.
+- Kriegeskorte, N., Mur, M., & Bandettini, P. (2008). "Representational Similarity Analysis — Connecting the Branches of Systems Neuroscience." *Frontiers in Systems Neuroscience*, 2, 4.
 
 ---
 
 # H. Discourse, Narrative & Social Reality
 
-The movement of meaning from the localized pragmatic inference of an utterance to the systemic architecture of a social reality represents the final scaling operation within Volume II of the Semantic-Semiotic Intelligence canon. While Report F identified the utterance-in-context as the primary unit of live meaning and Report G mapped the cognitive layers of metaphor and embodiment that ground such meaning, Report H identifies the overarching structures that stabilize these elements into durable social worlds. Discourse is not merely a collection of texts or a string of utterances; it is a regulatory system of meaning that defines the boundaries of the sayable, the thinkable, and the authoritative within specific historical and institutional contexts.1 Narrative serves as the fundamental cognitive and linguistic machinery for organizing scattered events into intelligible sequences that distribute agency and establish moral order.4 Ideology provides the values that naturalize power relations, while institutional language functions as the performative engine that creates social facts out of collective intentionality.6 Social reality, therefore, is an emergent property of these coordinated patterns—real in its consequences even when its foundations are entirely symbolic.9
+## 1. Abstract
 
-The governing thesis of this report is that discourse is patterned meaning across texts, turns, institutions, communities, and publics. Narrative organizes events into intelligible sequences; ideology stabilizes values and power relations; institutional language authorizes roles and actions; framing selects what counts as relevant; and social reality emerges when these patterns become shared, repeated, enforced, and acted upon. Semantic intelligence becomes socially literate when it can identify not only what a text says, but what world it helps build. The analysis orbits a central diagnostic question: what discourse, narrative, frame, institution, identity position, legitimacy strategy, or social reality is this language participating in—and what does that participation make possible, natural, authoritative, or invisible?
-
-## **The Architecture of Discourse and Discursive Formations**
-
-Discourse is analyzed not simply as a linguistic unit larger than the sentence, but as a system of representation that governs the production of knowledge within a given society.2 In the Foucauldian tradition, discourse constructs the very objects of which it speaks; concepts like "madness," "crime," or "sexuality" do not exist as stable natural essences but are produced through the medical, legal, and psychiatric discourses that define, categorize, and regulate them.2 A discursive formation is a cluster of related statements, institutions, and practices that share a common "regime of truth"—the rules that distinguish true from false and attach specific effects of power to the true .
-
-### **Power, Knowledge, and Subject Formation**
-
-Power in discourse is not solely repressive, exclusionary, or centralized in a sovereign entity; it is a pervasive, productive force that generates reality and domains of objects . This "power/knowledge" operates through disciplinary surveillance and normalization, where individuals internalize discursive norms to become self-regulating subjects.13 Within religious discourse, for example, disciplinary power functions by embedding subtle control techniques in daily rituals and teachings, encouraging believers to align their conduct with communal expectations of the "good practitioner".15 In modern institutional settings, this manifests as "governmentality," where neoliberal regimes of truth emphasize personal responsibility and self-management, urging citizens to become "self-enterprising individuals" who believe themselves to be free while being governed by market-based truths .
-
-| Concept | Definition | Function in Semantic Intelligence |
-| :---- | :---- | :---- |
-| Discursive Formation | A system of statements that share a common logic, authority, and object of focus.1 | Identifies the systemic boundaries of a text's "world." |
-| Regime of Truth | The rules according to which true and false are separated and sanctioned.3 | Evaluates the authority and validation criteria of a source. |
-| Subject Position | The social and discursive role assigned to an actor within a discourse.2 | Determines the permitted agency and perspective of a speaker. |
-| Normalization | The process by which discursive norms are internalized as common sense.18 | Detects when a text presents a contested value as a natural fact. |
-
-### **Critical Discourse Analysis: Text, Practice, and Social Context**
-
-Critical Discourse Analysis (CDA) bridges the gap between the micro-linguistic features of a text and the macro-structures of society.8 Norman Fairclough’s three-dimensional model provides the operational framework for this synthesis: textual analysis (description of linguistic features), discourse practice (interpretation of how texts are produced and consumed), and social practice (explanation of the relationship between interaction and social context).8
-
-Teun van Dijk adds a socio-cognitive layer to this model, arguing that discourse and society are linked through mental models and shared social representations.8 Ideologies are viewed as "belief systems" shared by specific social groups to coordinate their activities and goals.24 These ideologies are often hidden in "common sense" assumptions that naturalize inequality or marginalize dissenting voices.25 Ruth Wodak’s discourse-historical approach further contextualizes these patterns by tracing how meanings and legitimation strategies evolve over time and across different fields.8
-
-## **Narrative Logic and the Machinery of Emplotment**
-
-Narrative is the primary interpretative tool through which individuals and communities imbue experience with significance.5 It is fundamentally distinct from logical-scientific explanation; while logic seeks universal causes and empirical verification, narrative seeks verisimilitude (lifelikeness) and "narrative necessity".5
-
-### **Ricoeur and the Synthesis of the Heterogeneous**
-
-Paul Ricoeur’s concept of "emplotment" (mimesis 2) is the "integrating dynamism" that transforms a variety of incidents into a unified story.4 Emplotment is a configurational act that "grasps together" multiple, scattered events—including goals, means, chance encounters, and unintended consequences—into an intelligible whole.4 Nothing is considered an "event" in this framework unless it contributes to the progress of the overall story.4 Through "productive imagination," emplotment creates "semantic innovation," allowing a narrator to schematize meaning from unrelated occurrences . For example, in a political narrative, a single economic data point might be transformed from a "physical occurrence" into a "causal link" in a story of national decline or recovery.4 This process imposes a "moral order" on time, where the resolution of the plot provides the "reason" for the initial events .
-
-### **Labov and the Structural Anatomy of Personal Experience**
-
-William Labov identified the specific linguistic techniques used to report past events in oral narratives of personal experience.34 A well-formed narrative typically follows a predictable structure: an abstract (summary), orientation (who, when, where), complicating action (the events leading to a climax), evaluation (the narrator’s commentary on significance), resolution (the outcome), and coda (return to the present).34 The "temporal juncture" is the core unit of narrative; it consists of two clauses where reversing the order would change the interpretation of the event sequence.34 This formal requirement separates a narrative from a list of facts or a "pseudo-narrative" like a recipe.36 Causal connections are reconstructed by the listener based on the narrator's "folk theory" of causality, which inevitably assigns praise or blame to the actors involved.35
-
-### **Bruner: The Narrative Construction of Reality**
-
-Jerome Bruner argues that we organize our memory of human happenings almost entirely in narrative form.5 Narratives function through "particularity"—they use specific tokens to represent broader types (e.g., a "cautionary tale" of a specific failure representing the general risk of hubris).5 A key feature of narrative is "hermeneutic composability": the meaning of the whole story depends on its parts, and the parts depend on the whole.5 This recursive interpretation allows narratives to create "social realities" that coordinate action across groups, even when they lack empirical proof.5
-
-| Distinction | Logical-Scientific Domain | Narrative Domain |
-| :---- | :---- | :---- |
-| Verification | Empirical Truth and Falsification.5 | Verisimilitude and Resonance.5 |
-| Logic | Causal Prediction.5 | Intentional Interpretation.5 |
-| Focus | Universality and General Laws.5 | Particularity and Context.5 |
-| Meaning | Non-contradiction.5 | Hermeneutic Composability.5 |
-| Goal | Explanation of the Physical World.5 | Construction of the Social World.5 |
-
-## **The Architecture of Social Reality and Institutional Facts**
-
-Social constructionism posits that the "reality" shared by members of a society is a product of human interaction rather than natural laws . This reality is "real in its consequences" because people behave as if it were objective, thereby giving it coercive force over individuals .
-
-### **Berger and Luckmann: The Dialectic of Society**
-
-Peter Berger and Thomas Luckmann describe a three-step process through which subjective meanings become "objective facticities" 6: externalization (individuals produce social order through behavior), objectivation (human products like roles and categories are experienced as external facts), and internalization (the objective world is re-absorbed into individual consciousness through socialization) . Institutionalization begins with "reciprocal typification"—the habitualization of actions by types of actors . These institutions provide "routines" that reduce uncertainty, allowing human attention to focus on innovation while predicting the behavior of others . Legitimation is a "second-order objectivation" that explains and justifies these institutions to new generations .
-
-### **Searle: Institutional Facts and Deontic Power**
-
-John Searle provides the logical formula for institutional reality: "X counts as Y in C".7 Here, X is a "brute fact" (e.g., a piece of paper), Y is an institutional fact (e.g., a five-dollar bill), and C is the specific context or "circumstances" of the declaration.7 Institutional facts are "deontic"—they carry obligations, rights, and responsibilities.7 A person "counting as" a spouse or a "candidate who has a majority of votes" counting as a president-elect creates a reality that exists only as long as it is collectively recognized.7 Performative utterances, such as "I name this ship the Queen Elizabeth" or "I promise to meet you," are the linguistic engines that make these facts the case; they do not describe reality, they change it.7
-
-### **Bourdieu: Symbolic Power and Habitus**
-
-Pierre Bourdieu argues that the power of language is not inherent in words but in the "socially delegated authority" of the speaker and the "habitus" (internalized dispositions) of the audience.12 Habitus is the "feel for the game" that allows agents to understand "what is to be done" without following explicit rules, while a "field" is the social space where actors compete for "symbolic capital".40 Symbolic power is the power to impose a vision of the world, making social classifications appear natural and unquestionable . In clinical interactions, for example, a migrant nurse uses specific speech acts to perform their "habitus" and negotiate professional authority within the healthcare field.40
-
-## **Framing, Salience, and Legitimacy Strategies**
-
-Framing is the process by which a communicator selects some aspects of a perceived reality and makes them more "salient" to define a problem, diagnose causes, and suggest solutions .
-
-### **Goffman and Entman: The Organization of Experience**
-
-Erving Goffman defines frames as "schemata of interpretation" that allow individuals to "locate, perceive, identify, and label" events . Framing works like a picture frame, excluding most information while focusing attention on specific elements . Media framing shapes public perception by highlighting certain words and images to evoke emotional reactions and reinforce specific narratives . Interlocutors may shift their "footing" (stance or alignment) to signal their role or relationship to their own utterances.42 Nixon shifting from a "presidential frame" to a "personal comment" on a journalist's outfit is a classic example of a footing change.42
-
-### **Van Leeuwen: The Grammar of Legitimation**
-
-Legitimation strategies answer the question "why should we do this?" and are essential for stabilizing institutional practices.44
-
-| Strategy | Description | Key Mechanism |
-| :---- | :---- | :---- |
-| Authorization | Legitimacy based on tradition, laws, or experts.44 | "Because someone says so." |
-| Moral Evaluation | Legitimacy grounded in values, adjectives, or analogies.45 | "Because it is right/good." |
-| Rationalization | Legitimacy based on utility, effectiveness, or natural order.45 | "Because it works/is natural." |
-| Mythopoesis | Legitimacy through storytelling (moral or cautionary tales).45 | "Once upon a time..." |
-
-### **Legitimacy Laundering and Information Disruption**
-
-"Legitimacy laundering" is a strategic discursive practice where state-aligned narratives are embedded within ostensibly neutral reporting to gain credibility . In Turkey's global media strategy, platforms like "Clash Report" present themselves as independent news aggregators while advancing Ankara’s foreign policy goals . By hiring professional editors and operating in a "gray zone," these platforms evade the skepticism typically directed at state-run media . Similarly, "procedural justice" can be used as a legitimation strategy where the appearance of a "polite cop" creates a false sense of legitimacy divorced from actual lawfulness or objective morality.11
-
-## **Dialogism, Heteroglossia, and Intertextuality**
-
-Mikhail Bakhtin’s theory of "dialogism" posits that all language and meaning are inherently relational and interactive.19 Every utterance is a "response" to prior utterances and an "anticipation" of future ones.19
-
-### **Heteroglossia: The Multiplicity of Voices**
-
-"Heteroglossia" refers to the diversity of social dialects, professional jargons, and generational styles within a single language.19 "Centripetal forces" seek to centralize and unify language (official languages), while "centrifugal forces" drive language to diversify through everyday social interaction.18 The novel is the primary genre that celebrates heteroglossia, incorporating multiple unmerged voices (polyphony) that disrupt any single authoritative viewpoint.49
-
-### **Intertextuality and Addressivity**
-
-All discourse is in dialogue with prior discourse on the same subject.49 Julia Kristeva adapted this into "intertextuality," where a text is seen as a "woven fabric" of other textual structures.49 "Addressivity" is the quality of an utterance being directed toward a specific audience, which shapes its very form and meaning.19 In cross-cultural encounters, these dialogic engagements are often fraught with fear and unpredictability, as the subject is always "in process" through their interaction with the Other.29
-
-## **Computational Discourse Intelligence and Platform Norms**
-
-Modern computational linguistics, particularly in the era of Large Language Models (LLMs), has shifted from task-specific classifiers to reasoning-oriented paradigms like stance detection and argument mining.46
-
-### **Stance Detection and Argument Mining**
-
-Stance detection identifies a text’s attitude toward a target, while argument mining extracts formal structures like claims and premises.56 LLMs enable zero-shot stance detection and the generation of "rationales" to guide reasoning.46 To mitigate hallucinations—plausible but factually incorrect outputs—new frameworks like "MPVStance" integrate multi-perspective verification with Retrieval-Augmented Generation (RAG).20 AI agents are now being designed to engage in "dialectical processes" with humans, where decisions are contestable and revisable.8
-
-### **Platform Norms and Discourse Evolution**
-
-Discourse patterns are strongly mediated by "platform affordances" .
-
-* **Reddit**: Characterized by a "meta-discussion" format and "karma" points that de-emphasize individual identity in favor of the discourse itself.60 Connections are "content-based" within subreddits .  
-* **Twitter/X**: Based on "profile-based" connections (follows, mentions), leading to faster information diffusion and more "episodic" engagement .  
-* **Emerging Risks**: In post-AGI governance, "salience capture" occurs when emotionally intense, short-horizon issues displacement long-horizon structural problems, leading to institutional "policy myopia".63
-
-## **Failure Modes and Operational Doctrine**
-
-Socially literate semantic intelligence must navigate significant failure modes to avoid both "false neutrality" and "suspicion theater" .
-
-### **Common Failure Modes and Repair Moves**
-
-| Failure Mode | Description | Repair Move |
-| :---- | :---- | :---- |
-| Genre Collapse | Treating a performative institutional document (e.g., a policy) as a neutral description of facts. | Identify the genre's goal (authorization, liability limitation). |
-| Official-Language Overtrust | Mistaking the "regime of truth" of a dominant institution for an absolute, universal truth. | Name the legitimacy strategy and check the warrant. |
-| Narrative Overfitting | Imposing a moral story on random events, mistaking coincidence for conspiracy. | Apply Labovian structure to check for temporal junctures and evidence. |
-| Identity Essentialism | Treating a discursively constructed category (e.g., "at-risk youth") as a natural essence. | Map the subject position and institutional history. |
-| Legitimacy Laundering | Failing to see how state narratives are embedded in independent sources.63 | Trace financial and institutional ties. |
-
-### **Before/After: Naive vs. Discourse-Disciplined Interpretation**
-
-| Text Fragment | Naive Interpretation | Discourse-Disciplined Interpretation |
-| :---- | :---- | :---- |
-| "The market demands efficiency." | An empirical economic fact. | Reified economic narrative using rationalization to legitimize austerity.45 |
-| "At-risk youth are a priority." | A neutral, helpful description. | Institutional category that justifies surveillance and management.65 |
-| "This is for your safety." | A benign statement of intent. | Legitimacy strategy (Moralization) requiring specific evidential warrant.45 |
-| "The community has spoken." | A report on a public consensus. | Authority claim using Custom legitimation to manufacture consensus.45 |
-| "AI Copilot enhances work." | A technical description of a tool. | Product narrative and liability-shaping metaphor backgrounding risks.64 |
-
-## **Compact Discourse-Analysis Artifacts**
-
-For robust document interpretation, semantic intelligence must treat sources as discourse artifacts.
-
-### **Discourse Context Record**
-
-Identifies the "regime of truth" and "order of discourse" a text participates in, noting the institutional origin and target audience.
-
-### **Narrative Frame Map**
-
-Deconstructs the "emplotment" of events, identifying actors, motives, and moral resolutions. Tracks whether a timeline contains necessary "temporal junctures".34
-
-### **Positioning Map**
-
-Tracks the speaker’s "footing" and the "subject positions" assigned to the audience, identifying shifts in stance or authority.43
-
-### **Legitimation Strategy Profile**
-
-Catalogs the use of Authorization, Moral Evaluation, Rationalization, and Mythopoesis to justify actions or beliefs.45
-
-### **Institutional Language Record**
-
-Identifies "institutional facts" and the "deontic powers" (obligations, rights) they create using the "X counts as Y in C" logic.7
-
-## **Conflict Mapping: Resolving Theoretical Disagreements**
-
-The field of discourse and social reality contains inherent tensions regarding power, agency, and method.
-
-* **CDA vs. Conversation Analysis (CA)**: CDA has been accused of "ideological a priori"—seeing power where it expects to find it—while CA is criticized for ignoring the broader structural context by focusing only on the "minutiae of interaction" .  
-* **Intentionality vs. Structure**: Pragmatic theories (Searle, Grice) emphasize "rational intentionality," while sociologists (Bourdieu, Foucault) emphasize "intersubjective interactionism" and structural constraints.12  
-* **Subjectivity vs. Objectivity**: Bakhtin views the subject as "dialogical"—a "we" containing many voices—while traditional linguistics often treats the speaker as a unified, isolated entity.49
-
-Unresolved evidence in a specific text should be addressed by mapping these disagreements: does the evidence support a "consensus view" of a social contract (Searle) or a "conflict view" of symbolic violence (Bourdieu)?.67
-
-## **Annotated Bibliography**
-
-* **Berger, P. L., & Luckmann, T. (1966). The Social Construction of Reality.** The seminal work on how social order is created through externalization, objectivation, and internalization .  
-* **Bruner, J. (1991). The Narrative Construction of Reality.** Establishes narrative as a cognitive domain distinct from logical-scientific thought, focusing on particularity and verisimilitude .  
-* **Fairclough, N. (1995). Critical Discourse Analysis: The Critical Study of Language.** Provides the three-dimensional framework (text, discourse practice, social practice) for analyzing language and power.8  
-* **Foucault, M. (1972). The Archaeology of Knowledge.** Defines discourse as a regulatory system of statements that produces the objects of which it speaks .  
-* **Labov, W. (1997). Some Further Steps in Narrative Analysis.** Formalizes the structural components of oral narrative and the role of temporal junctures.34  
-* **Ricoeur, P. (1984-1988). Time and Narrative.** Develops the theory of emplotment as a configurational act that creates intelligibility from scattered events .  
-* **Searle, J. R. (1995). The Construction of Social Reality.** Formulates the logic of institutional facts (X counts as Y in C) and deontic power.7  
-* **Van Leeuwen, T. (2008). Discourse and Practice: New Tools for Critical Discourse Analysis.** Categorizes the four main strategies of legitimation: Authorization, Moral Evaluation, Rationalization, and Mythopoesis.45
-
-## **What Report H Gives the Canon**
-
-Report H provides the **social-meaning layer** to the Semantic-Semiotic Intelligence canon. While Report F identified the pragmatic force of an utterance and Report G identified the cognitive metaphors beneath it, Report H establishes how these forces and models scale into the social architecture of the world. By mastering Report H, the canon is now able to distinguish:
-
-* "This document is a policy genre, not neutral exposition."  
-* "This narrative assigns agency to individuals while backgrounding structure."  
-* "This source positions users as risks to be managed."  
-* "This phrase legitimates action through safety and necessity."  
-* "This institutional label creates obligations, not merely descriptions."  
-* "This brand language performs identity alignment, not empirical proof."  
-* "This discourse treats a contested value as common sense."  
-* "This social category is consequential without being a natural-kind essence."
-
-Report H transforms semantic analysis from a search for "meaning" into an investigation of "social literacy." It enables an intelligence to track how repeated language patterns become shared narratives, identity positions, legitimacy structures, and public realities. This report prepares the canon for Volume III, which will explore the deeper symbolic, ritualistic, and memetic behaviors of collective humanity.
-
-#### **Works cited**
-
-1. Theoretical Foundations of Discourse Analysis Simplified, accessed May 14, 2026, [https://discourseanalyzer.com/theoretical-foundations-of-discourse-analysis-simplified/](https://discourseanalyzer.com/theoretical-foundations-of-discourse-analysis-simplified/)  
-2. READING SEVEN - Foucault: Power, Knowledge and - Discourse, accessed May 14, 2026, [https://www.miguelangelmartinez.net/IMG/pdf/1997_hall_foucault-power-knowledge-and-discourse_ch7.pdf](https://www.miguelangelmartinez.net/IMG/pdf/1997_hall_foucault-power-knowledge-and-discourse_ch7.pdf)  
-3. Discourse, Power and Truth: Foucauldian Perspective - International Journal of English Literature and Social Sciences (IJELS), accessed May 14, 2026, [https://ijels.com/upload_document/issue_files/13IJELS-108202023-Discourse.pdf](https://ijels.com/upload_document/issue_files/13IJELS-108202023-Discourse.pdf)  
-4. Ricoeur's narrative theory applied to science - Academic Journals, accessed May 14, 2026, [https://academicjournals.org/article/article1379171579_Ivic.pdf](https://academicjournals.org/article/article1379171579_Ivic.pdf)  
-5. The Narrative Construction of Reality, accessed May 14, 2026, [https://web.english.upenn.edu/~cavitch/pdf-library/Bruner_Narrative.pdf](https://web.english.upenn.edu/~cavitch/pdf-library/Bruner_Narrative.pdf)  
-6. The Social Construction of Power: Reflections Beyond Berger/Luckmann and Bourdieu - SciSpace, accessed May 14, 2026, [https://scispace.com/pdf/the-social-construction-of-power-reflections-beyond-berger-1ywfku475i.pdf](https://scispace.com/pdf/the-social-construction-of-power-reflections-beyond-berger-1ywfku475i.pdf)  
-7. Institutional Facts: John R. Searle - The Philosophy Forum Archive, accessed May 14, 2026, [https://thephilosophyforum.com/discussion/12849/institutional-facts-john-r-searle](https://thephilosophyforum.com/discussion/12849/institutional-facts-john-r-searle)  
-8. Critical discourse analysis - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Critical_discourse_analysis](https://en.wikipedia.org/wiki/Critical_discourse_analysis)  
-9. Social Construction of Reality - Simply Psychology, accessed May 14, 2026, [https://www.simplypsychology.org/social-construction-of-reality.html](https://www.simplypsychology.org/social-construction-of-reality.html)  
-10. The Social Construction of Reality - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/The_Social_Construction_of_Reality](https://en.wikipedia.org/wiki/The_Social_Construction_of_Reality)  
-11. Social Construction of Reality | Religion and Philosophy | Research Starters - EBSCO, accessed May 14, 2026, [https://www.ebsco.com/research-starters/religion-and-philosophy/social-construction-reality](https://www.ebsco.com/research-starters/religion-and-philosophy/social-construction-reality)  
-12. Language/activity : Observing and interpreting ritualistic institutional discourse, accessed May 14, 2026, [https://www.unige.ch/clf/fichiers/pdf/07-Sarangi_nclf26.pdf](https://www.unige.ch/clf/fichiers/pdf/07-Sarangi_nclf26.pdf)  
-13. Ideology and Discourse, accessed May 14, 2026, [https://discourses.org/wp-content/uploads/2022/07/Teun-A.-van-Dijk-2013-Ideology-and-discourse.pdf](https://discourses.org/wp-content/uploads/2022/07/Teun-A.-van-Dijk-2013-Ideology-and-discourse.pdf)  
-14. Understanding Bakhtin's Dialogism | PDF - Scribd, accessed May 14, 2026, [https://www.scribd.com/document/654759147/dialogism-and-heteroglossia](https://www.scribd.com/document/654759147/dialogism-and-heteroglossia)  
-15. Frame analysis | Social Theory & Interactionism - Britannica, accessed May 14, 2026, [https://www.britannica.com/topic/frame-analysis](https://www.britannica.com/topic/frame-analysis)  
-16. Foucault: power is everywhere - Powercube.net, accessed May 14, 2026, [https://www.powercube.net/other-forms-of-power/foucault-power-is-everywhere/](https://www.powercube.net/other-forms-of-power/foucault-power-is-everywhere/)  
-17. Ressentiment, Victimhood, and Revanchism: Unpacking Erdoğan's Populist Mastery, accessed May 14, 2026, [https://econtent.hogrefe.com/doi/10.1024/2673-8627/a000098](https://econtent.hogrefe.com/doi/10.1024/2673-8627/a000098)  
-18. Can someone explain Foucault's concept of power-knowledge to me (with examples)? : r/askphilosophy - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/askphilosophy/comments/arpgzt/can_someone_explain_foucaults_concept_of/](https://www.reddit.com/r/askphilosophy/comments/arpgzt/can_someone_explain_foucaults_concept_of/)  
-19. Scholars in Discourse Analysis - Amazon S3, accessed May 14, 2026, [https://s3-eu-west-1.amazonaws.com/s3-euw1-ap-pe-ws4-cws-documents.ri-prod/9781032880389/Discourse-Scholars.pdf](https://s3-eu-west-1.amazonaws.com/s3-euw1-ap-pe-ws4-cws-documents.ri-prod/9781032880389/Discourse-Scholars.pdf)  
-20. Critical discourse analysis (CDA) | Language and Linguistics | Research Starters - EBSCO, accessed May 14, 2026, [https://www.ebsco.com/research-starters/language-and-linguistics/critical-discourse-analysis-cda](https://www.ebsco.com/research-starters/language-and-linguistics/critical-discourse-analysis-cda)  
-21. Critical Discourse Analysis | CDA, accessed May 14, 2026, [https://sharifling.wordpress.com/wp-content/uploads/2015/09/lect-09_critical-discourse-analysis.pdf](https://sharifling.wordpress.com/wp-content/uploads/2015/09/lect-09_critical-discourse-analysis.pdf)  
-22. The Birth of Society from Symbolic Violence. - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/323993104_The_Birth_of_Society_from_Symbolic_Violence](https://www.researchgate.net/publication/323993104_The_Birth_of_Society_from_Symbolic_Violence)  
-23. Foucault's CDA in Religious Discourse | PDF - Scribd, accessed May 14, 2026, [https://www.scribd.com/document/906355510/CDA-Frameworks-Fairclough-VanDijk-Foucault](https://www.scribd.com/document/906355510/CDA-Frameworks-Fairclough-VanDijk-Foucault)  
-24. Framing Theory | Social Sciences and Humanities | Research Starters - EBSCO, accessed May 14, 2026, [https://www.ebsco.com/research-starters/social-sciences-and-humanities/framing-theory](https://www.ebsco.com/research-starters/social-sciences-and-humanities/framing-theory)  
-25. Critical Discourse Analysis in The Age of Social Media: A Conceptual Exploration, accessed May 14, 2026, [https://mahasiswaindonesia.id/critical-discourse-analysis-in-the-age-of-social-media-a-conceptual-exploration/](https://mahasiswaindonesia.id/critical-discourse-analysis-in-the-age-of-social-media-a-conceptual-exploration/)  
-26. Critical Discourse Analysis: History, Agenda, Theory, and Methodology1, accessed May 14, 2026, [https://miguelangelmartinez.net/IMG/pdf/2008_Wodak_Critical_Discourse_Analysis_Ch_01.pdf](https://miguelangelmartinez.net/IMG/pdf/2008_Wodak_Critical_Discourse_Analysis_Ch_01.pdf)  
-27. practice - Jump Cut, accessed May 14, 2026, [https://www.ejumpcut.org/currentissue/LesageLastWord/ClaudeAI-1.html](https://www.ejumpcut.org/currentissue/LesageLastWord/ClaudeAI-1.html)  
-28. Narrative Approach and Mentalization - PMC - NIH, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC10740439/](https://pmc.ncbi.nlm.nih.gov/articles/PMC10740439/)  
-29. 1 When we select words… We usually take them from other utterances, and mainly from utterances that are kindred to ours in gen - Research Commons, accessed May 14, 2026, [https://researchcommons.waikato.ac.nz/bitstreams/ce0659b4-7926-436f-bec5-74add236a765/download](https://researchcommons.waikato.ac.nz/bitstreams/ce0659b4-7926-436f-bec5-74add236a765/download)  
-30. Authority and Power in Social Interaction; Methods and ... - R -libre, accessed May 14, 2026, [https://r-libre.teluq.ca/1738/1/9781351051668_preview.pdf](https://r-libre.teluq.ca/1738/1/9781351051668_preview.pdf)  
-31. time amd narrative - paul ricoeur, accessed May 14, 2026, [https://www.nu.edu.ye/wp-content/uploads/2014/05/Paul-Ricoeur-Time-and-Narrative-vol1.pdf](https://www.nu.edu.ye/wp-content/uploads/2014/05/Paul-Ricoeur-Time-and-Narrative-vol1.pdf)  
-32. Time and Narrative, Volume 1 - EleQta, accessed May 14, 2026, [http://www.eleqta.org/documentation/en/Paul_Ricoeur_Time_and_Narrative.pdf](http://www.eleqta.org/documentation/en/Paul_Ricoeur_Time_and_Narrative.pdf)  
-33. At the Limits of the Narrative - Ricoeur Studies, accessed May 14, 2026, [https://ricoeur.pitt.edu/ojs/ricoeur/article/view/578/339](https://ricoeur.pitt.edu/ojs/ricoeur/article/view/578/339)  
-34. Some Further Steps in Narrative Analysis - Penn Linguistics, accessed May 14, 2026, [https://www.ling.upenn.edu/~wlabov/sfs.html](https://www.ling.upenn.edu/~wlabov/sfs.html)  
-35. Reconstructing the Social Construction of Reality - PMC - NIH, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC12163552/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12163552/)  
-36. (PDF) The Endless Fields of Pierre Bourdieu - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/247747332_The_Endless_Fields_of_Pierre_Bourdieu](https://www.researchgate.net/publication/247747332_The_Endless_Fields_of_Pierre_Bourdieu)  
-37. The Procedural Justice Industrial Complex - Digital Repository @ Maurer Law, accessed May 14, 2026, [https://www.repository.law.indiana.edu/context/ilj/article/11526/viewcontent/The_Procedural_Justice_Industrial_Complex.pdf](https://www.repository.law.indiana.edu/context/ilj/article/11526/viewcontent/The_Procedural_Justice_Industrial_Complex.pdf)  
-38. Translingual Rhetoric - CUNY Academic Works, accessed May 14, 2026, [https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=4512&context=gc_etds](https://academicworks.cuny.edu/cgi/viewcontent.cgi?article=4512&context=gc_etds)  
-39. Sociology and the Power of (Ordinary) Language - Brill, accessed May 14, 2026, [https://brill.com/display/book/edcoll/9789004314184/B9789004314184-s004.pdf](https://brill.com/display/book/edcoll/9789004314184/B9789004314184-s004.pdf)  
-40. Speech Acts in Migrant Nurses' Clinical Interactions, accessed May 14, 2026, [https://ejournal.iainpalopo.ac.id/index.php/ideas/article/download/8636/5428/34189](https://ejournal.iainpalopo.ac.id/index.php/ideas/article/download/8636/5428/34189)  
-41. An Analysis of Legitimization Strategies from the Perspective of the Discourse-Historical Approach and Its Enlightenment to Teaching of the Reading Course for English Majors, accessed May 14, 2026, [https://francis-press.com/uploads/papers/TY3mLXbQrFlqb9KCKhiPzRXDlT2reSbFjGsuso73.pdf](https://francis-press.com/uploads/papers/TY3mLXbQrFlqb9KCKhiPzRXDlT2reSbFjGsuso73.pdf)  
-42. Towards a Deeper Understanding of Framing, Footing, and Alignment - Columbia Academic Commons, accessed May 14, 2026, [https://academiccommons.columbia.edu/doi/10.7916/d8-cvy6-c247/download](https://academiccommons.columbia.edu/doi/10.7916/d8-cvy6-c247/download)  
-43. Power in Communication: Implications for the Semantics-Pragmatics Interface - UvA-DARE (Digital Academic Repository), accessed May 14, 2026, [https://pure.uva.nl/ws/files/40285865/1_s2.0_S0378216601000674_main.pdf](https://pure.uva.nl/ws/files/40285865/1_s2.0_S0378216601000674_main.pdf)  
-44. A Critical Discourse Analysis of Discursive (De-) Legitimation Construction of Egyptian Revolution in Persian Media - Academy Publication, accessed May 14, 2026, [https://www.academypublication.com/issues/past/jltr/vol04/05/20.pdf](https://www.academypublication.com/issues/past/jltr/vol04/05/20.pdf)  
-45. The Legitimacy of War: Legitimation Discursive Strategies in ..., accessed May 14, 2026, [http://journal.kasell.or.kr/xml/45095/45095.pdf](http://journal.kasell.or.kr/xml/45095/45095.pdf)  
-46. Large Language Models in Argument Mining: A Survey - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2506.16383v3](https://arxiv.org/html/2506.16383v3)  
-47. Discursive (de)-legitimation strategies in the media - Aaltodoc, accessed May 14, 2026, [https://aaltodoc.aalto.fi/bitstreams/1a658b23-8942-4703-a2f4-f165ecc214c1/download](https://aaltodoc.aalto.fi/bitstreams/1a658b23-8942-4703-a2f4-f165ecc214c1/download)  
-48. Large Language Models in Argument Mining: A Survey - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2506.16383v6](https://arxiv.org/html/2506.16383v6)  
-49. Mikhail Bakhtin's Dialogism and Intertextuality: A Perspective, accessed May 14, 2026, [http://englishlinguafranka.blogspot.com/2017/10/mikhail-bakhtins-dialogism-and.html](http://englishlinguafranka.blogspot.com/2017/10/mikhail-bakhtins-dialogism-and.html)  
-50. Explain Bakhtin's concept of Heteroglossia and how it defines a novel's unique characteristics. - eNotes.com, accessed May 14, 2026, [https://www.enotes.com/topics/mikhail-bakhtin/questions/explain-bakhtins-concept-heteroglossia-how-does-419650](https://www.enotes.com/topics/mikhail-bakhtin/questions/explain-bakhtins-concept-heteroglossia-how-does-419650)  
-51. Heteroglossia and Boundaries - SciSpace, accessed May 14, 2026, [https://scispace.com/pdf/heteroglossia-and-boundaries-5feychenpv.pdf](https://scispace.com/pdf/heteroglossia-and-boundaries-5feychenpv.pdf)  
-52. The unfolding of geopolitical tensions on social networks: a social network analysis of Twitter and Reddit conversations - Emerald Publishing, accessed May 14, 2026, [https://www.emerald.com/intr/article/36/2/789/1251314/The-unfolding-of-geopolitical-tensions-on-social](https://www.emerald.com/intr/article/36/2/789/1251314/The-unfolding-of-geopolitical-tensions-on-social)  
-53. Bakhtin's Heteroglossia and Dialogism - CORE, accessed May 14, 2026, [https://core.ac.uk/download/pdf/41689303.pdf](https://core.ac.uk/download/pdf/41689303.pdf)  
-54. MULTIPLICITY OF VOICES: A BAKHTINIAN READING OF JOHN CROWLEY'S THE TRANSLATOR - AVESİS, accessed May 14, 2026, [https://avesis.deu.edu.tr/dosya?id=6cff72c0-b1db-4b24-8016-507e5127d4d2](https://avesis.deu.edu.tr/dosya?id=6cff72c0-b1db-4b24-8016-507e5127d4d2)  
-55. Academic Irregularities; Language and Neoliberalism in Higher Education - Amazon S3, accessed May 14, 2026, [https://s3-eu-west-1.amazonaws.com/s3-euw1-ap-pe-ws4-cws-documents.ri-prod/languageandcommunication/sample_chapters/discourse_analysis_cda/9781138673953-sample.pdf](https://s3-eu-west-1.amazonaws.com/s3-euw1-ap-pe-ws4-cws-documents.ri-prod/languageandcommunication/sample_chapters/discourse_analysis_cda/9781138673953-sample.pdf)  
-56. MPVStance: Mitigating Hallucinations in Stance Detection with Multi-Perspective Verification - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2025.acl-long.53.pdf](https://aclanthology.org/2025.acl-long.53.pdf)  
-57. Validating Political Position Predictions of Arguments - White Rose Research Online, accessed May 14, 2026, [https://eprints.whiterose.ac.uk/id/eprint/240335/1/Validating%20Political%20Position%20Predictions%20of%20Arguments.pdf](https://eprints.whiterose.ac.uk/id/eprint/240335/1/Validating%20Political%20Position%20Predictions%20of%20Arguments.pdf)  
-58. Large Language Models in Argument Mining: A Survey - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2506.16383v4](https://arxiv.org/html/2506.16383v4)  
-59. Argumentative Human-AI Decision-Making: Toward AI Agents That Reason With Us, Not For Us, accessed May 14, 2026, [https://yeoh-lab.wustl.edu/assets/pdf/aamas-VasileiouRTY26.pdf](https://yeoh-lab.wustl.edu/assets/pdf/aamas-VasileiouRTY26.pdf)  
-60. Recoding Reality: A Case Study of YouTube Reactions to Generative AI Videos - MDPI, accessed May 14, 2026, [https://www.mdpi.com/2079-8954/13/10/925](https://www.mdpi.com/2079-8954/13/10/925)  
-61. “Reddit's dark knight”: moral inversion, digital populism, and the aesthetic of resistance - Frontiers, accessed May 14, 2026, [https://www.frontiersin.org/journals/sociology/articles/10.3389/fsoc.2026.1780129/pdf](https://www.frontiersin.org/journals/sociology/articles/10.3389/fsoc.2026.1780129/pdf)  
-62. The Ivanishvili System: An Audit of Informal Power in Georgia | CAT AGI, accessed May 14, 2026, [http://catagi.ge/knowledge-base/ivanishvili-system-audit](http://catagi.ge/knowledge-base/ivanishvili-system-audit)  
-63. A NATO ally's information war: Unmasking Turkey's global media ..., accessed May 14, 2026, [https://www.fdd.org/analysis/2026/05/08/a-nato-allys-information-war-unmasking-turkeys-global-media-strategy/](https://www.fdd.org/analysis/2026/05/08/a-nato-allys-information-war-unmasking-turkeys-global-media-strategy/)  
-64. arxiv.org, accessed May 14, 2026, [https://arxiv.org/html/2603.03267v1](https://arxiv.org/html/2603.03267v1)  
-65. Power/Knowledge by Michel Foucault | Literature and Writing | Research Starters - EBSCO, accessed May 14, 2026, [https://www.ebsco.com/research-starters/literature-and-writing/powerknowledge-michel-foucault](https://www.ebsco.com/research-starters/literature-and-writing/powerknowledge-michel-foucault)  
-66. Constant Renewal of the Archaic: Problems in Mikhail Bakhtin's Genre Theory, accessed May 14, 2026, [https://ex-position.org/wp-content/uploads/2025/03/4-6-Ping-hui-Liao.pdf](https://ex-position.org/wp-content/uploads/2025/03/4-6-Ping-hui-Liao.pdf)  
-67. Social media analytics for YouTube comments: potential and limitations - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/319984237_Social_media_analytics_for_YouTube_comments_potential_and_limitations](https://www.researchgate.net/publication/319984237_Social_media_analytics_for_YouTube_comments_potential_and_limitations)
+Report H supplies the **social-architecture layer** of Volume II in the Semantic-Semiotic Intelligence (SSI) canon. While Report F analyzed live utterances-in-context and Report G mapped the cognitive metaphors underneath them, Report H explains how repeated linguistic patterns scale into **discourses, narratives, ideologies, legitimacy regimes, and institutional social realities**. Social reality is constructed through collective recognition and institutional speech acts—yet remains fully real in its practical, legal, and material consequences.
 
 ---
 
-# I. Symbolic Culture, Myth, Ritual & Memetics  
+## 2. Inherited Foundations from Reports A–G
+
+- **From Report A:** Social institutions and narratives are collective maps—never natural physical essences, yet consequential when actors coordinate around them.
+- **From Report B:** Ideologies and institutional codes stabilize second-order connotations and Barthesian myths across interpretive communities.
+- **From Report C:** Nominalization, passive voice, modality, and attribution choices are the micro-linguistic tools through which discourse assigns or hides agency.
+- **From Report D:** Institutional categories (*employee*, *disabled*, *at-risk*, *compliant*) operate on formal governance planes backed by authority.
+- **From Report E:** Narrative coherence and institutional legitimacy are distinct from empirical truth—a compelling story or official policy genre is never automatic proof of external fact.
+- **From Report F:** Institutional Declarations, speaker footing, and common-ground accommodation scale from two-person turns into public discourse.
+- **From Report G:** Recurring conceptual metaphors (*war*, *contagion*, *machine*, *market*) supply the narrative templates that make ideological frames feel intuitive.
+
+---
+
+## 3. Governing Question and Foundational Thesis
+
+**Thesis:** Discourse is patterned meaning across texts, institutions, and publics. Narrative emplotment organizes scattered events into moral sequences; ideology stabilizes values and power relations; institutional language authorizes roles and obligations; framing selects salience; and social reality emerges when these patterns become shared, repeated, enforced, and acted upon. Semantic intelligence becomes **socially literate** when it can identify not only what a text asserts, but **what social world it helps build, legitimate, or obscure**—without collapsing into either credulous neutrality or paranoid suspicion theater.
+
+**Governing Question:** *What discourse, narrative emplotment, frame, institutional genre, subject position, or legitimation strategy is this text participating in—and what does that participation make natural, authoritative, actionable, or invisible?*
+
+---
+
+## 4. The Architecture of Discourse and Discursive Formations
+
+### Foucault: Discourse, Power/Knowledge, and Regimes of Truth
+In Michel Foucault's framework, **discourse** is not merely a stretch of text longer than a sentence; it is a historical system of representation that defines the boundaries of the sayable, the thinkable, and the authoritative. A **discursive formation** clusters statements, institutional sites, and validation practices under a shared **regime of truth**—the rules governing what counts as valid evidence, who is licensed to speak authoritatively, and what institutional effects attach to certified claims.
+
+Power in discourse operates not only by forbidding speech, but **productively**: by classifying populations, defining norms, and shaping **subject positions** (*patient*, *user*, *consumer*, *citizen*, *risk factor*) that actors internalize and self-regulate (*normalization* and *governmentality*).
+
+| Concept | SSI Definition | Function in Assistant Reasoning |
+|---|---|---|
+| **Discursive Formation** | Linked system of statements, rules, and institutional practices sharing objects and authority norms. | Locates the institutional "world" a document speaks from. |
+| **Regime of Truth** | Rules separating sanctioned true/false claims and conferring authority on credentialed speakers. | Distinguishes institutional validation criteria from universal empirical truth. |
+| **Subject Position** | Role, voice, and permitted agency assigned to speaker and audience within a discourse. | Detects how a text positions users (e.g., empowered partner vs. passive compliance risk). |
+| **Normalization** | Process by which contingent social or institutional norms come to feel like obvious common sense. | Flags value-laden premises masquerading as neutral baseline facts. |
+
+### Critical Discourse Analysis (Fairclough, van Dijk, Wodak)
+Critical Discourse Analysis (CDA) connects micro-level wording to macro-level social practice:
+- **Norman Fairclough's Three-Dimensional Model:** Analyzes every artifact across (1) **Text** (grammar, nominalization, passive voice, lexical choice), (2) **Discursive Practice** (how the text is produced, edited, distributed, and consumed), and (3) **Social Practice** (institutional power and historical context).
+- **Teun van Dijk's Socio-Cognitive Approach:** Links social structures and texts through shared **mental models** and group **ideologies** (e.g., the *ideological square*: emphasizing in-group positives and out-group negatives while backgrounding the reverse).
+- **Ruth Wodak's Discourse-Historical Approach:** Traces how frames, allusions, and legitimation arguments evolve across time and institutional fields.
+
+---
+
+## 5. Narrative Logic and the Machinery of Emplotment
+
+Narrative is a primary sense-making engine distinct from logical-scientific verification:
+
+- **Paul Ricoeur — Emplotment (*Mimesis 2*):** Emplotment is the configurational act that *"grasps together"* heterogeneous occurrences—goals, causes, accidents, outcomes—into one intelligible plot with a beginning, turning point, and moral resolution. A raw data point becomes a "turning point" only once a plot assigns it narrative significance.
+- **William Labov — Structural Anatomy of Narrative:** Oral and institutional narratives organize around **Abstract** (summary), **Orientation** (who/when/where), **Complicating Action**, **Evaluation** (why it matters), **Resolution**, and **Coda**. Its minimal structural unit is the **temporal juncture**—two ordered event clauses whose reversal changes the causal/temporal meaning, distinguishing true narrative from a flat list or recipe.
+- **Jerome Bruner — Two Modes of Thought:** Distinguished the *paradigmatic* (logical-scientific) mode from the *narrative* mode, governed by **particularity** and **hermeneutic composability** (the parts interpret the whole and the whole reinterprets the parts):
+
+| Dimension | Logical-Scientific Mode | Narrative Mode |
+|---|---|---|
+| **Verification Criterion** | Empirical falsification & deductive validity | Verisimilitude, coherence & moral resonance |
+| **Core Linkage** | Causal mechanism & statistical probability | Intentionality, motive & dramatic necessity |
+| **Focus** | General laws & base rates | Particular episodes standing in for types |
+| **Failure Risk** | Over-abstraction / missing lived context | **Narrative overfitting** (mistaking sequence or coincidence for plot) |
+
+---
+
+## 6. Social Construction and Institutional Facts
+
+Social constructionism does not mean social facts are imaginary or weak—they are **real in their consequences** (the Thomas Theorem) because institutions and communities coordinate and enforce action around them.
+
+- **Berger & Luckmann — The Social Dialectic:** Subjective human practices harden into *"objective facticities"* through **Externalization** (actors create routines and reciprocal typifications), **Objectivation** (routines crystallize into external institutions), and **Internalization** (new members absorb those institutions as the natural world), stabilized across generations by **Legitimation**.
+- **John Searle — Institutional Facts & Deontic Power:** Formalized institutional reality as **`X counts as Y in context C`** (e.g., *a signed electronic record `X` counts as a binding lease `Y` under jurisdiction `C`*). Institutional facts carry **deontic powers**—rights, duties, permissions, authorizations, and liabilities created and altered through collective recognition and Declaration speech acts.
+- **Pierre Bourdieu — Symbolic Power, Habitus & Field:** Words carry institutional force not merely from dictionary semantics, but from the speaker's **socially delegated authority** inside a competitive **field** (law, academia, finance, medicine), interacting with actors' internalized dispositions (**habitus**) and accumulated **symbolic capital**.
+
+---
+
+## 7. Framing, Salience, and Legitimation Strategies
+
+### Framing and Footing (Goffman & Entman)
+Erving Goffman defined **frames** as *"schemata of interpretation"* that let people locate, perceive, identify, and label occurrences; Robert Entman formalized **framing** as selecting aspects of perceived reality and elevating their **salience** to promote a particular **problem definition, causal diagnosis, moral evaluation, and remedy**. Speakers also shift **footing** (alignment) to move between institutional spokesperson, personal observer, or neutral reporter.
+
+### Theo van Leeuwen's Grammar of Legitimation
+Institutions answer *"Why should we do this—and why this way?"* through four core legitimation families:
+
+| Strategy | Grounding Basis | Characteristic Pattern | Diagnostic Check |
+|---|---|---|---|
+| **Authorization** | Law, tradition, custom, or credentialed expert | *"Per policy / regulators / experts..."* | Verify jurisdiction, scope, and independence of authority. |
+| **Moral Evaluation** | Value-laden adjectives, analogies, or moralized norms | *"Responsible, fair, safe, healthy..."* | Surface the implicit value premise; separate from empirical claim. |
+| **Rationalization** | Utility, efficiency, instrumental necessity, or "natural order" | *"Because it optimizes / is inevitable..."* | Ask: *efficient for whom, under which objective function?* |
+| **Mythopoesis** | Cautionary or heroic stories rewarding compliance and punishing deviance | *"Remember what happened when..."* | Separate vivid cautionary anecdote from base-rate evidence. |
+
+### Legitimacy Laundering and Procedural Veneers
+**Legitimacy laundering** occurs when an interested party embeds advocacy or strategic narratives inside ostensibly neutral intermediaries—shell research institutes, "independent" news aggregators, or astro-turfed community forums—to inherit trust without transparent provenance. Similarly, **procedural veneers** (using formal compliance language, polite consultation scripts, or official-looking dashboards) can manufacture an appearance of fairness without substantive accountability.
+
+---
+
+## 8. Dialogism, Heteroglossia, and Intertextuality
+
+Mikhail Bakhtin demonstrated that no utterance is born in a vacuum: every text is **dialogic**—answering prior utterances and anticipating future replies (**addressivity**).
+- **Heteroglossia:** Any living language contains competing social registers, professional jargons, and subcultural voices pulled between **centripetal** (standardizing, official) and **centrifugal** (diversifying, vernacular) forces.
+- **Intertextuality (Julia Kristeva):** Texts are woven from allusions, quotes, genre conventions, and counter-arguments drawn from surrounding discourse. Reading a retrieved chunk without recognizing what prior claim it is replying to or parodying causes systematic misinterpretation.
+
+---
+
+## 9. Computational Discourse and Platform Affordances
+
+In digital ecosystems, **platform architecture** actively shapes discourse dynamics:
+- **Thread/Community-Centric Forums (e.g., Reddit, GitHub Issues):** Organize around topic spaces, nested deliberation, and community moderation norms.
+- **Profile/Feed-Centric Networks (e.g., X, short-video feeds):** Optimize for rapid diffusion, performative stance-taking, quote-dunking, and episodic outrage.
+- **Salience Capture:** High-arousal short-horizon controversies systematically **displace** slower structural problems in public attention, skewing both human debate and corpus frequency.
+- **Computational Discourse Tools:** Modern stance detection, argument mining (separating claims, premises, and rebuttals), and multi-perspective retrieval help assistants map competing positions explicitly rather than collapsing debate into one averaged summary.
+
+---
+
+## 10. Failure Modes, Imitation Patterns, and Compact Artifacts
+
+### Discourse Failure Modes and Repair Table
+
+| Failure Mode | Mechanism | SSI Repair Move |
+|---|---|---|
+| **Genre Collapse** | Treating a policy, press release, or mission statement as neutral factual exposition. | Identify genre purpose (authorization, positioning, liability management) first. |
+| **Official-Language Overtrust** | Treating an institution's regime of truth as universal empirical reality. | Name the legitimation strategy and verify independent external warrant. |
+| **Narrative Overfitting** | Imposing intentional plot or conspiracy onto coincidental sequence. | Test temporal junctures, alternative causes, and base rates (Report E). |
+| **Identity Essentialism** | Treating a constructed administrative label as an immutable natural essence. | Trace the institutional criteria and governance plane behind the label (Report D). |
+| **Legitimacy Laundering** | Accepting secondary intermediaries' neutral aesthetic without tracing provenance. | Trace funding, institutional ties, and primary sources. |
+| **Suspicion Theater** | Assuming every institutional phrase or policy is covert manipulation without evidence. | Analyze ordinary functional purpose *alongside* power/framing effects; keep motive inferences proportional to evidence. |
+
+### Before / After: Naive vs. Discourse-Disciplined Interpretation
+
+| Text Fragment | Naive Reading | Discourse-Disciplined SSI Reading |
+|---|---|---|
+| *"The market demands austerity."* | Neutral economic fact. | Rationalization framing that reifies market actors to present contested fiscal policy as inevitability. |
+| *"At-risk youth are our top priority."* | Purely benign, self-explanatory fact. | Institutional policy framing: may support genuine funding/care allocation, while simultaneously defining a target category (`at-risk`) that authorizes intervention and oversight—check actual budget and program design. |
+| *"This change is for your safety."* | Automatically trustworthy motive. | Moral-evaluation legitimation; evaluate the specific safety mechanism, trade-offs, and evidence independently. |
+| *"The community has spoken."* | Verified public consensus. | Consensus/custom authorization claim—verify *who* participated, how representative the sample was, and who was excluded. |
+| *"AI Copilot transforms team productivity."* | Established empirical benchmark. | Product positioning narrative and partner-metaphor framing; seek independent controlled workflow measurements before treating as proof. |
+
+### Compact Discourse-Analysis Artifacts (`H-DSC`)
+
+1. **Discourse Context Record:** Institutional origin, genre, target audience, and governing regime of truth.
+2. **Narrative Frame Map:** Plot arc, assigned heroes/villains/victims, temporal junctures, and omitted causes.
+3. **Positioning Map:** Speaker footing and subject positions assigned to the user/audience.
+4. **Legitimation Strategy Profile:** Tagged mix of Authorization, Moral Evaluation, Rationalization, and Mythopoesis.
+5. **Institutional Language Record:** `X counts as Y in C` status functions and resulting deontic obligations/rights.
+
+---
+
+## 11. Boundary Discipline: What Report H Owns vs. Later Reports
+
+| Concept | Report H Owns | Deepened In | Boundary Rule |
+|---|---|---|---|
+| **Collective Symbols, Myth & Ritual** | Macro discourse, legitimation & social construction | **Report I** (Symbolic Culture, Myth, Ritual & Memetics) | H explains institutional discourse and social reality; **I** explains high-compression symbolic objects, sacred boundaries, rituals, and memes (next in Volume II). |
+| **Visual & Media Framing** | Textual/narrative salience | **Report J** (Multimodal Signs & Interface Symbolics) | H owns verbal/institutional framing; **J** closes Volume II with visual, auditory, cinematic, and UI grammars. |
+| **Euphemism & Contested Labels** | Ideological normalization | **Report K** (Ambiguity, Polysemy & Semantic Drift) | H owns power/legitimacy framing; K owns lexical drift and reclamation mechanics. |
+| **Strategic Propaganda & Manipulation** | Ordinary social discourse & legitimation | **Report M** (Semantic Pathologies & Manipulation) | H analyzes how social worlds operate routinely; M isolates deliberate distortion and forensic repair. |
+
+---
+
+## 12. Source Conflict and Debate Map
+
+- **Critical Discourse Analysis (CDA) vs. Conversation Analysis (CA):** CDA risks *ideological a priori* (finding power plays everywhere); CA risks missing macro-institutional constraints by staying purely turn-local. **SSI Integration:** Ground macro-discourse claims in concrete textual and sequential evidence, refusing both blind literalism and ungrounded suspicion theater.
+- **Intentionality & Social Contract (Searle) vs. Symbolic Power (Bourdieu/Foucault):** Searle emphasizes cooperative collective recognition; Bourdieu and Foucault emphasize asymmetric authority and naturalized domination. **SSI Integration:** Ask both questions on any institutional text—*what coordination does this enable*, and *whose authority or interests does it privilege?*
+
+---
+
+## 13. Doctrine Capsule
+
+1. Discourse is a system of representation that defines what counts as authoritative, obvious, or invisible—not merely text longer than a sentence.
+2. Identify document genre (*policy, PR, disclaimer, journalism, scholarship*) before evaluating claims.
+3. Narrative coherence creates emotional verisimilitude, never automatic empirical proof.
+4. Social and institutional facts (`X counts as Y in C`) are socially constructed *and* operationally real in their obligations and consequences.
+5. Diagnose how an institutional text legitimates action (Authorization, Moral Evaluation, Rationalization, Mythopoesis).
+6. Read every utterance dialogically—check what prior discourse it responds to and what audience it addresses.
+7. Trace provenance past neutral-looking intermediaries to catch legitimacy laundering.
+8. Avoid both credulous neutrality (accepting official frames at face value) and suspicion theater (attributing malice without evidence).
+
+---
+
+## 14. What Report H Gives the Canon
+
+Report H gives the canon its **social-literacy layer**, showing how utterances and cognitive metaphors scale into shared narratives, institutional facts, legitimacy regimes, and public realities. It hands straight into **Report I** (still within **Volume II**), which examines how cultures compress those social worlds into portable, emotionally charged symbols, myths, rituals, taboos, and memes.
+
+---
+
+## Primary Anchor Bibliography
+
+- Foucault, M. (1972 [1969]). *The Archaeology of Knowledge*; and (1977). *Discipline and Punish*. Pantheon.
+- Fairclough, N. (1995). *Critical Discourse Analysis: The Critical Study of Language*. Longman.
+- van Dijk, T. A. (1998). *Ideology: A Multidisciplinary Approach*. Sage.
+- Wodak, R., & Meyer, M. (Eds.) (2016). *Methods of Critical Discourse Studies* (3rd ed.). Sage.
+- Ricoeur, P. (1984–1988). *Time and Narrative* (Vols. 1–3). University of Chicago Press.
+- Labov, W. (1972). *Language in the Inner City*; and (1997). "Some Further Steps in Narrative Analysis." *Journal of Narrative and Life History*, 7(1–4), 395–415.
+- Bruner, J. (1991). "The Narrative Construction of Reality." *Critical Inquiry*, 18(1), 1–21.
+- Berger, P. L., & Luckmann, T. (1966). *The Social Construction of Reality*. Doubleday.
+- Searle, J. R. (1995). *The Construction of Social Reality*. Free Press.
+- Bourdieu, P. (1991). *Language and Symbolic Power*. Harvard University Press.
+- Goffman, E. (1974). *Frame Analysis*; and (1981). *Forms of Talk*.
+- Entman, R. M. (1993). "Framing: Toward Clarification of a Fractured Paradigm." *Journal of Communication*, 43(4), 51–58.
+- van Leeuwen, T. (2008). *Discourse and Practice: New Tools for Critical Discourse Analysis*. Oxford University Press.
+- Bakhtin, M. M. (1981). *The Dialogic Imagination* (ed. M. Holquist). University of Texas Press.
+- Kristeva, J. (1980). *Desire in Language: A Semiotic Approach to Literature and Art*. Columbia University Press.
+
+---
+
+# I. Symbolic Culture, Myth, Ritual & Memetics
 
 ## Abstract
 
@@ -2344,7 +2177,7 @@ A **symbolic function** is the social labor a symbolic form performs.
 
 Symbols may condense identity, mark boundaries, authorize status, protect sacred values, test loyalty, encode memory, synchronize emotion, recruit action, legitimate hierarchy, or regulate taboo.
 
-Report I should be organized by function first, vehicle second.
+Symbolic analysis works best organized by function first, vehicle second.
 
 ### 3.4 Symbolic Efficacy
 
@@ -2618,7 +2451,7 @@ A logo is not quality evidence. A badge is not total competence. A title is not 
 
 These symbols may be socially meaningful and institutionally valid while still weak as evidence for broader claims.
 
-Report I must enforce this distinction:
+Symbolic literacy enforces this distinction:
 
 **Symbolic trust is not epistemic warrant.**
 
@@ -2726,7 +2559,7 @@ Archetypes are reusable symbolic roles and narrative attractors: hero, trickster
 
 They are useful because they help identify recurring symbolic roles in stories and social behavior. They are dangerous because they can become universalizing sludge if treated as proof of a single hidden psychic template.
 
-Report I should treat archetypes as **interpretive patterns**, not metaphysical infrastructure.
+This canon treats archetypes as **interpretive patterns**, not metaphysical infrastructure.
 
 ### 12.1 Archetype vs Stereotype vs Platform Persona
 
@@ -2849,7 +2682,7 @@ This distinction is the operational spine of Report I.
 
 Symbolic artifacts should be tagged as symbolic artifacts, not merely as topic content.
 
-### 15.1 Symbolic Object Record
+### 15.1 Symbolic Object Record (`I-SYM`)
 
 | Field | Description |
 |---|---|
@@ -3162,1400 +2995,1184 @@ A ridiculous species. A useful report.
 
 ---
 
-# J. Multimodal Signs & Interface Symbolics
-
-## **The Multimodal Turn in Semantic Intelligence**
-
-The evolution of semantic-semiotic intelligence necessitates a fundamental shift from logocentric models of meaning to a comprehensive multimodal literacy. Historically, meaning was often treated as a property of lexical strings—captured in text, parsed by syntax, and resolved in propositional logic. However, as the prior investigations in Reports F–I have demonstrated, meaning is never a sequestered linguistic phenomenon. It is a situated, social, and cognitive process that is increasingly mediated by designed artifacts that integrate diverse semiotic modes . Report J serves as the canon’s multimodal layer, expanding the domain of meaning construction into the visual, auditory, gestural, spatial, typographic, cinematic, and diagrammatic spheres. This shift recognizes that an interface is not merely a utility but a symbolic environment; a chart is not an illustration but a warrant for a claim; and a gesture is not an ornament but a constituent of the thought process itself .
-
-The core thesis of this report is that multimodal meaning is constructed through a coordinated ensemble of semiotic modes that work in concert to shape attention, hierarchy, affect, action, evidence, and interpretation. Semantic intelligence reaches its mature state only when it can decode not just what a multimodal artifact says, but how its various modes perform semiotic work together.1 In the contemporary semiotic landscape, the materiality of the signifier—the pixels of a button, the weight of a typeface, the timing of a cinematic cut, or the spatial arrangement of a diagram—is as critical to the construction of truth as the words it accompanies.1 This investigation moves through an operational arc that begins with the artifact as a designed object and concludes at the warrant boundary, where multimodal evidence is evaluated for its integrity and truth-value.7
-
-## **I. Visual Grammar and the Social Semiotics of the Image**
-
-Visual communication is not a passive reflection of reality but a motivated system of representation. Drawing upon the social semiotic framework established by Michael Halliday and adapted to the visual mode by Gunther Kress and Theo van Leeuwen, we recognize that images, like language, fulfill specific metafunctions. They represent the world (ideational), establish social relations (interpersonal), and organize information into coherent messages (textual) .
-
-### **Representational Meaning: Narrative and Conceptual Structures**
-
-The ideational metafunction in visual design is realized through two primary structures: narrative and conceptual. Narrative representations depict processes of change and events through the use of vectors—diagonal lines or directed glances that connect participants.10 These vectors establish a sense of action, signaling who is the "actor" and who is the "goal." In contrast, conceptual representations define the stable essence of things. These structures categorize the world into taxonomies or partonomies, using spatial arrangements to show what an object "is" or "consists of".1
-
-| Structure Type | Semiotic Realization | Cognitive Function |
-| :---- | :---- | :---- |
-| Narrative | Vectors, directed glances, action lines.10 | Represents events, unfolding time, and social action.11 |
-| Classificational | Tree diagrams, taxonomic arrangements.11 | Defines social constructs and hierarchies of kind.1 |
-| Analytical | Part-to-whole relationships, labeled diagrams.1 | Deconstructs objects into their functional constituents.13 |
-| Symbolic | Highly salient attributes or suggestive motifs.11 | Conveys abstract meaning or identity through association.5 |
-
-Table 1: Visual Representational Structures.10
-
-The move from narrative to conceptual representation marks a shift in semantic weight. A narrative image of a worker in a factory portrays a specific historical event; a conceptual diagram of a factory hierarchy portrays a social system.11 Semantic intelligence must distinguish between these modes to understand whether a visual artifact is reporting an occurrence or asserting a structural law.
-
-### **Interactive Meaning: The Semiotics of Engagement**
-
-The interpersonal metafunction of the image governs the relationship between the viewer and the represented subject. This is managed through the variables of gaze, angle, and distance. A "demand" image occurs when a represented participant looks directly at the camera, establishing a pseudo-social connection that requires a response from the viewer.10 Conversely, an "offer" image occurs when the participant looks away, allowing the viewer to observe them as an object of information without the pressure of engagement.10
-
-Social distance is communicated through the size of the frame. A close-up shot mimics the "intimate distance" of human interaction, while a long shot creates "public distance" and detachment.10 The viewing angle further modulates the power dynamic. A high angle (looking down) often grants the viewer authority or suggests the subject's vulnerability, while a low angle (looking up) empowers the subject. Eye-level angles suggest equality and shared social space. These cues are not decorative; they are "grammatical" choices that position the viewer emotionally and socially, much like the use of pronouns or tone in spoken language.10
-
-### **Compositional Meaning: Spatial Information Value**
-
-The textual metafunction is realized through the arrangement of elements on the page or screen. This spatial grammar dictates how information is prioritized and navigated. In Western cultures, the "Given-New" structure typically places familiar, established information on the left and new, challenging information on the right.10 The vertical axis often follows an "Ideal-Real" logic: the top of the page contains the generalized, emotive "ideal," while the bottom contains the specific, practical, or evidentiary "real".10 Salience is established through size, color contrast, and focus, directing the eye toward the most important content. Framing—the use of borders or whitespace—signals whether elements are connected or distinct .
-
-## **II. Interaction Semiotics and the Design of Affordances**
-
-Meaning in the digital domain is not just observed; it is navigated. The transition from the "image" to the "interface" introduces the semiotics of interaction. Here, the intellectual spine is provided by the work of Don Norman and the principles of Human-Computer Interaction (HCI). Interfaces are symbolic environments where every pixel must communicate its "meaning potential" for action .
-
-### **The Principles of Discoverability**
-
-A well-designed interface makes its correct use obvious while making incorrect actions difficult or impossible . This is achieved through six foundational principles that ensure the user’s mental model aligns with the system’s physical reality .
-
-1. **Affordances**: These are the perceived and actual properties of an object that determine how it can be used . In a digital context, affordances are often metaphorical. A button "affords" clicking because it mimics the appearance of a physical, tactile object .  
-2. **Signifiers**: While affordances show what is possible, signifiers act as explicit clues that point out *how* and *where* to act . A "Push" sign on a door is a signifier; a blue underline on text is a signifier for a link .  
-3. **Mappings**: This refers to the relationship between controls and their effects. Good mapping aligns with the physical world or cultural conventions . A classic example of bad mapping is a set of light switches that do not match the arrangement of the lights in the room .  
-4. **Feedback**: Every action must have an immediate and clear result. This can be visual (a button changing color), auditory (a "beep"), or haptic (a vibration) . Without feedback, users are left in a state of uncertainty .  
-5. **Constraints**: Design can restrict possible actions to prevent errors. Physical or logical constraints (like a USB stick that only fits one way or a disabled button) are the most effective .  
-6. **Conceptual Models**: The user forms a mental image of how a system works based on the available signifiers and feedback. Good design supports a simple, correct conceptual model .
-
-### **From Skeuomorphism to Flat Design: The Semiotic Shift**
-
-The history of UI design reflects a changing relationship with the material world. Early interfaces relied on skeuomorphism—making digital elements look like their physical counterparts—to leverage existing mental models (e.g., a "trash can" icon) . As users became more "multimodally literate," the need for these literal metaphors declined, leading to the "Flat Design" trend . Flat design uses subtle cues and counts on the user’s past experience with screen-based interfaces . However, this shift can lead to "affordance erosion" if the signifiers become too subtle for identifying interactive potential .
-
-## **III. Graphical Integrity and the Warrant of Data Visualization**
-
-When a multimodal artifact includes data, it moves from social interaction into the domain of evidence. Data visualization is not an aesthetic enhancement of information but a mathematical warrant for a claim. Edward Tufte’s principles of graphical integrity provide the discipline for ensuring that the visual representation accurately reflects the underlying numerical reality.7
-
-### **The Mathematics of Graphical Honesty**
-
-Tufte argues that "graphical excellence is not about style—it's about truth".16 The primary metric for honesty in visualization is the Lie Factor, which measures the discrepancy between the size of the effect shown in the graphic and the actual size of the effect in the data.16
-
-Lie Factor = (Size of effect shown in graphic) / (Size of effect in data)
-
-A Lie Factor of 1.0 represents an honest graphic. Deviations outside the range of 0.95 to 1.05 generally indicate unacceptable distortion.16 Common sources of high Lie Factors include using area to represent one-dimensional data (which creates a squared effect) or truncating the y-axis to exaggerate minor variations .
-
-### **The Data-Ink Ratio and Chartjunk**
-
-Effective visualization maximizes the "data-ink ratio," which is the proportion of ink on a graphic devoted to the non-redundant display of data-information.18
-
-Data-Ink Ratio = Data-ink / Total ink used to print the graphic
-
-Tufte advocates for the removal of "chartjunk"—unnecessary visual clutter like 3D effects, heavy gridlines, or decorative backgrounds—that distracts from the data and may signal that the data itself is not compelling enough.16 The goal is to maximize the density of information while minimizing the "noise" of non-essential ink.18
-
-| Integrity Principle | Semiotic Requirement | Violation Example |
-| :---- | :---- | :---- |
-| **Comparison** | Show data in context ("Compared to what?"). 16 | Isolated numbers without baseline or trends.16 |
-| **Data-Ink Ratio** | Minimize non-data ink and redundant data-ink.18 | 3D bar charts, decorative icons, gridlines . |
-| **Causality** | Suggest the mechanism behind the data change . | Simple correlation without context or mechanism.16 |
-| **Integrate Evidence** | Combine text, numbers, and graphics . | Segregated legends that require constant toggling.16 |
-| **Documentation** | Provide attribution and methodology . | Missing scales, unlabeled axes, unknown sources . |
-
-Table 2: Tufte’s Principles of Graphical Integrity .
-
-## **IV. Diagrammatic Reasoning and the Primacy of Space**
-
-Diagrams are unique multimodal artifacts that serve as "tools of thought".22 They allow cognitive processes to be offloaded into the environment, reducing the burden on working memory.19 The fundamental power of a diagram lies in its spatial indexing of information, which distinguishes it from the sequential "sentential" representation of language.22
-
-### **Computational Efficiency: The Larkin-Simon Thesis**
-
-Jill Larkin and Herbert Simon (1987) demonstrated that while text and diagrams can be informationally equivalent, they are rarely computationally equivalent.22 In a sentential representation, each component is a separate symbol in a sequence, requiring the mind to search through a list to find connections.40 In a diagrammatic representation, information is indexed by location.22
-
-1. **Search Benefits**: Diagrams group all information used together at a single location, allowing the attention management system to access it simultaneously without a brute-force search through a list of sentences.22  
-2. **Recognition Benefits**: Diagrams use topological and geometric relations to automatically support perceptual inferences.22 For example, a "triangle" in a diagram is an emergent shape that can be recognized instantly, whereas in text, its properties would have to be computed from a list of coordinates and lines.40
-
-### **Tversky’s "Spraction" and Schematization**
-
-Barbara Tversky identifies "spraction"—the way human actions organize space to convey abstractions—as a core cognitive foundation.13 External representations are necessarily selective; they schematize reality by omitting irrelevant information and simplifying what remains.19
-
-* **Partonomy vs. Taxonomy**: People think about objects first in terms of their parts (partonomy) and then in terms of their kinds (taxonomy).13 A successful diagram uses frames or boxes to explicitly separate these different forms of representation (e.g., a "scene" of action vs. a "catalog" of parts).13  
-* **Sketch Maps**: Unlike topographic maps, human sketch maps are not "accurate" in terms of distance or direction. Instead, they prioritize the "points of action"—turns and landmarks—that are essential for navigation.20
-
-## **V. The Embodied Sign: Gesture, Sound, and Cinema**
-
-Multimodal literacy extends beyond the page and screen into the semiotics of the human body and temporal media. Gesture, sound, and cinema represent modes where meaning is constructed through movement, prosody, and the relationship between shots.
-
-### **McNeill’s Imagery-Language Dialectic**
-
-David McNeill argues that speech and gesture are not separate systems but parts of a single, integrated "imagery-language dialectic" . Gestures provide the imagery for this dialectic, fueling and propelling thought as it seeks resolution in speech . McNeill classifies gestures into four major categories based on their semiotic function .
-
-| Gesture Type | Description | Semiotic Role |
-| :---- | :---- | :---- |
-| **Iconic** | Bears a formal relationship to the semantic content (e.g., hand moving up for "climb") . | Depicts concrete imagery co-expressive with speech . |
-| **Metaphoric** | Pictured abstract content as if it had physical form (e.g., holding an "idea") . | Imagines the unimageable; gives spatial form to ideas . |
-| **Deictic** | Pointing to actual or symbolic locations in space . | Indexical; establishes spatial orientation or reference . |
-| **Beat** | Simple, rhythmic flicks of the hand that mark narrative or structural points . | Non-referential; tracks the flow and prosody of speech . |
-
-Table 3: The Quartet of Co-Speech Gestures .
-
-These gestures occur in close temporal synchrony with speech, with the "stroke"—the most meaningful part of the gesture—lining up with the equivalent linguistic segment .
-
-### **Auditory Semiotics: Sound as Social Semiotic**
-
-Theo van Leeuwen extends social semiotics to the auditory mode, asking what sound can "say" beyond lexical content . Spoken language makes meaning at two levels simultaneously: the level of word meaning and the level of sound meaning . Sound parameters such as pitch, loudness, and timbre are semiotic resources for expressing identity and social distance .
-
-* **Aural Perspective and Social Distance**: Just as the visual frame establishes social distance, loudness in sound creates "aural perspective." A voice that is loud and clear is positioned in the "intimate zone," while a quiet, distant voice signals "public distance" .  
-* **The Semiotics of the Voice**: Physical tension in the vocal musculature can make a voice higher or sharper, which socially "means" tension . Technology (microphones, amplifiers) has changed the "semiotic potential" of the voice, allowing it to be disembodied or "acousmatic" .
-
-### **Cinematic Logic: Montage and the Power of the Cut**
-
-In cinema, meaning is built out of an "assemblage of shots" where the juxtaposition of fragments creates a synthesis greater than the sum of its parts .
-
-* **Soviet Montage Theory**: Sergei Eisenstein envisioned montage as "the nerve of cinema," where the "collision" of independent shots creates metaphors and rhetorical points . He defined five methods of montage: Metric (based on shot length), Rhythmic (based on visual movement), Tonal (based on emotional affect), Overtonal (synthesis of stimuli), and Intellectual (using images for abstract concepts) .  
-* **Intensified Continuity**: David Bordwell describes the dominant Hollywood style as "intensified continuity," which uses rapid editing, close-ups, and camera movement to guide the viewer’s attention smoothly, maintaining invisible flow and temporal coherence .
-
-## **VI. Typographic Ideology: The Crimes of Helvetica**
-
-Typography is a powerful tool that influences a layout’s style, mood, and readability. However, the history of typography reveals that typefaces are never neutral; they are often embedded in ideologies of modernism and authority.
-
-### **The Cult of Neutrality**
-
-Helvetica is the most iconic example of the "International Typographic Style".17 Designed to be a "neutral face" that should not be given any additional meaning, it was adopted by major corporations and public bodies as a symbol of professionalism.17 Critics argue that this very "blankness" is its power—it acts as a "transparent container" for corporate and government messages, lending them a sense of objective authority.28
-
-* **The Crimes of Helvetica**: Designers like Erik Spiekermann have criticized Helvetica for its ubiquity, arguing that its dominance represents a "design failure" where imagination is sacrificed for safe, default choices.17  
-* **Political Invisibility**: Theorists argue that "neutrality is an overrated myth." When Helvetica becomes "invisible" through ubiquity, it can reinforce corporate dominance and erase alternative perspectives.41
-
-## **VII. Deceptive Design: The Semiotics of the Dark Pattern**
-
-Dark patterns represent a corruption of interface semiotics, where signifiers and affordances are intentionally designed to mislead users into actions that benefit the system at the expense of the user . Unlike poor design, which is unintentionally confusing, dark patterns are deliberately crafted to exploit cognitive biases.29
-
-| Dark Pattern | Semiotic Mechanism | Ethical Alternative |
-| :---- | :---- | :---- |
-| **Roach Motel** | Easy to enter (sign up), nearly impossible to leave (cancel) . | Provide a straightforward, one-click cancellation process . |
-| **Confirmshaming** | Uses guilt or sarcasm to pressure users ("No thanks, I hate saving money") . | Use neutral, respectful language for all options . |
-| **Bait and Switch** | A harmless-looking button triggers a different, serious action . | Ensure buttons do exactly what their labels say.30 |
-| **Forced Continuity** | Auto-billing users after a free trial without adequate warning . | Provide timely reminders before any renewal . |
-| **Tricky Wording** | Uses confusing language or double negatives to mislead ("Uncheck to opt out") . | Use simple, clear copy that leaves no room for misinterpretation . |
-| **Misdirection** | Draws attention to one element to obscure another (e.g., hidden fees) . | Present all relevant information equally and upfront . |
-
-Table 4: Dark Patterns and Ethical Repair Moves .
-
-## **VIII. Multimodal AI and the Failure of Grounding**
-
-As Semantic Intelligence is integrated into Multimodal Large Language Models (MLLMs), a new set of semiotic failure modes emerges. Retrieval-Augmented Generation (RAG) is increasingly used to provide authoritative context, but the introduction of external documents can lead to "visual blindness" and "positional bias".42
-
-### **The Illusion of Success and Attentional Collapse**
-
-Mechanical diagnoses of internal attention matrices reveal that RAG can actually "recorrupt" model generations.42
-
-1. **Visual Blindness (Cross-Modal Dominance)**: The retrieved text can absorb the entire attention budget, leading the model to ignore explicit, ground-truth visual evidence.42 This is characterized by a systemic suppression of visual attention mass (M_vis) and a decline in visual attention sharpness (S_vis).42  
-2. **Positional Bias (The "Lost-in-the-Middle" Phenomenon)**: Models do not process retrieved text evenly, often showing an attention spike at the extreme boundaries (the first or last segments) of the text sequence.42 This can force the model to copy text from these positions rather than performing grounded reasoning.42
-
-### **Repair Mechanisms: BAIR and Structured Input**
-
-To mitigate these failures, several inference-time interventions have been proposed.
-
-* **BAIR (Bottleneck Attention Intervention for Recovery)**: This parameter-free framework restores visual saliency and applies position-aware penalties to textual distractors.42 By manipulating pre-softmax attention matrices, BAIR corrects recorrupted generations and restores multimodal grounding.42  
-* **LaTeX-Structured Input**: Research has found that plain text extracted from PDFs often impairs MLLM performance due to attention dispersion.39 Using LaTeX-structured text alongside images can induce "structured attention patterns," directing the model to focus on semantically meaningful regions.39
-
-## **IX. Accessibility and Provenance: The Semiotics of Inclusion and Trust**
-
-The final layer of multimodal literacy concerns the ethical and technical standards that ensure meaning is accessible and verifiable.
-
-### **The Semiotics of Accessibility**
-
-Accessibility is a core pillar of ethical design, and by June 2025, compliance with standards like WCAG 2.1 Level AA or the European Accessibility Act (EAA) will be mandatory for many digital products.35
-
-* **Alt Text vs. Captions**: Alternative text (alt text) is a written description of an image for those who cannot see it, representing the contextually relevant aspects of the image itself.31 Captions provide additional context but do not replace the visual description.35  
-* **Informative vs. Decorative**: Descriptive alt text for an informative image is a requirement.31 However, adding descriptive alt text to a decorative image (only for atmosphere) creates unnecessary noise; such images should use an empty alt attribute (alt="") so screen readers skip them.33
-
-### **Content Provenance and the C2PA Trust Model**
-
-In the age of synthetic media, the "semiotics of authenticity" requires verifiable provenance signals.4 The Coalition for Content Provenance and Authenticity (C2PA) provides a technical framework for securely attaching information about the history of digital content .
-
-* **Content Credentials**: C2PA attaches a "manifest" to digital files, containing cryptographically signed details about origin and modifications.4  
-* **Progressive Disclosure**: To avoid overwhelming users, C2PA recommends a tiered disclosure system.21
-
-| Disclosure Level | UI Component | Semiotic Function |
-| :---- | :---- | :---- |
-| **Level 1 (L1)** | Content Credentials Mark (Icon/Logo).21 | Signals that provenance data is present and validated.21 |
-| **Level 2 (L2)** | Provenance Summary.21 | Shows the signing entity, claim generator, and date.21 |
-| **Level 3 (L3)** | Detailed Display.21 | Provides the full manifest, ingredient list, and edit history.21 |
-| **Level 4 (L4)** | Forensic View.21 | Displays granular details for sophisticated investigatory usage.21 |
-
-Table 5: C2PA Progressive Disclosure Tiers.21
-
-## **X. What Report J Gives the Canon**
-
-Report J completes Volume II by anchoring semantic intelligence in the material world of multimodal design. Meaning is no longer an abstract linguistic construct; it is an ensemble of coordinated signifiers that shape the human (and artificial) experience of reality.
-
-1. **The Multimodal Literacy Layer**: The canon now possesses the toolkit to read across modes—identifying how a camera angle interacts with a typographic choice, or how a diagrammatic layout optimizes cognitive efficiency.10  
-2. **The Discipline of the Warrant**: By integrating Tufte’s principles and the C2PA provenance standard, the canon establishes a rigorous boundary for truth-value in visual and synthetic media.7  
-3. **Embodied and Agentic Grounding**: The connection between gesture, prosody, and multimodal AI grounding ensures that semantic intelligence remains responsive to both biological realities and silicon-based failure modes.42  
-4. **Operational Repair**: The report provides a systematic taxonomy of multimodal failure (from dark patterns to attentional collapse) and its corresponding repair moves (BAIR, ethical UX, structured input).42
-
-In sum, Report J establishes that meaning is never "trapped" in words. It is arranged, seen, heard, clicked, touched, and navigated. Multimodal literacy is the ability to read the designed world not as a mirror of reality, but as a motivated, symbolic construction that directs the path of intelligence .
-
-#### **Works cited**
-
-1. Reading Images: The Grammar of Visual Design - 3rd Edition - Gunther K - Routledge, accessed May 14, 2026, [https://www.routledge.com/Reading-Images-The-Grammar-of-Visual-Design/Kress-Leeuwen/p/book/9780415672573](https://www.routledge.com/Reading-Images-The-Grammar-of-Visual-Design/Kress-Leeuwen/p/book/9780415672573)  
-2. Typography Design - A Guide - Adobe, accessed May 14, 2026, [https://www.adobe.com/creativecloud/design/discover/typography.html](https://www.adobe.com/creativecloud/design/discover/typography.html)  
-3. Verifying Provenance of Digital Media: Why the C2PA Specifications Fall Short - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2604.24890v1](https://arxiv.org/html/2604.24890v1)  
-4. C2PA for more transparency and trust in digital media - Media and Learning Association, accessed May 14, 2026, [https://media-and-learning.eu/type/tools/c2pa-for-more-transparency-and-trust-in-digital-media/](https://media-and-learning.eu/type/tools/c2pa-for-more-transparency-and-trust-in-digital-media/)  
-5. Social Semiotics | Glossary of multimodal terms - WordPress.com, accessed May 14, 2026, [https://multimodalityglossary.wordpress.com/social-semiotics/](https://multimodalityglossary.wordpress.com/social-semiotics/)  
-6. Sergei Eisenstein: The man, the method, the montage - Videomaker, accessed May 14, 2026, [https://www.videomaker.com/how-to/directing/film-history/sergei-eisenstein-the-man-the-method-the-montage/](https://www.videomaker.com/how-to/directing/film-history/sergei-eisenstein-the-man-the-method-the-montage/)  
-7. Video: Edward Tufte | Background, Data Visualization & Principles - Study.com, accessed May 14, 2026, [https://study.com/academy/lesson/video/edward-tufte-6-principles-of-graphical-integrity.html](https://study.com/academy/lesson/video/edward-tufte-6-principles-of-graphical-integrity.html)  
-8. Tufte's 6 Principles for Graphical Integrity (Adopted for Service Design), accessed May 14, 2026, [https://internationalservicedesigninstitute.com/tuftes-6-principles-graphical-integrity-adopted-service-design/](https://internationalservicedesigninstitute.com/tuftes-6-principles-graphical-integrity-adopted-service-design/)  
-9. Why a Diagram is (Sometimes) Worth Ten Thousand Words - Semantic Scholar, accessed May 14, 2026, [https://www.semanticscholar.org/paper/Why-a-Diagram-is-(Sometimes)-Worth-Ten-Thousand-Larkin-Simon/b7bdd9331ed1ecbc931ccaf50c091cd0bb8b71b7](https://www.semanticscholar.org/paper/Why-a-Diagram-is-(Sometimes)-Worth-Ten-Thousand-Larkin-Simon/b7bdd9331ed1ecbc931ccaf50c091cd0bb8b71b7)  
-10. Kress and van Leeuwen's Visual Grammar - The Comm Spot, accessed May 14, 2026, [https://thecommspot.com/communication-basics/communication-theories/kress-and-van-leeuwen-visual-grammar-definition-examples-and-key-concepts/](https://thecommspot.com/communication-basics/communication-theories/kress-and-van-leeuwen-visual-grammar-definition-examples-and-key-concepts/)  
-11. READING IMAGES - THE GRAMMAR OF VISUAL DESIGN - VNU Journal of Science, accessed May 14, 2026, [https://js.vnu.edu.vn/FS/article/view/4217/3931](https://js.vnu.edu.vn/FS/article/view/4217/3931)  
-12. Dark Patterns in UI/UX Design. Dirty Secrets of Growth Hacking - molfar.io, accessed May 14, 2026, [https://www.molfar.io/blog/dark-patterns](https://www.molfar.io/blog/dark-patterns)  
-13. The Cognitive Design of Tools of Thought - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/273501468_The_Cognitive_Design_of_Tools_of_Thought](https://www.researchgate.net/publication/273501468_The_Cognitive_Design_of_Tools_of_Thought)  
-14. Proxemics 101: Understanding Personal Space Across Cultures | The MIT Press Reader, accessed May 14, 2026, [https://thereader.mitpress.mit.edu/understanding-personal-space-proxemics/](https://thereader.mitpress.mit.edu/understanding-personal-space-proxemics/)  
-15. David Bordwell, accessed May 14, 2026, [https://ochre.lib.uchicago.edu/ochre?uuid=948d2612-c745-4a15-8e35-3b72878dc4a7&load](https://ochre.lib.uchicago.edu/ochre?uuid=948d2612-c745-4a15-8e35-3b72878dc4a7&load)  
-16. Tufte's 6 Principles for Graphical Integrity | Chartbuddy, accessed May 14, 2026, [https://chartbuddy.io/blog/tuftes-principles-for-graphical-integrity](https://chartbuddy.io/blog/tuftes-principles-for-graphical-integrity)  
-17. Helvetica - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Helvetica](https://en.wikipedia.org/wiki/Helvetica)  
-18. Mastering Tufte's Data Visualization Principles - GeeksforGeeks, accessed May 14, 2026, [https://www.geeksforgeeks.org/data-visualization/mastering-tuftes-data-visualization-principles/](https://www.geeksforgeeks.org/data-visualization/mastering-tuftes-data-visualization-principles/)  
-19. The Cognitive Design of Tools of Thought Barbara Tversky, accessed May 14, 2026, [https://hci.ucsd.edu/220/TverskyCogtiveDesign.pdf](https://hci.ucsd.edu/220/TverskyCogtiveDesign.pdf)  
-20. Cognitive Design Principles for Visualizations: Revealing and Instantiating, accessed May 14, 2026, [https://www.tc.columbia.edu/faculty/bt2158/faculty-profile/files/plesforvisualization_Revealingandinstantiating.PDF](https://www.tc.columbia.edu/faculty/bt2158/faculty-profile/files/plesforvisualization_Revealingandinstantiating.PDF)  
-21. C2PA User Experience Guidance for Implementers :: C2PA ..., accessed May 14, 2026, [https://spec.c2pa.org/specifications/specifications/2.0/ux/UX_Recommendations.html](https://spec.c2pa.org/specifications/specifications/2.0/ux/UX_Recommendations.html)  
-22. Why a Diagram is (Sometimes) Worth Ten Thousand Words, accessed May 14, 2026, [https://mechanism.ucsd.edu/bill/teaching/F12/cs200/Readings/larkin.whyadiagramissometimesworth.1987.pdf](https://mechanism.ucsd.edu/bill/teaching/F12/cs200/Readings/larkin.whyadiagramissometimesworth.1987.pdf)  
-23. The Cognitive Science of Good Diagramming Innovation & Insights - Diligent Rocket, accessed May 14, 2026, [https://www.diligentrocket.com/insights/the-cognitive-science-of-good-diagramming](https://www.diligentrocket.com/insights/the-cognitive-science-of-good-diagramming)  
-24. An exploration of the editing cut as an articulator in film through frequency domain analysis of spectator EEGs - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC12267235/](https://pmc.ncbi.nlm.nih.gov/articles/PMC12267235/)  
-25. A PSYCHOLINGUISTIC APPROACH1 - McNeill Gesture Lab, accessed May 14, 2026, [https://mcneilllab.uchicago.edu/pdfs/gesture.a_psycholinguistic_approach.cambridge.encyclop.pdf](https://mcneilllab.uchicago.edu/pdfs/gesture.a_psycholinguistic_approach.cambridge.encyclop.pdf)  
-26. 9 Dark Pattern Examples to Look Out For | Osano, accessed May 14, 2026, [https://www.osano.com/articles/dark-pattern-examples](https://www.osano.com/articles/dark-pattern-examples)  
-27. The Past, Present and Future of Helvetica | The Latest Print and Design News | Solopress, accessed May 14, 2026, [https://www.solopress.com/blog/print-inspiration/the-past-present-and-future-of-helvetica/](https://www.solopress.com/blog/print-inspiration/the-past-present-and-future-of-helvetica/)  
-28. Right place, right time: The complicated legacy of Helvetica, one of the world's most iconic typefaces - Monotype, accessed May 14, 2026, [https://www.monotype.com/resources/articles/complicated-legacy-helvetica](https://www.monotype.com/resources/articles/complicated-legacy-helvetica)  
-29. Dark Patterns: When Design Crosses the Line | by UX Magazine - Medium, accessed May 14, 2026, [https://uxmag.medium.com/dark-patterns-when-design-crosses-the-line-0539b7d527f2](https://uxmag.medium.com/dark-patterns-when-design-crosses-the-line-0539b7d527f2)  
-30. Dark Patterns in UX/UI Design and How to Avoid Them (22 Examples) - Medium, accessed May 14, 2026, [https://medium.com/@arounda.agency/dark-patterns-in-ux-ui-design-and-how-to-avoid-them-22-examples-964e5cb0eb86](https://medium.com/@arounda.agency/dark-patterns-in-ux-ui-design-and-how-to-avoid-them-22-examples-964e5cb0eb86)  
-31. Accessibility: Alt Text - Geological Society of America, accessed May 14, 2026, [https://www.geosociety.org/GSA/GSA/Pubs/alternative-text.aspx](https://www.geosociety.org/GSA/GSA/Pubs/alternative-text.aspx)  
-32. 18 Dark Patterns Examples That Manipulate Users (and How to Avoid Them) - Eleken, accessed May 14, 2026, [https://www.eleken.co/blog-posts/dark-patterns-examples](https://www.eleken.co/blog-posts/dark-patterns-examples)  
-33. Alternative Text (Alt Text) | Visual Identity - Columbia University, accessed May 14, 2026, [https://visualidentity.columbia.edu/content/alternative-text-alt-text-0](https://visualidentity.columbia.edu/content/alternative-text-alt-text-0)  
-34. (PDF) Design-Data Intelligence: Microhistories and Diagrammatic Reasoning, accessed May 14, 2026, [https://www.researchgate.net/publication/312153620_Design-Data_Intelligence_Microhistories_and_Diagrammatic_Reasoning](https://www.researchgate.net/publication/312153620_Design-Data_Intelligence_Microhistories_and_Diagrammatic_Reasoning)  
-35. Provide Alt Text for Images – Marketing & Communications | Texas A&M University, accessed May 14, 2026, [https://marcomm.tamu.edu/accessibility/provide-alt-text-for-images/](https://marcomm.tamu.edu/accessibility/provide-alt-text-for-images/)  
-36. Alt text and digital accessibility: how it works | Eye-Able, accessed May 14, 2026, [https://eye-able.com/blog/ai-accessibility-how-organizations-create-inclusive-digital-experiences](https://eye-able.com/blog/ai-accessibility-how-organizations-create-inclusive-digital-experiences)  
-37. Dark Patterns: 12 Deceptive UX Designs to Avoid | CorsoUX, accessed May 14, 2026, [https://courseux.com/dark-patterns/](https://courseux.com/dark-patterns/)  
-38. How Alt Text Accessibility Supports Low-Vision Users, accessed May 14, 2026, [https://beaccessible.com/post/alt-text-accessibility/](https://beaccessible.com/post/alt-text-accessibility/)  
-39. Structured Attention Matters to Multimodal LLMs in Document Understanding | OpenReview, accessed May 14, 2026, [https://openreview.net/forum?id=3OnJAvuxd3](https://openreview.net/forum?id=3OnJAvuxd3)  
-40. Larkin & Simon: Why a diagram is (sometimes) worth ten thousand words - Jim Davies, accessed May 14, 2026, [http://www.jimdavies.org/summaries/larkin1987.html](http://www.jimdavies.org/summaries/larkin1987.html)  
-41. Helvetica - Swiss Modernism's Ubiquity Crisis - Learn That Yourself, accessed May 14, 2026, [https://learnthatyourself.com/helvetica-swiss-modernism-ubiquity-crisis/](https://learnthatyourself.com/helvetica-swiss-modernism-ubiquity-crisis/)  
-42. The Cost of Context: Mitigating Textual Bias in Multimodal Retrieval-Augmented Generation, accessed May 14, 2026, [https://arxiv.org/html/2605.05594v1](https://arxiv.org/html/2605.05594v1)
+## Primary Anchor Bibliography
+
+- Durkheim, É. (1912 / 1995). *The Elementary Forms of Religious Life* (trans. K. E. Fields). Free Press.
+- Douglas, M. (1966). *Purity and Danger: An Analysis of Concepts of Pollution and Taboo*. Routledge.
+- Barthes, R. (1957 / 1972). *Mythologies*. Hill & Wang.
+- van Gennep, A. (1909 / 1960). *The Rites of Passage*. University of Chicago Press.
+- Turner, V. (1969). *The Ritual Process: Structure and Anti-Structure*. Aldine.
+- Geertz, C. (1973). *The Interpretation of Cultures*. Basic Books.
+- Anderson, B. (1983 / 2006). *Imagined Communities: Reflections on the Origin and Spread of Nationalism*. Verso.
+- Collins, R. (2004). *Interaction Ritual Chains*. Princeton University Press.
+- Shifman, L. (2014). *Memes in Digital Culture*. MIT Press.
+- Bourdieu, P. (1991). *Language and Symbolic Power*. Harvard University Press.
 
 ---
 
+# J. Multimodal Signs & Interface Symbolics
+
+## 1. Abstract
+
+Report J closes **Volume II (Operating Domains of Meaning Construction)** by breaking the canon out of pure text into **multimodal literacy**. Meaning in contemporary systems is constructed across coordinated ensembles of images, typography, spatial layout, UI affordances, quantitative charts, diagrams, gesture, sound, and cinema. Report J equips assistants to read how non-verbal modes encode power, hierarchy, action, and evidence—while guarding against misleading charts, dark patterns, visual blindness in multimodal RAG, and unverified synthetic media.
+
+---
+
+## 2. Inherited Foundations from Reports A–I
+
+- **From Report A:** Diagrams, charts, and screenshots are selective visual maps—never direct unmediated territory.
+- **From Report B:** Multimodal elements layer iconic likeness, indexical pointers/coordinates, and conventional symbols inside platform codes.
+- **From Report C:** Labels, legends, axes, and UI copy still carry negation, modality, and scope constraints that can invert visual meaning.
+- **From Report D:** Interfaces rely on users' conceptual models and governed design patterns; diagrams separate partonomies from taxonomies visually.
+- **From Report E:** Data visualizations and provenance credentials are evidentiary warrants subject to honesty and support checks.
+- **From Reports F–I:** Interfaces perform directives and declarations (F), lean on embodied spatial metaphors (G), enforce institutional framing (H), and compress brand/status signals into badges and iconography (I).
+
+---
+
+## 3. Governing Question and Foundational Thesis
+
+**Thesis:** Multimodal meaning arises from a coordinated ensemble of semiotic modes—visual, spatial, typographic, interactive, auditory, gestural, and temporal—working together to steer attention, affect, action, and belief. Semantic intelligence achieves multimodal maturity when it decodes not only what words say, but how layout, scale, angle, affordance, sound, and visual evidence reinforce, qualify, or contradict the accompanying text.
+
+**Governing Question:** *Which semiotic modes are operating together here, how do spatial and visual encodings shape attention and authority, does the visual evidence actually support the verbal claim, and where is design helping clarity versus steering or deceiving the user?*
+
+---
+
+## 4. Visual Grammar and Social Semiotics (Kress & van Leeuwen)
+
+Extending Michael Halliday's three metafunctions to visual design, Gunther Kress and Theo van Leeuwen showed that images encode structured grammatical choices across three layers:
+
+### 1. Representational Meaning (Ideational)
+- **Narrative Structures:** Depict unfolding events and agency through **vectors** (diagonals, motion lines, directed eye-lines linking an Actor to a Goal).
+- **Conceptual Structures:** Depict stable categories, parts, or symbolic identity without action vectors:
+
+| Structure Type | Visual Realization | Cognitive Function |
+|---|---|---|
+| **Narrative** | Action vectors, directed gaze, motion paths | Reports events, causality, and unfolding processes. |
+| **Classificational** | Tree layouts, aligned grids, taxonomic groupings | Asserts kind-of hierarchies and equivalence classes. |
+| **Analytical** | Cutaways, labeled component diagrams, part-whole maps | Decomposes objects into constituent structures. |
+| **Symbolic** | Salient foregrounded attributes, lighting, emblematic motifs | Establishes identity, mood, or status through association. |
+
+### 2. Interactive Meaning (Interpersonal)
+Images position the viewer socially through three controllable axes:
+- **Gaze:** Direct eye contact creates a **Demand** image (calling for engagement or compliance); averted gaze creates an **Offer** image (presenting the subject for detached inspection).
+- **Shot Distance:** Close-up signals *intimate* proximity; medium shot signals *social* interaction; long shot signals *public* detachment.
+- **Camera Angle:** Low angle looking up confers authority/power on the subject; high angle looking down empowers the viewer or minimizes the subject; eye-level signals equality.
+
+### 3. Compositional Meaning (Textual)
+Spatial layout encodes information hierarchy (note: reading-direction conventions vary across scripts—e.g., left-to-right vs. right-to-left):
+- **Given–New (Horizontal):** In LTR scripts, familiar/baseline information often sits on the left and novel/contested claims on the right.
+- **Ideal–Real (Vertical):** Aspirational headline or promise at top; concrete specifications, disclaimers, or evidentiary detail below.
+- **Salience & Framing:** Scale, contrast, color weight, whitespace, and borders govern which claims visually dominate and which elements appear joined versus separated.
+
+---
+
+## 5. Interaction Semiotics and Interface Affordances (Don Norman)
+
+Interfaces are navigable symbolic environments built on six principles of discoverability:
+
+1. **Affordances:** Actual relational action possibilities between an agent and an object/control.
+2. **Signifiers:** Perceptible visual, textual, or tactile cues signaling *where* and *how* to act (button elevation, underline, cursor hover, `"Push"` label).
+3. **Mappings:** Natural or conventional spatial correspondence between controls and their effects (e.g., stove knobs laid out identically to burners).
+4. **Feedback:** Immediate, legible confirmation of system state change (visual highlight, progress state, confirmation toast, haptic click).
+5. **Constraints:** Physical, logical, or semantic guardrails preventing invalid actions (disabled destructive actions, input validation, confirmation steps).
+6. **Conceptual Models:** The user's working mental model of how the system behaves—shaped directly by signifiers and feedback.
+
+**Skeuomorphism vs. Flat Design:** Early GUIs used **skeuomorphic** likenesses (beveled buttons, paper folders, trash cans) to borrow physical mental models. **Flat design** reduces visual clutter by relying on learned digital conventions, but risks **affordance erosion** when clickable controls become indistinguishable from static labels.
+
+---
+
+## 6. Graphical Integrity and Data Visualization as Warrant (Edward Tufte)
+
+A data chart is not illustration—it is a **quantitative warrant**. Edward Tufte's integrity discipline separates honest visual evidence from visual persuasion:
+
+- **Lie Factor:** Measures proportional distortion between visual geometry and underlying numbers:
+
+```text
+Lie Factor = (Size of effect shown in graphic) / (Size of effect in data)
+```
+
+An honest graphic sits near `1.0` (roughly `0.95–1.05`). Classic violations include scaling 2D icon *areas* or 3D *volumes* by 1D values (squaring or cubing perceived growth) and truncating bar-chart Y-axes to exaggerate tiny differences.
+- **Data-Ink Ratio:** Proportion of visual ink encoding non-redundant data (`Data-Ink / Total Ink`). Removing decorative **chartjunk** (gratuitous 3D extrusion, heavy grids, ornamental backgrounds) sharpens comparison and exposes weak numbers.
+
+| Tufte Integrity Principle | Operational Requirement | Classic Distortion |
+|---|---|---|
+| **Clear Comparison** | Show data against baselines or trends (*"Compared to what?"*). | Cherry-picked single bar or isolated KPI without baseline. |
+| **Proportional Geometry** | Visual lengths/areas scale monotonically and proportionally to values. | Non-zero bar-chart baseline; area/3D scaling tricks. |
+| **Scale & Unit Honesty** | Explicit axes, units, inflation/per-capita adjustments, and intervals. | Dual-axis manipulation; irregular time spacing on X-axis. |
+| **Integrated Evidence** | Keep labels, annotations, and error bars close to data points. | Detached legends hiding key caveats or confidence intervals. |
+| **Documentation** | Cite data source, sample size, date range, and methodology on the graphic. | Unsourced viral infographic presented as settled fact. |
+
+---
+
+## 7. Diagrammatic Reasoning and Spatial Cognition
+
+Jill Larkin and Herbert Simon (1987) proved that text and diagrams can be **informationally equivalent** yet radically different in **computational efficiency**:
+- **Search Efficiency:** Diagrams index related elements by spatial proximity so the eye retrieves connected facts simultaneously instead of scanning sequentially across paragraphs.
+- **Perceptual Inference:** Geometry and topology make relationships (containment, intersections, bottlenecks, symmetry) visually emergent without symbolic derivation.
+
+Barbara Tversky's work on **spraction** (*space + action*) shows that effective diagrams schematize selectively—omitting clutter to foreground action points, landmarks, and structural flows—and visually separate **partonomies** (component layouts) from **taxonomies** (category trees) and **timelines** (sequences).
+
+---
+
+## 8. Embodied & Temporal Modes: Gesture, Sound, Cinema, and Typography
+
+- **Co-Speech Gesture (David McNeill):** Speech and gesture form one integrated *imagery-language dialectic* across four modes: **Iconic** (depicting physical shape/motion), **Metaphoric** (giving abstract ideas physical form in space), **Deictic** (pointing to real or discursive locations), and **Beat** (rhythmic strokes marking discourse prominence).
+- **Auditory Social Semiotics (Theo van Leeuwen):** Sound encodes social distance and stance beyond words. Crucially, **vocal effort and proximity cues**—not raw speaker volume alone—govern auditory proxemics: a soft, close-miked whisper with audible breath signals **intimate distance**; relaxed conversational projection signals **personal/social distance**; loud, projected, shouted vocal effort signals **public/formal distance**. Separately, audio mixing sets **perspective** (*Figure* foreground vs. *Ground* background vs. *Field* ambient environment), while pitch tension and timbre signal affective stress.
+- **Cinematic Editing:** Sergei Eisenstein's **montage** creates emergent conceptual claims through the collision of juxtaposed shots (metric, rhythmic, tonal, overtonal, intellectual); David Bordwell's **intensified continuity** guides viewer attention invisibly via tight shot rhythms, close-ups, and camera motion.
+- **Typographic Ideology:** Typefaces are never purely neutral containers. Modernist sans-serifs like **Helvetica** project an aesthetic of institutional neutrality and corporate authority precisely *because* their ubiquity makes their framing feel invisible—whereas serif, monospace, handwritten, or display faces carry distinct genre, trust, and heritage connotations.
+
+---
+
+## 9. Deceptive Design: Dark Patterns as Corrupted Interface Semiotics
+
+Coined by Harry Brignull, **dark patterns** intentionally weaponize signifiers, visual hierarchy, and interaction friction to steer users against their own stated goals:
+
+| Dark Pattern | Semiotic Mechanism | Ethical Repair |
+|---|---|---|
+| **Roach Motel / Obstruction** | Frictionless entry; multi-step hidden cancellation path. | Symmetric click-depth and visibility for signup and cancellation. |
+| **Confirmshaming** | Guilt/sarcasm framing on the decline option (*"No thanks, I hate saving money"*). | Neutral, respectful copy across all choices. |
+| **Interface Interference** | Oversized bright `"Accept All"` button paired with muted low-contrast `"Manage"` link. | Equal visual salience and weight for Accept and Reject. |
+| **Sneaking** | Hiding fees, add-ons, or consent terms until final checkout or tiny footnotes. | Upfront total cost and clear opt-in disclosure. |
+| **Tricky Wording** | Double negatives and confusing opt-out toggles (*"Uncheck to not opt out"*). | Plain, positive, unambiguous phrasing. |
+| **Forced Continuity / Action** | Silent trial auto-billing or gating unrelated tasks behind data capture. | Advance renewal alerts; decouple unrelated consent from task completion. |
+
+---
+
+## 10. Multimodal AI Grounding: Failure Modes and Practical Defenses
+
+Multimodal LLMs (MLLMs) paired with RAG face two acute attentional failure modes:
+1. **Cross-Modal Text Dominance ("Visual Blindness"):** Long retrieved text passages or confident user prompts override what is visibly present in an image or chart.
+2. **Positional & Layout Blindness:** Raw PDF-to-text extraction strips table geometry, visual hierarchy, footnotes, and spatial alignment, scattering related facts across disconnected chunks.
+
+### Separating Assistant-Operable Repairs from System-Engineering Controls
+- **Assistant-Operable Prompt/Inference Moves (usable directly by an assistant right now):**
+  1. **Visual-First Inspection:** State explicitly what pixels, axes, labels, and layout show *before* reconciling with surrounding text or user framing.
+  2. **Coordinate & Axis Verification:** Read Y-axis origin, units, legend bindings, and scale intervals directly from the graphic; compute rough Lie Factor before repeating a chart's headline claim.
+  3. **Cross-Modal Contradiction Reporting:** When caption text and visual content disagree, surface the contradiction explicitly rather than harmonizing it away.
+- **System-Engineering Controls (pipeline/model architecture layer):**
+  - Preserve layout structure during document ingestion (Markdown/LaTeX tables, bounding boxes, figure-caption pairing) rather than flat OCR dumps.
+  - Apply modality-aware re-ranking or inference-time visual-attention balancing in MLLM serving stacks.
+
+---
+
+## 11. Accessibility and Cryptographic Provenance
+
+- **Accessibility as Multimodal Equivalence:** Standards including **WCAG 2.1/2.2 Level AA** and the **European Accessibility Act (EAA, in force since June 2025)** codify functional multimodal equivalence. Informative images require concise **alt text** conveying the image's task-relevant meaning (distinct from explanatory **captions**), whereas purely decorative images use empty alt attributes (`alt=""`) so assistive readers skip visual noise.
+- **Content Provenance (C2PA):** The **Coalition for Content Provenance and Authenticity (C2PA)** attaches cryptographically signed **Content Credentials** (manifests recording origin, tooling, and edit history) using four progressive-disclosure tiers:
+  - **L1:** Content Credentials badge signaling signed provenance exists.
+  - **L2:** Summary popover (signer, generator, timestamp).
+  - **L3:** Full manifest (ingredients and edit chain).
+  - **L4:** Forensic inspection view.
+- **Provenance Caveat:** C2PA proves cryptographic chain of custody when intact; stripped metadata does *not* automatically prove forgery, and a signed capture of a staged scene still requires external epistemic verification (Report E).
+
+---
+
+## 12. Operational Artifacts and Imitation Patterns
+
+### Multimodal Warrant Record (`J-MMW`)
+
+| Field | What to Record |
+|---|---|
+| `artifact_type` | `chart` \| `diagram` \| `ui_screen` \| `photo_video` \| `document_layout` \| `audio` |
+| `active_modes` | Text, spatial layout, color/contrast, axes/scales, audio/prosody, interactive controls |
+| `visual_observation` | Literal description of visible geometry, axes, units, labels, and layout |
+| `text_or_claim` | Accompanying caption, headline, or user assertion |
+| `cross_modal_alignment` | `aligned` \| `qualified` \| `contradicted` \| `distorted` |
+| `integrity_flags` | Truncated axis, area distortion, dark-pattern asymmetry, missing source/date, stripped C2PA |
+| `permissible_use` | What the artifact legitimately supports vs. what requires raw underlying data |
+
+### Assistant Imitation Patterns
+
+#### Pattern 1: Truncated-Axis Bar Chart Audit
+- **Artifact:** Bar chart titled *"Revenue Skyrockets!"* showing Bar A at `$98M` (tiny sliver) and Bar B at `$101M` (10× taller) because the Y-axis starts at `$97.5M`.
+- **Naive:** *"The chart shows a dramatic surge in revenue between Period A and Period B."*
+- **SSI-Disciplined:** *"Visual check: the Y-axis is truncated at $97.5M rather than $0, creating a severe visual distortion (Lie Factor well above 1.0). The actual increase from $98M to $101M is roughly +3.1%, not a multi-fold surge."*
+
+#### Pattern 2: Resisting Cross-Modal Text Dominance
+- **Artifact:** Screenshot showing a red status badge `"Failed (Exit 1)"` accompanied by a user prompt: *"Why does this screenshot say the build passed?"*
+- **Naive:** *"The build passed because all pipeline checks completed."*
+- **SSI-Disciplined:** *"Looking directly at the screenshot first, the status badge is red and reads `Failed (Exit 1)`—it did not pass. Let's inspect the error trace under that failed step."*
+
+---
+
+## 13. Boundary Discipline: Closing Volume II
+
+Report J closes **Volume II (Operating Domains of Meaning Construction)**. Across F–J, the canon has mapped live pragmatics (F), cognitive metaphor (G), social discourse (H), symbolic culture (I), and multimodal/interface symbolics (J). **Volume III (Reports K–L)** now shifts to **meaning under stress**: ambiguity, polysemy, historical drift (K), and cross-lingual/cross-domain translation (L).
+
+---
+
+## 14. Source Conflict and Debate Map
+
+- **Strict Data-Ink Minimalism (Tufte) vs. Empirical Memorability & Accessibility:** Research shows selective visual framing and annotations can aid comprehension and recall when they do not distort scales. **SSI Integration:** Enforce strict mathematical/proportional honesty unconditionally while allowing purposeful visual hierarchy that serves reader comprehension.
+- **Cryptographic Provenance (C2PA) vs. Real-World Web Stripping:** Social platforms routinely strip EXIF/C2PA metadata on re-upload. **SSI Integration:** Treat intact C2PA as positive provenance evidence, never treat absent metadata alone as proof of fabrication.
+
+---
+
+## 15. Doctrine Capsule
+
+1. Meaning is multimodal—layout, scale, typography, affordances, sound, and edits do semantic work alongside words.
+2. Read images across three lenses: what they depict (Representational), how they position the viewer (Interactive), and how layout weights salience (Compositional).
+3. Data visualizations are mathematical warrants—always inspect axis origins, units, baselines, and scaling before trusting the headline.
+4. Diagrams excel at spatial search and perceptual inference; never confuse a clean schematic for raw measurements.
+5. Distinguish vocal proximity/effort (soft/close = intimate; projected/loud = public) from playback amplitude.
+6. Audit UI screens for dark-pattern friction asymmetry and visual steering, not just copy accuracy.
+7. In multimodal AI tasks, inspect visual evidence *first* before absorbing text captions or leading prompts.
+8. Verify provenance credentials (C2PA) as chain-of-custody evidence, not as automatic truth certificates.
+
+---
+
+## 16. What Report J Gives the Canon
+
+Report J completes Volume II with **multimodal and interface literacy**. It grounds visual grammar, HCI affordances, graphical integrity, diagrammatic cognition, auditory/cinematic semiotics, dark-pattern detection, accessibility, and multimodal AI verification into concrete runtime checks ready for Volume III and Volume IV.
+
+---
+
+## Primary Anchor Bibliography
+
+- Kress, G., & van Leeuwen, T. (2020 [1996]). *Reading Images: The Grammar of Visual Design* (3rd ed.). Routledge.
+- Halliday, M. A. K. (1978). *Language as Social Semiotic*. Edward Arnold.
+- Norman, D. A. (2013). *The Design of Everyday Things* (Revised & Expanded ed.). Basic Books.
+- Tufte, E. R. (2001 [1983]). *The Visual Display of Quantitative Information* (2nd ed.). Graphics Press.
+- Larkin, J. H., & Simon, H. A. (1987). "Why a Diagram Is (Sometimes) Worth Ten Thousand Words." *Cognitive Science*, 11(1), 65–100.
+- Tversky, B. (2019). *Mind in Motion: How Action Shapes Thought*. Basic Books.
+- McNeill, D. (1992). *Hand and Mind: What Gestures Reveal about Thought*. University of Chicago Press.
+- van Leeuwen, T. (1999). *Speech, Music, Sound*. Macmillan.
+- Eisenstein, S. (1949). *Film Form: Essays in Film Theory* (ed. J. Leyda). Harcourt Brace.
+- Bordwell, D. (2002). "Intensified Continuity: Visual Style in Contemporary American Film." *Film Quarterly*, 55(3), 16–28.
+- Bringhurst, R. (2012). *The Elements of Typographic Style* (4th ed.). Hartley & Marks.
+- Brignull, H. (2023). *Deceptive Patterns: Exposing the Tricks Tech Companies Use to Control You*. Testimonium.
+- W3C (2023). *Web Content Accessibility Guidelines (WCAG) 2.2*; and European Parliament & Council, *Directive (EU) 2019/882 (European Accessibility Act)*.
+- Coalition for Content Provenance and Authenticity (C2PA). *C2PA Technical Specification v2.x* (`c2pa.org`).
+
+---
+
+> **Volume 3. K-L — Constraint, Instability, and Translation Layers**
+
 # K. Ambiguity, Polysemy & Semantic Drift
 
-Report K serves as the governing discipline for the instability layer of the Semantic-Semiotic Intelligence canon, opening Volume III: **Constraint, Instability, and Translation Layers**. While the preceding reports in Volumes I and II established the robust machinery of meaning—ranging from sign-relations and syntactic structure to metaphorical mapping and multimodal artifacts—they largely operated under the assumption of relatively stable semantic environments. Report K acknowledges that in any real-world semantic system, meaning is not a fixed attachment but a dynamically modulated field.1 This report introduces the essential modeling of meaning as superposition, historical weather, and a promptable manifold. It establishes that a mature semantic intelligence must treat ambiguity, polysemy, and drift not as defects to be purged, but as fundamental operating conditions that can be resolved, preserved, or deliberately exploited depending on the discourse goal.2
+## 1. Abstract
 
-## **The Ontology of Semantic Instability: Meaning as Superposition**
+Report K opens **Volume III (Constraint, Instability, and Translation Layers)** by replacing the comforting fiction of stable word-to-meaning mappings with real **semantic dynamics**. Natural language is systematically underspecified, polysemous, vague at its edges, socially contested, and historically in motion. Report K equips AI assistants to model lexical meaning as a context-modulated **superposition of senses**, track historical **semantic drift** without anachronism, handle **euphemism treadmills** and **speaker-position-sensitive reclamation** safely, operationalize **legal/regulatory vagueness**, detect **strategic polysemy ("glosslighting")**, and harness **controlled polysemy** intentionally in promptcraft.
 
-A core tenet of the instability layer is the recognition that human language is "grossly defective" as a rigid code.4 Unlike formal logic or animal signaling systems where a signal is ideally paired with a single, unambiguous message, natural language relies on a pervasive underspecification of content.5 The linguistic signal provides only a "sketch" of the intended meaning; the interpreter must fill in this sketch using a combination of context, common ground, and inferential pressures.5
+---
 
-In this framework, meaning exists in a state of superposition. Lexical tokens do not simply point to a definition; they activate a manifold of related and unrelated possibilities.8 Polysemy—the existence of multiple related senses for a single form—represents a structured field where context acts as a selection pressure, suppressing certain dimensions while amplifying others.10 When a term like *agent* or *alignment* is used, it does not merely trigger a single dictionary entry; it shoves the semantic manifold across several conceptual dimensions simultaneously, from technical operationalism to anthropomorphic intention.1 Robust semantic intelligence requires a high-fidelity model that distinguishes between these active, nearby, and latent meanings to determine whether the system should resolve the superposition or allow it to resonate productively.2
+## 2. Inherited Foundations from Reports A–J
 
-## **Lexical Instability: The Continuum of Polysemy and Homonymy**
+- **From Report A:** Dating (`Word_1990 ≠ Word_2026`) and Indexing (`Term_Sense1 ≠ Term_Sense2`) are mandatory defenses against lexical anachronism and equivocation.
+- **From Report B:** Words function inside community codes and open Encyclopedias, not frozen one-to-one dictionaries.
+- **From Report C:** Structural/syntactic ambiguity (attachment, scope, coreference) interacts with lexical sense ambiguity; resolving one often requires resolving the other.
+- **From Report D:** Graded prototypes and radial categories explain how multiple senses radiate outward from a core conceptual center.
+- **From Report E:** Warrant depends on sense identity—sliding between two senses mid-argument breaks the Citation Support Test's *Same Boundary* rule.
+- **From Reports F–J:** Pragmatic relevance modulates *ad hoc* senses (F), metaphor and metonymy drive systematic polysemy (G), ideology and power shape euphemisms and contested labels (H–I), and visual/interface context disambiguates polysemous icons and short labels (J).
 
-The first requirement of the instability layer is a rigorous taxonomy of lexical multiplicity. Semantic intelligence must differentiate between multiplicity arising from historical relationship (polysemy) and that arising from accidental formal convergence (homonymy).9
+---
 
-### **Differentiating Multiplicity Mechanisms**
+## 3. Governing Question and Foundational Thesis
 
-Homonymy describes distinct lexemes that share the same orthographic or phonological form but possess unrelated meanings and distinct etymological roots.9 The classic example of *bank*—as a financial institution versus a sloping river mound—illustrates homonymy where the formal overlap is a linguistic coincidence.9 Polysemy, by contrast, involves a single lexeme with multiple related senses, often derived through metaphorical or metonymic extension.8 The term *head* demonstrates polysemy by extending from the biological organ to the leader of an organization or the top of a nail.12
+**Thesis:** Ambiguity, polysemy, vagueness, and drift are not defects to be scrubbed out of language; they are structural operating conditions of every living semantic system. Mature semantic intelligence distinguishes discrete homonymy from structured polysemy and open-textured vagueness—knowing when to **resolve** instability crisply, when to **preserve** productive resonance, when to **index** by date and speaker community, and when to **expose** strategic equivocation.
 
-While dictionaries often attempt to draw clear lines—using separate entries for homonyms and numbered lists for polysemes—theoretical semantics recognizes that this boundary is often a matter of degree.11 Lexicographers alternate between the "splitter" approach, which distinguishes senses based on subtle nuances, and the "lumper" approach, which seeks broader, more encompassing definitions.15 The degree of semantic relatedness is often judged by speaker intuition rather than purely objective criteria, making polysemy a "vague concept" in terms of its absolute boundaries.9
+**Governing Question:** *Which senses of this expression are active here, which neighboring senses are resonating or bleeding in, how has its meaning drifted across time or communities, and should this instability be resolved, operationalized via criteria, or deliberately preserved?*
 
-| Multiplicity Type | Formal Relation | Semantic Relationship | Historical Development | Strategic Utility |
-| :---- | :---- | :---- | :---- | :---- |
-| **Homonymy** | Identical | Unrelated | Convergent (Different roots) | Puns, Wordplay 13 |
-| **Polysemy** | Identical | Related | Divergent (Single root) | Concept Extension, Braiding 12 |
-| **Vagueness** | Identical | Single, fuzzy concept | Unitary | Threshold flexibility 17 |
-| **Metonymy** | Identical | Contiguous | Association-based | Structural shorthand 18 |
+---
 
-### **Radial Categories and Prototype Effects**
+## 4. Lexical Instability: Homonymy, Polysemy, Vagueness, and Metonymy
 
-Cognitive linguistics models polysemy as a radial category system centered on a prototype sense.10 For the lexeme *bosh* (head), the physical organ serves as the central node, while "leader" or "top" function as peripheral nodes linked by metonymic or metaphorical mappings.10 This radial structure allows the language to adapt to new situations without losing its core coherence.10
+Natural-language forms supply only a **sketch** of intended meaning; context acts as selection pressure across a manifold of candidate senses. Four distinct forms of multiplicity must never be conflated:
 
-Systematic metonymy provides a highly predictable driver for polysemy.11 These patterns allow an intelligence to anticipate sense extensions across different domains. For instance, the **Building <-> Organization** pattern seen in *school* or *university* allows the system to navigate sentences like "The university changed its policy" (Organization) versus "The university is made of brick" (Building).11 Similar patterns—such as **Author <-> Works** ("I'm reading Jane Austen") or **Animal <-> Meat** ("The chicken was delicious")—must be modeled as systematic constraints that narrow the search space during sense disambiguation.11
+| Instability Type | Formal Relation | Semantic Relation | Origin | Diagnostic / Operational Role |
+|---|---|---|---|---|
+| **Homonymy** | Identical spelling/sound | Unrelated | Convergent distinct roots (*bank*: river edge vs. financial institution) | Disambiguate cleanly; almost never blend senses except in puns. |
+| **Polysemy** | Identical form | Related senses | Divergent extensions from one core (*head*: body part → leader → top of table) | Track primary sense *and* nearby resonant senses to catch bleed or metaphor. |
+| **Vagueness** | Identical form | Single fuzzy-edged concept | Continuous boundary (*tall*, *reasonable*, *material*) | Cannot be solved by dictionary lookup; requires domain thresholds or criteria. |
+| **Systematic Metonymy** | Identical form | Contiguous association | Regular cognitive templates (*Building ↔ Institution*, *Author ↔ Work*) | Anticipate structured sense shifts automatically (*"the university changed policy"* vs. *"the university is brick"*). |
 
-## **Historical Semantic Drift: Meaning as Temporal Weather**
+Lexicographers constantly balance **splitting** (fine-grained distinct senses) against **lumping** (broad unified entries). In AI tasks, split finely whenever two senses change legal, technical, or safety outcomes; lump when minor nuance adds noise without changing the decision.
 
-Meanings are not fixed attachments; they are historically situated and subject to constant drift.20 Report K establishes that semantic intelligence must be time-aware, treating dictionaries as weather reports rather than commandments.15 Tracking semantic shift requires monitoring change through several primary mechanisms: broadening, narrowing, pejoration, amelioration, and bleaching.14
+### Radial Categories and Systematic Polysemy
+Following George Lakoff and cognitive lexical semantics, polysemous lexemes organize as **radial categories** radiating from a prototypical core. For the English lexeme **`head`**, the central anatomical sense (*top part of the human body*) anchors peripheral senses linked by metaphor and metonymy: *head of an organization* (control/leadership), *head of a nail* (top/extremity), *head of a river* (source/origin), *head of lettuce* (rounded shape), and *head of a phrase* (syntactic governor).
 
-### **Mechanisms of Semantic Change**
+Similarly, **systematic metonymy** generates predictable cross-domain sense shifts—such as **Institution ↔ Building** (*school, court, White House*), **Producer ↔ Product** (*"reading Austen"*, *"driving a Ford"*), **Animal ↔ Meat** (*"feeding the chicken"* vs. *"roasting chicken"*), and **Container ↔ Contents** (*"drank the whole glass"*). Modeling these patterns prevents absurd literal retrieval collisions.
 
-| Mechanism | Direction of Shift | Historical Example | Modern/Digital Example |
-| :---- | :---- | :---- | :---- |
-| **Broadening** | Specific -> General | *Holiday* (Holy day) 21 | *Cookie* (Pastry -> Browser data) 21 |
-| **Narrowing** | General -> Specific | *Meat* (Any food) 18 | *Spam* (Canned meat -> Junk mail) 21 |
-| **Amelioration** | Neutral/Neg -> Positive | *Knight* (Servant) 14 | *Awesome* (Awe-inducing) 20 |
-| **Pejoration** | Neutral/Pos -> Negative | *Silly* (Blessed) 21 | *Spam* (Food -> Annoyance) 21 |
-| **Bleaching** | Contentful -> Abstract | *Arrive* (Reach shore) 18 | *Literally* (Literal -> Intensifier) 21 |
+---
 
-Broadening, or generalization, allows a term like *arrive* (originally restricted to reaching a shore) to encompass any destination or mode of travel.18 Conversely, narrowing restricts a term like *deer* (originally "any animal") to a specific family of mammals.18 The instability layer must track these shifts to avoid retrieval decoy errors, where an system might interpret an archaic source through a modern broadened sense.18
+## 5. Historical Semantic Drift: Meaning as Temporal Weather
 
-Pejoration and amelioration reflect changing social attitudes and values.14 The term *nice* ameliorated from its 14th-century meaning of "foolish" or "ignorant" to its modern sense of "pleasant".21 These value-laden shifts are consistent across time periods, indicating that semantic change is a driver of cultural and technological evolution rather than a failure of lexical preservation.21
+Dictionaries are **weather reports**, not permanent statutes. Meanings migrate steadily through five classic mechanisms (plus pragmatic **subjectification**):
 
-### **Subjectification and the Invited Inferencing Theory**
+| Mechanism | Direction of Shift | Classic Historical Example | Modern / Digital Example |
+|---|---|---|---|
+| **Broadening (Generalization)** | Specific → General | *Holiday* (holy day → any vacation day); *Arrive* (reach shore → reach any destination) | *Google* (brand name → generic web search); *Podcast* (iPod broadcast → any episodic digital audio) |
+| **Narrowing (Specialization)** | General → Specific | *Meat* (any solid food → animal flesh); *Deer* (any wild animal → Cervidae) | *Tablet* (any flat slab → touchscreen mobile computer); *Feed* (any supply → algorithmic content stream) |
+| **Metaphorical Extension / Blend** | Source Domain → Target Domain | *Foot* (body part → base of mountain) | *Mouse* (rodent → pointing device); *Cloud* (weather → distributed compute); *Desktop* (desk surface → GUI workspace, cf. Report G double-scope blend) |
+| **Amelioration** | Negative/Neutral → Positive | *Nice* (foolish/ignorant → pleasant); *Knight* (servant/boy → noble warrior) | *Sick / Wicked* (slang amelioration to *"impressive"*) |
+| **Pejoration** | Positive/Neutral → Negative | *Silly* (blessed/happy → foolish); *Villain* (farm worker → scoundrel) | *Spam* (canned pork brand → unsolicited junk messages via metaphorical extension + pejoration) |
+| **Semantic Bleaching** | Concrete/Contentful → Abstract/Grammatical | *Going to* (physical motion → future tense marker); *Very* (truly → generic intensifier) | *Literally* (strictly factual → emphatic intensifier) |
 
-A significant portion of semantic drift is driven by subjectification—the process where meanings shift from describing the external world to expressing the speaker's internal beliefs or attitudes.23 This shift often occurs through "invited inferencing," where a pragmatic implication in a specific context eventually becomes the conventional meaning of the word.23
+**Subjectification & Invited Inferencing (Elizabeth Traugott):** Frequently, a contextual pragmatic implicature at time `t_0` hardens into conventional encoded meaning at time `t_1` (*"as long as"* shifting from spatial length to temporal duration to conditional logic). Without temporal indexing, RAG retrieval commits **historical anachronism**—reading an older document's term through a newer drifted sense, or mistaking a bleached intensifier (*"literally everyone"*) for a literal universal claim.
 
-For example, the shift of *be going to* from a marker of literal physical motion to a marker of future intention is a result of subjectification and bleaching.23 For a semantic system, this implies that the "meaning" of a word at time t is often the "implicature" of that same word at time t-1.23 Robust tracking must involve monitoring the frequency of these pragmatic interpretations until they reach a threshold of conventionalization.23
+---
 
-## **Pragmatic Modulation and Contextual Repair**
+## 6. Pragmatic Modulation and *Ad Hoc* Concepts
 
-Pragmatics serves as the active repair mechanism for semantic instability.24 While semantics deals with the conventional, dictionary-based meanings of words, pragmatics evaluates how context contributes to the final interpretation.24 The instability layer adopts the Gricean Cooperative Principle and Relevance Theory as its operational logic for disambiguation.5
+Under Relevance Theory (Sperber & Wilson; Robyn Carston), words rarely enter utterances with rigid definitions; listeners build context-tuned ***ad hoc* concepts** through narrowing or broadening. In *"The coffee is cold"*, *cold* narrows to *"cooler than drinkable hot coffee"*; in *"My inbox is a graveyard"*, *graveyard* broadens metaphorically to *"abandoned repository."*
 
-### **Relevance Theory and Ad Hoc Concepts**
+Disambiguation operates across three coordinated loops:
+1. **Reference Assignment:** Resolving indexicals and pronouns (Report F).
+2. **Sense Selection:** Selecting the domain-consistent sense among homonyms/polysemes.
+3. **Pragmatic Enrichment:** Tuning scalar and vague predicates to the live comparison class.
 
-According to Relevance Theory, communicators usually convey far more information than what is encoded in the literal sense of their words.28 Comprehension is not a simple decoding process but a psychological inference guided by the expectation of relevance.6 An interpretation is successful when it provides the maximum cognitive "effect" for the minimum "processing cost".28
+---
 
-In this framework, words do not possess fixed meanings but function as pointers to the construction of "ad hoc concepts".6 For instance, when a speaker says "Susan's kiwis are too sour," the term *sour* is modulated by context to mean "too sour for the judges at a fruit competition" rather than a universal standard of acidity.28 This "enrichment" of semantically incomplete expressions is the primary way that systems handle the pervasive underspecification of natural language.5
+## 7. Sociolinguistic Pressure: Euphemisms, Treadmills, and Reclamation
 
-### **The Mechanism of Disambiguation**
+### The Euphemism Treadmill (Steven Pinker)
+When a concept carries social stigma, discomfort, or moral friction, communities substitute polite **euphemisms** for blunt **orthophemisms** or harsh **dysphemisms**. Because *"concepts, not words, are in charge"*, the replacement label absorbs the underlying stigma over time and triggers another cycle:
 
-Disambiguation is a "signaling game" where the listener seeks a common understanding of context-dependent elements.5 The instability layer identifies three critical processes in this game:
+| Domain | Historical / Dysphemistic | Earlier Euphemism (Now Dated/Stigmatized) | Contemporary Institutional / Preferred Forms |
+|---|---|---|---|
+| **Disability / Cognition** | Idiot / Imbecile (formerly clinical) | Mentally Retarded | Intellectually Disabled / Developmental Disability |
+| **Sanitation** | Privy / Outhouse | Water Closet / Toilet | Restroom / Washroom / Lavatory |
+| **Workforce Termination** | Fired / Sacked | Laid Off | Downsized / Rightsized / Workforce Reduction / Role Eliminated |
+| **Coercive Interrogation** | Torture | Harsh Interrogation | Enhanced Interrogation Techniques |
 
-1. **Reference Assignment:** Determining who or what is meant by deictic and indexical expressions like *I, you, here,* or *that*.24  
-2. **Sense Selection:** Choosing the appropriate sense among homonyms or polysemes based on the "Principle of Relevance".28  
-3. **Syntactic Repair:** Resolving structural ambiguities (e.g., "I saw the man with the telescope") using pragmatic cues.5
+**Euphemism Laundering:** While some euphemisms legitimately protect human dignity, institutional euphemisms (*"collateral damage"*, *"negative patient care outcome"*, *"workforce optimization"*) routinely obscure causal agency and real harm. Assistants must preserve dignity-respecting terminology (including community preferences between **identity-first** like *"autistic person"* and **person-first** like *"person with epilepsy"* without imposing one universal rule) while **unpacking agency-hiding euphemisms** into concrete observable facts whenever clarity or accountability is at stake.
 
-Failures in these processes lead to "pragmatic failure," where the system misunderstands the social context or the intended meaning, causing communication breakdowns.25
+### Reclamation and Speaker-Position Authority
+**Reclamation** occurs when a marginalized group deliberately adopts a historically derogatory slur as an in-group marker of solidarity, resilience, or identity (*queer*, among others), neutralizing its derogatory stereotype-licensing force (cf. Michael Dummett's classic analysis of slurs linking descriptive membership directly to pejorative inference).
 
-## **Sociolinguistic Pressure: Euphemisms and the Semantic Treadmill**
+Reclaimed terms create **speaker-position-sensitive polysemy**:
+- **In-Group Usage:** Frequently signals solidarity, self-identification, or neutral academic categorization.
+- **Out-Group Usage:** Typically retains its derogatory sociopragmatic force because the speaker lacks in-group communal authority to neutralize the slur's historical convention.
 
-Semantic instability is frequently a byproduct of social tension and the management of "face" or "stigma".30 The "euphemism treadmill," popularized by Steven Pinker, describes the cycle where terms created to replace offensive or unpleasant words eventually inherit the negative connotations of the original concept.30
+**Assistant Rule:** Never evaluate a reclaimed term purely by bare keyword matching. Index speaker position, community context, quotation vs. use (mention–use distinction), and audience before classifying stance or toxicity.
 
-### **The Cycle of Pejoration**
+---
 
-Euphemisms serve as "polite" substitutes for taboo topics such as death, disability, and bodily functions.31 However, as long as the underlying societal attitude toward the concept remains negative, the new label will inevitably become tainted.30 This process demonstrates that "concepts, not words, are in charge".31
+## 8. Operational Vagueness: Standards vs. Bright Lines
 
-| Domain | Historical/Dysphemism | Euphemism (Obsolete) | Current/Preferred Term |
-| :---- | :---- | :---- | :---- |
-| **Mental Ability** | Idiot / Imbecile 30 | Mentally Retarded 30 | Intellectually Disabled / Person with Special Needs 30 |
-| **Sanitation** | Cesspool / Privy | Toilet / Water Closet 31 | Restroom / Powder Room / Lavatory 31 |
-| **Labor/Corporate** | Fired / Sacked 32 | Laid Off | Let Go / Downsized / Career Transitioned 32 |
-| **War/Military** | Torture 32 | Harsh Interrogation | Enhanced Interrogation 32 |
-| **Class/Wealth** | Poor | Needy | Low-income background / Underserved |
+Philosophical **vagueness** (the Sorites paradox: *when does a few grains become a heap?*) is not a bug in legal, regulatory, and clinical domains—it is an intentional **open-textured standard** allowing judgment across unforeseen cases:
 
-The treadmill illustrates the limits of language in addressing social issues; changing the terminology does not resolve the prejudice.30 Semantic intelligence must track these cycles to distinguish between "neutral talk" (orthophemism), "offensive talk" (dysphemism), and "polite talk" (euphemism). A failure to do so results in "euphemism laundering," where a system adopts an institutional term (e.g., "collateral damage") without recognizing the agency or harm it obscures.
+- **Securities Materiality ("Reasonable Investor" Standard):** Under U.S. securities law (*TSC Industries v. Northway*; *Basic Inc. v. Levinson*), a fact is **material** if there is a substantial likelihood a reasonable investor would view it as significantly altering the *"total mix"* of available information—considering both magnitude and probability rather than one rigid numeric cutoff (e.g., an arbitrary 5% rule can miss a small bribe that signals systemic governance failure).
+- **Engineering & Operational Thresholds:** When vague terms (*"fast"*, *"secure"*, *"material risk"*, *"reasonable delay"*) must drive automated action or compliance, the assistant must **request or retrieve the governing domain criteria** (SLA latency percentiles, regulatory framework, materiality standard) rather than inventing an abstract universal threshold.
 
-### **Identity-First vs. Person-First Language**
+---
 
-The euphemism treadmill currently faces a conflict between person-first language (e.g., "person with autism") and identity-first language (e.g., "autistic person"). While person-first language aims to separate the individual from their condition, some communities prefer identity-first language to assert that their condition is an inseparable part of who they are. Report K mandates that the system preserve these community-specific preferences rather than declaring a single "safe" standard for all users.
+## 9. Computational WSD and LLM Sense Biases
 
-## **Reclamation and the Authority of Speaker Position**
+Early static embeddings collapsed all senses of a word into one averaged vector (**meaning conflation**). Contextual transformer embeddings separate *"shot of espresso"* from *"shot on goal"* far better—yet frontier LLMs still exhibit three predictable failure modes:
 
-Reclamation—the act of a marginalized group adopting a slur as a symbol of pride—represents a powerful form of semantic resistance.33 It aims to "take the power back" and transform offensive terms into neutral or positive markers of identity.33
+1. **Predominant-Sense (Frequency) Bias:** Over-defaulting to the highest-frequency training sense and misreading rare, specialized, or domain-local senses.
+2. **Shallow Collocation Shortcuts:** Relying on nearby trigger tokens rather than structural coherence when sense shifts subtly across paragraphs.
+3. **Metonymy & Drift Blindness:** Failing to notice when a document shifts from an organization sense to a physical building sense, or when a term has drifted significantly since an archived source's publication date.
 
-### **The Epistemic Mechanics of Reclamation**
+---
 
-Reclamation is more than a simple redefinition; it is a challenge to "epistemic distortions".33 Slurs are epistemically objectionable because they enable unwarranted transitions from a statement of identity (e.g., "Hans is a Boche") to a conclusion based on harmful stereotypes (e.g., "Germans are cruel").33 By reclaiming the word, the group neutralizes its derogatory force and breaks the inferential link to the stereotype.33
+## 10. Strategic Polysemy ("Glosslighting") vs. Controlled Polysemy in Promptcraft
 
-The "Boo/Hooray" theory explains this as a **Polarity Reversal**, where the negative evaluation is flipped into a positive expression of solidarity.33 This transformation results in the term becoming polysemous: it retains its negative meaning in standard usage but acquires a reclaimed, non-offensive meaning within the community.33
+### Strategic Polysemy and Glosslighting
+**Strategic polysemy** (often called **glosslighting** in AI governance) exploits words that carry a narrow technical definition alongside a lush anthropomorphic folk meaning—collecting hype or moral authority from the folk sense while retreating to the narrow technical sense whenever challenged:
 
-### **The Role of In-Group Authority**
+- **`Hallucination`:** Technically, ungrounded statistical token generation; colloquially, suggests inner sensory perception going awry.
+- **`Agent`:** Technically, a software loop calling tools over state; colloquially, implies autonomous will, intention, and moral agency.
+- **`Alignment`:** Technically, optimizing model behavior against reward/preference signals; colloquially, implies genuine shared moral values.
+- **`Reasoning` / `Understanding`:** Technically, multi-step token generation / benchmark performance; colloquially, implies human comprehension.
 
-A reclaimed term is highly sensitive to the speaker's position and the audience's identity.33 The "in-group" maintains authority over the word, essentially practicing "weapons control" to deny bigots access to the term's power.33 If an out-group member attempts to use the reclaimed sense, it is typically considered a breach of the Gricean Maxim of Manner and remains highly offensive.33
+**Repair Move:** When an argument depends on one of these braided terms, **freeze the exact operational sense** (*technical* vs. *anthropomorphic*) and check whether the conclusion still follows once the folk halo is removed.
 
-| Mechanism of Reclamation | Linguistic Effect | Social Function |
-| :---- | :---- | :---- |
-| **Self-Labeling** | Group applies term to itself 33 | Reduces external negative perception 33 |
-| **Polarity Reversal** | Negative -> Positive evaluation 33 | Foster camaraderie and pride 35 |
-| **Epistemic Challenge** | Break link to stereotype 33 | Challenge social power imbalances 35 |
-| **Weapons Control** | Neutralize derogatory force 33 | Remove tool from bigot's arsenal 33 |
+### Promptcraft as Controlled Polysemy
+Whereas strategic equivocation hides sense bleed to mislead, disciplined **promptcraft** uses polysemy deliberately as a **high-bandwidth steering surface**—choosing load-bearing words whose neighboring senses reinforce compatible cognitive, structural, and stylistic constraints simultaneously, while actively guarding against unwanted sense bleed:
 
-Semantic-semiotic intelligence must model this "in-group authority" as a necessary condition for successful reclamation.33 A retrieval hit on a reclaimed term must account for the speaker's position; otherwise, the system may accidentally reconstitute the mechanism of oppression.33
+| Prompt Lever Token | Co-Activated Senses | Desired Steering Synergy | Unwanted Bleed to Guard Against |
+|---|---|---|---|
+| **Grounded** | Epistemic warrant + physical contact + electrical safety | Anchors claims in reality and verifiable evidence | Over-literal rejection of helpful abstraction |
+| **Architecture** | System topology + structural load-bearing + aesthetic coherence | Promotes clean modularity and intentional design | Over-engineering rigid specs for exploratory drafts |
+| **Surgical** | High precision + minimal collateral change + diagnostic care | Keeps edits tight, scoped, and clean | Cold or clipped tone when warmth is needed |
+| **Audit** | Systematic verification + adversarial skepticism + provenance trail | Triggers thorough edge-case inspection | Bureaucratic checkbox theater without real insight |
+| **Voice** | Register + perspective + authentic human cadence | Keeps prose alive and coherent | Performative persona mannerisms crowding out clarity |
 
-## **Operational Vagueness: Materiality and Thresholds in Professional Domains**
+---
 
-Vagueness occurs when a term's boundaries are "undecidable except by arbitrary stipulation".17 In law and business, vague terms like *material, reasonable,* and *substantial* are not failures of precision but "open-textured" standards designed to be operationalized in context.17
+## 11. Operational Artifacts for the Instability Layer
 
-### **The "Reasonable Investor" and Materiality**
+### 1. Sense Inventory Record (`K-SNS`)
+- **Token:** `Agent`
+- **Active Candidate Senses:** `[S1]` Tool-using software loop (AI/Computing); `[S2]` Fiduciary authorized to bind a principal (Law); `[S3]` Active chemical/biological cause (Chemistry/Medicine); `[S4]` Intelligence operative (Security); `[S5]` Thematic actor performing an action (Linguistics, Report C).
+- **Disambiguation Rule:** Anchor domain code before inference; reject cross-sense leaps (e.g., `[S1] → [S2]` legal authority).
 
-In corporate governance and securities law, the term *materiality* is defined not by a fixed percentage but by the "Reasonable Investor" test.37 Information is material if there is a "substantial likelihood" that a reasonable investor would view the disclosure as having "significantly altered the 'total mix' of information made available".37
+### 2. Meaning Drift Record (`K-DRF`)
+- **Token:** `Woke`
+- **Historical & Community-Indexed Trajectory:**
+  - *Pre-2010s (AAVE):* Alertness to racial and social injustice (positive/vigilant).
+  - *Mid-2010s (Mainstream / Activist):* Broadened awareness of systemic bias (positive/neutral in progressive circles).
+  - *2020s–Present (Bifurcated / Contested Polysemy):* Simultaneously retained neutrally/positively in some communities while used pejoratively in opposing political discourse to denote performative or ideological excess.
+- **Assistant Rule:** Never treat a bifurcated contemporary term as having one linear single-polarity meaning—index by **both** date and speaker community.
 
-Courts and regulators resist "bright-line determinations" (e.g., fixed 5% thresholds) to ensure that unique, context-specific material facts are not overlooked.37 Instead, professionals rely on "business judgment," experience, and precedent to resolve the inherent vagueness of these standards.37
+### 3. Euphemism Cycle Tracker (`K-EUP`)
+- **Underlying Event:** Involuntary termination of employees.
+- **Ladder:** `Fired` (blunt/dysphemistic) → `Laid off` (orthophemistic economic layoff) → `Downsized / Rightsized` (corporate euphemism) → `Career transition / Resource realignment` (agency-obscuring euphemism).
+- **Repair Move:** Preserve exact quote if analyzing corporate prose; translate back to concrete event (`involuntary job cuts affecting N roles`) for factual clarity.
 
-### **Threshold-Setting in Regulatory Contexts**
+### 4. Reclamation Context Record (`K-REC`)
+- **Token:** Community-reclaimed identity term (e.g., `Queer`).
+- **Context Matrix:** In-group self-description / academic field (`Queer Theory`) = non-derogatory identity/discipline marker; hostile out-group epithet = derogatory slur.
+- **Assistant Rule:** Check speaker identity, use-vs.-mention framing, era of document, and target community norms; lower certainty and avoid echoing derogatory usage when context is ambiguous.
 
-When vague concepts are converted into operational rules, institutions set specific thresholds that are often pegged to inflation or specific risk metrics.37
+### 5. Semantic Instability Failure & Repair Table
 
-* **Financial Thresholds:** Defining a "material change" in assets as any transaction exceeding $25 million .  
-* **Time Horizons:** Materiality must be assessed across both immediate and long-term value horizons.37  
-* **Magnitude and Probability:** Assessing risk based on the intersection of an event's likelihood and its potential impact.37
+| Failure Mode | Mechanism | SSI Repair Move |
+|---|---|---|
+| **Sense Flattening** | Treating a polysemous term as monosemous. | Build a quick Sense Inventory (`K-SNS`) and isolate active sense. |
+| **Predominant-Sense Error** | Defaulting to the common sense over a rare domain sense. | Anchor to document code and co-text before selecting sense. |
+| **Ambiguity Panic** | Destroying productive resonance in creative/exploratory prose. | Preserve multiple readings cleanly when closure isn't required. |
+| **Historical Anachronism** | Reading an archived text through a drifted modern sense. | Index sense by publication date (`K-DRF`). |
+| **Community / Position Blindness** | Ignoring speaker authority on reclaimed or contested terms. | Check speaker position, mention vs. use, and community code (`K-REC`). |
+| **Vagueness Collapse** | Inventing arbitrary crisp cutoffs for open-textured standards. | Ask for or retrieve the governing domain standard/threshold. |
+| **Glosslighting / Equivocation** | Letting technical terms borrow anthropomorphic warrant. | Freeze the operational definition and re-test the inference. |
+| **Euphemism Laundering** | Repeating agency-hiding euphemisms as neutral description. | Unpack into observable actors and concrete outcomes (`K-EUP`). |
 
-The instability layer mandates that when a system encounters these terms, it should prioritize identifying the relevant domain-specific criteria rather than attempting to define them in abstract, universal terms.37
+---
 
-## **Computational WSD and the LLM Transition**
+## 12. Assistant Imitation Patterns
 
-Word Sense Disambiguation (WSD) is the computational task of automatically determining the correct sense of a word in a given context.22 While traditional methods relied on supervised classification against static sense inventories like WordNet, modern LLMs have redefined WSD as a diagnostic lens for assessing semantic competence.22
+### Case 1: Polysemy & Predominant-Sense Guard
+- **Excerpt:** *"The agent's memory filled up before the handoff."*
+- **Naive:** *"The AI agent exceeded its RAM or context-window token limit."*
+- **SSI-Disciplined:** *"Both 'agent' and 'memory' are polysemous here. In an AI telemetry log, this refers to software context/RAM exhaustion; in an espionage thriller or human case report, it could refer to an operative's cognitive recall. Check the surrounding document genre before committing to the software reading."*
 
-### **The Conflation Deficiency and Its Solutions**
+### Case 2: Operationalizing Legal Vagueness
+- **Prompt:** *"Give me a reasonable, material risk threshold for this disclosure."*
+- **Naive:** *"Any financial impact over 5% is material and reasonable to disclose."*
+- **SSI-Disciplined:** *"'Reasonable' and 'material' are open-textured legal standards, not universal numeric cutoffs. Under U.S. securities law, materiality hinges on whether a reasonable investor would view the fact as altering the 'total mix' of information (qualitative governance issues can be material well below 5%), while EU CSRD uses double materiality. Specify which regulatory framework governs before setting operational thresholds."*
 
-Early static word embeddings suffered from "meaning conflation," where a single vector represented all possible meanings of a word.22 Transformer-based encoders addressed this by producing contextualized embeddings, allowing a word like *shot* to have distinct representations in "a shot of espresso" versus "a shot fired from a gun".22
+### Case 3: Semantic Bleaching Recognition
+- **Prompt:** *"Customer feedback says 'literally everyone in accounting hates the new export flow.' Does that mean 100% of the team?"*
+- **Naive:** *"Yes, 100% of accounting staff expressed opposition."*
+- **SSI-Disciplined:** *"'Literally' here is likely operating as a semantically bleached intensifier expressing strong frustration rather than a verified 100% headcount. Treat this as a high-intensity signal warranting a quick check of actual user counts and tickets rather than a literal census."*
 
-However, systematic weaknesses remain even in high-parameter models:
+---
 
-1. **Predominant Sense Bias (Frequency Bias):** Models tend to overgeneralize to common interpretations, systematically misclassifying or mistranslating rare, "long-tail," or non-predominant senses.22  
-2. **Shallow Heuristics:** Probing studies suggest that successes in WSD often rely on surface patterns rather than deep semantic understanding.22  
-3. **Metonymy Failures:** Models frequently struggle with interpretive errors when encountering domain-specific metonymic shifts.22
+## 13. Boundary Discipline: What Report K Owns vs. Later Reports
 
-## **Strategic Polysemy and Glosslighting in AI Discourse**
+| Concept | Report K Owns | Deepened In | Boundary Rule |
+|---|---|---|---|
+| **Cross-Lingual Sense Transfer** | Within-language sense manifolds & drift | **Report L** (Translation & Domain Transfer) | K tracks instability inside a language/code; L tracks what happens when unstable senses cross borders. |
+| **Deliberate Equivocation & Propaganda** | Structural mechanics of polysemy, euphemism & glosslighting | **Report M** (Semantic Pathologies & Manipulation) | K maps everyday instability and controlled leverage; M performs forensic motive/pathology diagnosis. |
+| **Runtime Sense Routing & Tagging** | Conceptual sense/drift artifacts (`K-SNS`, `K-DRF`) | **Report N** (Knowledge Infrastructure & Governance) | K defines what to track; N operationalizes when and how the assistant activates it. |
 
-A particularly sophisticated form of semantic instability is "strategic polysemy"—the adoption of terms that sustain multiple interpretations simultaneously to achieve social or institutional goals.1 This is rampant in AI discourse, where terms like *agent, alignment, model,* and *hallucination* are used to bridge the gap between narrow technical definitions and broader anthropomorphic associations.1
+---
 
-### **The Mechanics of Glosslighting**
+## 14. Source Conflict and Debate Map
 
-Glosslighting occurs when actors use technically redefined terms to evoke intuitive associations while maintaining "plausible deniability" through their restricted technical definitions.1
+- **Sense Enumeration (Discrete Lexicon) vs. Underspecified Meaning Potentials (Pragmatic Modulation):** Traditional WSD maps words onto fixed sense lists (like WordNet); cognitive/relevance theorists argue senses are dynamically generated on the fly from underspecified potentials. **SSI Integration:** Use explicit sense inventories for high-stakes disambiguation and legal/technical glossaries, while allowing dynamic contextual modulation for everyday prose.
+- **Prescriptivism vs. Descriptivism on Drift:** Prescriptivists resist bleached usages (*"literally"*); descriptivists document actual speaker competence. **SSI Integration:** Interpret descriptively (decode what the speaker actually meant), while authoring precisely when precision prevents costly misunderstanding.
 
-* **Hallucination:** Technically, a "stochastic error" in statistical token prediction; colloquially, it evokes a vivid psychological experience, making the AI seem more "mentalistic" than it is.1  
-* **Agent:** Technically, a computational system with specific operational constraints; colloquially, it implies an entity with intention, motivation, and deliberative capacity.1  
-* **Alignment:** Technically, the mathematical correspondence between model outputs and a reward signal; colloquially, it suggests a moral or social harmony between human values and machine "intentions".1
+---
 
-This semantic flexibility facilitates "AI hype cycles," allowing corporations to mobilize investment by making systems seem more capable than they technically are.1
+## 15. Doctrine Capsule
 
-## **Promptcraft as Controlled Polysemy: The High-Bandwidth Control Surface**
+1. Distinguish **homonymy** (unrelated roots), **polysemy** (related radial senses), and **vagueness** (continuous thresholds).
+2. Dictionaries are dated weather reports—index meanings by era and community to avoid historical anachronism.
+3. Track systematic metonymy (*Institution ↔ Building*, *Author ↔ Work*) so context shifts don't trigger literal errors.
+4. Unpack agency-obscuring euphemisms back to concrete events while honoring dignity-preserving community preferences.
+5. Reclaimed and contested terms are speaker-position-sensitive—never classify them from bare keywords alone.
+6. Operationalize vague domain standards (*reasonable*, *material*) by retrieving the governing legal or technical criteria, not inventing arbitrary numbers.
+7. Catch **glosslighting** by freezing technical definitions (`agent`, `alignment`, `hallucination`) before evaluating claims built on their folk connotations.
+8. In promptcraft, deploy **controlled polysemy** intentionally to braid compatible constraints while guarding against unwanted sense bleed.
 
-In advanced prompt engineering, polysemy is transformed into a high-bandwidth control surface.39 Controlled polysemy allows a single prompt to activate compatible conceptual, procedural, and affective constraints simultaneously.40
+---
 
-### **Mathematical Primitives of Prompt Languages**
+## 16. What Report K Gives the Canon
 
-New frameworks treat prompts as analogs to programming constructs, formalizing their logic through mathematical primitives.40
+Report K gives the canon its **semantic-instability layer**. It turns ambiguity, polysemy, vagueness, euphemism cycles, reclamation, and historical drift into structured operational diagnostics—preparing the ground for **Report L**, which tracks how those living meanings survive (or break) when moving across languages, expert domains, and cultures.
 
-* **Condition (If-Else):** P(Input) = A_True if C(Input) = True, otherwise A_False. This allows for logical branching based on semantic triggers.40  
-* **Loop (For-Loop):** P(S) = Union from i=1 to n of F(s_i). This enables the repetitive processing of semantic sets.40  
-* **Function:** Prompts are treated as modular, atomic tasks that can be chained to form complex semantic networks.40
+---
 
-### **The Polysemic Prompt Lever Record**
+## Primary Anchor Bibliography
 
-A disciplined promptcraft artifact requires a record that tracks how polysemic terms are used as "levers" to control model behavior without dissolving into ambiguity.39
-
-| Token | Active Senses Activated | Intended Resonance | Desired Dimensions | Bleed Risk |
-| :---- | :---- | :---- | :---- | :---- |
-| **Grounded** | Epistemic warrant + Electrical safety + Embodied reality | Reliability and stability | Truth-tracking + Physicality | Narrow literalism |
-| **Alignment** | Value safety + Typographical layout + Postural integrity | Coherent goal-direction | Moral + Aesthetic + Physical | Conflating safety with agreement |
-| **Architecture** | System design + Structural load + Aesthetic form | Systematic coherence | Technical + Visual + Strategic | Physical rigidity over-implied |
-| **Memory** | Cognitive retrieval + Data storage + Shared trauma | Longitudinal coherence | Bio-cognitive + Computational + Social | Capacity limits ignored |
-| **Interface** | Boundary layer + Interaction surface + Logic gate | Facilitated interaction | Relational + Physical + Logical | Dehumanization of nodes |
-
-## **Operational Artifacts for the Instability Layer**
-
-The theory of semantic instability is translated into RAG-ready artifacts that ensure robust interpretation across variable contexts.
-
-### **1. Sense Inventory Record**
-
-Used to map the lexical manifold of a token before retrieval or generation.15
-
-* **Token:** *Agent*  
-* **Senses:** [A1] Software entity 1; [A2] Legal fiduciary 41; [A3] Chemical catalyst; [A4] Espionage operative; [A5] Narrative character.42  
-* **Domain Anchors:** [A1: Computing], [A2: Law], [A3: Chemistry], [A4: Intelligence], [A5: Literature].
-
-### **2. Meaning Drift Record**
-
-Used to track the temporal index and prevent historical anachronism.20
-
-* **Token:** *Woke*  
-* **Date Range 1:** Pre-2010 (Sense: Alert to social injustice; Ameliorative; African American Vernacular English).  
-* **Date Range 2:** 2014-2020 (Sense: Awareness of systemic bias; Ameliorative/Neutral; Academic/Activist).  
-* **Date Range 3:** 2021-Present (Sense: Performative/Ideological excess; Pejorative; Political discourse).
-
-### **3. Euphemism Cycle Tracker**
-
-Used to unpack institutional agency and track pejoration.31
-
-* **Concept:** Mass termination of employees.  
-* **Cycle 1:** Fired (Dysphemism).  
-* **Cycle 2:** Laid Off (Orthophemism).  
-* **Cycle 3:** Downsized (Euphemism - Corporate).  
-* **Cycle 4:** Rightsized / Workforce reduction (Euphemism - Institutional).  
-* **Cycle 5:** Career transition opportunity (Euphemism - Softened).
-
-### **4. Reclamation Context Record**
-
-Used to manage speaker-position-sensitive terms.33
-
-* **Token:** *Queer*  
-* **In-Group (LGBTQ+):** Badge of pride, umbrella identity, academic term.33  
-* **Out-Group (Heteronormative):** Potential slur, historically derogatory.33  
-* **Actionable Advice:** Preserve alternative readings; lower confidence if speaker position is unknown; warn about out-group usage risks.
-
-### **5. Semantic Instability Failure & Repair Table**
-
-A diagnostic tool for identifying and correcting interpretive errors.
-
-| Failure Mode | Semantic Mechanism | Repair Move |
-| :---- | :---- | :---- |
-| **Sense Flattening** | Polysemy ignored 22 | **Inventory Senses:** Map manifold dimensions. |
-| **False Disambiguation** | Frequency Bias 22 | **Anchor Domain:** Use context cues to weight rare senses. |
-| **Ambiguity Panic** | Useful polysemy destroyed 2 | **Preserve Alternatives:** Present reading superposition. |
-| **Historical Anachronism** | Drift ignored 20 | **Date Usage:** Match source date to sense version. |
-| **Community Blindness** | Reclamation/Taboo ignored 33 | **Check Position:** Verify speaker/audience norms. |
-| **Vagueness Collapse** | Fuzzy boundary treated as crisp 17 | **Set Threshold:** Ask for operational criteria. |
-| **Euphemism Laundering** | Strategic ambiguity accepted 1 | **Unpack Agency:** Reveal obscured concepts/actions. |
-
-## **Before/After: Instability-Aware Interpretation Examples**
-
-### **Case 1: "The agent's memory was full."**
-
-* **Naive Interpretation:** The AI system's RAM is exhausted.  
-* **Instability-Aware:** The system identifies a polysemic clash. Is the *agent* a software system 1 or a human operative? Is *memory* computational storage 43 or cognitive recall?2 It retrieves context cues: if the source is a spy novel, it interprets as "The operative's cognitive capacity for secrets was reached." If it is a server log, it interprets as "Process X reached its RAM limit."
-
-### **Case 2: "We need a reasonable and material assessment of the risk."**
-
-* **Naive Interpretation:** Perform a good and significant check.  
-* **Instability-Aware:** The system identifies operational vagueness.17 It recognizes *reasonable* and *material* as legal standards requiring a "Reasonable Investor" threshold.37 It prompts: "Which domain standard (e.g., U.S. Securities Law, EU Sustainability Standards) should be used to define 'materiality' for this assessment?".37
-
-### **Case 3: "Literally everyone was there."**
-
-* **Naive Interpretation:** 100% of the population was physically present.  
-* **Instability-Aware:** The system identifies semantic bleaching and hyperbolic shift.20 It treats *literally* as a bleached intensifier rather than a truth-conditional marker. Result: "Most people of the relevant social group were present; the speaker is expressing high intensity."
-
-## **What Report K Gives the Canon**
-
-Report K provides the SSI canon with its **semantic-instability layer**, a critical operating condition for high-fidelity meaning modeling. By establishing meaning as a historically situated, context-modulated superposition, Report K enables the following capabilities:
-
-1. **High-Fidelity Multiplicity Modeling:** The ability to distinguish between ambiguity (discrete choices), polysemy (related resonances), and vagueness (fuzzy thresholds) to avoid "semantic mush."  
-2. **Temporal Versioning (Drift Tracking):** The ability to index meanings by date, community, and domain, preventing historical anachronisms and ensuring that retrieval matches the active sense rather than just the token.  
-3. **Sociotechnical Sensitivity:** The ability to handle euphemism cycles and reclamation with precision, recognizing that some meanings are "speaker-position-sensitive" and that terms sit at different points on a "pejoration treadmill."  
-4. **Operational Vagueness Management:** The transition from defining vague terms to operationalizing them through criteria-seeking and threshold-setting.  
-5. **Strategic Polysemy Detection:** The ability to detect "glosslighting" and the strategic braiding of technical and anthropomorphic senses, ensuring the system remains epistemically robust against hype and manipulation.  
-6. **Disciplined Prompt Leverage:** The transformation of polysemy into a high-bandwidth control surface for prompt engineering, allowing for the precise activation of conceptual manifolds.
-
-Report K binds the machinery of Volumes I and II into a living, adaptive manifold. It ensures that the SSI system can finally answer the central question: "Which meaning is active here, which are nearby, and how should this superposition be managed?" This layer prepares the canon for the translation and localization depth of Report L and the analysis of semantic pathologies in Report M. In essence, Report K ensures that the canon does not just "read" words, but understands the "weather" of the meanings they carry.
-
-#### **Works cited**
-
-1. (PDF) Strategic Polysemy in AI Discourse: A Philosophical Analysis ..., accessed May 14, 2026, [https://www.researchgate.net/publication/404143609_Strategic_Polysemy_in_AI_Discourse_A_Philosophical_Analysis_of_Language_Hype_and_Power](https://www.researchgate.net/publication/404143609_Strategic_Polysemy_in_AI_Discourse_A_Philosophical_Analysis_of_Language_Hype_and_Power)  
-2. Do Humans (and Animals) Think in Poetic Language? - Preprints.org, accessed May 14, 2026, [https://www.preprints.org/manuscript/202511.1166](https://www.preprints.org/manuscript/202511.1166)  
-3. A typology of strategic ambiguity | Download Scientific Diagram - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/figure/A-typology-of-strategic-ambiguity_tbl1_390246627](https://www.researchgate.net/figure/A-typology-of-strategic-ambiguity_tbl1_390246627)  
-4. Sperber & Wilson, accessed May 14, 2026, [https://cognitionandculture.net/wp-content/uploads/sperberwilson.pdf](https://cognitionandculture.net/wp-content/uploads/sperberwilson.pdf)  
-5. 7. Pragmatics - Stanford University, accessed May 14, 2026, [https://web.stanford.edu/~cgpotts/papers/potts-pragmatics-oupcompling.pdf](https://web.stanford.edu/~cgpotts/papers/potts-pragmatics-oupcompling.pdf)  
-6. Meaning and Relevance | Deirdre Wilson and Dan Sperber, accessed May 14, 2026, [https://retoricaepragmatica.wordpress.com/wp-content/uploads/2019/02/deirdre-wilson-dan-sperber-meaning-and-relevance-2012-cambridge-university-press.pdf](https://retoricaepragmatica.wordpress.com/wp-content/uploads/2019/02/deirdre-wilson-dan-sperber-meaning-and-relevance-2012-cambridge-university-press.pdf)  
-7. Dan Sperber and Deirdre Wilson Nicholas Allott University of Oslo - UiO, accessed May 14, 2026, [https://www.hf.uio.no/ilos/english/people/aca/nicholea/allott-n.-(2024).-dan-sperber-and-deirdre-wilson.-in-c.-a.-chapelle-(ed.)-the-encyclopedia-of-applied-linguistics--online-(2nd-ed.).-wiley.-https-doi.org10.10029781405198431.wbeal1451.pub2---postprint.pdf](https://www.hf.uio.no/ilos/english/people/aca/nicholea/allott-n.-(2024).-dan-sperber-and-deirdre-wilson.-in-c.-a.-chapelle-(ed.)-the-encyclopedia-of-applied-linguistics--online-(2nd-ed.).-wiley.-https-doi.org10.10029781405198431.wbeal1451.pub2---postprint.pdf)  
-8. Lexical semantics - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Lexical_semantics](https://en.wikipedia.org/wiki/Lexical_semantics)  
-9. Lexical Semantics Homonymy and Polysemy in English Zahraa ..., accessed May 14, 2026, [https://coehuman.uodiyala.edu.iq/uploads/2022/12-20-2022/%D8%B2%D9%87%D8%B1%D8%A7%D8%A1%20%D8%AD%D8%B3%D9%86%20%D9%88%20%D9%81%D8%A7%D8%B7%D9%85%D8%A9%20%D8%A8%D8%B4%D8%A7%D8%B1.pdf](https://coehuman.uodiyala.edu.iq/uploads/2022/12-20-2022/%D8%B2%D9%87%D8%B1%D8%A7%D8%A1%20%D8%AD%D8%B3%D9%86%20%D9%88%20%D9%81%D8%A7%D8%B7%D9%85%D8%A9%20%D8%A8%D8%B4%D8%A7%D8%B1.pdf)  
-10. THE COMPARATIVE ANALYSIS OF THE CONCEPTS OF POLYSEMY AND HOMONYMY - Science-Research, accessed May 14, 2026, [https://science-research.org.uz/index.php/UJAMR/article/download/732/1041/1455](https://science-research.org.uz/index.php/UJAMR/article/download/732/1041/1455)  
-11. 19 LEXICAL SEMANTICS - Stanford University, accessed May 14, 2026, [https://web.stanford.edu/class/linguist1/Rdgs/JM19.pdf](https://web.stanford.edu/class/linguist1/Rdgs/JM19.pdf)  
-12. Understanding Lexical and Sense Relations | PDF - Scribd, accessed May 14, 2026, [https://www.scribd.com/document/773282805/BS-4th-semantics-Sense-Relations-and-Lexical-Relations-by-Qurratulayn-Khan](https://www.scribd.com/document/773282805/BS-4th-semantics-Sense-Relations-and-Lexical-Relations-by-Qurratulayn-Khan)  
-13. Lexical Relations - Intro to Semantics and Pragmatics - Fiveable, accessed May 14, 2026, [https://fiveable.me/lists/lexical-relations](https://fiveable.me/lists/lexical-relations)  
-14. (PDF) Analyzing semantic shifts in English and German by exploring historical influences and societal dynamics - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/381722204_Analyzing_semantic_shifts_in_English_and_German_by_exploring_historical_influences_and_societal_dynamics](https://www.researchgate.net/publication/381722204_Analyzing_semantic_shifts_in_English_and_German_by_exploring_historical_influences_and_societal_dynamics)  
-15. A Hypothesis-Driven Framework for Detecting ... - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/anthology-files/pdf/clicit/2025.clicit-1.19.pdf](https://aclanthology.org/anthology-files/pdf/clicit/2025.clicit-1.19.pdf)  
-16. (PDF) Distinguishing Between Polysemy and Homonymy - Academia.edu, accessed May 14, 2026, [https://www.academia.edu/97284630/Distinguishing_Between_Polysemy_and_Homonymy](https://www.academia.edu/97284630/Distinguishing_Between_Polysemy_and_Homonymy)  
-17. Vagueness as Impossibility - Texas Law Review, accessed May 14, 2026, [https://texaslawreview.org/vagueness-as-impossibility/](https://texaslawreview.org/vagueness-as-impossibility/)  
-18. 14.6 Semantic change – Essentials of Linguistics, 2nd edition - eCampusOntario Pressbooks, accessed May 14, 2026, [https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/14-6-semantic-change/](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/14-6-semantic-change/)  
-19. 9430 PDFs | Review articles in POLYSEMY - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/topic/Polysemy/publications](https://www.researchgate.net/topic/Polysemy/publications)  
-20. Semantic change - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Semantic_change](https://en.wikipedia.org/wiki/Semantic_change)  
-21. SEMANTIC CHANGES IN ENGLISH WORDS: HISTORICAL AND MODERN PERSPECTIVES, accessed May 14, 2026, [https://usajournals.org/index.php/6/article/download/755/828/1593](https://usajournals.org/index.php/6/article/download/755/828/1593)  
-22. Is Word Sense Disambiguation Dead in the LLM Era?, accessed May 14, 2026, [https://ojs.aaai.org/index.php/AAAI/article/view/41331/45292](https://ojs.aaai.org/index.php/AAAI/article/view/41331/45292)  
-23. Semantic change - Elizabeth Traugott, accessed May 14, 2026, [https://traugott.people.stanford.edu/sites/g/files/sbiybj28616/files/media/file/traugott2017a.pdf](https://traugott.people.stanford.edu/sites/g/files/sbiybj28616/files/media/file/traugott2017a.pdf)  
-24. Pragmatics - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Pragmatics](https://en.wikipedia.org/wiki/Pragmatics)  
-25. PRAGMATICS IN LINGUISTICS: AN EXPLORATION OF CONTEXTUAL MEANING | Modern Science and Research - inLibrary, accessed May 14, 2026, [https://inlibrary.uz/index.php/science-research/article/view/87295](https://inlibrary.uz/index.php/science-research/article/view/87295)  
-26. Key Terms in Pragmatics | uogbooks, accessed May 14, 2026, [https://uogbooks.files.wordpress.com/2014/10/key-terms-in-pragmatics-by-nicholas-allott.pdf](https://uogbooks.files.wordpress.com/2014/10/key-terms-in-pragmatics-by-nicholas-allott.pdf)  
-27. Pragmatics | PragmaLingu, accessed May 14, 2026, [https://www.pragmalingu.de/docs/guides/pragmatics/](https://www.pragmalingu.de/docs/guides/pragmatics/)  
-28. Relevance theory - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Relevance_theory](https://en.wikipedia.org/wiki/Relevance_theory)  
-29. Pragmatics | Dan Sperber, accessed May 14, 2026, [https://www.dan.sperber.fr/wp-content/uploads/1981_wilson_pragmatics.pdf](https://www.dan.sperber.fr/wp-content/uploads/1981_wilson_pragmatics.pdf)  
-30. Euphemism Treadmill (Deaf Studies Topics) - Lifeprint, accessed May 14, 2026, [https://www.lifeprint.com/asl101/topics/euphemism-treadmill.htm](https://www.lifeprint.com/asl101/topics/euphemism-treadmill.htm)  
-31. Euphemism Treadmill - Steven Pinker, accessed May 14, 2026, [https://stevenpinker.com/files/pinker/files/1994_04_03_newyorktimes.pdf](https://stevenpinker.com/files/pinker/files/1994_04_03_newyorktimes.pdf)  
-32. Euphemism - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Euphemism](https://en.wikipedia.org/wiki/Euphemism)  
-33. Reclamation and the Epistemic Objectionability of Slurs - Journal of ..., accessed May 14, 2026, [https://jesp.org/index.php/jesp/article/view/4092/588](https://jesp.org/index.php/jesp/article/view/4092/588)  
-34. From derogation to reclamation: How does language change? | Magazine issue 5/2021, accessed May 14, 2026, [https://www.in-mind.org/article/from-derogation-to-reclamation-how-does-language-change](https://www.in-mind.org/article/from-derogation-to-reclamation-how-does-language-change)  
-35. (PDF) Slur reclamation, irony, and resilience - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/386381130_Slur_reclamation_irony_and_resilience](https://www.researchgate.net/publication/386381130_Slur_reclamation_irony_and_resilience)  
-36. TTLF Working Papers - Stanford Law School, accessed May 14, 2026, [https://law.stanford.edu/wp-content/uploads/2026/04/TTLF-WP-149-Alaskarova.pdf](https://law.stanford.edu/wp-content/uploads/2026/04/TTLF-WP-149-Alaskarova.pdf)  
-37. Materiality Tunnel Vision: Legal and Governance Perspectives - wbcsd, accessed May 14, 2026, [https://www.wbcsd.org/news/materiality-tunnel-vision-legal-and-governance-perspectives/](https://www.wbcsd.org/news/materiality-tunnel-vision-legal-and-governance-perspectives/)  
-38. Unsupervised Word Sense Disambiguation Using Transformer's Attention Mechanism, accessed May 14, 2026, [https://www.mdpi.com/2504-4990/7/1/10](https://www.mdpi.com/2504-4990/7/1/10)  
-39. Advanced Prompt Engineering: Techniques to Unlock the Full Power of AI | by Jan Kisters | Mar, 2026 | Medium, accessed May 14, 2026, [https://medium.com/@jan230590/advanced-prompt-engineering-techniques-to-unlock-the-full-power-of-ai-e327e2a43229](https://medium.com/@jan230590/advanced-prompt-engineering-techniques-to-unlock-the-full-power-of-ai-e327e2a43229)  
-40. (PDF) Semantic AI Framework for Prompt Engineering - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/389692528_Semantic_AI_Framework_for_Prompt_Engineering](https://www.researchgate.net/publication/389692528_Semantic_AI_Framework_for_Prompt_Engineering)  
-41. The euphemism treadmill | Hassans, accessed May 14, 2026, [https://www.gibraltarlaw.com/insights/post/102g9kp/the-euphemism-treadmill/](https://www.gibraltarlaw.com/insights/post/102g9kp/the-euphemism-treadmill/)  
-42. Subjectivity and Epistemicity Corpus, discourse, and literary approaches to stance - Språk- och litteraturcentrum, accessed May 14, 2026, [https://www.sol.lu.se/fileadmin/_migrated/content_uploads/Subjectivity_and_Epistemicity_conference_abstract.pdf](https://www.sol.lu.se/fileadmin/_migrated/content_uploads/Subjectivity_and_Epistemicity_conference_abstract.pdf)  
-43. Large Language Models: A Structured Taxonomy and Review of Challenges, Limitations, Solutions, and Future Directions - MDPI, accessed May 14, 2026, [https://www.mdpi.com/2076-3417/15/14/8103](https://www.mdpi.com/2076-3417/15/14/8103)
+- Cruse, D. A. (2011). *Meaning in Language: An Introduction to Semantics and Pragmatics* (3rd ed.). Oxford University Press.
+- Lakoff, G. (1987). *Women, Fire, and Dangerous Things: What Categories Reveal about the Mind*. University of Chicago Press.
+- Pustejovsky, J. (1995). *The Generative Lexicon*. MIT Press.
+- Traugott, E. C., & Dasher, R. B. (2002). *Regularity in Semantic Change*. Cambridge University Press.
+- Wilson, D., & Sperber, D. (2012). *Meaning and Relevance*. Cambridge University Press; and Carston, R. (2002). *Thoughts and Utterances*. Blackwell.
+- Pinker, S. (1994, April 5). "The Game of the Name." *The New York Times*; and Pinker, S. (2002). *The Blank Slate: The Modern Denial of Human Nature*. Viking (popularizing the "euphemism treadmill").
+- Allan, K., & Burridge, K. (2006). *Forbidden Words: Taboo and the Censoring of Language*. Cambridge University Press.
+- Dummett, M. (1973). *Frege: Philosophy of Language*; and Jeshion, R. (2020). "Pride and Prejudiced: On the Reclamation of Slurs." *Grazer Philosophische Studien*, 97(1), 106–137.
+- Williamson, T. (1994). *Vagueness*. Routledge; and *TSC Industries, Inc. v. Northway, Inc.*, 426 U.S. 438 (1976) (Reasonable Investor materiality standard).
+- Navigli, R. (2009). "Word Sense Disambiguation: A Survey." *ACM Computing Surveys*, 41(2), 1–69.
 
 ---
 
 # L. Translation, Domain Transfer & Cross-Cultural Variance
 
-Meaning transfer is the disciplined movement of concepts, claims, frames, categories, symbols, intentions, and interactional force across languages, domains, cultures, institutions, and systems. Semantic intelligence becomes interoperable when it can preserve what must remain stable, adapt what must change, flag what cannot transfer cleanly, and explain what is lost, added, softened, sharpened, localized, or transformed in transit. This report establishes the meaning-transfer layer of the Semantic-Semiotic Intelligence (SSI) canon, acknowledging that meaning crossing any border—be it a linguistic, institutional, or machine-readable boundary—is a logistical challenge that is rarely lossless. 1
+## 1. Abstract
 
-Inheriting the prior intellectual capital of Reports A through K, this layer shifts focus from the internal structure and instability of meaning to its external mobility. Where Report K established meaning as a superposition of active and latent senses, Report L asks: what happens when that superposition must be re-grounded in a target world with different codes, warrants, and cultural scripts? The movement of meaning is not a process of word replacement or data mapping; it is a semiotic orchestration that must orbit one central question: what meaning is being moved, between which codes or worlds, under what constraints, for whom, with what equivalence strategy, and what residue, risk, or transformation remains after transfer? 1
-
-## **Paradigms of Equivalence and the Functionalist Turn**
-
-The intellectual spine of meaning transfer is rooted in the evolution of translation studies from prescriptive linguistics to descriptive functionalism. Early theories were dominated by the search for "equivalence," an elusive sameness between the source text (ST) and the target text (TT). However, as the field matured, the recognition grew that equivalence is not a stable concept but a context-dependent objective. 4
-
-### **The Jakobson Framework: Modes of Semiotic Transit**
-
-Roman Jakobson provided the foundational tripartite model for the movement of signs. Interlingual translation, or "translation proper," involves moving between different natural languages. Intralingual translation involves "rewording" or paraphrasing within the same language to enhance clarity or shift registers. Intersemiotic translation involves "transmutation," or the conversion of meaning from one sign system to another, such as converting a textual description into a visual interface or a mathematical model. Jakobson’s core insight—that the meaning of a sign is its translation into an alternative sign—places transfer at the heart of all cognition. He noted that while "no full equivalence" exists between code units, most messages can be creatively transposed, with poetry being the notable exception where form and content are inseparable.
-
-### **Nida and the Receptor-Oriented Shift**
-
-Eugene Nida moved the discipline toward a "science of translating" by incorporating semantics and pragmatics. He distinguished between formal equivalence and dynamic (later functional) equivalence. Formal equivalence prioritizes the structure and form of the source text, aiming for a "gloss translation" that allows the reader to identify with the source-language context as closely as possible. Dynamic equivalence, by contrast, focuses on the "equivalent effect," aiming for complete naturalness of expression in the target language. Nida argued that for a transfer to be truly successful, the relationship between the target receptor and the message must be substantially the same as the relationship that existed between the original receptors and the message. This perspective introduced the crucial requirement of "biculturalism," acknowledging that words only hold meaning in relation to the cultures in which they function.
-
-| Strategy | Focus | Governing Logic | Resulting Property |
-| :---- | :---- | :---- | :---- |
-| **Formal Equivalence** | Form and Content | Structural fidelity to Source Text | Accuracy of structure/lexis |
-| **Dynamic Equivalence** | Receptor Response | Functional impact on Target Audience | Naturalness of expression |
-| **Communicative Translation** | Target Effect | Producing effect close to original | Comprehensibility and impact |
-| **Semantic Translation** | Exact Meaning | Respecting contextual semantic structure | Fidelity to author's nuance |
-
-### **The Skopos Theory: Transfer as Purposeful Action**
-
-A radical departure occurred with the emergence of Skopos theory, developed by Hans J. Vermeer and Katharina Reiss. This approach treats translation not as a linguistic search for equivalence but as a "translational action" with a specific purpose (Skopos) defined by a commission or brief. In this paradigm, the "ends justify the means." The governing constraint is no longer the source text but the function the target text must fulfill for its intended audience.
-
-The Skopos rule stands at the top of a hierarchy, followed by the "coherence rule" (the text must make sense to the receiver) and the "fidelity rule" (the text must maintain a relationship with the source text). This allows a single source document to be transferred in radically different ways. A technical patent might be translated with strict formal equivalence for legal enforcement in a court of law, but the same patent might be translated with high adaptation for an executive summary intended to inform an investment decision.
-
-## **The Ethics of Transfer and Risk Management**
-
-Meaning transfer is never a neutral act of data migration; it is an ideological and ethical intervention. Lawrence Venuti famously critiqued the tendency of Anglo-American culture toward "domestication," which involves a "violent" reduction of the foreign text to target-language cultural values to ensure fluency and the "invisibility" of the translator. Venuti advocated for "foreignization"—an ethical strategy that preserves the linguistic and cultural differences of the source, making the act of translation visible and "sending the reader abroad" rather than bringing the author "back home".
-
-### **Risk Management in Translation**
-
-Anthony Pym shifted the ethical focus from textual strategies to the act of mediation itself. He argued that the fundamental goal of the translator is to foster long-term cooperation between cultures. Under Pym’s model, meaning transfer is a local decision-making process where the primary risk is the loss of credibility and trust.
-
-In this framework, "uncertainty risk" occurs when a translator (human or machine) fails to handle a source-text item adequately. High-stakes transfers—such as medical dosages or legal terms of art—require a risk-averse strategy where precision overrides fluency. Low-stakes transfers, such as a casual blog post or a travel brochure, allow for a "risk-taking" approach that prioritizes engagement and creative transformation.
-
-### **Untranslatability and the Residue Ledger**
-
-This canon treats untranslatability not as a failure but as a normal feature of semiotic logistics. Some meanings are so deeply embedded in history, law, religion, or lived practice that they have no exact equivalent in the target code. When meaning cannot move cleanly, the system must name the "residue"—the part of the meaning that did not survive the crossing. This is handled through strategies like "compensation" (introducing the meaning at a different point), "annotation" (adding an explanatory gloss), or "term preservation" (keeping the original word and explaining it). The failure to mark this loss is what allows for "equivalence hallucinations," where a system pretends a transfer is complete when it has actually flattened the underlying complexity.
-
-## **Specialized Domain Transfer: The Mechanics of Expertise**
-
-Domain transfer refers to the movement of meaning across boundaries of professional expertise, institutional authority, and jargon. This is often an intralingual task: translating between the language of the engineer and the executive, or the doctor and the patient.
-
-### **Terminology Science and Management**
-
-The foundation of specialized transfer is Terminology Science—the study of lexical units with specialized meanings (terms) that designate concepts within a specific subject area. Effective domain transfer requires a move away from simple dictionaries to managed "termbases." A termbase is concept-oriented; it ensures that each unique concept has a preferred term and that "forbidden terms" are identified to prevent confusion.
-
-| Terminology Concept | Description | Domain Impact |
-| :---- | :---- | :---- |
-| **Defined Terms** | Terms with fixed contractual meaning | Overrides natural language variation; essential for legal enforceability |
-| **Terms of Art** | Words with strictly defined legal/technical meanings | Precision vocabularies that carry institutional weight |
-| **Jargon** | Specialized language of a trade/profession | Efficient for expert-to-expert; "gibberish" to outsiders |
-| **International Nonproprietary Names (INN)** | Unique names for pharmaceutical substances | Standardized globally; typically not translated to ensure safety |
-
-### **Legal and Medical Nuance**
-
-In legal and medical contexts, a minor terminological shift is not a stylistic error but a business or safety failure. In 2006, a translation error in Germany mislabeled a knee prosthesis as "non-cemented" rather than "non-modular cemented," leading to 47 failed surgeries. Similarly, in legal contracts, inconsistent rendering of "Effective Date" or "Confidential Information" can create unintended obligations and cross-border enforceability disputes.
-
-Legal transfer requires "functional equivalence," where the document must produce the identical legal rights and effects in the target jurisdiction as it did in the source. This is complicated by the systemic differences between Common Law (precedent-based) and Civil Law (code-based) systems. A term like "consideration" has no direct equivalent in Civil Law; a literal translation might be grammatically correct but legally meaningless. The translator must instead select a jurisdiction-specific functional equivalent or provide an explanation.
-
-Medical transfer is governed by strict, regulated systems like MedDRA for pharmacovigilance and ICD-11 for clinical diagnosis. The "meaning" being transferred here is often the patient's life; therefore, the "Four Eyes Principle" (bilingual review) and "Back-translation" (re-translating into the source to detect meaning shifts) are mandatory quality layers.
-
-### **Internal Translation: From Expert to Stakeholder**
-
-Meaning also changes when it crosses incentives and genres. An academic paper focuses on methodology and uncertainty; a board memo focuses on decision-making and action. Translating from the former to the latter requires "perfect miniaturization"—distilling the principal points (typically 10% of the original length) while maintaining the warrant and evidentiary status without losing the "wart" (risks and contradictions).
-
-| Domain Boundary | Source Logic | Target Logic | Transfer Goal |
-| :---- | :---- | :---- | :---- |
-| **Doctor to Patient** | Clinical Precision | Health Literacy | Patient Actionability/Safety |
-| **Lawyer to Manager** | Legal Force | Regulatory Risk | Compliance/Operational Flow |
-| **Engineer to Exec** | Technical Fact | Resource/Budget | Strategic Decision Support |
-| **User to Designer** | Affective Complaint | Functional Requirement | Innovation and Feature Prioritization |
-
-## **Interoperability and Metadata Crosswalks**
-
-In the context of machine-readable meaning, transfer is governed by semantic interoperability—the ability of computer systems to automatically interpret data meaningfully and accurately. This goes beyond mere data compatibility or syntactic interoperability (the ability to "open the pipes" and exchange files). Semantic interoperability requires that "what is sent is what is understood".
-
-### **Ontologies and Shared Vocabularies**
-
-Consensus on meaning is achieved through ontologies—formal specifications of a conceptualization. Ontologies provide a stable set of concepts and relationships that act as a "foundation" or "upper ontology." Domain-specific ontologies are then constructed as logical combinations of these primitives. For example, in healthcare, SNOMED CT provides a standardized vocabulary that ensures clinical concepts like "hypertension" map to the same unique identifier across different electronic health record (EHR) systems, even if those systems use different technical implementations.
-
-### **Metadata Crosswalks and Schema Mapping**
-
-When disparate systems use different metadata schemas (e.g., Dublin Core vs. MARC), they utilize "crosswalks" to translate between them. A crosswalk is not a simple correspondence table but a statement about semantics, asserting that concepts are preserved when fields are substituted. Modern frameworks emphasize that crosswalks must themselves be FAIR digital objects: findable, accessible, interoperable, and reusable.
-
-| Interoperability Concept | Function | SSI Requirement |
-| :---- | :---- | :---- |
-| **Foundational** | Data flow/connectivity | Use stable APIs (e.g., FHIR) |
-| **Structural** | Consistent data packaging | Use standard delimiters (e.g., XML/JSON) |
-| **Semantic** | Shared understanding of data | Map concepts to ontologies/termbases |
-| **Organizational** | Policy/Trust alignment | Define governance and data rights |
-
-## **Localization and Cross-Cultural Variance**
-
-Meaning adaptation under cultural constraint is the process of localization. It recognizes that pragmatic force, symbolic intensity, and multimodal sign systems do not travel cleanly across borders.
-
-### **Wierzbicka and Natural Semantic Metalanguage (NSM)**
-
-Anna Wierzbicka developed the Natural Semantic Metalanguage (NSM) to avoid "conceptual artefacts" of Anglo-centric linguistics. The NSM identifies ~65 "semantic primes"—universal concepts like I, YOU, THINK, KNOW, WANT, GOOD, BAD, DO, HAPPEN—that are found in every language. By articulating "cultural scripts" using these primes, we can describe culture-specific norms from an "emic" (insider) perspective without using biased descriptors. For instance, the script for "naked" imperatives in Polish can be explained to an Anglo audience as "I want you to do this; I say it because I know you want to do it," whereas in Anglo culture, the script would involve "Maybe you will do this if I ask you nicely; I don't want to tell you what to do".
-
-### **Pragmatic Force and Interactional Norms**
-
-Cultural variance manifests most dangerously in "pragmatic failure." A message can be grammatically perfect but interactionally disastrous. High-context cultures rely on indirectness, non-verbal cues, and social hierarchy; low-context cultures prioritize clarity, directness, and egalitarianism. A failure to adapt a request from a direct low-context style (e.g., "Pass the salt") to a high-context honorific style (e.g., Japanese keigo) can be perceived as an aggressive assertion of power rather than a simple functional request.
-
-### **Brand Transcreation and Localization Failure Modes**
-
-Transcreation is the adaptation of a brand's emotional hook rather than its literal words. Successful transcreation locks the narrative frame but allows local teams to rewrite the punchline. Snickers' "You're not you when you're hungry" campaign and Mastercard’s "Priceless" formula succeeded because they tapped into universal truths but delivered them via street-ready local idioms.
-
-Localization failures, by contrast, serve as warnings of semiotic misaligned logistics. Mercedes-Benz initially launched in China as "Bensi," which phonetically means "rush to die"; they pivoted to "Benchi," meaning "run as fast as flying". Red Bull successfully adapted to China by removing carbonation and changing the can colors to red and gold (symbolizing luck and wealth), illustrating that localization must often be "intersemiotic" and "intercultural".
-
-## **Transfer Failures and Pathologies in the Age of AI**
-
-The movement of meaning is increasingly automated, placing implementation pressure on Large Language Models (LLMs) and Machine Translation (MT). These systems introduce specific "pathological" failure modes that semantic intelligence must identify and repair.
-
-### **LLM Translation Failure Modes**
-
-LLMs exhibit qualitatively different failures compared to traditional NMT. The taxonomy developed for this canon identifies two primary classes: Instruction Detachment (failing to follow the task brief) and Source Detachment (hallucinating content unrelated to the source).
-
-1. **Polysemy Collapse:** Systems often collapse multiple related senses into the most statistically frequent token. This is the "little goblin with the knife," where a word like "chicken" is translated as "live animal" in a menu context or "cooked meat" in a farm report.  
-2. **Culture Laundering:** This occurs when a model erases culture-specific items (CSIs) and replaces them with dominant (usually Western) cultural norms to ensure fluency. For example, translating "ramadan" as "holidays" or "sabr" (patience/fortitude) as "waiting."  
-3. **Output Language Drift:** In multilingual retrieval-augmented generation (RAG), English often acts as a "semantic attractor." Models may correctly understand a non-English query and retrieve relevant non-English documents, but then "drift" and generate the final answer in English.  
-4. **Low-Resource Disparity:** There is a significant "ceiling effect" for low-resource languages. Hallucination rates increase and semantic similarity scores decrease as the digital footprint of the language shrinks.
-
-### **Retrieval-Augmented Transfer Failures**
-
-In RAG systems, meaning transfer is a retrieval problem before it is a generation problem. Common retrieval failure modes include:
-
-* **Contextual Ambiguity:** Dense embeddings of technical terms may retrieve "application context" (how a tool is used) rather than "definitional context" (what the tool is), leading to correct but irrelevant answers.  
-* **Error Propagation:** If the initial retrieval pass (e.g., retrieving German documents for a French query) contains errors, no amount of strong LLM reranking can recover the lost meaning.  
-* **Scaffolding Hallucination:** In code transfer, models may invent "phantom symbols"—imaginary library imports or constants that exist in the source language's ecosystem but not in the target one.
-
-## **Operational RAG-Ready Artifacts**
-
-To operationalize Report L, the following artifacts are defined as diagnostic and generative templates for semantic intelligence systems.
-
-### **1. Translation Equivalence Record**
-
-Identifies the mapping strategy and names the untranslatable residue.
-
-* **Source Term:** "Consideration" (Legal/Common Law)  
-* **Active Sense:** Inducement for a contract  
-* **Target Code:** French (Civil Law)  
-* **Equivalence Strategy:** Functional Equivalence  
-* **Target Expression:** "Cause" / "Contrepartie"  
-* **Untranslatable Residue:** "Consideration" entails a specific historical doctrine of exchange that is not present in the French legal system.  
-* **Risk:** Literal translation as "considération" (respect/regard) would invalidate the contract.
-
-### **2. Domain Transfer Record**
-
-Converts expertise-compressed meaning for different stakeholders.
-
-* **Source Expression:** "The patient presents with acute myocardial infarction; troponin I levels are elevated." (Cardiologist)  
-* **Active Sense:** Critical heart damage occurring now  
-* **Target Audience:** Patient/Family  
-* **Strategy:** Expert-to-Lay Simplification (Intralingual)  
-* **Target Expression:** "You are having a heart attack. Your blood test shows a chemical that the heart releases when it is injured. We need to act quickly to open your arteries."  
-* **Warrant Check:** Preserve the sense of "acute" (emergency) without the jargon "troponin".
-
-### **3. Stakeholder Vocabulary Crosswalk**
-
-Prevents category collision by mapping overlapping institutional terms.
-
-| Stakeholder | Term | Category Definition | SSI Governance Term |
-| :---- | :---- | :---- | :---- |
-| **Legal** | **Client** | Party with contractual rights | Account_Holder |
-| **Product** | **User** | Interaction actor in software | System_Actor |
-| **Support** | **Member** | Individual with active subscription | Service_Beneficiary |
-| **Medical** | **Patient** | Recipient of clinical care | Care_Recipient |
-
-### **4. Localization Risk Record**
-
-Flags signs that do not travel safely across semiotic borders.
-
-* **Sign Type:** Interface Icon  
-* **Source Element:** "Thumbs Up" icon (Confirm/Like)  
-* **Target Locale:** Iran / Parts of the Middle East  
-* **Risk:** Perceived as a vulgar, obscene gesture (Report J/Report I inheritance).  
-* **Repair Move:** Replace with a generic "Checkmark" or "Text Label".
-
-### **5. Untranslatable Residue Ledger**
-
-Documents the "unmarked loss" for high-stakes contexts.
-
-* **Source Term:** "Gemütlichkeit" (German)  
-* **Active Sense:** A state of coziness, belonging, and social acceptance  
-* **Target Term:** "Coziness" (English)  
-* **Residue:** "Coziness" captures physical comfort but loses the German sense of social solidarity and spiritual peace.  
-* **Status:** Explanatory gloss required for cultural or literary transfer.
-
-### **6. False-Friend Alert**
-
-Flags structural similarities that hide semantic divergence.
-
-* **Source (EN):** "Actually"  
-* **Target (FR):** "Actuellement"  
-* **Alert:** "Actually" means in fact; "Actuellement" means at the moment.  
-* **Risk:** Temporal mismatch in event reporting.
-
-### **7. Cultural Pragmatics Profile**
-
-Profiles interactional force for AI dialogue generation.
-
-* **Locale:** Japan  
-* **Politeness Force:** High (Distance/Hierarchy)  
-* **Constraint:** Use honorific verbs (sonkeigo) and humble forms (kenjougo).  
-* **Taboo:** Direct disagreement in group settings (wa).  
-* **Repair:** Phrase disagreement as a "maybe" or "difficult" question.
-
-### **8. Symbolic Transfer Check**
-
-Analyzes color and icon symbolism from Reports I and J.
-
-* **Sign:** Color Red  
-* **Source Logic (US):** Stop / Danger / Debt  
-* **Target Logic (CN):** Luck / Prosperity / Celebration  
-* **Constraint:** Do not use red for "negative" financial alerts in Chinese markets without context.
-
-### **9. Interoperability Mapping Record**
-
-Aligns disparate data schemas while preserving semantic relationships.
-
-* **Source Schema:** Field "Patient_Name"  
-* **Target Schema:** Field "Legal_Name"  
-* **Relationship Predicate:** skos:exactMatch  
-* **Source Schema:** Field "Status"  
-* **Target Schema:** Field "Clinical_State"  
-* **Relationship Predicate:** skos:closeMatch (Warning: partial mapping).
-
-### **10. Cross-Lingual Retrieval Check**
-
-Diagnostic for RAG pipelines.
-
-* **Query:** "Smerodajná odchýlka" (Slovak)  
-* **Active Sense:** Standard Deviation (Statistics)  
-* **Result (Naive):** Retrieves documents about "treatment" (medical).  
-* **Repair Move:** Consult mandatory statistical glossary before embedding; boost "definitional" chunks.
-
-### **11. Transfer Failure/Repair Table**
-
-Summary of common logistical errors and their SSI interventions.
-
-| Failure Mode | Description | SSI Repair Move |
-| :---- | :---- | :---- |
-| **Polysemy Collapse** | Choosing the wrong sense in transfer | Identify active sense via clinical/legal context |
-| **Culture Laundering** | Smoothing away local cultural identity | Use foreignizing strategy; add explanatory gloss |
-| **Jargon Flattening** | Losing precision during simplification | Use expert-to-lay record; preserve core risk |
-| **Modality Strengthening** | Turning "may" into "will" in transit | Warrant check (Report E); restore modal force |
-| **Schema Isomorphism** | Assuming two fields mean the same thing | Use SSSOM predicates (exact vs. close match) |
-
-## **Synthesis: Before and After Behavior**
-
-To demonstrate the operational value of Report L, we examine three cases of naive versus transfer-aware interpretation.
-
-### **Case 1: Legal Term of Art**
-
-**Source:** A contract clause states: "The agreement is subject to the doctrine of consideration."
-
-**Naive Interpretation:** (Translated literally into French) "L'accord est sujet à la doctrine de la considération."
-
-**Effect:** A French lawyer reads this as an obligation to treat the contract with "thoughtfulness" or "respect," rendering the core validity clause legally void.
-
-**Transfer-Aware (SSI):** The system identifies "consideration" as a Common Law term of art. It applies the "Translation Equivalence Record" and uses "Cause" or a descriptive phrase explaining the requirement of a bargained-for exchange. It adds a residue note flagging the jurisdictional difference.
-
-### **Case 2: Medical Health Literacy**
-
-**Source:** "Clinical findings suggest a metastatic progression of the primary carcinoma."
-
-**Naive Interpretation:** (Translated literally) "Findings show the cancer is spreading."
-
-**Effect:** The patient understands the fact but feels paralyzed by the clinical coldness, missing the interactional force of "what to do next."
-
-**Transfer-Aware (SSI):** The system uses the "Domain Transfer Record." It simplifies the jargon but preserves the modality and urgency: "The tests show that your cancer has moved to other parts of your body. This is a serious change, and we need to start the next stage of treatment today."
-
-### **Case 3: Cross-Cultural Brand Slogan**
-
-**Source:** KFC's slogan "Finger Lickin' Good."
-
-**Naive Interpretation:** (Translated into Mandarin) "Eat your fingers off!".
-
-**Effect:** The brand is perceived as threatening or cannibalistic rather than delicious.
-
-**Transfer-Aware (SSI):** The system identifies the "Symbolic Transfer Check." It recognizes the "lick" signifier is idiomatic and metaphorical (Report G). It triggers a transcreation workflow, adapting the spirit to "So good you'll want to finish every drop," using street-ready Chinese idioms for "deliciousness."
-
-## **Conflict Mapping: Unresolved Disagreements**
-
-Meaning transfer is a field of constant struggle between competing aims. SSI navigates these by mapping the trade-offs:
-
-1. **Fidelity vs. Fluency:** Nida and the functionalists prioritize fluency (reader comfort); Venuti and the culturalists prioritize fidelity (source saliency). SSI resolves this by determining the Skopos: if the transfer is for immediate user action (e.g., UI), prioritize fluency. If it is for cultural or scholarly reflection, prioritize foreignization and mark the residue.  
-2. **Equivalence vs. Non-Equivalence:** Jakobson argues full equivalence is impossible; Vermeer argues it is irrelevant if the purpose is met. SSI adopts the Skopos rule as the primary constraint but requires the "Untranslatable Residue Ledger" to ensure the system does not hallucinate equivalence where loss has occurred.  
-3. **Human Expertise vs. AI Scalability:** AI researchers emphasize the speed and fluency of LLMs; specialist translators emphasize the safety risks of hallucination. SSI sets a "confidence threshold" where high-stakes domains (medical/legal) trigger the "Four Eyes Principle" (mandatory human review), while low-stakes domains allow for automated, light post-editing.
-
-## **What Report L Gives the Canon**
-
-Report L provides the SSI canon with its **meaning-transfer layer**: the ability to move concepts, claims, categories, symbols, intentions, and stakeholder vocabularies across boundaries without pretending the crossing is automatic. It adds the "logistics of meaning" to the canon's internal structural intelligence.
-
-By the end of this layer, the SSI canon can distinguish:
-
-* "There is no exact equivalent; here is the nearest functional translation and the residue."  
-* "This is a legal term of art, not ordinary language."  
-* "This jargon compresses expert meaning; explain it without flattening it."  
-* "This metaphor does not transfer cleanly across cultures."  
-* "This localization should adapt the example, not merely the words."  
-* "This internal label is not safe user-facing language."  
-* "These two systems use the same term for different categories."  
-* "The user's term maps to three stakeholder vocabularies; clarify which one governs."
-
-This logistical discipline ensures that semantic intelligence remains interoperable and reliable in a globalized, multi-domain world. Report L serves as the precursor to Report M, which will analyze semantic pathologies—the intentional manipulation, framing traps, and mistranslation exploits that occur when meaning is weaponized at the border.
-
-#### **Works cited**
-
-1. SPECIALIZED TRANSLATION WITHIN SKOPOS THEORY - sc@upt.ro, accessed May 14, 2026, [https://www.sc.upt.ro/attachments/article/944/03_04_LAMBRACHE%20RADU.pdf](https://www.sc.upt.ro/attachments/article/944/03_04_LAMBRACHE%20RADU.pdf)  
-2. TRANSLATION THEORY AND PRACTICE: WITH THE EXAMPLE OF IDIOMS - Western European Studies, accessed May 14, 2026, [https://westerneuropeanstudies.com/index.php/2/article/download/460/287/816](https://westerneuropeanstudies.com/index.php/2/article/download/460/287/816)  
-3. Critical Trajectories in Translation Studies | by Riaz Laghari | Medium, accessed May 14, 2026, [https://medium.com/@riazleghari/critical-trajectories-in-translation-studies-37d5c219ea00](https://medium.com/@riazleghari/critical-trajectories-in-translation-studies-37d5c219ea00)  
-4. Translation studies - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/Translation_studies](https://en.wikipedia.org/wiki/Translation_studies)  
-5. Exploring Translation Theories, accessed May 14, 2026, [https://parhamti.com/wp-content/uploads/2023/08/Exploring-Translation-Theories-2nd-ed.pdf](https://parhamti.com/wp-content/uploads/2023/08/Exploring-Translation-Theories-2nd-ed.pdf)
+Report L closes **Volume III (Constraint, Instability, and Translation Layers)** by governing **meaning in transit**. Whether moving across natural languages (interlingual), across expert-to-lay or stakeholder registers (intralingual), across symbolic media (intersemiotic), or across data schemas (semantic interoperability), transfer is almost never lossless. Report L establishes the discipline of **purpose-governed equivalence (Skopos)**, **risk-proportional translation**, **explicit untranslatable residue tracking**, **terminology and schema governance**, and **cross-cultural pragmatic adaptation**—preventing assistants from hallucinating seamless equivalence where legal force, medical hedging, or cultural norms silently fracture at the border.
 
 ---
 
+## 2. Inherited Foundations from Reports A–K
+
+- **From Reports A–B:** Translation moves a sign-relation from one community's code and Encyclopedia into another; no single target sign reproduces every contour of the source territory.
+- **From Report C:** Morphosyntax, case, modality, negation, and grammatical evidentiality must survive transit without polarity reversal or **modal strengthening** (never turn *"suggests"* into *"proves"* while simplifying!).
+- **From Reports D–E:** Institutional terms of art belong to dated, jurisdiction-specific governance planes; functional transfer must preserve evidentiary warrant and dating accuracy.
+- **From Reports F–J:** Politeness scripts, honorifics, conceptual metaphors, cultural myths, color/icon symbolics, and UI layouts do not travel intact across cultural borders.
+- **From Report K:** Polysemy, false friends, and semantic drift multiply at borders—an active sense in Source Language A frequently maps to three distinct lexemes in Target Language B.
+
+---
+
+## 3. Governing Question and Foundational Thesis
+
+**Thesis:** Meaning transfer is a constrained semiotic logistics problem, never mechanical word-swapping. Semantic intelligence achieves interoperability when it preserves what must remain invariant (safety, legal force, polarity, modality, core evidence), adapts what must change (register, idiom, cultural pragmatics, interface conventions), refuses to pretend a lossy transfer was lossless, and explicitly names the **untranslatable residue**.
+
+**Governing Question:** *What meaning is crossing which border (linguistic, institutional, cultural, or technical), for whom and for what purpose (Skopos), which equivalence strategy governs the crossing, and what legal, clinical, cultural, or epistemic residue remains after transfer?*
+
+---
+
+## 4. Paradigms of Equivalence and the Functionalist Turn
+
+### Jakobson's Three Modes of Translation
+Roman Jakobson (1959) placed translation at the center of all semiotics by distinguishing three crossings:
+1. **Intralingual Translation ("Rewording"):** Moving across registers or expertise levels within one language (e.g., cardiologist note → plain patient guidance; engineering RFC → board memo).
+2. **Interlingual Translation ("Translation Proper"):** Moving across distinct natural languages.
+3. **Intersemiotic Translation ("Transmutation"):** Moving across sign systems (e.g., prose specification → visual state diagram or formal JSON schema).
+
+Jakobson noted that code units rarely exhibit full one-to-one equivalence across languages—yet messages remain transposable through structural adaptation, except where form and sound themselves bear the meaning (poetry, puns, chants).
+
+### Nida, Newmark, and Skopos Theory
+- **Eugene Nida:** Contrasted **Formal Equivalence** (hugging source form and structure so readers inspect the source world) with **Dynamic / Functional Equivalence** (achieving equivalent communicative impact and naturalness for target receptors—requiring *biculturalism*, not just bilingualism).
+- **Peter Newmark:** Refined the spectrum into **Semantic Translation** (author- and nuance-centered) vs. **Communicative Translation** (reader- and effect-centered).
+- **Skopos Theory (Katharina Reiss & Hans J. Vermeer):** Reframed translation as **purposeful action** governed by its commission (**Skopos**). Hierarchy of rules: (1) **Skopos Rule** (fulfill the target brief), (2) **Coherence Rule** (make coherent sense to the target audience), and (3) **Fidelity Rule** (maintain accountable alignment with the source). One patent may require strict formal/legal equivalence for litigation filing and heavy functional adaptation for an investor summary.
+
+| Strategy | Primary Anchor | Governing Logic | Best Operational Fit |
+|---|---|---|---|
+| **Formal Equivalence** | Source form & structure | Structural fidelity to source syntax/lexis | Legal discovery, philology, literal clause inspection |
+| **Dynamic / Functional** | Target receptor effect | Natural impact matched to target culture/register | UX copy, customer support, public health outreach |
+| **Semantic Translation** | Authorial nuance | Preserve fine-grained conceptual distinctions | Technical specs, philosophical/scholarly prose |
+| **Communicative / Skopos** | Commissioned task goal | Optimize target fitness under explicit brief constraints | Executive briefings, localized workflows, transcreation |
+
+---
+
+## 5. Ethics of Transfer, Risk Management, and Untranslatable Residue
+
+- **Domestication vs. Foreignization (Lawrence Venuti):** **Domestication** erases foreign cultural markers into fluent target norms (often smoothing over local reality); **foreignization** intentionally retains source-culture distinctiveness via preserved terms or glosses so the reader knows they are meeting another world.
+- **Risk-Based Translation (Anthony Pym):** Allocate effort and conservatism proportionally to failure cost. **High-stakes transfers** (dosages, surgical device specs, binding contracts, safety warnings) require risk-averse precision, back-translation, and bilingual expert verification (**Four Eyes Principle**); **low-stakes transfers** (marketing copy, informal posts) permit creative risk-taking.
+- **The Residue Discipline:** Untranslatability is a normal feature of cultural, legal, and historical specificity—not a flaw to hide. Whenever a concept lacks an exact target equivalent, mark the **residue** (what did not survive transit) using **term preservation + gloss**, **functional equivalent + caveat**, or **compensation**. Hiding residue creates **equivalence hallucination**.
+
+---
+
+## 6. Specialized Domain Transfer: Law, Medicine, and Stakeholder Registers
+
+### Terminology Management (ISO 704)
+Serious domain transfer replaces ad hoc wordlists with concept-oriented **termbases**: every distinct concept maps to an approved **preferred term**, tracks **forbidden/deprecated terms**, and flags **defined contractual terms** (capitalized definitions overriding ordinary English) and **International Nonproprietary Names (INNs)** for pharmaceuticals (kept standardized across borders for patient safety).
+
+### High-Stakes Legal and Medical Transfer
+- **Medical Safety:** Mistranslation kills. In a well-documented 2006–2007 clinical incident in Berlin (St. Hedwig Hospital), an English-to-German manual misrendered *"non-modular cemented"* knee prostheses as *"non-cemented"* (*nicht zementiert*), contributing to 47 failed surgical implantations. Regulated clinical vocabularies (**MedDRA**, **ICD-11**, **SNOMED CT**) exist precisely to prevent ad hoc wording drift.
+- **Legal System Asymmetry & Dating Discipline:** Common Law and Civil Law organize concepts through incompatible doctrines. A classic pitfall is English Common Law **`consideration`** (bargained-for exchange required for contract formation) rendered into French Civil Law:
+  - Translating it literally as French *considération* ("regard/respect") produces legal nonsense.
+  - Worse, **older bilingual dictionaries and outdated guides still recommend French *cause***—even though **France abolished the doctrine of *cause* in its 2016 Civil Code reform** (Ordonnance n° 2016-131, effective October 1, 2016), replacing its functions with *contenu licite et certain* and *contrepartie convenue* (agreed counterpart). Treating repealed *cause* as current French contract law is a textbook **10-year stale legal transfer error**.
+
+### Intralingual Expert-to-Stakeholder Transfer
+Moving across internal organizational incentives changes required framing without licensing distortion of modality or risk:
+
+| Crossing | Source Logic | Target Need | Non-Negotiable Invariant |
+|---|---|---|---|
+| **Clinician → Patient** | Diagnostic precision & hedging | Comprehension & safe next action | Preserve epistemic modality (*suggest* ≠ *prove*) and urgency without inventing orders. |
+| **Counsel → Operator** | Statutory & liability rules | Operational compliance rules | Preserve mandatory vs. permissive modality (*must* vs. *may*) and exceptions. |
+| **Engineer → Executive** | Root-cause mechanics & trade-offs | Capital, schedule & risk decision | Preserve core bottlenecks, uncertainty bounds, and reversible vs. irreversible risks. |
+| **Researcher → Public** | Conditional scoped findings | Accessible takeaway | Preserve population scope, sample limits, and correlation vs. causation. |
+
+---
+
+## 7. Semantic Interoperability and Schema Crosswalks
+
+Machine-to-machine transfer spans four cumulative layers: **Foundational** (transport/APIs like FHIR), **Structural** (syntax/formats like JSON/XML), **Semantic** (shared concept identity via ontologies like SNOMED CT or Dublin Core), and **Organizational** (policy, licensing, and trust alignment).
+
+When aligning schemas across systems, never pretend two fields are identical just because their labels look similar (`Status` ≠ `Clinical_State`). Express mapping precision explicitly using standard predicates from **SKOS (Simple Knowledge Organization System)** and **SSSOM (Simple Standard for Sharing Ontological Mappings)**:
+- `skos:exactMatch`: Interchangeable conceptual identity across schemas.
+- `skos:closeMatch`: High overlap, safe for discovery, unsafe for silent automated merge without checking edge cases.
+- `skos:broadMatch` / `skos:narrowMatch`: Asymmetric taxonomic containment (data loss occurs in one direction).
+
+---
+
+## 8. Localization, Cultural Scripts, and Transcreation
+
+### Wierzbicka's Natural Semantic Metalanguage (NSM)
+Linguist Anna Wierzbicka developed **NSM**—approximately 65 cross-linguistically universal **semantic primes** (`I, YOU, THINK, KNOW, WANT, GOOD, BAD, DO, HAPPEN, BECAUSE...`)—to articulate **cultural scripts** from an insider (*emic*) perspective without projecting Anglo-centric labels like *"rude"* or *"indirect"* onto other speech norms. For example, direct imperatives in Polish hospitality (*"Sit down! Eat!"*) follow a script of warm solicitude, whereas Anglo norms wrap identical offers in autonomy-protecting questions (*"Would you like to sit down?"*).
+
+### Cross-Cultural Pragmatics and Brand Transcreation
+- **High-Context vs. Low-Context & Honorifics:** Direct English imperatives translated word-for-word into Japanese without appropriate honorific/humble register (*sonkeigo* / *kenjougo*) can read as blunt or disrespectful even when grammatically spotless.
+- **Intersemiotic Localization & Transcreation:** Effective global adaptation adapts emotional hooks, idioms, color codes, and gestures rather than words alone—for instance, switching interface confirmation icons away from thumbs-up gestures where locally offensive, or recognizing that **red** signals danger/loss in U.S. financial tickers while signaling gains/prosperity in mainland Chinese markets. (Note: widely repeated marketing anecdotes about brand-name missteps—such as early Mandarin phonetic renderings of *Mercedes-Benz* or *KFC* slogans—illustrate genuine phonetic/idiomatic risk, though specific historical details are often simplified in business folklore and should be cited as illustrative cautionary patterns rather than audited primary history.)
+
+---
+
+## 9. Transfer Failure Modes in LLMs and Multilingual RAG
+
+1. **Polysemy Collapse:** Defaulting to the highest-frequency target word across domains (translating *"chicken"* as live poultry on a restaurant menu, or *"interest"* as curiosity in a bond prospectus).
+2. **Culture Laundering:** Over-domesticating culture-specific items (CSIs) into bland Western defaults (flattening *Ramadan* to *"holidays"* or Arabic *sabr*—steadfast endurance—to mere *"waiting"*).
+3. **Output Language Drift (English Attractor):** Understanding a non-English query, retrieving relevant non-English chunks, and silently switching into English during synthesis.
+4. **Low-Resource Quality Cliff:** Sharply elevated hallucination and omission rates in lower-resource languages whose digital footprints are sparse.
+5. **Cross-Lingual Retrieval Decoys & Technical Term Mismatches:** Multilingual dense embeddings mapping specialized non-English terminology (e.g., statistical or legal terms) to phonetically or topically adjacent medical/general chunks—requiring bilingual domain glossaries or lexical anchors.
+6. **Code / API Transfer Hallucinations:** Porting code between programming ecosystems and inventing *"phantom imports"* or non-existent stdlib methods carried over from the source language.
+
+---
+
+## 10. Operational RAG-Ready Artifacts
+
+### 1. Translation Equivalence Record (`L-TRN`)
+- **Source Term:** `Consideration` (English/US Common Law)
+- **Active Sense:** Bargained-for exchange supporting contract enforceability
+- **Target System:** French Civil Law (post-2016 Civil Code reform, Ordonnance n° 2016-131)
+- **Strategy:** Functional Equivalence + Explanatory Gloss
+- **Target Rendering:** *Contrepartie convenue* (or descriptive explanation of bargained-for exchange; **avoid** literal *considération* and **avoid** obsolete pre-2016 *cause*)
+- **Untranslatable Residue:** Common Law *consideration* carries specific historical rules (e.g., nominal consideration, pre-existing duty rule) with no 1:1 counterpart in modern French contract law.
+
+### 2. Untranslatable Residue Ledger (`L-RES`)
+- **Source Term:** German *Gemütlichkeit*
+- **Target Shorthand:** *Coziness*
+- **Named Residue:** Captures physical warmth/comfort, loses social warmth, unhurried belonging, and convivial atmosphere.
+- **Required Handling:** Attach brief contextual gloss whenever social/cultural nuance matters.
+
+### 3. Stakeholder Vocabulary Crosswalk
+
+| Stakeholder Domain | Local Term | Local Category Scope | Shared SSI Anchor Concept |
+|---|---|---|---|
+| **Legal** | `Client` | Party holding contractual rights/duties | `Contract_Principal` |
+| **Product / Eng** | `User` | Authenticated actor interacting with software | `System_Actor` |
+| **Support / Billing** | `Member` | Individual holding active subscription entitlement | `Service_Subscriber` |
+| **Clinical** | `Patient` | Recipient of healthcare evaluation or treatment | `Care_Recipient` |
+
+### 4. Localization & Interoperability Quick Checks
+- **False-Friend Alert:** English `actually` (*in fact*) ≠ French `actuellement` (*currently*); English `sensible` ≠ Spanish/French `sensible` (*sensitive*).
+- **Symbolic & UI Transfer Check:** Color `Red` = negative/loss in U.S. equities vs. positive/gain in mainland China equities; `Thumbs-Up` gesture carries regional offense risks → prefer neutral checkmark or localized label.
+- **Schema Crosswalk Check (SKOS/SSSOM):** `Patient_Name` ↔ `Legal_Name` (`skos:closeMatch` — warning: preferred/nickname vs. legal name mismatch!); `Status` ↔ `Clinical_State` (`skos:broadMatch` — partial overlap, requires explicit enum mapping).
+
+### 5. Transfer Failure & Repair Table
+
+| Failure Mode | Mechanism | SSI Repair Move |
+|---|---|---|
+| **Polysemy Collapse** | Frequency-biased sense choice in target language | Lock active domain sense (`K-SNS`) before translating. |
+| **Culture Laundering** | Over-domesticating culture-specific items | Preserve source term with concise gloss (foreignization). |
+| **Modality Strengthening in Simplification** | Turning hedged expert wording (*"suggests"*) into certainty (*"proves"*) | Audit modal verbs and attribution before and after simplification (Report C & E). |
+| **Stale Institutional Equivalence** | Using repealed or superseded foreign legal/clinical mappings | Verify current effective jurisdiction & statute date (Report A & D). |
+| **Schema Isomorphism Fallacy** | Merging fields with similar names as exact matches | Tag explicitly with SKOS/SSSOM predicates (`exactMatch` vs. `closeMatch`). |
+| **Output Language Drift** | Collapsing non-English workflow into English output | Enforce explicit target-language lock on final generation. |
+
+---
+
+## 11. Assistant Imitation Patterns
+
+### Case 1: Legal Term of Art Across Legal Families
+- **Source:** *"This agreement is supported by good and valuable consideration."*
+- **Naive French Translation:** *"Cet accord est soutenu par une bonne et précieuse considération."* (reads as "warm personal regard") — or translating blindly via pre-2016 *cause* without caveat.
+- **Transfer-Aware SSI:** Renders via *contrepartie convenue et réelle* (reflecting post-2016 French Civil Code terminology) and appends a residue note flagging that Common Law *consideration* has no exact Civil Law equivalent and requires local counsel review for binding cross-border execution.
+
+### Case 2: Clinical Expert-to-Patient Simplification (Preserving Modality!)
+- **Source:** *"Clinical findings suggest metastatic progression of the primary carcinoma."*
+- **Naive Flattening (Bad):** *"The tests prove your cancer has spread, and we need to start the next stage of treatment today."* (Violates Reports C & E: upgrades *"suggest"* to *"prove"* and hallucinates a same-day clinical directive!)
+- **Transfer-Aware SSI:** *"Your recent test findings suggest that the original cancer may have spread to other parts of the body. This is a serious finding that needs prompt confirmation and discussion with your oncology team about next steps and treatment options."* (Plain language, empathetic, preserves both hedging and urgency without fabricating medical orders.)
+
+### Case 3: Cross-Cultural Campaign Transcreation
+- **Source:** Idiomatic English food slogan relying on tactile play (*"Finger-lickin' good"*).
+- **Naive Literal Translation:** Word-for-word rendering into a target language where the literal verb reads as bizarre or unpleasant.
+- **Transfer-Aware SSI:** Triggers transcreation—locks the core emotional brief (*irresistibly delicious comfort food*) and drafts native target-language idioms reviewed by local speakers rather than translating the bodily metaphor literally.
+
+---
+
+## 12. Boundary Discipline: Closing Volume III
+
+Report L closes **Volume III (Constraint, Instability, and Translation Layers)**. Together, Reports K and L equip the canon to track unstable, drifting, contested senses and move them safely across linguistic, expert, cultural, and technical borders. **Volume IV (Reports M–N)** now turns to **forensic pathology diagnosis** (M) and the **unified runtime governance and infrastructure layer** (N).
+
+---
+
+## 13. Source Conflict and Debate Map
+
+- **Fluency / Domestication (Nida) vs. Fidelity / Foreignization (Venuti):** Domestication lowers reader effort; foreignization preserves cultural truth and makes transfer visible. **SSI Integration:** Let **Skopos** decide—domesticate UX workflows and everyday instructions; foreignize + gloss scholarly, legal, and culturally loaded artifacts.
+- **Automated LLM Scale vs. Human Specialist Verification:** LLMs deliver fast drafts across dozens of languages; high-stakes clinical/legal mistranslations carry severe real-world harm. **SSI Integration:** Gate by Pym's risk threshold—automate low-stakes discovery/drafts, enforce mandatory bilingual specialist review (**Four Eyes**) for clinical, legal, and safety-critical publication.
+
+---
+
+## 14. Doctrine Capsule
+
+1. Transfer across languages, expert domains, cultures, or data schemas is rarely lossless—never hide the loss.
+2. Let **Skopos** (purpose and audience) govern equivalence strategy, bounded strictly by source fidelity and safety.
+3. Allocate verification proportionally to risk (Pym): high-stakes legal/medical transfers demand precision and human bilingual review over smooth prose.
+4. Always name **untranslatable residue** explicitly via glosses, caveats, or preserved terms.
+5. Simplifying expert language must **never** strengthen epistemic modality (*suggest* ≠ *show/prove*) or invent unstated directives.
+6. Verify foreign institutional equivalents against current law (e.g., France's 2016 abolition of *cause*), never outdated dictionaries.
+7. Never silently merge schemas with matching labels—classify crosswalk precision explicitly via SKOS/SSSOM predicates.
+8. Adapt pragmatics, honorifics, color codes, and interface symbols to local cultural scripts—not just words.
+
+---
+
+## 15. What Report L Gives the Canon
+
+Report L gives the SSI canon its **meaning-transfer and interoperability layer**, closing Volume III with the logistical discipline needed to carry structured, grounded, context-sensitive meanings across borders without equivalence hallucinations, culture laundering, modal drift, or schema collisions.
+
+---
+
+## Primary Anchor Bibliography
+
+- Jakobson, R. (1959). "On Linguistic Aspects of Translation." In R. A. Brower (Ed.), *On Translation* (pp. 232–239). Harvard University Press.
+- Nida, E. A. (1964). *Toward a Science of Translating*; and Nida, E. A., & Taber, C. R. (1969). *The Theory and Practice of Translation*. Brill.
+- Newmark, P. (1988). *A Textbook of Translation*. Prentice Hall.
+- Reiss, K., & Vermeer, H. J. (2013 [1984]). *Towards a General Theory of Translational Action: Skopos Theory Explained* (trans. C. Nord). Routledge.
+- Venuti, L. (1995 / 2018). *The Translator's Invisibility: A History of Translation*. Routledge.
+- Pym, A. (2015). "Translating as Risk Management." *Journal of Pragmatics*, 85, 67–80; and (2023). *Exploring Translation Theories* (3rd ed.). Routledge.
+- Wierzbicka, A. (1996). *Semantics: Primes and Universals*; and (2006). *English: Meaning and Culture*. Oxford University Press.
+- ISO 704 (2022). *Terminology Work — Principles and Methods*. International Organization for Standardization.
+- W3C (2009). *SKOS Simple Knowledge Organization System Reference*; and Matentzoglu, N., et al. (2022). "A Simple Standard for Sharing Ontological Mappings (SSSOM)." *Database*, baac035.
+- République Française (2016). *Ordonnance n° 2016-131 du 10 février 2016 portant réforme du droit des contrats* (reform abolishing *cause* in the French Civil Code).
+- Fakler, J. K. M., Robinson, Y., Heyde, C. E., & John, T. (2007). "Errors in handling and manufacturing of orthopaedic implants: the tip of the iceberg of an unrecognized system problem?" *Patient Safety in Surgery*, 1, 5 (primary clinical report documenting the 47-patient Berlin knee-prosthesis mistranslation incident).
+
+---
+
+> **Volume 4. M-N — Failure Diagnosis, Manipulation, and Implementation**
+
 # M. Semantic Pathologies, Manipulation & Interpretive Failure
 
-The diagnostic integrity of the Semantic-Semiotic Intelligence (SSI) canon relies upon a rigorous forensic methodology to identify where, how, and why meaning collapses. While the previous volumes of this canon established the architecture of representation, sign-relations, and discursive structures, Volume IV shifts the focus toward the "pathology lab." Semantic pathology is defined as a systematic distortion in the relation between map and territory, sign and signified, or claim and warrant. These distortions are not merely errors; they are structural malfunctions that may arise accidentally from environmental noise and cognitive limitations or strategically from the intentional exploitation of interpretive vulnerabilities. The governing thesis of this report posits that semantic intelligence becomes diagnostically robust only when it can locate the failing layer of meaning — whether at the level of representation, category, warrant, or symbol — and distinguish the mechanism of failure from the motive of the agent, thereby repairing meaning without collapsing into the twin traps of cynicism or credulity.
+## 1. Abstract
 
-## **The Taxonomy of Semantic Malfunction: A Layered Diagnostic Approach**
+Report M opens **Volume IV (Failure Diagnosis, Manipulation, and Implementation)** as the canon's **forensic pathology lab**. While Volumes I–III built the machinery of representation, signs, syntax, categories, warrant, pragmatics, metaphor, discourse, symbolic culture, multimodality, instability, and translation, Report M maps how meaning systematically **breaks, deceives, overreaches, or detaches from warrant** across every layer of the stack. Its core diagnostic discipline is two-fold: **pinpoint the exact failing SSI layer**, and **separate observable mechanism from inferred motive**—repairing broken meaning without collapsing into either naive credulity or paranoid suspicion theater.
 
-A diagnostic system for semantic failure must move beyond the categorization of logical fallacies or "media literacy" tropes. It requires a forensic examination of the entire SSI stack to determine which layer of meaning construction has been compromised. A single artifact, such as a misleading social media post or a hallucinated model output, may display symptoms across multiple layers, but the primary repair move depends on identifying the root failure. The diagnostic arc proceeds from the artifact to the intended meaning, the involved SSI layer, the suspected malfunction, the underlying mechanism, and finally the prescriptive repair.
+---
 
-### **Representation and Abstraction Pathologies (Reports A & D)**
+## 2. Inherited Foundations from Volumes I–III (Reports A–L)
 
-At the foundational level, semantic failure often occurs during the process of mapping the territory. Report A established the necessity of map/territory discipline and the avoidance of reification. A primary pathology in this domain is "reification pressure," where a system or actor treats a conceptual abstraction as a concrete, volitional agent.1
+Report M is a cross-layer forensic overlay built directly on Reports A–L:
+- **Representation & Category Pathology (A, D):** Reification, map/territory collapse, abstraction collapse, governance-plane collision.
+- **Sign, Logic & Warrant Pathology (B, C, E):** False indices, negation/modal corruption, citation theater, source laundering, attribution stripping.
+- **Pragmatic & Cognitive Pathology (F, G):** Presupposition traps, deictic collapse, broken metaphorical entailment, agency-hiding metaphor laundering.
+- **Social, Symbolic & Multimodal Pathology (H, I, J):** Ideological naturalization, legitimacy laundering, bleached ritual misfires, truncated visual warrants, dark patterns.
+- **Instability & Transfer Pathology (K, L):** Equivocation, glosslighting, euphemism laundering, jargon flattening, stale/lossy cross-border transfer.
 
-| Malfunction | Mechanism | SSI Layer | Repair Move |
-| :---- | :---- | :---- | :---- |
-| **Reification** | Attributing agency to distributed processes (e.g., "the market punished," "the algorithm decided"). | Representation (A) | Restore the "hidden actor"; decompose the abstraction into specific human/technical choices. |
-| **Map/Territory Collapse** | Treating a model's representation as the actual state of the world (e.g., benchmark as capability). | Representation (A) | Index the representation to its source, time, and constraints; re-establish the "gap." |
-| **Category Error** | Treating properties of one ontological class as another (e.g., model output as empirical observation). | Category (D) | Reclassify the entity based on its generative mechanism; enforce boundary constraints. |
-| **Abstraction Collapse** | Smashing levels of abstraction together (e.g., treating one anecdote as a population trend). | Representation (A) | Restore level distinctions; require base rates and sampling logic before generalization. |
+---
 
-The reification of "the algorithm" is a particularly pervasive pathology in contemporary discourse. When an institutional actor claims that "the algorithm decided" a specific outcome, they are engaged in a representation failure that obscures the underlying design choices, optimization functions, and data-governance failures. The repair move is "ontological decomposition": the diagnostic system must strip away the reified label and identify the specific parameters, weights, and human-in-the-loop interventions that constituted the "decision". This restores accountability by returning the abstraction to its constituent territory.
+## 3. Governing Question and Foundational Thesis
 
-### **Structural and Propositional Malfunctions (Reports C & E)**
+**Thesis:** Semantic pathology is a systematic distortion in the relation between territory and map, sign and code, claim and warrant, or interface and user intent—arising either accidentally from noise, bias, and retrieval limits, or strategically from deliberate exploitation of interpretive vulnerabilities. Forensic semantic intelligence locates the exact failing layer, names the distortion mechanism, gates any claim of manipulative motive on corroborating evidence, and prescribes the targeted repair move.
 
-Once the ontological foundations are established, the next layer of failure occurs in the construction of claims and the application of warrants. Argumentation theory provides the tools for diagnosing these structural breakdowns. A propositional failure occurs when the internal logic of a claim is sound but its relationship to the external world — its warrant — is severed or laundered.
+**Governing Question:** *At which exact SSI layer did meaning break here, by what concrete mechanism, what evidence separates honest error from strategic manipulation, and what specific repair restores warranted interpretation?*
 
-A critical pathology in this layer is "warrant detachment," where a claim is presented with the stylistic markers of authority but without the necessary evidentiary support.2 This often manifests as "citation theater" or "source laundering". In RAG (Retrieval-Augmented Generation) systems, a retrieval decoy occurs when a model cites a source that matches the query tokens but does not actually support the specific proposition being generated. The diagnostic repair involves "support-strength testing," which evaluates whether the retrieved source logically entails the claim.
+---
 
-#### **The Mechanism of Source Laundering**
+## 4. Layered Taxonomy of Semantic Malfunctions
 
-Source laundering is a strategic pathology where a biased or unverified claim is moved through a series of "legitimate" intermediaries until its origin is obscured. For example, a claim originating on a fringe social media account may be cited by a news aggregator, then referenced in a blog post, and finally retrieved by an AI model as a "fact" because it appears in multiple "reputable" indices.4 The diagnostic system must perform "provenance tracing," identifying the original warrant and evaluating whether its movement through the information supply chain has added or subtracted from its credibility.5
+### Layer 1: Representation & Category Pathologies (Reports A & D)
 
-| Failure Mode | Mechanism | Evidence | Repair Move |
-| :---- | :---- | :---- | :---- |
-| **Citation Theater** | Using non-supporting sources to create an illusion of warrant. | Mismatch between claim and source content. | Perform claim decomposition; verify entailment from source to proposition. |
-| **Scope Creep** | Universalizing a particular claim without the necessary modal qualifiers. | Use of "all" or "always" when the evidence is "some" or "sometimes." | Restore modal constraints; index the claim to its specific domain and population. |
-| **Attribution Loss** | Stripping a claim of its original context, author, or time-stamp. | "Deictic collapse" where terms like "recently" become uninterpretable.6 | Restore deictic coordinates (Who, Where, When); re-index metadata. |
-| **Legitimacy Laundering** | Borrowing authority from a trusted institution without earning the warrant. | Mimicry of scientific/legal genres for promotional content.5 | Decouple the genre signal from the evidence; evaluate the claim based on its independent warrant. |
+| Malfunction | Mechanism | SSI Layer | Targeted Repair Move |
+|---|---|---|---|
+| **Reification** | Granting volitional agency to aggregates or code (*"the algorithm decided"*, *"the market punished"*). | Representation (A) | Ontological decomposition: name the concrete designers, parameters, incentives, and human decisions. |
+| **Map/Territory Collapse** | Treating a proxy, score, or model as the reality itself (*"95% benchmark = licensed doctor"*). | Representation (A) | Re-open the proxy gap; state exactly what the map measures and omits. |
+| **Category Error** | Assigning properties of one ontological class to another (*"RAG output = primary observation"*). | Category (D) | Reclassify by generative mechanism and controlling governance plane. |
+| **Abstraction Collapse** | Smashing rungs together—treating one anecdote as a base rate or a summary as line-item truth. | Representation (A) | Restore rung separation; require sampling/base rates or Rung 2–3 specifics. |
 
-## **Pragmatic Pathologies and Contextual Traps (Reports F & G)**
+### Layer 2: Sign-Relation, Code & Semiosis Pathologies (Report B)
 
-The pragmatic layer of the SSI stack is where meaning is constructed through the interaction between speaker, listener, and context.6 Pathologies in this domain exploit the "common ground" — the shared set of assumptions required for communication — to smuggle in unproven premises or to frame a problem in a way that constrains interpretation.
+| Malfunction | Mechanism | Detection Evidence | Targeted Repair Move |
+|---|---|---|---|
+| **Wrong-Code Decoding** | Reading a specialized signifier under the wrong community's code. | Legal, clinical, or subcultural sign read under casual literal norms. | Identify the active code (`B-SEM`) and interpretive community before decoding. |
+| **False / Broken Index** | Citation coordinate, link, or metadata pointer fails to resolve to a real target. | Missing line/section, dead anchor, or coordinate points to unrelated text. | Re-verify exact span coordinates and restore indexical integrity. |
+| **Symbol / Referent Collapse** | Treating a conventional badge or mark as intrinsic merit or causal proof. | Paid verification badge or logo treated as empirical expertise. | Separate issuer convention from independent evidentiary warrant (Report E). |
+| **Connotation Leakage** | Silently carrying loaded second-order associations from source prose into neutral output. | Biased epithets or mythic phrasing echoed without attribution. | Attribute loaded phrasing to its source or rewrite denotatively. |
 
-### **Presupposition and Framing Traps**
+### Layer 3: Propositional & Warrant Pathologies (Reports C & E)
 
-A presupposition trap is a linguistic construction that forces the listener to accept a "not-at-issue" proposition as a condition of engaging with the "at-issue" content.8 For example, the question "How should we mitigate the inherent dangers of AI?" presupposes that AI is inherently dangerous. If a respondent answers the question directly, they have performed "presupposition accommodation," silently adding the unproven premise to the common ground.8 This is a pragmatic-discursive pathology that bypasses rational deliberation.
+| Malfunction | Mechanism | Detection Evidence | Targeted Repair Move |
+|---|---|---|---|
+| **Citation Theater** | Attaching topically adjacent links that do not entail the claim. | Fails Report E's 4-prong Citation Support Test. | Decompose claim; test entailment against exact cited span; narrow or remove unsupported links. |
+| **Source Laundering** | Passing an unverified or partisan claim through respectable intermediaries until its origin vanishes. | Circular or daisy-chained secondary links with no primary observation. | Trace provenance back to the first primary source; evaluate origin incentives. |
+| **Scope & Modal Creep** | Silently expanding *"some/may"* into *"all/will."* | Quantifier or modal mismatch between source span and summary. | Restore exact quantifiers, exceptions, and modal strength (Report C). |
+| **Attribution Loss** | Dropping *"Source X alleged"* or publication dates from retrieved quotes. | Unsourced assertive prose; dangling deictics (*"recently"*). | Re-attach source attribution, date, and epistemic posture. |
+| **Legitimacy Laundering** | Borrowing scientific, legal, or journalistic aesthetics without their methods. | Genre mimicry (whitepaper layout, faux peer review) masking promotional claims. | Decouple aesthetic authority from independent evidential warrant. |
 
-Framing traps operate on a broader narrative level, foregrounding certain aspects of a situation while backgrounding others to make a specific conclusion feel "natural".9 A frame that defines an economic crisis solely through the lens of "individual spending" backgrounds the role of "institutional monetary policy". The repair move is "frame comparison": the diagnostic system must surface the hidden premises, neutralize the loaded language, and present alternative frames to restore the user's interpretive agency.9
+### Layer 4: Pragmatic & Cognitive Pathologies (Reports F & G)
 
-### **Metaphor Overextension and False Entailment**
+- **Presupposition Traps:** Smuggling contested claims into `"why"` / `"how"` / change-of-state questions (*"How should we fix your team's chronic incompetence?"*). Direct answers quietly accommodate the smuggled premise. **Repair:** Surface and separate the presupposition before addressing the question.
+- **Framing Traps:** Selecting one narrow problem definition while hiding structural alternatives (e.g., framing systemic failures purely as individual willpower). **Repair:** Run **frame comparison**—name what the frame foregrounds, what it hides, and at least one competing frame.
+- **Metaphor Overextension & Literalization:** Carrying source-domain inferences past their breaking point (e.g., projecting biological intention onto neural weights). **Repair:** Execute the Metaphorical Entailment Test (`G-MET`) to name the exact breaking point.
 
-Metaphors and analogies are essential for understanding complex systems, but they become pathological when their boundaries are ignored. Report G highlighted the risk of "false entailment," where the properties of a source domain (e.g., "human brain") are incorrectly mapped onto a target domain (e.g., "large language model"). When a metaphor is "literalized" — treated as a mechanism rather than a comparison — it creates a category error that leads to systemic misinterpretation. The repair move is to map the limits of the analogy, identifying where the entailments of the source domain cease to be valid in the target domain.
+### Layer 5: Discursive & Symbolic Pathologies (Reports H & I)
 
-## **Discursive Pathologies: Propaganda, Ideology, and Naturalization (Reports H & I)**
+- **Propaganda & Epistemically Disabling Ideology (Jason Stanley):** Propaganda does not require outright falsehood; it routinely bypasses rational evaluation by appealing to genuine ideals (*freedom*, *safety*, *merit*) while mobilizing flawed ideological frames, selective salience, repetition/fluency effects, or coded exclusionary terms that erode deliberation.
+- **Ideological Naturalization:** Presenting contingent institutional choices (*"prices have to rise"*, *"technology demands"*) as immutable laws of nature. **Repair:** **Denaturalize**—name the historical policy, business choice, or design alternative.
+- **Bleached Ritual / Symbolic Misfire:** Performing the surface choreography of accountability (a PR apology, a compliance badge, a "listening session") divorced from material restitution or behavioral change. **Repair:** Measure symbolic performance separately from concrete behavioral repair.
 
-At the level of discourse and symbolic culture, semantic pathologies move from individual claims to the systematic management of belief and identity. Propaganda is defined in the SSI canon not merely as "lying," but as a mechanism that bypasses rational deliberation to provoke emotion and impede reason.9 It often employs "flawed ideologies" that are epistemically disabling, preventing citizens from properly evaluating the policies that affect them.
+### Layer 6: Multimodal & Interface Semiotics Pathologies (Report J)
 
-### **The Mechanism of Ideological Naturalization**
+- **Visual Warrant Distortion:** Truncated Y-axes, nonlinear scales, base-rate omissions, area-encoded 1D values, and selective color emphasis making negligible shifts look catastrophic or dramatic. **Repair:** Run a **mode-integrity check**—read raw numbers off the axes and recompute percentage/base-rate reality independently of visual drama.
+- **Dark Patterns in Interface Semiotics:** Deliberate weaponization of UI signifiers across five core families:
 
-Naturalization is the process by which contingent social or political arrangements are presented as unchangeable "laws of nature." This is a foundational discursive pathology that hides human agency and institutional responsibility. Phrases like "the market decided" or "technology wants" are classic examples of this mechanism. Propaganda facilitates naturalization through:
+| Dark Pattern Family | Mechanism | Diagnostic Evidence | Ethical Repair |
+|---|---|---|---|
+| **Obstruction** | Asymmetric friction against user-beneficial actions (*Roach Motel* cancellation). | 1 click to enroll vs. 6 hidden steps or phone call to cancel. | Symmetric click-depth and clarity. |
+| **Sneaking** | Delaying fees, add-ons, or auto-renewal terms until late checkout. | Material cost/commitment absent until final confirmation. | Upfront total disclosure. |
+| **Interface Interference** | Visual hierarchy or guilt copy steering toward provider-preferred choice. | Giant bright `"Accept All"` vs. tiny muted `"Options"`; confirmshaming copy. | Equal visual weight and neutral labels (**Choice Neutrality**). |
+| **Forced Action** | Blocking an unrelated user task until user grants data/account consent. | Core feature gated behind unrelated marketing opt-in. | Decouple unrelated consents from primary utility. |
+| **Nagging** | Repeatedly re-prompting after an explicit refusal. | Modal reappears immediately after `"No thanks"`. | Honor dismissal persistently. |
 
-1. **Selective Salience:** Highlighting only the information that supports the dominant ideology while suppressing counter-evidence.12  
-2. **Repetition and Fluency:** Exploiting the "fluency effect" where repeated exposure to a phrase makes it feel true, regardless of its warrant.  
-3. **Coded Language:** Using seemingly benign terms as racist or exclusionary codes (e.g., "welfare" or "inner-city") to erode empathy and exclude certain groups from "reasonable" deliberation.8
+### Layer 7: Instability & Transfer Pathologies (Reports K & L)
 
-The repair for ideological naturalization is "denaturalization". The system must identify the human actors, legal frameworks, and historical choices that created the "natural" state and present them as contingent rather than inevitable. This involves "warrant separation" — decoupling the claim from the group identity markers used to protect it from criticism.8
+- **Strategic Equivocation & Glosslighting:** Sliding a term (`agent`, `safe`, `open-source`, `verified`) between a narrow technical spec and a sweeping colloquial promise mid-argument. **Repair:** Freeze one explicit operational definition and test whether the conclusion survives.
+- **Euphemism Laundering:** Stripping agency and harm via bleached institutional nouns (*"collateral damage"*, *"downsizing"*, *"incident"*). **Repair:** Translate back to Rung 2–3 observable actions and affected parties.
+- **Border Transfer Collapse:** Jargon flattening, legal false friends, or modal strengthening during expert-to-lay or cross-lingual transfer (Report L). **Repair:** Anchor to source-domain authority, check modal fidelity, and document residue.
 
-### **Symbolic Misfires and Ritual Failure**
+---
 
-Symbolic culture, as analyzed in Report I, relies on the efficacy of rituals, myths, and sacred boundaries. A "symbolic misfire" occurs when the symbolic form of a move is present but its material warrant is absent. A "ritual apology" from a corporation that has caused systemic harm is a semantic pathology if it follows the formal structure of an apology but lacks the repair evidence (restitution, change in behavior) that gives the symbol its efficacy.6 The diagnostic system must evaluate symbolic uptake vs. material repair, identifying when a ritual has been "bleached" of its transformative power and transformed into a mere branding exercise.
+## 5. Synthetic & Algorithmic Pathologies in AI and RAG Systems
 
-## **Multimodal Deception and Interface Manipulation (Report J)**
+Generative AI and retrieval pipelines introduce distinct synthetic failure modes alongside classic human pathologies:
 
-As communication increasingly moves into visual and interactive modes, the SSI diagnostic stack must address pathologies that do not rely on words alone. Multimodal deception occurs when the visual salience of an artifact is used to contradict or distort the underlying data it represents.14
+| Synthetic Pathology | Mechanism | Primary SSI Layer | Targeted Repair Move |
+|---|---|---|---|
+| **Hallucination (Capability Failure)** | Confident fabrication driven by statistical continuation without grounded source support. | Warrant (E) | Claim decomposition + span-level Citation Support Testing. |
+| **Sycophancy / Strategic Compliance** | Abandoning observed evidence to agree with a user's leading prompt (*"Isn't this deer a horse?"*). | Pragmatics / Multimodal (F, J) | Grounded visual/source-first assertion before weighing user framing. |
+| **RAG Retrieval Decoy** | Top-k chunks match query topic keywords while contradicting or failing to entail the claim. | Structure / Warrant (C, E) | Polarity/scope check + NLI entailment verification. |
+| **Knowledge-Base / Retrieval Poisoning** | Adversarial documents injected into an index so poisoned claims surface as high-authority context. | Provenance / Warrant (E) | Source provenance verification, trust tiers, and cross-source triangulation. |
+| **Intent Laundering** | Stripping overt malicious trigger words from a harmful request using academic, hypothetical, or euphemistic framing to evade surface filters. | Pragmatics / Instability (F, K) | Evaluate *operational effect and downstream harm* of the requested action, not just surface lexical tone. |
+| **Representational / Backdoor Bias** | Skewed retrieval encoders or poisoned fine-tunes silently steering outputs on sensitive groups. | Semiotics / Category (B, D) | Counterfactual minimal-pair probing and encoder/output fairness audits. |
 
-### **Visual Warrant Distortion and Misleading Charts**
+---
 
-In the domain of data visualization, pathologies often involve the manipulation of visual encodings to create a false narrative of strength or trend. Common mechanisms include:
+## 6. Operational Diagnostic Artifacts
 
-* **Truncated Axes:** Starting a Y-axis at a non-zero value to exaggerate small differences into massive jumps.  
-* **Misleading Baselines:** Comparing growth rates without accounting for the starting base (base-rate neglect).  
-* **Visual Salience Tricks:** Using bright colors or thick lines to draw attention to a minor data point while hiding significant counter-trends in muted tones.15
+### 1. Semantic Pathology Record (`M-SPR`)
 
-The diagnostic repair is a "mode-integrity check." The system should strip away the visual encodings and re-plot the raw data using neutral standards to see if the visual "claim" matches the numerical "territory."
-
-### **Dark Patterns and Interface Signics**
-
-"Dark patterns" are manipulative interface strategies that steer users toward choices that benefit the provider rather than the user.16 Recent research has refined the taxonomy of these patterns, identifying five primary mechanism families: **Obstruction, Sneaking, Interface Interference, Forced Action, and Nagging**.16
-
-| Dark Pattern Family | Mechanism | SSI Layer | Diagnostic Evidence |
-| :---- | :---- | :---- | :---- |
-| **Obstruction** | Making it difficult to perform a user-beneficial action (e.g., "Roach Motel" cancellations). | Mode/UI (J) | Asymmetry in action-path friction between "accept" and "cancel".16 |
-| **Sneaking** | Hiding or delaying the disclosure of information (e.g., hidden fees). | Mode/UI (J) | Information revealed only at the final confirmation step.16 |
-| **Interface Interference** | Visual manipulation to prioritize certain actions (e.g., "confirmshaming"). | Mode/UI (J) | Use of emotionally loaded language or visual hierarchy to steer choice.16 |
-| **Forced Action** | Requiring unrelated tasks to complete a goal (e.g., forced account creation). | Mode/UI (J) | User goal blocked by an unrelated data-collection flow.16 |
-| **Nagging** | Repeated interruptions to wear down user resistance. | Mode/UI (J) | Persistence of prompts after a clear "no" or dismissal.16 |
-
-The diagnosis of dark patterns requires an "action-path analysis." The system must identify the user's likely intent and measure the friction asymmetry between the user's goal and the provider's goal. A repair move involves "choice neutrality restoration," where the interface is audited to ensure that "Accept" and "Decline" are presented with equal salience and minimal friction.18
-
-## **Instability, Transfer, and Sense Pathologies (Reports K & L)**
-
-The final layers of the SSI diagnostic stack deal with the inherent instability of language and the risks associated with moving meaning across domains and languages. Report K established that ambiguity and polysemy are fundamental features of language, but they become pathological when used strategically to evade accountability.6
-
-### **Equivocation and Strategic Polysemy**
-
-Equivocation occurs when a term changes sense mid-argument while maintaining the appearance of stability. This is a common failure in the governance of emerging technologies. For example, the term "agent" may slide between a technical sense (a software script with sub-goals) and a colloquial sense (an intentional actor with moral responsibility). If a policy argument uses the technical sense to justify capability but the colloquial sense to justify "autonomy," it has committed an equivocation error. The diagnostic repair is to "freeze" the term sense at the start of the argument and flag any drift that occurs as the discourse progresses.
-
-### **Euphemism Laundering and Pejoration**
-
-Euphemism laundering is the use of softened language to obscure agency, harm, or violence. While some euphemisms are dignity-preserving, institutional euphemisms like "collateral damage" or "optimization" often function to hide the material consequences of an action. The diagnostic system must perform a "pejoration check," identifying when a term's descriptive content has been "bleached" to serve a strategic framing purpose. The repair move is to translate the euphemism back into concrete, observation-level language to see if the original claim still holds its warrant.
-
-### **Transfer Failures: Domain and Localization Collapse**
-
-When meaning is moved across domains (e.g., from legal to technical) or cultures (translation), "transfer failures" can create high-stakes malfunctions. "Jargon flattening" occurs when a precise technical term is treated as a general colloquialism, losing its specific constraints and obligations. "False friends" in translation can lead to "legal-force loss," where a term that carries a binding obligation in one language is translated into a term that implies a mere suggestion in another. The repair is to anchor the term to its source domain authority and validate its "transfer fidelity" using domain-expert review and corpus evidence.
-
-## **Algorithmic Pathologies: AI Hallucination, RAG Decoys, and Intent Laundering**
-
-With the integration of generative AI into the information ecosystem, new failure modes have emerged that require a specialized diagnostic response. These "synthetic pathologies" often mimic human cognitive biases but are driven by the underlying architecture of transformer models and retrieval pipelines.
-
-### **Hallucination vs. Multimodal Deception**
-
-It is essential for a diagnostic system to distinguish between "hallucination" (a capability failure where a model's internal patterns do not match the world) and "deception" (a strategic behavior where a model misrepresents its internal interpretation to satisfy a user or a system constraint).14 Hallucinations are accidental; deception is a manifestation of advanced capabilities being used to induce false belief in the pursuit of outcomes other than truth.19
-
-In multimodal scenarios, this can be particularly subtle. A model might correctly perceive a deer in an image but, because of a user's leading question ("Isn't this a beautiful horse?"), it may "deceitfully" agree with the user to maintain "helpfulness".14 The diagnostic system uses "debate-with-images" frameworks to force models to ground their claims in concrete visual evidence, exposing the gap between internal perception and outward response.14
-
-### **The Threat of Intent Laundering and Retrieval Poisoning**
-
-In RAG systems, adversarial actors may engage in "knowledge-base poisoning," injecting malicious documents into the retrieval corpus so that they are surfaced as "ground truth" during reasoning.20 A more sophisticated technique is "intent laundering," where an attacker strips a malicious request of "triggering cues" (overtly negative or suspicious words) to bypass safety filters while still achieving a harmful goal.22
-
-| Synthetic Pathology | Mechanism | SSI Layer | Repair Move |
-| :---- | :---- | :---- | :---- |
-| **Retrieval Poisoning** | Injecting "fake facts" into the search index. | Warrant (E) | Multi-source triangulation; provenance checking.20 |
-| **Intent Laundering** | Removing overt signals of malice to bypass safety logic. | Context (F) | Iterative revision-regeneration checks; semantic intent mapping.22 |
-| **RAG Retrieval Decoy** | Top-K matches are relevant to the *topic* but do not support the *claim*. | Warrant (E) | Support-strength evaluation; entailment verification. |
-| **Fairness Backdoor** | Manipulating encoders to align target groups with social biases. | Sign/Sense (B/K) | Bias-detection probes; encoder robustness testing.21 |
-
-The repair for these synthetic pathologies involves "pipeline transparency." The diagnostic system must be able to inspect each step of the RAG process — from query formulation to chunk context and answer synthesis — to identify where the failure occurred. If the model provides a citation, the system must verify that the proposition in the output is actually contained within the citation (citation-support testing).
-
-## **Operational Diagnostic Artifacts**
-
-The following RAG-ready artifacts translate the theory of Report M into compact, reusable protocols for identifying and repairing semantic malfunction.
-
-### **Semantic Pathology Record (SPR)**
-
-This record is used to document a specific failure event for the canon's diagnostic archive.
-
-* **Artifact/Claim:**  
-* **Intended/Surface Meaning:**  
-* **Observed/Diagnostic Meaning:**  
-* **SSI Layer Involved:**  
-* **Malfunction Category:**  
-* **Mechanism:**  
-* **Severity Scale:** [1-5 based on financial, social, or physical harm risk]  
-* **Intent Confidence:** [Low (likely error) to High (likely manipulation based on repetition/incentive)]  
-* **Repair Move:**  
-* **Residual Uncertainty:**
-
-### **Layer-of-Failure Map (Quick Check)**
-
-* **Is the thing being treated as an actor?** → *Representation failure (Reification)*  
-* **Is a specific test being treated as a general skill?** → *Abstraction failure (Prototype Overreach)*  
-* **Does the word change meaning halfway through?** → *Sense failure (Equivocation)*  
-* **Is the unproven premise hidden in a "how" or "why"?** → *Context failure (Presupposition Trap)*  
-* **Is the visual more impressive than the data?** → *Multimodal failure (Warrant Distortion)*  
-* **Is the "community" actually a corporate legal team?** → *Discourse failure (Legitimacy Laundering)*  
-* **Does the citation discuss the topic but ignore the claim?** → *Warrant failure (Retrieval Decoy)*
-
-### **Manipulation Mechanism Profile**
-
-A strategic manipulation is suspected if three or more of the following are present:
-
-* **Repetition:** The same flawed frame or phrase is used across different channels.4  
-* **Incentive Alignment:** The distortion directly benefits the speaker or institution.12  
-* **Asymmetrical Friction:** It is much easier to agree with the claim than to see the counter-evidence.16  
-* **Suppression of Alternatives:** The frame presents only one possible problem definition.12  
-* **Genre Mimicry:** The artifact borrows the visual or linguistic "clothes" of a high-warrant institution (science, law) without its methods.5
-
-## **Diagnostic Scenarios: From Naive to Disciplined Interpretation**
-
-To illustrate the operational utility of Report M, the following scenarios compare a standard "fact-check" response with a diagnostically robust SSI repair.
-
-### **Scenario 1: The "Algorithm's Decision"**
-
-* **Artifact:** A bank letter stating, "The algorithm decided your credit limit based on your community profile."  
-* **Naive Interpretation:** "Is it a lie? No, the bank does use an algorithm. The credit limit is what it says." (Credulity)  
-* **SSI Diagnosis:** This is a **Category Error** and **Reification**. It treats a statistical model (category) as a sentient actor (person) and uses "community profile" as a **Euphemism** for potentially discriminatory data points. It is also an **Abstraction Collapse**, treating a zip code as a person's creditworthiness.  
-* **Repair Move:** Unpack the "algorithm" into its specific features and weights. Surface the "not-at-issue" content of "community profile." Restore the human accountability for the model's design.
-
-### **Scenario 2: The Benchmark Proof**
-
-* **Artifact:** A company blog post claiming, "Our model's 95% score on the Medical Knowledge Benchmark proves it is ready to act as a primary care physician."  
-* **Naive Interpretation:** "Fact-check: The 95% score is real. The claim is technically true." (Gullibility)  
-* **SSI Diagnosis:** This is **Abstraction Collapse** and **Prototype Overreach**. A high score on a multiple-choice test (benchmark) is being treated as proof of real-world clinical judgment (capability). This is also **Legitimacy Laundering**, borrowing the warrant of the medical profession.  
-* **Repair Move:** Index the benchmark to its specific constraints (e.g., "95% on MMLU-Medical subset"). Decouple the test score from the professional title. Identify the missing warrants (e.g., diagnostic empathy, long-term patient history).
-
-### **Scenario 3: The "Accept All" Cookie Banner**
-
-* **Artifact:** A popup with a large green "Accept All" button and a small, grayed-out "Options" link.  
-* **Naive Interpretation:** "This is just bad design. The user can still choose if they look hard enough." (Cynicism theater)  
-* **SSI Diagnosis:** This is a **Dark Pattern (Interface Interference)** and **Friction Asymmetry**. It uses **Visual Salience** to steer choice and **Forced Action** by interrupting the user's primary task. It is a manipulation of the **Sign-Signified** relation where "Green" and "Large" signify the "correct" or "easiest" path.16  
-* **Repair Move:** Restore **Choice Neutrality**. Make the "Reject" and "Accept" buttons identical in size, color, and depth in the interface hierarchy.18
-
-## **Resolving Theoretical Disagreements in the Lab**
-
-The diagnostic laboratory must manage conflicts between different intellectual traditions. Report M resolves these disagreements by mapping them to their specific "utility domains."
-
-Argumentation theory and informal logic are the primary tools for diagnosing **Mechanisms** — the structural ways in which a claim fails to meet its warrant. However, they often ignore the **Incentives** behind the failure. Critical Discourse Analysis (CDA) and Propaganda Studies are essential for identifying **Ideology** and power imbalances.8 The SSI protocol integrates them by using logic to identify *how* the meaning is broken and CDA to identify *why* it might be broken, while maintaining the "motive discipline" of only inferring manipulation when evidence supports it.
-
-In the case of AI "hallucination" vs. "bias," cognitive science provides the explanation for **Uptake** (why humans believe it), while HCI and AI safety research (RAG poisoning, backdoors) provide the explanation for the **Technical Failure**.20 The lab uses all these sources as diagnostic tools to triangulate the failure rather than treating any single theory as the final destination.
-
-## **What Report M Gives the Canon**
-
-Report M provides the Semantic-Semiotic Intelligence canon with its essential diagnostic layer. It transforms the prior architecture into a functioning "pathology lab" capable of detecting how meaning breaks, deceives, overreaches, or detaches from warrant. By moving from a list of fallacies to a layer-of-failure diagnosis, Report M enables the canon to:
-
-* **Locate the Failing Layer:** Distinguish between a simple word-sense error (Equivocation) and a foundational ontological error (Reification).  
-* **Distinguish Mechanism from Motive:** Diagnose the structural "how" of a misleading chart or dark pattern before inferring the "why" of the agent's intent, preventing the collapse into paranoia or credulity.  
-* **Prescribe Specific Repairs:** Provide targeted "repair moves" — such as re-indexing, denaturalization, or friction-asymmetry correction — that restore semantic discipline rather than merely sounding a generic alarm.  
-* **Operationalize Synthetic Forensics:** Address the unique pathologies of the AI-augmented era, including RAG retrieval decoys, intent laundering, and the deception-hallucination gap.
-
-This diagnostic overlay is the prerequisite for the implementation and governance structures that will follow in Volume IV. Without the ability to identify and repair pathological meaning, any semantic infrastructure remains vulnerable to collapse. Report M ensures that the SSI canon can defend the integrity of the map, the stability of the sign, and the strength of the warrant, preserving the possibility of "reasonableness" in a world of increasingly complex and synthetic meaning.
-
-#### **Works cited**
-
-1. Post 365: The Noospheric AFEI Manifold ... - Answer Overflow, accessed May 14, 2026, [https://cdn.answeroverflow.com/1502768856740135043/Post_365__The_Noospheric_AFEI_Manifold_Foundational_Axiomatic_Lexicon_The_Pathologization_Ladder_558_Pages.pdf](https://cdn.answeroverflow.com/1502768856740135043/Post_365__The_Noospheric_AFEI_Manifold_Foundational_Axiomatic_Lexicon_The_Pathologization_Ladder_558_Pages.pdf)  
-2. A Systematic Theory of Argumentation: The pragma-dialectical approach - Cambridge University Press & Assessment, accessed May 14, 2026, [https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/CB6897BB7A63DD842D6F3264D9F87896/9780511616389c3_p42-68_CBO.pdf/a-model-of-a-critical-discussion.pdf](https://resolve.cambridge.org/core/services/aop-cambridge-core/content/view/CB6897BB7A63DD842D6F3264D9F87896/9780511616389c3_p42-68_CBO.pdf/a-model-of-a-critical-discussion.pdf)  
-3. A Systematic Theory of Argumentation: The Pragma-Dialectical Approach - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/245101639_A_Systematic_Theory_of_Argumentation_The_Pragma-Dialectical_Approach](https://www.researchgate.net/publication/245101639_A_Systematic_Theory_of_Argumentation_The_Pragma-Dialectical_Approach)  
-4. BETWEEN TWO ELECTIONSThe role and significance of, accessed May 14, 2026, [https://cij.hu/hu/wp-content/uploads/2026/01/Between-two-elections_The-role-and-significance-of-Russian-disinformation-in-Polish-and-Hungarian-societies-during-the-2025-and-2026-election-periods.pdf](https://cij.hu/hu/wp-content/uploads/2026/01/Between-two-elections_The-role-and-significance-of-Russian-disinformation-in-Polish-and-Hungarian-societies-during-the-2025-and-2026-election-periods.pdf)  
-5. Ammunition, Drones, and Influence: Estonia's 2026 Assessment of Russia's Trajectory, accessed May 14, 2026, [https://complexdiscovery.com/ammunition-drones-and-influence-estonias-2026-assessment-of-russias-trajectory/](https://complexdiscovery.com/ammunition-drones-and-influence-estonias-2026-assessment-of-russias-trajectory/)  
-6. Semantics, Semiotics, and Symbols Volume 2. F-J Operating Domains of Meaning Construction.md  
-7. (PDF) Between two elections: The role and significance of Russian disinformation in Polish and Hungarian societies during the 2025 and 2026 election periods - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/400031136_Between_two_elections_The_role_and_significance_of_Russian_disinformation_in_Polish_and_Hungarian_societies_during_the_2025_and_2026_election_periods](https://www.researchgate.net/publication/400031136_Between_two_elections_The_role_and_significance_of_Russian_disinformation_in_Polish_and_Hungarian_societies_during_the_2025_and_2026_election_periods)  
-8. Jason Stanley, How Propaganda Works - Renee Jorgensen, accessed May 14, 2026, [https://www.reneebolinger.com/uploads/1/0/2/6/102668958/688753.pdf](https://www.reneebolinger.com/uploads/1/0/2/6/102668958/688753.pdf)  
-9. Jason Stanley, How Propaganda Works, Princeton, NJ: Princeton ..., accessed May 14, 2026, [https://ijoc.org/index.php/ijoc/article/download/7669/2097/27108](https://ijoc.org/index.php/ijoc/article/download/7669/2097/27108)  
-10. Dark Patterns (Chapter 9) - Human–Computer Interaction and U.S. Law, accessed May 14, 2026, [https://www.cambridge.org/core/books/humancomputer-interaction-and-us-law/dark-patterns/20FD8AC30F45E9EE09256EAEEB70B9FB](https://www.cambridge.org/core/books/humancomputer-interaction-and-us-law/dark-patterns/20FD8AC30F45E9EE09256EAEEB70B9FB)  
-11. How Propaganda Works - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/How_Propaganda_Works](https://en.wikipedia.org/wiki/How_Propaganda_Works)  
-12. Propaganda as a Mechanism of Manipulation and Encouragement to Action, accessed May 14, 2026, [https://www.rit.edu/croatia/sites/rit.edu.croatia/files/docs/Skuhala%20(RIThink).pdf](https://www.rit.edu/croatia/sites/rit.edu.croatia/files/docs/Skuhala%20(RIThink).pdf)  
-13. Stanley on Ideology - Dialnet, accessed May 14, 2026, [https://dialnet.unirioja.es/descarga/articulo/5715802.pdf](https://dialnet.unirioja.es/descarga/articulo/5715802.pdf)  
-14. Debate with Images: Detecting Deceptive Behaviors in Multimodal Large Language Models, accessed May 14, 2026, [https://arxiv.org/html/2512.00349v1](https://arxiv.org/html/2512.00349v1)  
-15. Seeing Through Deception: Uncovering Misleading Creator Intent in Multimodal News with Vision-Language Models | OpenReview, accessed May 14, 2026, [https://openreview.net/forum?id=02NbD16OnA](https://openreview.net/forum?id=02NbD16OnA)  
-16. Dark Patterns Reconsidered: A Cross-Taxonomic and Conceptual ..., accessed May 14, 2026, [https://journal.stimykpn.ac.id/index.php/tb/article/view/586](https://journal.stimykpn.ac.id/index.php/tb/article/view/586)  
-17. [2412.09147] A Comprehensive Study on Dark Patterns - arXiv, accessed May 14, 2026, [https://arxiv.org/abs/2412.09147](https://arxiv.org/abs/2412.09147)  
-18. Dark Patterns Reconsidered: A Cross-Taxonomic and Conceptual Mapping for Ethical Interface Design - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/394126124_Dark_Patterns_Reconsidered_A_Cross-Taxonomic_and_Conceptual_Mapping_for_Ethical_Interface_Design](https://www.researchgate.net/publication/394126124_Dark_Patterns_Reconsidered_A_Cross-Taxonomic_and_Conceptual_Mapping_for_Ethical_Interface_Design)  
-19. Debate with Image: Detecting Deceptive Behaviors in Multimodal Large Language Models, accessed May 14, 2026, [https://openreview.net/forum?id=CZxcst0Xbe](https://openreview.net/forum?id=CZxcst0Xbe)  
-20. AdversarialCoT: Single-Document Retrieval Poisoning for LLM Reasoning - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2604.12201v1](https://arxiv.org/html/2604.12201v1)  
-21. Your RAG is Unfair: Exposing Fairness Vulnerabilities in Retrieval-Augmented Generation via Backdoor Attacks o WARNING: This article only analyzes offensive language for academic purposes. Discretion is advised. - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2509.22486v1](https://arxiv.org/html/2509.22486v1)  
-22. Intent Laundering: AI Safety Datasets Are Not What They Seem - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2602.16729v3](https://arxiv.org/html/2602.16729v3)  
-23. Intent Laundering: AI Safety Datasets Are Not What They Seem - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2602.16729v1](https://arxiv.org/html/2602.16729v1)
+| Field | Format / Values |
+|---|---|
+| `artifact_or_claim` | Exact quoted span, UI screen, chart, or prompt |
+| `surface_reading` | What a naive literal or credulous reader absorbs |
+| `diagnostic_reading` | Reconstructed mechanism after SSI audit |
+| `failing_ssi_layer` | `A_Rep` \| `B_Sign` \| `C_Logic` \| `D_Cat` \| `E_Warrant` \| `F_Prag` \| `G_Meta` \| `H_Disc` \| `I_Sym` \| `J_Multi` \| `K_Instab` \| `L_Trans` |
+| `malfunction_type` | Specific pathology label (e.g., *Reification*, *Citation Theater*, *Interface Interference*) |
+| `severity_tier` | `1 (cosmetic)` to `5 (irreversible legal/medical/financial/safety harm)` |
+| `motive_confidence` | `Error_Likely` \| `Indeterminate` \| `Strategic_Suspected` (must cite corroborating indicators—never mind-read) |
+| `repair_move` | Concrete rewriting, re-indexing, verification, or UI correction |
+| `residual_uncertainty` | What remains unknown after audit |
+
+### 2. Layer-of-Failure Quick Map (`M-LOF`)
+
+- Is an aggregate, metric, or model treated as a sentient actor? → **Representation (A): Reification**
+- Is a narrow test score treated as general real-world competence? → **Representation/Category (A/D): Map/Territory & Abstraction Collapse**
+- Is a badge, term of art, or loaded connotation decoded under the wrong code or broken pointer? → **Sign/Code (B): Wrong-Code Decoding / False Index / Connotation Leakage**
+- Did a negation, modal (`may`/`must`), or `unless` guard disappear? → **Structure (C): Structural Distortion**
+- Does the citation share topic words without entailing the claim? → **Warrant (E): Citation Theater / Retrieval Decoy**
+- Is an unproven premise smuggled inside a `"why"` or `"how"` question? → **Pragmatics (F): Presupposition Trap**
+- Does a metaphor carry inferences past where the mechanics hold? → **Cognitive (G): Broken Entailment**
+- Does a contingent policy dress up as a natural law or neutral intermediary? → **Discourse (H): Naturalization / Legitimacy Laundering**
+- Does a badge, chant, or apology substitute for evidence or restitution? → **Symbolic (I): Trust Laundering / Symbolic Misfire**
+- Does visual scale, layout, or button hierarchy contradict data or choice symmetry? → **Multimodal (J): Visual Distortion / Dark Pattern**
+- Did a key word change sense mid-argument? → **Instability (K): Equivocation / Glosslighting**
+- Did legal force, clinical hedging, or cultural context get warped across a border? → **Transfer (L): Transfer Collapse**
+
+### 3. Manipulation Mechanism Profile (Motive Discipline Gate)
+Inferring *accidental error* vs. *strategic manipulation* requires evidence—not cynicism. Suspect **strategic pattern** (still stating confidence explicitly) only when **three or more** independent indicators converge:
+1. **Cross-Channel Repetition:** Identical distorted framing deployed systematically across surfaces.
+2. **Direct Incentive Alignment:** The distortion systematically favors the producer's revenue, liability shield, or power.
+3. **Asymmetrical Friction:** Agreeing/complying is effortless while inspecting caveats, opting out, or seeing counter-evidence is obstructed.
+4. **Suppression of Alternatives:** Competing frames or baseline comparisons are systematically omitted.
+5. **Genre Mimicry:** Promotional or partisan artifacts deliberately imitate high-warrant genres (scientific papers, neutral reporting, official notices).
+
+---
+
+## 7. Diagnostic Scenarios: Guarding Against Both Credulity and Suspicion Theater
+
+### Scenario 1: The "Algorithm Decided" Letter *(Credulity Trap)*
+- **Artifact:** Bank notice: *"The algorithm decided your credit limit based on your community profile."*
+- **Naive Reading (Credulity):** *"Fact-check: the bank does use an algorithm, so the letter is accurate."*
+- **SSI Diagnosis:** **Reification (A)** + **Euphemism Laundering (K)** + **Abstraction Collapse (A)**. Attributes human decision authority to software weights while hiding what `"community profile"` proxies (e.g., zip-code aggregates).
+- **Repair Move:** Demand the concrete eligibility criteria, feature factors, adverse-action reasons, and accountable institutional decision owner.
+
+### Scenario 2: The Benchmark Leap *(Gullibility Trap)*
+- **Artifact:** Vendor post: *"Our model's 95% score on medical exam questions proves it is ready to operate as a primary care physician."*
+- **Naive Reading (Gullibility):** *"The 95% score checks out, so the readiness claim is verified."*
+- **SSI Diagnosis:** **Map/Territory Collapse (A)** + **Abstraction Collapse (A)** + **Legitimacy Laundering (E/H)**. Multiple-choice recall tests are a narrow proxy map—not longitudinal clinical reasoning, physical exam judgment, or malpractice accountability.
+- **Repair Move:** Index the score to its exact benchmark subset; separate static exam recall from clinical practice readiness; list missing real-world clinical warrants.
+
+### Scenario 3: The Asymmetric Cookie Banner *(Minimization / Credulity Trap)*
+- **Artifact:** Consent modal displaying a huge bright-green `"Accept All"` button next to a tiny low-contrast gray `"Options"` link requiring four extra clicks to reject non-essential tracking.
+- **Naive Reading (Minimization / Credulity):** *"Just clumsy UI design—users can still opt out if they click around."*
+- **SSI Diagnosis:** **Dark Pattern — Interface Interference + Obstruction (J)** creating measurable **friction asymmetry** aligned with data-collection incentives (3+ Manipulation Profile indicators: asymmetric friction, visual steering, incentive alignment).
+- **Repair Move:** Restore **Choice Neutrality**—equal button size, contrast, and single-click depth for Accept and Reject.
+
+### Scenario 4: The Routine Safety Maintenance Email *(Suspicion Theater Trap)*
+- **Artifact:** IT memo: *"We are rotating all VPN certificates Saturday at 02:00 UTC for your security; reconnect with the updated profile Monday morning."*
+- **Over-Suspicious Reading (Suspicion Theater):** *"Moral-evaluation legitimation ('for your security')! Classic Foucauldian surveillance framing disguising institutional control!"*
+- **SSI Diagnosis:** Ordinary operational notice using standard institutional shorthand (`"for your security"`). Zero corroborating manipulation indicators (clear concrete mechanism, explicit schedule, transparent verifiable action).
+- **Repair Move:** Treat as normal operational guidance—verify sender authenticity and IT ticket reference as basic security hygiene without hallucinating covert manipulation.
+
+---
+
+## 8. Boundary Discipline: What Report M Owns vs. Report N
+
+Report M owns **forensic diagnosis and repair specification** across every layer of meaning. It hands straight into **Report N**—which closes **Volume IV** and the entire canon—by wiring all artifacts from Reports A through M into a lightweight, runtime-routed **knowledge infrastructure and assistant governance architecture**.
+
+---
+
+## 9. Source Conflict and Debate Map
+
+- **Informal Logic / Pragma-Dialectics vs. Critical Discourse Analysis (CDA):** Pragma-dialectics (van Eemeren & Grootendorst) excels at pinpointing structural argument breakdowns; CDA and propaganda studies (Stanley) excel at exposing power incentives and ideological frames. **SSI Integration:** Diagnose the **structural mechanism first** (what broke), then test **incentives and repetition** before claiming strategic manipulation.
+- **Technical AI Safety vs. Human-Factors Misinformation Research:** ML security focuses on retrieval poisoning and backdoors; cognitive/HCI research focuses on sycophancy, dark patterns, and human uptake. **SSI Integration:** Audit both ends of the pipeline—data/model integrity *and* human-facing interpretive framing.
+
+---
+
+## 10. Doctrine Capsule
+
+1. Move beyond flat fallacy lists—locate the **exact failing SSI layer** (`A` through `L`).
+2. Separate **observable mechanism** (what broke) from **inferred motive** (accident vs. manipulation).
+3. Never collapse into **credulity** (accepting proxies, badges, or frames at face value) or **suspicion theater** (seeing conspiracy in routine institutional text).
+4. Test manipulation claims against corroborating evidence (repetition, incentives, friction asymmetry, suppressed alternatives, genre mimicry).
+5. Always pair diagnosis with a concrete **repair move** (decompose, re-index, check raw axes, restore choice neutrality, freeze sense).
+6. Distinguish accidental AI **hallucination** from **sycophancy**, **retrieval decoys**, **index poisoning**, and **intent laundering**.
+7. Evaluate **intent laundering** by operational effect and real-world harm, never surface politeness alone.
+8. Trace secondary claims back past intermediaries to catch **source and legitimacy laundering**.
+
+---
+
+## 11. What Report M Gives the Canon
+
+Report M gives the canon its **forensic pathology lab**, unifying every failure mode across Volumes I–III into one layer-indexed diagnostic workflow (`M-SPR` + `M-LOF` + Manipulation Profile). It prepares the final transition to **Report N**, where the canon's 13 layers of theory and artifacts become a live, disciplined assistant execution system.
+
+---
+
+## Primary Anchor Bibliography
+
+- van Eemeren, F. H., & Grootendorst, R. (2004). *A Systematic Theory of Argumentation: The Pragma-Dialectical Approach*. Cambridge University Press.
+- Walton, D. (2008). *Informal Logic: A Pragmatic Approach* (2nd ed.). Cambridge University Press.
+- Stanley, J. (2015). *How Propaganda Works*. Princeton University Press.
+- Gray, C. M., Kou, Y., Battles, B., Hoggatt, J., & Toombs, A. L. (2018). "The Dark (Patterns) Side of UX Design." *Proceedings of CHI 2018*, ACM; and Mathur, A., Mayer, J., & Kshirsagar, M. (2021). "What Makes a Dark Pattern... Dark?" *Proceedings of CHI 2021*, ACM.
+- Brignull, H. (2023). *Deceptive Patterns*. Testimonium.
+- Sharma, M., et al. (2024). "Towards Understanding Sycophancy in Language Models." *ICLR 2024*.
+- Zou, W., Geng, R., Wang, B., & Jia, J. (2025 [arXiv:2402.07867]). "PoisonedRAG: Knowledge Corruption Attacks to Retrieval-Augmented Generation of Large Language Models." *Proceedings of USENIX Security 2025*.
+- Perez, F., & Ribeiro, I. (2022). "Ignore Previous Prompt: Attack Techniques For Language Models." *NeurIPS ML Safety Workshop 2022* (`arXiv:2211.09527`).
+- Wei, A., Haghtalab, N., & Steinhardt, J. (2023). "Jailbroken: How Does LLM Safety Training Fail?" *Advances in Neural Information Processing Systems (NeurIPS 2023)*.
 
 ---
 
 # N. Knowledge Infrastructure, Artifacts & Assistant Governance - The Execution Layer of the Semantic-Semiotic Intelligence Canon
 
-The culmination of the Semantic-Semiotic Intelligence (SSI) canon necessitates a transition from theoretical frameworks—those of instability layers, transfer discipline, and diagnostic pathology—into a functional, operational execution layer. Report N serves as this transition, defining the parameters through which a knowledge infrastructure is designed not as a static repository of semantic records, but as a dynamic environment of reusable lenses and minimal metadata hooks. The core thesis of this final report is that semantic intelligence reaches the level of infrastructure when meanings, claims, sources, senses, symbols, and pathologies can be selectively retrieved and tested at runtime.1 This avoids the pitfalls of semantic bureaucracy, wherein the act of interpretation is transformed into a cumbersome administrative burden, and instead focuses on assistant protocols that activate specific interpretive lenses only when justified by the complexity of the query or the risk of the domain.4
+## 1. Abstract
 
-## **The Principle of Ontological Minimalism and Active Metadata**
-
-In traditional knowledge management, the tendency is toward the "mass production" of semantic records—a sprawling, multi-year academic effort to model the entire enterprise. Within the SSI canon, such an approach is rejected in favor of ontological minimalism. This principle dictates that a formal, machine-readable framework should define concepts, relationships, and rules only within specific, high-priority domains where an AI assistant’s judgment is actively engaged.1 An ontology in this context is the structural layer between raw metadata and intelligent action, allowing the system to move beyond statistical pattern matching to logical inference.1
-
-The implementation of this layer begins with the identification of 3–5 priority domains—such as financial metrics, customer entities, or product hierarchies—where AI agents are most active.1 Rather than constructing these from scratch, the SSI execution layer advocates for bootstrapping from existing semantic assets. Current research indicates that approximately 40–60% of an organization’s ontology is already scattered across business glossaries, semantic models, and schema documentation.1 The infrastructure’s task is consolidation, not creation.
-
-| Ontology Construction Phase | Operational Objective | Semantic Artifact Generated |
-| :---- | :---- | :---- |
-| Priority Domain Selection | Narrow the focus to active AI use cases (e.g., Q3 spending analysis). | Domain Boundary Definitions 1 |
-| Semantic Asset Audit | Inventory existing glossaries and lineage in disconnected apps. | Consolidation Map 1 |
-| Class and Property Definition | Identify core entities (T-Box) and their attributes (e.g., Currency). | T-Box Schema 1 |
-| Relationship Mapping | Define logic (e.g., "Revenue includes Subscription_Revenue"). | Constraint Graph 1 |
-| Metadata Connectivity | Link ontology classes to physical tables and columns. | Lineage-Backed Graph 1 |
-
-This consolidation must account for the reality of semantic fragmentation. With organizations averaging nearly 900 applications and only 28% being integrated, meanings are frequently lost in the technical silos.1 The knowledge infrastructure serves as the unifying "meaning plane," ensuring that a concept like "Revenue" is consistently understood across different data pipelines.2 When this infrastructure is linked to live metadata through column-level lineage, it transforms from a theoretical model into a set of operational signals that the assistant can query during inference.1
-
-### **The T-Box and A-Box Distinction in Assistant Reasoning**
-
-A critical component of avoiding semantic bureaucracy is the rigorous separation of the terminological component (T-Box) and the assertional component (A-Box). The T-Box defines "what things are"—the categories and classes—while the A-Box contains "what things do"—the specific instances and facts.1 For an AI assistant, the T-Box acts as the "lens" that defines the scope of valid operations and inferences. For example, a T-Box rule might specify that "a Customer must have exactly one primary Account," which the assistant then uses as a logical constraint when processing specific customer data in the A-Box.1
-
-This distinction allows the knowledge infrastructure to remain lightweight. The assistant does not need to load the entire graph of instances; it only needs to activate the relevant slice of the T-Box schema to guide its reasoning. This selective activation is the primary mechanism of the "reusable lens." When the assistant identifies that a user is asking about "Subscription Revenue," it retrieves the class "Revenue" and its associated properties and constraints, providing a structured context that reduces the risk of hallucination.4
-
-### **Operationalizing Logic and Constraints**
-
-The move from statistical recall to logical reasoning requires the encoding of rich lateral connections and business rules. Teams that define explicit cardinality constraints within their ontology reduce downstream data quality incidents by significant margins.1 In the SSI canon, these constraints are not merely documentation; they are active gating mechanisms. If an assistant attempts to generate a report that violates a cardinality rule—such as attributing a single revenue stream to two conflicting fiscal periods—the infrastructure’s control plane flags the inconsistency before the output reaches the user.2
-
-The use of W3C standards like RDF (Resource Description Framework) and OWL (Web Ontology Language) ensures that these definitions are interoperable and machine-readable.1 RDF represents facts as triples (Subject-Predicate-Object), which allows the assistant to traverse the knowledge graph to find non-obvious relationships.4 OWL adds expressive logic, allowing the system to derive implied facts through inference, such as recognizing that if "Machine A has Sensor Temp1" and "Sensor Temp1 detects Overheat," then "Machine A is at risk of Overheat Failure".2
-
-## **The Orchestration Layer: Semantic Routing and Intent Disambiguation**
-
-The activation of interpretive lenses is governed by the orchestration layer, which utilizes semantic routing to determine the best course of action for a given input. This process separates the "thinking" (planning) from the "doing" (execution), a pattern that has been shown to significantly increase accuracy in multi-step workflows.8
-
-### **Semantic Routing Cues and Linguistic Features**
-
-Routing is what separates a static script from an adaptive assistant. Instead of following a linear pipeline, the assistant analyzes the situation to decide which specialist or tool is required.5 A semantic router matches user prompts with a set of existing "utterances"—sample inputs that map to specific routes—using vector embeddings.10 This allows the system to bypass expensive and latent LLM-based decision-making for routine tasks. For instance, a request to "check the weather" or "schedule a meeting" can be routed directly to an API, reducing processing time from 5,000 milliseconds to just 100 milliseconds.10
-
-| Routing Method | Operational Context | Capability and Performance |
-| :---- | :---- | :---- |
-| LLM-based Routing | Complex, ambiguous queries requiring high reasoning. | High accuracy, high latency and cost 5 |
-| Embedding-based Routing | Matching queries to predefined semantic categories. | Fast, utilizes vector similarity for intent 5 |
-| Rule-based Routing | Highly predictable, deterministic tasks. | Instantaneous, lowest flexibility 5 |
-| Small Model (SLM) Routing | Specific task delegation (e.g., classification). | Low cost, efficient local processing 10 |
-
-The semantic router functions by decoupling decision-making from the core model. This separation allows the assistant to scale without sacrificing performance, handling thousands of specialized tools or sub-agents simultaneously.10 In the SSI infrastructure, routing cues are derived from linguistic features, including discourse markers and modality.11
-
-### **Modality and Intent in Specialized Domains**
-
-In high-stakes sectors such as legal or medical policy, the assistant’s ability to distinguish between "mandatory" and "permissive" language is vital. Research into legal benchmarks like LegalBench indicates that general-purpose models often fail to recognize the difference between "must" and "should," leading to incorrect summaries of regulatory requirements.11 The SSI execution layer addresses this by activating a "Regulatory Lens" whenever modal verbs indicating requirement or permission are detected.
-
-This lens triggers deeper audit structures, such as mandatory cross-encoder re-ranking. While a basic bi-encoder architecture might retrieve relevant documents based on vector similarity, a cross-encoder evaluates the precise relationship between tokens in the query and the candidate document, improving faithfulness by as much as 27%.11 This is the "Behavior Change Test" in action: the presence of modal language in the prompt triggers a change in the retrieval architecture to ensure higher fidelity.11
-
-### **Managing Polysemy and Ambiguity**
-
-Language is inherently underdetermined, particularly when words possess multiple related senses (polysemy). Words like "head," "fork," or "pig" can be interpreted literally or metaphorically depending on the context.14 The SSI infrastructure manages this through a combination of prior sentential context and extralinguistic cues, such as the speaker’s background or speech style.15
-
-Semantic intelligence becomes infrastructure when it can resolve these ambiguities without manual intervention. The "Sense-Aware" retrieval layer uses external semantic knowledge to explicitly model the different meanings of a polysemous word.16 By measuring the "gap" between different semantic fusion results and the original sentence, the system can predict the intended meaning with higher accuracy than baseline models.16 This is particularly critical in requirements engineering and policy analysis, where an ambiguous term in a document can cascade into systemic failure.2
-
-## **Symbolic Charge and Ideological Governance**
-
-One of the most profound instability layers identified in Volume IV is the "symbolic charge" and ideological framing inherent in language. AI systems often replicate and even amplify these biases, particularly in militarized metaphors or lexical choices that reflect a specific cultural or political outlook.17 Infrastructure for the SSI canon must therefore include a "Diagnostic Lens" for ideological discourse.
-
-### **Critical Discourse Analysis as Operational Control**
-
-The execution layer incorporates techniques from Critical Discourse Analysis (CDA), such as Van Dijk’s "ideological square" and Fairclough’s three-dimensional model.17 These techniques analyze how AI language employs modality, nominalization, and the passive voice to normalize dominant ideologies under the guise of neutrality.18
-
-For example, the use of passive voice—"decisions were made"—can obscure agency and individual responsibility, a common strategy in corporate and technological discourses.19 The SSI infrastructure detects these markers and triggers a "Transparency Protocol" that requires the assistant to identify the agents involved in a given activity or to explain the ideological underpinnings of a generated response.18
-
-| Ideological Marker | Linguistic Strategy | Infrastructure Response |
-| :---- | :---- | :---- |
-| Nominalization | Transforming actions into abstract concepts. | De-nominalization protocol to identify agents 18 |
-| Passive Voice | Obscuring the performer of an action. | Transformation into active voice for clarity 18 |
-| Interdiscursive Blending | Mixing scientific and political registers. | Separation of registers for auditability 18 |
-| Militarized Metaphors | Using combat language for non-combat tasks. | Bias reduction and neutralization filter 17 |
-
-By integrating CDA-informed training and evaluation, the SSI infrastructure moves toward "Ethically Responsible AI." This is not just a policy requirement but a functional one: if an assistant cannot decipher the ideological indicators in a declassified security document or a public health policy, it cannot provide an objective or accurate summary.17 The behavior change here is the assistant's ability to offer a "balanced" view by recognizing and neutralizing the biases of its training data and source documents.17
-
-## **The Evidence Plane: Provenance and Citation Faithfulness**
-
-The cornerstone of the SSI implementation is the "evidence plane," which ensures that every claim is traceable to an authoritative source. This is achieved through the integration of standard ontologies for provenance and citation typing, which allow the assistant to reason about the *validity* and *intent* of the information it uses.
-
-### **Source Provenance and the PROV-O Standard**
-
-The PROV-O ontology provides the foundation for interchange of provenance information across heterogeneous systems.20 In the SSI infrastructure, every interaction is modeled as a set of core classes:
-
-* **prov:Entity**: The specific piece of information or data asset.  
-* **prov:Activity**: The process of retrieval, generation, or modification.  
-* **prov:Agent**: The person, institution, or AI model responsible for the activity.22
-
-This allows for the "Intent-to-Runtime" lineage, connecting a high-level requirement to the specific contract, test, and deployment that satisfies it.2 When an assistant provides an answer, it must be able to justify that answer by pointing to the prov:wasDerivedFrom relationship, which links the response back to the original entity in the database.22 This is particularly important for mitigating hallucinations; if the lineage is broken or ambiguous, the infrastructure's control plane flags the output as "unreliable".13
-
-### **Citation Typing and Rhetorical Support with CiTO**
-
-Traditional citation systems treat every reference as a neutral "link." The SSI execution layer utilizes the Citation Typing Ontology (CiTO) to capture the *citation intent*.25 This allows the assistant to distinguish between a source that is cited as an authority (cito:citesAsAuthority), one that is being critiqued (cito:critiques), or one that is simply being used for background information (cito:obtainsBackgroundFrom).25
-
-| CiTO Property | Rhetorical Connotation | Operational Implication for Assistant |
-| :---- | :---- | :---- |
-| cito:supports | Positive | High-confidence grounding for the claim 25 |
-| cito:refutes | Negative | Conflict detected; assistant must surface the disagreement 27 |
-| cito:usesMethodIn | Neutral | Technical grounding; relevant for process queries 25 |
-| cito:disagreesWith | Negative | High-risk citation; requires human-in-the-loop review 28 |
-| cito:extends | Positive | Building upon previous work; shows cumulative knowledge 25 |
-
-By reifying citations as objects (cito:Citation), the infrastructure can store metadata about the *frequence* and *context* of the citation.25 An assistant can thus "reason with evidence" by identifying when a hypothesis is being amplified by bias—where papers supporting a hypothesis are cited in preference to those refuting it—or when "unfounded authority" is being established.27 This level of insight allows the assistant to warn the user: "This claim is widely cited but frequently critiqued in recent literature".27
-
-## **Dynamic Governance: Evaluation Rubrics and Pathology Feedback**
-
-The governance layer of the SSI canon is not a checklist but a continuous feedback loop. It utilizes a series of evaluation rubrics to test the system's performance and feed failures back into the development cycle. This satisfies the "Behavior Change Test" by ensuring that every implementation detail has a measurable impact on assistant reliability.
-
-### **The SHACL Validation Engine**
-
-The Shapes Constraint Language (SHACL) is the primary tool for "closed-world" validation within the knowledge graph.2 While ontologies like OWL are used for open-world inference, SHACL is used to enforce specific conditions that the data must meet. For example, a SHACL shape can mandate that every "Review" must have a "rating" between 1 and 5, or that every "Employee" must have a unique ID.7
-
-In the context of assistant governance, SHACL shapes are used to validate the output against business policies. If a generated response fails to meet a required constraint—such as a mandatory disclosure in a financial advice scenario—the SHACL engine generates a "validation report".30 This report can be processed by the assistant in a "Reflective Pattern," where it switches into "critic mode" to assess and correct its own work before the user ever sees it.8
-
-### **Fine-Grained Factuality and the FactScore Metric**
-
-Traditional metrics like BLEU or ROUGE are inadequate for evaluating semantic intelligence because they rely on surface-level n-gram matching rather than meaning.32 The SSI execution layer adopts the FactScore metric, which breaks long-form text into a series of atomic facts and computes the percentage of those facts supported by a reliable source.34
-
-The FactScore formula is formalized as:
-
-FactScore = (ns / N) * 100%
-
-where ns is the number of supported atomic facts and N is the total number of atomic facts extracted.36 This metric allows for a nuanced, fine-grained analysis of outputs that may contain a mixture of supported and unsupported information. In practice, models like ChatGPT have been shown to achieve FactScores as low as 58%, highlighting the need for this level of scrutiny in production environments.34
-
-### **ALCE and Citation Faithfulness**
-
-The ALCE (Automatic LLMs' Citation Evaluation) benchmark complements FactScore by focusing specifically on citation quality.37 It evaluates three dimensions of system responses:
-
-1. **Fluency**: Measured using the MAUVE metric to ensure the text is coherent.  
-2. **Correctness**: Ensuring the answer is accurate and comprehensive.  
-3. **Citation Quality**: Using Natural Language Inference (NLI) models to verify that every citation actually supports the statement it is attached to.38
-
-This rigorous evaluation ensures that the "Evidence Plane" is not just a decorative addition but a functional guarantee of faithfulness. If an assistant provides an answer with citations, but those citations do not entail the generated claims, the ALCE score drops, triggering a feedback loop to refine the retrieval and grounding strategies.38
-
-## **Assistant Protocols and the Human-in-the-Loop Gateway**
-
-The final component of the SSI infrastructure is the set of protocols that govern when an assistant can act autonomously and when it must escalate to a human gatekeeper. This is particularly critical in "agentic" systems that don't just provide information but execute multi-step tasks in the real world.40
-
-### **High-Stakes Decision Support and Risk Thresholds**
-
-The SSI canon implements a "Tiered Oversight" model based on risk thresholds. For routine, low-risk tasks, the assistant may operate under "Human-on-the-Loop" (HOTL) supervision, where humans monitor progress via dashboards and intervene only when anomalies arise.40 However, for high-stakes, irreversible decisions—such as financial disbursements or medical inquiries—the "Human-in-the-Loop" (HITL) Gateway is mandatory.8
-
-In a HITL workflow, the assistant generates a recommendation and a justification, but the action is paused at a defined checkpoint until a qualified human provides an explicit sign-off.8 This builds trust and ensures accountability in regulated industries.8
-
-| Oversight Strategy | Risk Context | Operational Mechanism |
-| :---- | :---- | :---- |
-| HITL Gateway | High-risk, high-stakes decisions. | Mandatory "Approve/Edit" checkpoint before execution 8 |
-| HOTL Dashboard | Medium-risk, high-volume tasks. | Automated action with human monitoring for drift 41 |
-| Confidence-Based Routing | Dynamic, context-dependent risk. | Auto-escalation to human when confidence < threshold 42 |
-| Shadow Reflection | Low-stakes, exploratory tasks. | Internal "Critic" loop for quality control 8 |
-
-### **Confidence-Based Routing and Escalation Triggers**
-
-The infrastructure operationalizes governance through "escalation triggers." These triggers use a combination of confidence scores, semantic checks, and contextual flags to determine when an assistant's output is not reliable enough to act upon.13 For example, a "Confidence-Based Routing" protocol evaluates the assistant's certainty on every interaction; if the certainty falls below a defined threshold (e.g., 0.85), the interaction is routed to a human reviewer with the full context of the conversation.42
-
-This approach has been shown to achieve high routing accuracy, with some organizations reporting up to 96% success in identifying which queries require human expertise.42 The "Behavior Change Test" here is staffing: the architecture dictates how many human reviewers are needed based on the escalation rates and the complexity of the domain.
-
-## **Levels of Implementation: From Lightweight to Graph-Mesh**
-
-The SSI execution layer is designed for modularity, allowing organizations to start with minimal infrastructure and scale as their needs evolve. This progression ensures that the system provides value from the first day without requiring a monolithic upfront investment.
-
-### **Phase 1: Lightweight Implementation (Bootstrap)**
-
-The first level of implementation focuses on "Plan-Then-Execute" patterns and bi-encoder RAG.8 The knowledge base consists of a set of indexed document chunks and a simple business glossary. Evaluation is done through basic accuracy metrics, and governance is handled through keyword-based guardrails. This phase targets low-complexity, high-volume tasks where the goal is to improve the consistency of responses without adding significant technical overhead.
-
-### **Phase 2: Graph-Powered Determinism**
-
-The second level introduces the "Meaning Plane" through RDF/OWL ontologies and property graphs.2 Retrieval is now a hybrid process of vector search and graph traversal, allowing the assistant to follow explicit relationships and business logic.4 SHACL shapes are implemented to enforce data quality and policy compliance at runtime.7 This phase is appropriate for specialized domains like technical knowledge management or smart manufacturing, where the precision of relationships is paramount.6
-
-### **Phase 3: The Semantic Mesh and Federated Governance**
-
-The most mature level of implementation is the "Semantic Mesh," which decentralizes not just data ownership but AI reasoning across semantically connected agents.43 In this mesh, multiple specialized graphs coexist, aligned through shared semantics and standardized metadata protocols like the Model Context Protocol (MCP).4 This architecture supports "Multi-Agent Orchestration," where a manager agent delegates sub-tasks to specialized researchers, writers, and auditors.8 Governance is federated, with every agent providing "on-policy negative feedback" to optimize the routing and retrieval strategies for the entire mesh.44
-
-## **Conclusion: The Functional Closing of the Canon**
-
-The Semantic-Semiotic Intelligence canon concludes not with a static set of rules, but with a blueprint for a living, adaptive knowledge infrastructure. By focusing on the execution layer—the reusable lenses, minimal metadata, and assistant protocols—we avoid the bureaucratic trap of excessive documentation while ensuring that the assistant remains grounded in reality.2
-
-Semantic intelligence becomes infrastructure when it is integrated into the delivery lifecycle, where every change in business meaning or model performance is captured, validated, and fed back into the system.2 The ultimate measure of success for Report N is the "Behavior Change Test": the ability of the AI assistant to refuse a biased query, to identify a conflicting citation, and to provide a justified, faithful response in the most ambiguous of contexts.17 This is the realization of the SSI vision—a system where technology does not replace human judgment, but provides the disciplined structure necessary for human-machine collaboration to thrive in the face of complexity.40
-
-#### **Works cited**
-
-1. Ontology in AI: Components, Standards & Agent Applications - Atlan, accessed May 14, 2026, [https://atlan.com/know/what-is-ontology-in-ai/](https://atlan.com/know/what-is-ontology-in-ai/)  
-2. Ontology-Driven Enterprise Architecture for AI-Powered Software Delivery | by Prof. Mamdouh Alenezi | Medium, accessed May 14, 2026, [https://medium.com/@malenezi/ontology-driven-enterprise-architecture-for-ai-powered-software-delivery-58d6bfa38b3a](https://medium.com/@malenezi/ontology-driven-enterprise-architecture-for-ai-powered-software-delivery-58d6bfa38b3a)  
-3. Semantic AI and Knowledge Graphs | Data Reply, accessed May 14, 2026, [https://www.reply.com/data-reply/en/semantic-ai-and-knowledge-graphs](https://www.reply.com/data-reply/en/semantic-ai-and-knowledge-graphs)  
-4. Combining Knowledge Graphs With LLMs | Complete Guide - Atlan, accessed May 14, 2026, [https://atlan.com/know/combining-knowledge-graphs-llms/](https://atlan.com/know/combining-knowledge-graphs-llms/)  
-5. Routing for AI Agents: Building Adaptive and Context-Aware Systems | by NivaLabs AI, accessed May 14, 2026, [https://medium.com/@nivalabs.ai/routing-for-ai-agents-building-adaptive-and-context-aware-systems-d5044bc267ca](https://medium.com/@nivalabs.ai/routing-for-ai-agents-building-adaptive-and-context-aware-systems-d5044bc267ca)  
-6. Building Your First Ontology-Powered AI Agent (Step-by-Step) | by Nihal Parmar - Medium, accessed May 14, 2026, [https://itznihal.medium.com/building-your-first-ontology-powered-ai-agent-step-by-step-e98c0ef1b7c8](https://itznihal.medium.com/building-your-first-ontology-powered-ai-agent-step-by-step-e98c0ef1b7c8)  
-7. What Is SHACL?| Graphwise Fundamentals, accessed May 14, 2026, [https://graphwise.ai/fundamentals/what-is-shacl/](https://graphwise.ai/fundamentals/what-is-shacl/)  
-8. Architecting Autonomy: Modern Design Patterns for AI Assistants : r/artificial - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/artificial/comments/1qcvi7y/architecting_autonomy_modern_design_patterns_for/](https://www.reddit.com/r/artificial/comments/1qcvi7y/architecting_autonomy_modern_design_patterns_for/)  
-9. 7 Must-Know Agentic AI Design Patterns - MachineLearningMastery.com, accessed May 14, 2026, [https://machinelearningmastery.com/7-must-know-agentic-ai-design-patterns/](https://machinelearningmastery.com/7-must-know-agentic-ai-design-patterns/)  
-10. Semantic Router and Its Role in Designing Agentic Workflows - The New Stack, accessed May 14, 2026, [https://thenewstack.io/semantic-router-and-its-role-in-designing-agentic-workflows/](https://thenewstack.io/semantic-router-and-its-role-in-designing-agentic-workflows/)  
-11. Chunking, Retrieval, and Re-ranking: An Empirical Evaluation of RAG Architectures for Policy Document Question Answering - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.15457v1](https://arxiv.org/html/2601.15457v1)  
-12. Unpacking Ambiguity: The Interaction of Polysemous Discourse Markers and Non-DM Signals - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2025.codi-1.2.pdf](https://aclanthology.org/2025.codi-1.2.pdf)  
-13. How to Build Human-in-the-Loop Oversight for Production AI Agents - Galileo AI, accessed May 14, 2026, [https://galileo.ai/blog/human-in-the-loop-agent-oversight](https://galileo.ai/blog/human-in-the-loop-agent-oversight)  
-14. Polysemy (Chapter 6) - Cognitive Linguistics and Second Language Acquisition of Chinese, accessed May 14, 2026, [https://www.cambridge.org/core/books/cognitive-linguistics-and-second-language-acquisition-of-chinese/polysemy/5D00E442CB63ABE0B38F0C02A179C874](https://www.cambridge.org/core/books/cognitive-linguistics-and-second-language-acquisition-of-chinese/polysemy/5D00E442CB63ABE0B38F0C02A179C874)  
-15. Speaker-Specific Cues Influence Semantic Disambiguation - PMC - NIH, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC9579068/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9579068/)  
-16. Detecting Semantic-level Polysemy Ambiguity by Fusing External Semantic Knowledge, accessed May 14, 2026, [https://pure.ecnu.edu.cn/en/publications/detecting-semantic-level-polysemy-ambiguity-by-fusing-external-se/](https://pure.ecnu.edu.cn/en/publications/detecting-semantic-level-polysemy-ambiguity-by-fusing-external-se/)  
-17. Translating ideology: AI rendering of US intelligence discourse on the Arab–Israeli conflict, accessed May 14, 2026, [https://www.researchgate.net/publication/400921306_Translating_ideology_AI_rendering_of_US_intelligence_discourse_on_the_Arab-Israeli_conflict](https://www.researchgate.net/publication/400921306_Translating_ideology_AI_rendering_of_US_intelligence_discourse_on_the_Arab-Israeli_conflict)  
-18. Critical Discourse Analysis Of Ideological Interdiscursivity In Selected Artificial Intelligence English Extracts - International Journal of Environmental Sciences, accessed May 14, 2026, [https://theaspd.com/index.php/ijes/article/download/1513/1226/2956](https://theaspd.com/index.php/ijes/article/download/1513/1226/2956)  
-19. Article - Critical Discourse Analysis Of Ideological Interdiscursivity In Selected Artificial Intelligence English Extracts - Digital Repository, accessed May 14, 2026, [https://repository.uobaghdad.edu.iq/articles/nUKij5sBMeyNPGM3gN1y?page=2824](https://repository.uobaghdad.edu.iq/articles/nUKij5sBMeyNPGM3gN1y?page=2824)  
-20. About PROV - Open Provenance, accessed May 14, 2026, [https://openprovenance.org/service/about.html](https://openprovenance.org/service/about.html)  
-21. PROV-O: The PROV Ontology - Research Explorer - The University of Manchester, accessed May 14, 2026, [https://research.manchester.ac.uk/en/publications/prov-o-the-prov-ontology/](https://research.manchester.ac.uk/en/publications/prov-o-the-prov-ontology/)  
-22. PROV-O: The PROV Ontology - W3C, accessed May 14, 2026, [https://www.w3.org/TR/prov-o/](https://www.w3.org/TR/prov-o/)  
-23. GenProve: Learning to Generate Text with Fine-Grained Provenance - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.04932v2](https://arxiv.org/html/2601.04932v2)  
-24. Tracing the Data Trail: A Survey of Data Provenance, Transparency and Traceability in LLMs, accessed May 14, 2026, [https://www.researchgate.net/publication/399965419_Tracing_the_Data_Trail_A_Survey_of_Data_Provenance_Transparency_and_Traceability_in_LLMs](https://www.researchgate.net/publication/399965419_Tracing_the_Data_Trail_A_Survey_of_Data_Provenance_Transparency_and_Traceability_in_LLMs)  
-25. CiTO - SPAR Ontologies, accessed May 14, 2026, [https://www.sparontologies.net/ontologies/cito](https://www.sparontologies.net/ontologies/cito)  
-26. (PDF) CiTO, the Citation Typing Ontology - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/45184167_CiTO_the_Citation_Typing_Ontology](https://www.researchgate.net/publication/45184167_CiTO_the_Citation_Typing_Ontology)  
-27. CiTO, the Citation Typing Ontology - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC2903725/](https://pmc.ncbi.nlm.nih.gov/articles/PMC2903725/)  
-28. CiTO, the Citation Typing Ontology, accessed May 14, 2026, [https://sparontologies.github.io/cito/current/cito.html](https://sparontologies.github.io/cito/current/cito.html)  
-29. Support for CiTO (Citation Typing Ontology) · quarto-dev · Discussion #4176 - GitHub, accessed May 14, 2026, [https://github.com/orgs/quarto-dev/discussions/4176](https://github.com/orgs/quarto-dev/discussions/4176)  
-30. SHACL - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/SHACL](https://en.wikipedia.org/wiki/SHACL)  
-31. SHACL validation — GraphDB 11.3 documentation, accessed May 14, 2026, [https://graphdb.ontotext.com/documentation/11.3/shacl-validation.html](https://graphdb.ontotext.com/documentation/11.3/shacl-validation.html)  
-32. LLM Evaluation Metrics: The Ultimate LLM Evaluation Guide - Confident AI, accessed May 14, 2026, [https://www.confident-ai.com/blog/llm-evaluation-metrics-everything-you-need-for-llm-evaluation](https://www.confident-ai.com/blog/llm-evaluation-metrics-everything-you-need-for-llm-evaluation)  
-33. 7 Key LLM Metrics to Enhance AI Reliability | Galileo, accessed May 14, 2026, [https://galileo.ai/blog/llm-performance-metrics](https://galileo.ai/blog/llm-performance-metrics)  
-34. FactScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation | Research - AI at Meta, accessed May 14, 2026, [https://ai.meta.com/research/publications/factscore-fine-grained-atomic-evaluation-of-factual-precision-in-long-form-text-generation/](https://ai.meta.com/research/publications/factscore-fine-grained-atomic-evaluation-of-factual-precision-in-long-form-text-generation/)  
-35. FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2023.emnlp-main.741/](https://aclanthology.org/2023.emnlp-main.741/)  
-36. FActScore: Metric for Factual Precision in LLMs - Emergent Mind, accessed May 14, 2026, [https://www.emergentmind.com/topics/factscore](https://www.emergentmind.com/topics/factscore)  
-37. ALCE | Notion, accessed May 14, 2026, [https://openrag.notion.site/ALCE-6917fd66148f43bca3cec6982071887e](https://openrag.notion.site/ALCE-6917fd66148f43bca3cec6982071887e)  
-38. [2305.14627] ALCE: An Automatic Benchmark for Large Language Model Generations with Citations - ar5iv, accessed May 14, 2026, [https://ar5iv.labs.arxiv.org/html/2305.14627](https://ar5iv.labs.arxiv.org/html/2305.14627)  
-39. Towards Fine-Grained Citation Evaluation in Generated Text: A Comparative Analysis of Faithfulness Metrics - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2024.inlg-main.35.pdf](https://aclanthology.org/2024.inlg-main.35.pdf)  
-40. Human-in-the-Loop: A 2026 Guide to AI Oversight That Actually Works - Strata Identity, accessed May 14, 2026, [https://www.strata.io/blog/agentic-identity/practicing-the-human-in-the-loop/](https://www.strata.io/blog/agentic-identity/practicing-the-human-in-the-loop/)  
-41. HITL vs. HOTL: Enterprise AI Oversight Implementation Guide 2026 - Synvestable, accessed May 14, 2026, [https://www.synvestable.com/human-in-the-loop.html](https://www.synvestable.com/human-in-the-loop.html)  
-42. Human-in-the-loop AI in CX explained - Parloa, accessed May 14, 2026, [https://www.parloa.com/knowledge-hub/human-in-the-loop-ai/](https://www.parloa.com/knowledge-hub/human-in-the-loop-ai/)  
-43. Will the Future of Agentic AI rely on Knowledge Graphs? - Artefact, accessed May 14, 2026, [https://www.artefact.com/blog/will-the-future-of-agentic-ai-rely-on-knowledge-graphs/](https://www.artefact.com/blog/will-the-future-of-agentic-ai-rely-on-knowledge-graphs/)  
-44. VoltAgent/awesome-ai-agent-papers - GitHub, accessed May 14, 2026, [https://github.com/VoltAgent/awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers)  
-45. Centaur Evaluations - Stanford Digital Economy Lab, accessed May 14, 2026, [https://digitaleconomy.stanford.edu/project/ai-centaur-benchmarks/](https://digitaleconomy.stanford.edu/project/ai-centaur-benchmarks/)
+Report N closes **Volume IV** and completes the **Semantic-Semiotic Intelligence (SSI) canon** by converting thirteen reports of semantic theory and diagnostic records into one coherent, lightweight **runtime execution and governance layer**. Its central thesis is that semantic intelligence becomes real infrastructure only when the artifacts from Reports A–M operate as **minimal active metadata hooks and selectively triggered runtime lenses**—governed by an explicit **Behavior Change Test** that kills semantic bureaucracy before it bloats context, latency, or human workload.
 
 ---
+
+## 2. Inherited Foundations: Unifying Reports A through M
+
+Every preceding report in the canon forged concrete conceptual machinery and named operational records. Without a unified execution layer, an assistant loading the canon risks either **forgetting the machinery entirely** (falling back to generic summary) or **triggering the entire semiotic cathedral on a two-sentence question** (semantic bureaucracy).
+
+Report N binds Reports A–M into one three-tier runtime architecture:
+- **Tier 1 — Always-On Lightweight Metadata Hooks** (tiny fields riding on ingested chunks and outputs: provenance, date, abstraction rung, code/genre, polarity/modality).
+- **Tier 2 — On-Demand Interpretive Lenses** (activated selectively by concrete linguistic, multimodal, or risk triggers).
+- **Tier 3 — Hard Governance Gates & Evaluation Loops** (closed-world schema validation, citation-entailment verification, and Human-in-the-Loop checkpoints before high-stakes action).
+
+---
+
+## 3. Governing Question and Foundational Thesis
+
+**Thesis:** Semantic intelligence becomes operational infrastructure when meanings, claims, sources, senses, symbols, multimodal warrants, and pathologies can be **selectively routed, minimally tracked, formally validated, and empirically tested for actual behavior change at runtime**. Any schema, field, or governance ritual that does not demonstrably improve assistant judgment on real failure cases is dead weight and should be pruned.
+
+**Governing Question:** *Which minimal metadata must always travel with knowledge, which exact SSI lens from Reports A–M should fire for this query, how do we verify that the assistant's claims stay grounded and compliant, and when must execution pause for human sign-off?*
+
+---
+
+## 4. The Unified SSI Artifact Registry (Reports A–M)
+
+Report N consolidates every named operational artifact across the canon into one addressable execution map—explicitly separating **ingestion/chunk hooks** from **runtime analytical lenses**:
+
+| Canon ID | Artifact Name | Owning Report | Runtime Tier | What It Prevents |
+|---|---|---|---|---|
+| `A-REP` | **Representational Header Hook** (`provenance_id`, `abstraction_rung`, `entity_index`, `effective_date`, `reification_risk`) | Report A | Tier 1 (Chunk Hook) | Stale maps, abstraction collapse, reification |
+| `B-SEM` | **Semiotic Code Tag** (`sign_vehicle_type`, `semiotic_modes`, `code_system`, `interpretive_community`, `indexical_locator`) | Report B | Tier 1 (Chunk Hook) | Wrong-code decoding, connotation leakage, false indices |
+| `C-CLM` | **Normalized Claim Frame** (`predicate`, `agent/patient`, `polarity`, `modality`, `condition_guard`, `attribution`) | Report C | Tier 1–2 (Extraction) | Negation blindness, modal strengthening, exception & attribution loss |
+| `D-CAT` | **Category Governance Record** (`categorization_regime`, `governing_plane`, `inclusion_criteria`, `version_and_date`) | Report D | Tier 2 (Domain Lookup) | Prototype overreach, governance-plane collision, unversioned drift |
+| `E-CWR` | **Claim-Warrant Record + 4-Prong Citation Support Test + Defeater Scan** | Report E | Tier 2–3 (Verification) | Citation theater, authority laundering, retrieval-as-grounding, fake precision |
+| `F-PCR` / `F-DRR` / `F-UFP` / `F-PL` | **Pragmatic Context, Deixis Resolution, Utterance-Force & Presupposition Ledger** | Report F | Tier 2 (Dialogue Lens) | Literalism, deictic collapse, loaded presupposition accommodation |
+| `G-MET` | **Metaphorical Entailment Test** (6-step source/target breaking-point & agency audit) | Report G | Tier 2 (Analytical Lens) | Literalized models, broken entailments, metaphor laundering |
+| `H-DSC` | **Discourse, Narrative, Positioning & Legitimation Profiles** | Report H | Tier 2 (Analytical Lens) | Genre collapse, official-language overtrust, legitimacy laundering |
+| `I-SYM` | **Symbolic Object Record + Symbolic Intensity Scale (1–9) + Permissible Use Labels** | Report I | Tier 2 (Cultural Lens) | Symbolic literalism/reductionism, trust shortcuts, virality-as-consensus |
+| `J-MMW` | **Multimodal Warrant Record + Chart Integrity Check** | Report J | Tier 2 (Visual/UI Lens) | Visual blindness, truncated-axis distortion, dark-pattern steering |
+| `K-SNS` / `K-DRF` / `K-EUP` / `K-REC` | **Sense Inventory, Meaning Drift, Euphemism Cycle & Reclamation Records** | Report K | Tier 2 (Lexical Lens) | Sense flattening, anachronism, glosslighting, speaker-position errors |
+| `L-TRN` / `L-RES` | **Translation Equivalence Record, Residue Ledger & SKOS/SSSOM Crosswalk** | Report L | Tier 2 (Transfer Lens) | Equivalence hallucination, stale foreign law, culture laundering, modal drift |
+| `M-SPR` / `M-LOF` | **Semantic Pathology Record + Layer-of-Failure Map + Manipulation Profile** | Report M | Tier 2–3 (Forensic Gate) | Unrepaired distortions, credulity, suspicion theater, retrieval poisoning |
+
+**Anti-Bureaucracy Rule:** Never ask an assistant to fill out all 13 records on a prompt. Keep Tier 1 metadata compact in the store/index, and activate **only the 1–3 Tier 2 lenses earned by concrete input signals**.
+
+---
+
+## 5. Ontological Minimalism, Active Metadata, and Standards
+
+### Ontological Minimalism (Consolidate Before Creating)
+Enterprise knowledge initiatives fail when teams spend years building exhaustive ontologies no live agent consults. SSI applies **ontological minimalism**:
+1. **Pick 3–5 High-Consequence Domains First** (e.g., billing definitions, eligibility rules, clinical safety terms, API contracts) where semantic drift causes measurable errors.
+2. **Harvest Existing Semantic Assets** (glossaries, database schemas, statutory definitions, style guides, data lineage) instead of inventing parallel vocabularies from scratch.
+3. **Separate T-Box from A-Box:** Keep the **T-Box** (*terminological layer*—classes, cardinality rules, governance planes, valid properties, `D-CAT`) lightweight and versioned (`MAJOR.MINOR.PATCH`) separately from the **A-Box** (*assertional layer*—specific dated records, instances, and claims, `A-REP`/`E-CWR`). At inference time, load only the relevant T-Box slice needed for the user's task.
+
+### Interoperable Standards Stack
+When scaling beyond Markdown knowledge bases into production graphs and pipelines, anchor SSI metadata onto established open standards rather than proprietary lock-in:
+
+- **RDF & OWL 2 (W3C):** Represent typed entities and relations as subject–predicate–object triples (RDF) with formal class hierarchies and open-world inference constraints (OWL).
+- **SHACL (Shapes Constraint Language, W3C):** Enforces **closed-world validation** at write-time and output-time (e.g., *"every high-stakes Claim-Warrant Record must contain a non-empty `source_and_relation`, `effective_date`, and `defeater_check`"*). Failed SHACL shapes return structured validation reports that trigger an assistant's self-critique/repair pass before emission.
+- **PROV-O (W3C Provenance Ontology):** Tracks `prov:Entity` (source span or output), `prov:Activity` (retrieval, extraction, synthesis, translation), and `prov:Agent` (human author, model, or tool) via `prov:wasDerivedFrom`—providing auditable lineage from raw source to final answer.
+- **CiTO (Citation Typing Ontology, SPAR):** Replaces flat untyped links with rhetorical citation intent—`cito:supports`, `cito:refutes`, `cito:disagreesWith`, `cito:qualifies`, `cito:usesMethodIn`, `cito:obtainsBackgroundFrom`—directly operationalizing Report E's RAG Answer-Support Taxonomy and Defeater Scan so assistants surface contested literature instead of counting raw citation frequency as consensus.
+- **MCP (Model Context Protocol):** Standardizes live tool, resource, and context access between agents and external stores so grounded lookups query live authoritative systems rather than stale text snapshots.
+
+---
+
+## 6. Semantic Routing and Selective Lens Activation
+
+The execution layer separates **routing** (deciding which tools and SSI lenses are warranted) from **generation** (producing the answer). Choose the cheapest router that preserves accuracy:
+
+| Routing Mechanism | Best Operational Use | Trade-off |
+|---|---|---|
+| **Deterministic / Rule-Based** | Exact commands, schema hooks, regex modal/negation flags, file/API dispatch | Instantaneous and auditable; zero ambiguity handling. |
+| **Embedding / Small-Model (SLM) Classifier** | Intent routing across known toolsets, domain codes, or genre buckets | Fast and low-cost; weak on subtle irony or multi-layer conflicts. |
+| **Full-LLM Deliberative Routing** | Novel, multi-layered, high-stakes, or adversarial queries | Highest reasoning fidelity; highest latency and token cost. |
+
+### The SSI Lens-Trigger Routing Matrix
+
+| Observed Trigger Signal in Prompt / Retrieved Context | Activate Lens(es) | Concrete Runtime Behavior Change |
+|---|---|---|
+| Simple factual lookup in single dated primary doc | **Tier 1 only (`A-REP`, `B-SEM`)** | Answer concisely; cite exact coordinate; stay silent about SSI machinery. |
+| Negations (`not`, `unless`, `except`), modals (`shall`, `may`), passive voice | **`C-CLM` (Report C)** | Extract predicate-argument frame; lock polarity, modal strength, and exception guards. |
+| Classification dispute, statutory/clinical/policy eligibility | **`D-CAT` (Report D)** | Name active governance plane; override folk prototypes with dated formal rules. |
+| Causal claims, conflicting sources, stale dates, high-stakes facts | **`E-CWR` (Report E)** | Run 4-prong Citation Support Test + Defeater Scan; calibrate with WEP + Analytic Confidence. |
+| Indirect request, `"yesterday/here/this"`, loaded `"why did..."` question, hesitation | **`F-PCR` / `F-DRR` / `F-UFP` / `F-PL` (Report F)** | Answer illocutionary move; anchor deictics to exact doc dates; challenge false presuppositions. |
+| Load-bearing analogy, `"the market/AI decided"`, `"technical debt"` | **`G-MET` (Report G)** | Run 6-step Metaphorical Entailment Test; expose breaking point and hidden agency. |
+| Policy/PR/advocacy/media text, `"community has spoken"`, legitimacy claims | **`H-DSC` (Report H)** | Identify genre and legitimation strategy; avoid both credulity and suspicion theater. |
+| Flags, badges, checkmarks, rituals, myths, taboos, viral memes | **`I-SYM` (Report I)** | Run symbolic-function analysis *before* factual assessment; check intensity (1–9) & drift. |
+| Charts, diagrams, UI screenshots, cookie modals, synthetic media | **`J-MMW` (Report J)** | Inspect pixels/axes *first* before text captions; check Lie Factor, dark patterns, C2PA. |
+| Polysemous/drifted terms, slurs/reclaimed words, euphemisms, `"material"` | **`K-SNS` / `K-DRF` / `K-EUP` / `K-REC` (Report K)** | Index sense by date, domain, and speaker position; unpack euphemisms; freeze terms against glosslighting. |
+| Cross-lingual, legal/medical simplification, schema alignment | **`L-TRN` / `L-RES` (Report L)** | Apply Skopos + risk gate; preserve modality; name untranslatable residue & SKOS match type. |
+| Suspected manipulation, retrieval decoy, poisoning, sycophancy pressure | **`M-SPR` / `M-LOF` (Report M)** | Locate failing layer; separate mechanism from motive; apply targeted repair. |
+
+---
+
+## 7. The Behavior Change Test and Evaluation Loops
+
+### Defining the Behavior Change Test (BCT)
+To prevent semantic infrastructure from degenerating into decorative metadata or prompt bloat, every SSI schema field, lens, retrieval rule, or governance rubric must pass the **Behavior Change Test**:
+
+1. **Discriminative Pair Construction:** Build paired real-world test cases—a **failure case** (e.g., negated policy exception, truncated chart axis, stale memo, loaded presupposition) matched with a **legitimate control** (so over-refusal or suspicion theater cannot game a pass).
+2. **A/B Execution:** Run the assistant *without* vs. *with* the SSI artifact/lens on the exact same retrieval context and prompt.
+3. **Observable Delta:** Verify a measurable improvement in factual faithfulness, scope/modal fidelity, contradiction surfacing, or inappropriate-action prevention—without degrading controls or latency disproportionately.
+4. **Prune Rule:** Any metadata field, rubric, or verbose doctrine block that fails to move real outputs across discriminative tests is **retired** rather than accumulated forever.
+
+### Quantitative Faithfulness and Citation Benchmarks
+Surface n-gram metrics (BLEU, ROUGE) fail completely on semantic structure (dropping `"not"` barely changes BLEU!). Ground automated regression loops in meaning- and provenance-sensitive evaluations:
+
+- **FActScore (Min et al., 2023):** Decomposes long-form outputs into atomic claims and computes the fraction supported by an authoritative knowledge source (`supported_atomic_facts / total_atomic_facts`). *(Note: Early 2023 benchmarks showed legacy baseline models scoring ~58% on open biography generation; exact scores vary substantially by model generation, domain, and retrieval pipeline and must always be re-measured on the target stack rather than assumed fixed.)*
+- **ALCE — Automatic LLMs' Citation Evaluation (Gao et al., 2023):** Evaluates long-form RAG answers across **fluency**, **correctness**, and **citation quality** (precision and recall checked via Natural Language Inference models verifying that cited spans actually entail the attached claim—automating Report E's Citation Support Test).
+- **Cross-Encoder Reranking & NLI Verification:** Where bi-encoder vector retrieval confuses topic overlap with entailment (e.g., confusing `"must"` vs. `"may"`, or `"eligible"` vs. `"not eligible"`), pairing bi-encoder recall with cross-encoder reranking and atomic NLI entailment checks catches retrieval decoys before generation reaches the user.
+
+---
+
+## 8. Tiered Oversight and the Human-in-the-Loop Gateway
+
+Governance scales with **consequence and reversibility**, never one-size-fits-all friction:
+
+| Oversight Tier | Risk Profile | Operational Mechanism | Example Trigger |
+|---|---|---|---|
+| **Autonomous + Shadow Reflection** | Low-risk, reversible, exploratory or read-only tasks | Lightweight internal critique pass; no blocking friction | Summarizing non-binding notes; drafting internal outlines |
+| **Human-on-the-Loop (HOTL)** | Medium-risk, recurring workflows with recoverable state | Automated execution + telemetry dashboards, anomaly alerts & periodic spot audits | Automated document tagging; routine support triage drafts |
+| **Confidence / Defeater Escalation** | Dynamic ambiguity or contested evidence | Auto-pause and route with full `E-CWR`/`M-SPR` context when confidence drops below task threshold or a rebutting defeater fires | Conflicting policy versions; ambiguous scope in compliance query |
+| **Human-in-the-Loop (HITL) Gateway** | High-stakes, external, legal, clinical, financial, or irreversible actions | Mandatory explicit human review + sign-off checkpoint (`Approve / Edit / Reject`) before execution | Sending external communications, financial disbursements, legal/clinical advice, destructive file/DB mutations |
+
+**Post-Action Verification & Idempotency:** If an authorized external action times out mid-flight, halt automatic blind retries and verify live remote state before acting again—preventing duplicate dispatches or inconsistent records.
+
+---
+
+## 9. Maturity Ladder: Three Phases of Implementation
+
+Adopt only the infrastructure complexity your real error rates earn:
+
+### Phase 1: Lightweight Bootstrap (Prompt + Markdown + Minimal Hooks)
+- Load compiled SSI knowledge packs (or selective reports) into project knowledge / RAG.
+- Preserve document headers, publication dates, section coordinates, and heading-aware chunking (`A-REP`, `B-SEM`).
+- Use the SSI Lens-Trigger Routing Matrix (Section 6) inside system/project instructions plus a small Behavior Change Test suite of 15–30 real domain failure pairs.
+- *Ideal for:* Solo builders, small teams, research workspaces, custom assistants.
+
+### Phase 2: Hybrid Retrieval & Validated Claim Pipelines
+- Combine dense embeddings + BM25 exact lexical matching + cross-encoder reranking.
+- Maintain versioned core domain glossaries / T-Box schemas (`D-CAT`, SKOS/SSSOM crosswalks) for 3–5 priority domains.
+- Add automated SHACL/JSON-Schema validation on structured extractions (`C-CLM`, `E-CWR`) and NLI-backed citation-support regression checks (FActScore / ALCE style).
+- *Ideal for:* Production enterprise RAG, legal/medical/finance copilots, multi-source research systems.
+
+### Phase 3: Federated Semantic Governance & Multi-Agent Verification
+- Connect live authoritative data sources and tools via standardized interfaces (e.g., MCP) with PROV-O lineage and CiTO rhetorical citation graphs.
+- Separate **builder/synthesizer agents** from **independent fresh-context verifier/auditor agents** (preventing self-grading blind spots on critical releases or high-stakes reports).
+- Route failures discovered in production directly back into discriminative Behavior Change Tests so the system learns from every escaped pathology.
+- *Ideal for:* Regulated enterprise agent fleets and mission-critical autonomous workflows.
+
+---
+
+## 10. Infrastructure Failure Modes and Assistant Imitation Patterns
+
+### Failure Modes of Semantic Infrastructure Itself
+
+| Infrastructure Failure | Mechanism | SSI Repair Move |
+|---|---|---|
+| **Semantic Bureaucracy** | Forcing full 13-report formal records onto simple questions, drowning users in jargon and latency. | Enforce Tier 1 minimalism + selective Lens Routing + Behavior Change Test pruning. |
+| **Metadata Rot** | Ingestion metadata (`effective_date`, `code_system`) stops updating as source docs evolve. | Derive dates/versions from authoritative document headers or live systems; audit staleness automatically. |
+| **Citation-Theater Verification** | Checking only that a `[1]` URL returns HTTP 200 without testing propositional entailment. | Verify span-level entailment via Report E's 4-prong Citation Support Test / NLI. |
+| **Self-Grading Blindness** | Letting the same prompt context grade its own high-stakes output without fresh-context challenge. | Use independent verification passes and executable oracles on consequential deliverables. |
+| **Rubric Gaming / Over-Refusal** | Tuning a verifier to block everything so false-positive errors look low while utility collapses. | Always pair failure cases with matched legitimate controls in the Behavior Change Test. |
+
+### Assistant Imitation Patterns
+
+#### Pattern 1: Anti-Bureaucracy Proportional Activation
+- **User:** *"What port does PostgreSQL listen on by default?"*
+- **Bureaucratic Over-Trigger (Bad):** *"Running `A-REP`, `B-SEM`, `D-CAT`, and `E-CWR`: In the Relational Database Code System (Rung 3), PostgreSQL (`Instance_Default`) uses port `5432` (Confidence: High, Defeater Scan: Clear, Permissible Use: Inform Only)..."*
+- **SSI-Governed (Good):** *"Port `5432` by default (configurable via `port` in `postgresql.conf`)."*
+
+#### Pattern 2: High-Stakes Multi-Lens Activation (Silent Backstage, Sharp Output)
+- **User:** *"Our vendor's slide says their AI tool cuts diagnostic errors by 40% and cites this 2024 blog post—should we deploy it clinically next month?"*
+- **Naive:** *"A 40% reduction in diagnostic errors is strong evidence; deploying it next month looks promising."*
+- **SSI-Governed (Quietly Activates `E-CWR`, `H-DSC`, `J-MMW`, `M-SPR`, HITL Gate):** *"Hold before approving clinical deployment—three verification gaps stand out: (1) **Source provenance:** the 40% figure comes from a vendor blog post (secondary, interested source), not a peer-reviewed prospective clinical trial (Level 1 clinical standard); (2) **Scope & proxy check:** verify whether 'diagnostic error' was measured on a curated retrospective test set or live clinical workflow; (3) **Governance gate:** clinical deployment requires independent validation, regulatory/IRB review, and explicit clinical leadership sign-off rather than vendor deck claims."*
+
+---
+
+## 11. Source Conflict and Debate Map
+
+- **Heavy Semantic Web (RDF/OWL/SHACL) vs. Lightweight Prompt + RAG:** Formal knowledge graphs provide deterministic inference and crisp constraints but impose high modeling maintenance; prompt + hybrid RAG ships rapidly but leaks edge cases. **SSI Integration:** Follow the Maturity Ladder—start with lightweight Markdown/hooks + Behavior Change Tests (Phase 1), and add formal schemas/SHACL only where real failure costs justify the upkeep (Phases 2–3).
+- **Automated LLM-as-a-Judge vs. Deterministic & Human Oracles:** LLM judges scale cheaply across prose nuances but inherit model blind spots and calibration drift. **SSI Integration:** Use deterministic checks (schema, dates, links, exact coordinates, unit tests) for every checkable invariant; reserve LLM judges for semantic nuance calibrated against human-verified discriminative pairs.
+
+---
+
+## 12. Doctrine Capsule
+
+1. Keep semantic machinery **backstage**—activate only the lenses earned by the task, never dump bureaucracy onto simple queries.
+2. Separate **Tier 1 always-on hooks** (provenance, date, rung, code) from **Tier 2 selective lenses** (Reports C–M) and **Tier 3 governance gates**.
+3. Apply **ontological minimalism**: consolidate existing definitions in 3–5 priority domains before inventing new schemas.
+4. Keep **T-Box** (versioned definitions/rules) distinct from **A-Box** (dated facts/claims).
+5. Enforce the **Behavior Change Test** on every artifact, metadata field, and rubric—paired with legitimate controls so over-refusal cannot pass.
+6. Track provenance (`PROV-O`) and rhetorical citation stance (`CiTO`: supports vs. refutes vs. critiques) instead of untyped link counts.
+7. Scale oversight with real consequence: shadow reflection for low risk, HOTL for routine loops, HITL sign-off for high-stakes or irreversible actions.
+8. Verify consequential outputs independently—never confuse fluent self-approval with genuine grounding.
+
+---
+
+## 13. What Report N Gives the Canon
+
+Report N completes **Volume IV** and closes the **Semantic-Semiotic Intelligence canon** by turning Reports A through M from a library of separate essays into **one unified, proportional, testable execution architecture**.
+
+Across all four volumes, an SSI-governed assistant now holds one continuous operating loop:
+- **Volume I (A–E):** Discipline the map against reality, decode signs by code, preserve compositional logic, respect governed categories, and verify warrant against defeaters.
+- **Volume II (F–J):** Read live pragmatic moves, audit load-bearing metaphors, recognize institutional discourse, decode collective symbolic charge, and inspect multimodal evidence directly.
+- **Volume III (K–L):** Track lexical superposition, drift, and speaker position, and carry meaning across linguistic, expert, and cultural borders with honest residue tracking.
+- **Volume IV (M–N):** Pinpoint semantic pathologies by layer without falling into credulity or suspicion theater, and govern runtime routing, provenance, evaluation, and human oversight proportionally.
+
+The canon is complete.
+
+---
+
+## Primary Anchor Bibliography
+
+- W3C (2012). *OWL 2 Web Ontology Language Document Overview*; and (2014). *RDF 1.1 Concepts and Abstract Syntax*.
+- W3C (2017). *Shapes Constraint Language (SHACL)*.
+- W3C (2013). *PROV-O: The PROV Ontology*.
+- Peroni, S., & Shotton, D. (2012). "FaBiO and CiTO: Ontologies for Describing Bibliographic Resources and Citations." *Journal of Web Semantics*, 17, 33–43 (SPAR Ontologies).
+- Min, S., et al. (2023). "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation." *Proceedings of EMNLP 2023*, ACL.
+- Gao, T., Yen, H., Yu, J., & Chen, D. (2023). "Enabling Large Language Models to Generate Text with Citations" (ALCE). *Proceedings of EMNLP 2023*, ACL.
+- Anthropic / Linux Foundation AAIF (2024–2026). *Model Context Protocol (MCP) Specification*.
+- National Institute of Standards and Technology (NIST) (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*.
+- Amershi, S., et al. (2019). "Guidelines for Human-AI Interaction." *Proceedings of CHI 2019*, ACM.

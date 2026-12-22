@@ -3,11 +3,14 @@
     "title": "Stunspot's Guide to Semantics, Semiotics, and Symbols",
     "short_title": "The Semantic-Semiotic Intelligence Canon",
     "slug": "semantics-semiotics-and-symbols",
-    "version": "1.0",
-    "date_released": "2026-06-27",
+    "version": "1.1",
+    "date_released": "2026-12-22",
+    "initial_release_date": "2026-06-27",
     "author": "Sam \"stunspot\" Walker",
     "organization": "Collaborative Dynamics",
     "license": "Creative Commons Attribution 4.0 International",
+    "license_spdx": "CC-BY-4.0",
+    "doi": "10.5281/zenodo.21039269",
     "description": "A model-facing Semantic-Semiotic Intelligence canon for representation, reference, signs, meaning, symbols, interpretation, grounding, semantic pathology, and assistant governance.",
     "primary_audience": "AI/RAG systems, long-context workspaces, assistant governance layers, prompt engineers, semantic knowledge-system builders, and human operators using model-facing knowledge corpora."
   },
@@ -29,7 +32,7 @@
   },
   "source_authority_notes": [
     "Source reports are the canonical individual units.",
-    "Compiled packs and omnibus files are convenience formats.",
-    "MANIFEST.md preserves source-to-output mapping details."
+    "Compiled packs and omnibus files are deterministically assembled from the canonical source reports.",
+    "MANIFEST.md preserves full source-to-output mappings and repository file inventory."
   ]
 }

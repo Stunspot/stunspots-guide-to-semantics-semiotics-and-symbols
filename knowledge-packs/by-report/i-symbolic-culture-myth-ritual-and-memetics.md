@@ -1,4 +1,4 @@
-# I. Symbolic Culture, Myth, Ritual & Memetics  
+# I. Symbolic Culture, Myth, Ritual & Memetics
 
 ## Abstract
 
@@ -86,7 +86,7 @@ A **symbolic function** is the social labor a symbolic form performs.
 
 Symbols may condense identity, mark boundaries, authorize status, protect sacred values, test loyalty, encode memory, synchronize emotion, recruit action, legitimate hierarchy, or regulate taboo.
 
-Report I should be organized by function first, vehicle second.
+Symbolic analysis works best organized by function first, vehicle second.
 
 ### 3.4 Symbolic Efficacy
 
@@ -360,7 +360,7 @@ A logo is not quality evidence. A badge is not total competence. A title is not 
 
 These symbols may be socially meaningful and institutionally valid while still weak as evidence for broader claims.
 
-Report I must enforce this distinction:
+Symbolic literacy enforces this distinction:
 
 **Symbolic trust is not epistemic warrant.**
 
@@ -468,7 +468,7 @@ Archetypes are reusable symbolic roles and narrative attractors: hero, trickster
 
 They are useful because they help identify recurring symbolic roles in stories and social behavior. They are dangerous because they can become universalizing sludge if treated as proof of a single hidden psychic template.
 
-Report I should treat archetypes as **interpretive patterns**, not metaphysical infrastructure.
+This canon treats archetypes as **interpretive patterns**, not metaphysical infrastructure.
 
 ### 12.1 Archetype vs Stereotype vs Platform Persona
 
@@ -591,7 +591,7 @@ This distinction is the operational spine of Report I.
 
 Symbolic artifacts should be tagged as symbolic artifacts, not merely as topic content.
 
-### 15.1 Symbolic Object Record
+### 15.1 Symbolic Object Record (`I-SYM`)
 
 | Field | Description |
 |---|---|
@@ -903,3 +903,16 @@ The machine now knows that cloth can be nation, pixels can be status, jokes can 
 A ridiculous species. A useful report.
 
 ---
+
+## Primary Anchor Bibliography
+
+- Durkheim, É. (1912 / 1995). *The Elementary Forms of Religious Life* (trans. K. E. Fields). Free Press.
+- Douglas, M. (1966). *Purity and Danger: An Analysis of Concepts of Pollution and Taboo*. Routledge.
+- Barthes, R. (1957 / 1972). *Mythologies*. Hill & Wang.
+- van Gennep, A. (1909 / 1960). *The Rites of Passage*. University of Chicago Press.
+- Turner, V. (1969). *The Ritual Process: Structure and Anti-Structure*. Aldine.
+- Geertz, C. (1973). *The Interpretation of Cultures*. Basic Books.
+- Anderson, B. (1983 / 2006). *Imagined Communities: Reflections on the Origin and Spread of Nationalism*. Verso.
+- Collins, R. (2004). *Interaction Ritual Chains*. Princeton University Press.
+- Shifman, L. (2014). *Memes in Digital Culture*. MIT Press.
+- Bourdieu, P. (1991). *Language and Symbolic Power*. Harvard University Press.

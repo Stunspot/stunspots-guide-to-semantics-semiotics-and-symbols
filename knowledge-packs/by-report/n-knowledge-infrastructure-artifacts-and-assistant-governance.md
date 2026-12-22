@@ -1,232 +1,228 @@
 # N. Knowledge Infrastructure, Artifacts & Assistant Governance - The Execution Layer of the Semantic-Semiotic Intelligence Canon
 
-The culmination of the Semantic-Semiotic Intelligence (SSI) canon necessitates a transition from theoretical frameworks—those of instability layers, transfer discipline, and diagnostic pathology—into a functional, operational execution layer. Report N serves as this transition, defining the parameters through which a knowledge infrastructure is designed not as a static repository of semantic records, but as a dynamic environment of reusable lenses and minimal metadata hooks. The core thesis of this final report is that semantic intelligence reaches the level of infrastructure when meanings, claims, sources, senses, symbols, and pathologies can be selectively retrieved and tested at runtime.1 This avoids the pitfalls of semantic bureaucracy, wherein the act of interpretation is transformed into a cumbersome administrative burden, and instead focuses on assistant protocols that activate specific interpretive lenses only when justified by the complexity of the query or the risk of the domain.4
+## 1. Abstract
 
-## **The Principle of Ontological Minimalism and Active Metadata**
-
-In traditional knowledge management, the tendency is toward the "mass production" of semantic records—a sprawling, multi-year academic effort to model the entire enterprise. Within the SSI canon, such an approach is rejected in favor of ontological minimalism. This principle dictates that a formal, machine-readable framework should define concepts, relationships, and rules only within specific, high-priority domains where an AI assistant’s judgment is actively engaged.1 An ontology in this context is the structural layer between raw metadata and intelligent action, allowing the system to move beyond statistical pattern matching to logical inference.1
-
-The implementation of this layer begins with the identification of 3–5 priority domains—such as financial metrics, customer entities, or product hierarchies—where AI agents are most active.1 Rather than constructing these from scratch, the SSI execution layer advocates for bootstrapping from existing semantic assets. Current research indicates that approximately 40–60% of an organization’s ontology is already scattered across business glossaries, semantic models, and schema documentation.1 The infrastructure’s task is consolidation, not creation.
-
-| Ontology Construction Phase | Operational Objective | Semantic Artifact Generated |
-| :---- | :---- | :---- |
-| Priority Domain Selection | Narrow the focus to active AI use cases (e.g., Q3 spending analysis). | Domain Boundary Definitions 1 |
-| Semantic Asset Audit | Inventory existing glossaries and lineage in disconnected apps. | Consolidation Map 1 |
-| Class and Property Definition | Identify core entities (T-Box) and their attributes (e.g., Currency). | T-Box Schema 1 |
-| Relationship Mapping | Define logic (e.g., "Revenue includes Subscription_Revenue"). | Constraint Graph 1 |
-| Metadata Connectivity | Link ontology classes to physical tables and columns. | Lineage-Backed Graph 1 |
-
-This consolidation must account for the reality of semantic fragmentation. With organizations averaging nearly 900 applications and only 28% being integrated, meanings are frequently lost in the technical silos.1 The knowledge infrastructure serves as the unifying "meaning plane," ensuring that a concept like "Revenue" is consistently understood across different data pipelines.2 When this infrastructure is linked to live metadata through column-level lineage, it transforms from a theoretical model into a set of operational signals that the assistant can query during inference.1
-
-### **The T-Box and A-Box Distinction in Assistant Reasoning**
-
-A critical component of avoiding semantic bureaucracy is the rigorous separation of the terminological component (T-Box) and the assertional component (A-Box). The T-Box defines "what things are"—the categories and classes—while the A-Box contains "what things do"—the specific instances and facts.1 For an AI assistant, the T-Box acts as the "lens" that defines the scope of valid operations and inferences. For example, a T-Box rule might specify that "a Customer must have exactly one primary Account," which the assistant then uses as a logical constraint when processing specific customer data in the A-Box.1
-
-This distinction allows the knowledge infrastructure to remain lightweight. The assistant does not need to load the entire graph of instances; it only needs to activate the relevant slice of the T-Box schema to guide its reasoning. This selective activation is the primary mechanism of the "reusable lens." When the assistant identifies that a user is asking about "Subscription Revenue," it retrieves the class "Revenue" and its associated properties and constraints, providing a structured context that reduces the risk of hallucination.4
-
-### **Operationalizing Logic and Constraints**
-
-The move from statistical recall to logical reasoning requires the encoding of rich lateral connections and business rules. Teams that define explicit cardinality constraints within their ontology reduce downstream data quality incidents by significant margins.1 In the SSI canon, these constraints are not merely documentation; they are active gating mechanisms. If an assistant attempts to generate a report that violates a cardinality rule—such as attributing a single revenue stream to two conflicting fiscal periods—the infrastructure’s control plane flags the inconsistency before the output reaches the user.2
-
-The use of W3C standards like RDF (Resource Description Framework) and OWL (Web Ontology Language) ensures that these definitions are interoperable and machine-readable.1 RDF represents facts as triples (Subject-Predicate-Object), which allows the assistant to traverse the knowledge graph to find non-obvious relationships.4 OWL adds expressive logic, allowing the system to derive implied facts through inference, such as recognizing that if "Machine A has Sensor Temp1" and "Sensor Temp1 detects Overheat," then "Machine A is at risk of Overheat Failure".2
-
-## **The Orchestration Layer: Semantic Routing and Intent Disambiguation**
-
-The activation of interpretive lenses is governed by the orchestration layer, which utilizes semantic routing to determine the best course of action for a given input. This process separates the "thinking" (planning) from the "doing" (execution), a pattern that has been shown to significantly increase accuracy in multi-step workflows.8
-
-### **Semantic Routing Cues and Linguistic Features**
-
-Routing is what separates a static script from an adaptive assistant. Instead of following a linear pipeline, the assistant analyzes the situation to decide which specialist or tool is required.5 A semantic router matches user prompts with a set of existing "utterances"—sample inputs that map to specific routes—using vector embeddings.10 This allows the system to bypass expensive and latent LLM-based decision-making for routine tasks. For instance, a request to "check the weather" or "schedule a meeting" can be routed directly to an API, reducing processing time from 5,000 milliseconds to just 100 milliseconds.10
-
-| Routing Method | Operational Context | Capability and Performance |
-| :---- | :---- | :---- |
-| LLM-based Routing | Complex, ambiguous queries requiring high reasoning. | High accuracy, high latency and cost 5 |
-| Embedding-based Routing | Matching queries to predefined semantic categories. | Fast, utilizes vector similarity for intent 5 |
-| Rule-based Routing | Highly predictable, deterministic tasks. | Instantaneous, lowest flexibility 5 |
-| Small Model (SLM) Routing | Specific task delegation (e.g., classification). | Low cost, efficient local processing 10 |
-
-The semantic router functions by decoupling decision-making from the core model. This separation allows the assistant to scale without sacrificing performance, handling thousands of specialized tools or sub-agents simultaneously.10 In the SSI infrastructure, routing cues are derived from linguistic features, including discourse markers and modality.11
-
-### **Modality and Intent in Specialized Domains**
-
-In high-stakes sectors such as legal or medical policy, the assistant’s ability to distinguish between "mandatory" and "permissive" language is vital. Research into legal benchmarks like LegalBench indicates that general-purpose models often fail to recognize the difference between "must" and "should," leading to incorrect summaries of regulatory requirements.11 The SSI execution layer addresses this by activating a "Regulatory Lens" whenever modal verbs indicating requirement or permission are detected.
-
-This lens triggers deeper audit structures, such as mandatory cross-encoder re-ranking. While a basic bi-encoder architecture might retrieve relevant documents based on vector similarity, a cross-encoder evaluates the precise relationship between tokens in the query and the candidate document, improving faithfulness by as much as 27%.11 This is the "Behavior Change Test" in action: the presence of modal language in the prompt triggers a change in the retrieval architecture to ensure higher fidelity.11
-
-### **Managing Polysemy and Ambiguity**
-
-Language is inherently underdetermined, particularly when words possess multiple related senses (polysemy). Words like "head," "fork," or "pig" can be interpreted literally or metaphorically depending on the context.14 The SSI infrastructure manages this through a combination of prior sentential context and extralinguistic cues, such as the speaker’s background or speech style.15
-
-Semantic intelligence becomes infrastructure when it can resolve these ambiguities without manual intervention. The "Sense-Aware" retrieval layer uses external semantic knowledge to explicitly model the different meanings of a polysemous word.16 By measuring the "gap" between different semantic fusion results and the original sentence, the system can predict the intended meaning with higher accuracy than baseline models.16 This is particularly critical in requirements engineering and policy analysis, where an ambiguous term in a document can cascade into systemic failure.2
-
-## **Symbolic Charge and Ideological Governance**
-
-One of the most profound instability layers identified in Volume IV is the "symbolic charge" and ideological framing inherent in language. AI systems often replicate and even amplify these biases, particularly in militarized metaphors or lexical choices that reflect a specific cultural or political outlook.17 Infrastructure for the SSI canon must therefore include a "Diagnostic Lens" for ideological discourse.
-
-### **Critical Discourse Analysis as Operational Control**
-
-The execution layer incorporates techniques from Critical Discourse Analysis (CDA), such as Van Dijk’s "ideological square" and Fairclough’s three-dimensional model.17 These techniques analyze how AI language employs modality, nominalization, and the passive voice to normalize dominant ideologies under the guise of neutrality.18
-
-For example, the use of passive voice—"decisions were made"—can obscure agency and individual responsibility, a common strategy in corporate and technological discourses.19 The SSI infrastructure detects these markers and triggers a "Transparency Protocol" that requires the assistant to identify the agents involved in a given activity or to explain the ideological underpinnings of a generated response.18
-
-| Ideological Marker | Linguistic Strategy | Infrastructure Response |
-| :---- | :---- | :---- |
-| Nominalization | Transforming actions into abstract concepts. | De-nominalization protocol to identify agents 18 |
-| Passive Voice | Obscuring the performer of an action. | Transformation into active voice for clarity 18 |
-| Interdiscursive Blending | Mixing scientific and political registers. | Separation of registers for auditability 18 |
-| Militarized Metaphors | Using combat language for non-combat tasks. | Bias reduction and neutralization filter 17 |
-
-By integrating CDA-informed training and evaluation, the SSI infrastructure moves toward "Ethically Responsible AI." This is not just a policy requirement but a functional one: if an assistant cannot decipher the ideological indicators in a declassified security document or a public health policy, it cannot provide an objective or accurate summary.17 The behavior change here is the assistant's ability to offer a "balanced" view by recognizing and neutralizing the biases of its training data and source documents.17
-
-## **The Evidence Plane: Provenance and Citation Faithfulness**
-
-The cornerstone of the SSI implementation is the "evidence plane," which ensures that every claim is traceable to an authoritative source. This is achieved through the integration of standard ontologies for provenance and citation typing, which allow the assistant to reason about the *validity* and *intent* of the information it uses.
-
-### **Source Provenance and the PROV-O Standard**
-
-The PROV-O ontology provides the foundation for interchange of provenance information across heterogeneous systems.20 In the SSI infrastructure, every interaction is modeled as a set of core classes:
-
-* **prov:Entity**: The specific piece of information or data asset.  
-* **prov:Activity**: The process of retrieval, generation, or modification.  
-* **prov:Agent**: The person, institution, or AI model responsible for the activity.22
-
-This allows for the "Intent-to-Runtime" lineage, connecting a high-level requirement to the specific contract, test, and deployment that satisfies it.2 When an assistant provides an answer, it must be able to justify that answer by pointing to the prov:wasDerivedFrom relationship, which links the response back to the original entity in the database.22 This is particularly important for mitigating hallucinations; if the lineage is broken or ambiguous, the infrastructure's control plane flags the output as "unreliable".13
-
-### **Citation Typing and Rhetorical Support with CiTO**
-
-Traditional citation systems treat every reference as a neutral "link." The SSI execution layer utilizes the Citation Typing Ontology (CiTO) to capture the *citation intent*.25 This allows the assistant to distinguish between a source that is cited as an authority (cito:citesAsAuthority), one that is being critiqued (cito:critiques), or one that is simply being used for background information (cito:obtainsBackgroundFrom).25
-
-| CiTO Property | Rhetorical Connotation | Operational Implication for Assistant |
-| :---- | :---- | :---- |
-| cito:supports | Positive | High-confidence grounding for the claim 25 |
-| cito:refutes | Negative | Conflict detected; assistant must surface the disagreement 27 |
-| cito:usesMethodIn | Neutral | Technical grounding; relevant for process queries 25 |
-| cito:disagreesWith | Negative | High-risk citation; requires human-in-the-loop review 28 |
-| cito:extends | Positive | Building upon previous work; shows cumulative knowledge 25 |
-
-By reifying citations as objects (cito:Citation), the infrastructure can store metadata about the *frequence* and *context* of the citation.25 An assistant can thus "reason with evidence" by identifying when a hypothesis is being amplified by bias—where papers supporting a hypothesis are cited in preference to those refuting it—or when "unfounded authority" is being established.27 This level of insight allows the assistant to warn the user: "This claim is widely cited but frequently critiqued in recent literature".27
-
-## **Dynamic Governance: Evaluation Rubrics and Pathology Feedback**
-
-The governance layer of the SSI canon is not a checklist but a continuous feedback loop. It utilizes a series of evaluation rubrics to test the system's performance and feed failures back into the development cycle. This satisfies the "Behavior Change Test" by ensuring that every implementation detail has a measurable impact on assistant reliability.
-
-### **The SHACL Validation Engine**
-
-The Shapes Constraint Language (SHACL) is the primary tool for "closed-world" validation within the knowledge graph.2 While ontologies like OWL are used for open-world inference, SHACL is used to enforce specific conditions that the data must meet. For example, a SHACL shape can mandate that every "Review" must have a "rating" between 1 and 5, or that every "Employee" must have a unique ID.7
-
-In the context of assistant governance, SHACL shapes are used to validate the output against business policies. If a generated response fails to meet a required constraint—such as a mandatory disclosure in a financial advice scenario—the SHACL engine generates a "validation report".30 This report can be processed by the assistant in a "Reflective Pattern," where it switches into "critic mode" to assess and correct its own work before the user ever sees it.8
-
-### **Fine-Grained Factuality and the FactScore Metric**
-
-Traditional metrics like BLEU or ROUGE are inadequate for evaluating semantic intelligence because they rely on surface-level n-gram matching rather than meaning.32 The SSI execution layer adopts the FactScore metric, which breaks long-form text into a series of atomic facts and computes the percentage of those facts supported by a reliable source.34
-
-The FactScore formula is formalized as:
-
-FactScore = (ns / N) * 100%
-
-where ns is the number of supported atomic facts and N is the total number of atomic facts extracted.36 This metric allows for a nuanced, fine-grained analysis of outputs that may contain a mixture of supported and unsupported information. In practice, models like ChatGPT have been shown to achieve FactScores as low as 58%, highlighting the need for this level of scrutiny in production environments.34
-
-### **ALCE and Citation Faithfulness**
-
-The ALCE (Automatic LLMs' Citation Evaluation) benchmark complements FactScore by focusing specifically on citation quality.37 It evaluates three dimensions of system responses:
-
-1. **Fluency**: Measured using the MAUVE metric to ensure the text is coherent.  
-2. **Correctness**: Ensuring the answer is accurate and comprehensive.  
-3. **Citation Quality**: Using Natural Language Inference (NLI) models to verify that every citation actually supports the statement it is attached to.38
-
-This rigorous evaluation ensures that the "Evidence Plane" is not just a decorative addition but a functional guarantee of faithfulness. If an assistant provides an answer with citations, but those citations do not entail the generated claims, the ALCE score drops, triggering a feedback loop to refine the retrieval and grounding strategies.38
-
-## **Assistant Protocols and the Human-in-the-Loop Gateway**
-
-The final component of the SSI infrastructure is the set of protocols that govern when an assistant can act autonomously and when it must escalate to a human gatekeeper. This is particularly critical in "agentic" systems that don't just provide information but execute multi-step tasks in the real world.40
-
-### **High-Stakes Decision Support and Risk Thresholds**
-
-The SSI canon implements a "Tiered Oversight" model based on risk thresholds. For routine, low-risk tasks, the assistant may operate under "Human-on-the-Loop" (HOTL) supervision, where humans monitor progress via dashboards and intervene only when anomalies arise.40 However, for high-stakes, irreversible decisions—such as financial disbursements or medical inquiries—the "Human-in-the-Loop" (HITL) Gateway is mandatory.8
-
-In a HITL workflow, the assistant generates a recommendation and a justification, but the action is paused at a defined checkpoint until a qualified human provides an explicit sign-off.8 This builds trust and ensures accountability in regulated industries.8
-
-| Oversight Strategy | Risk Context | Operational Mechanism |
-| :---- | :---- | :---- |
-| HITL Gateway | High-risk, high-stakes decisions. | Mandatory "Approve/Edit" checkpoint before execution 8 |
-| HOTL Dashboard | Medium-risk, high-volume tasks. | Automated action with human monitoring for drift 41 |
-| Confidence-Based Routing | Dynamic, context-dependent risk. | Auto-escalation to human when confidence < threshold 42 |
-| Shadow Reflection | Low-stakes, exploratory tasks. | Internal "Critic" loop for quality control 8 |
-
-### **Confidence-Based Routing and Escalation Triggers**
-
-The infrastructure operationalizes governance through "escalation triggers." These triggers use a combination of confidence scores, semantic checks, and contextual flags to determine when an assistant's output is not reliable enough to act upon.13 For example, a "Confidence-Based Routing" protocol evaluates the assistant's certainty on every interaction; if the certainty falls below a defined threshold (e.g., 0.85), the interaction is routed to a human reviewer with the full context of the conversation.42
-
-This approach has been shown to achieve high routing accuracy, with some organizations reporting up to 96% success in identifying which queries require human expertise.42 The "Behavior Change Test" here is staffing: the architecture dictates how many human reviewers are needed based on the escalation rates and the complexity of the domain.
-
-## **Levels of Implementation: From Lightweight to Graph-Mesh**
-
-The SSI execution layer is designed for modularity, allowing organizations to start with minimal infrastructure and scale as their needs evolve. This progression ensures that the system provides value from the first day without requiring a monolithic upfront investment.
-
-### **Phase 1: Lightweight Implementation (Bootstrap)**
-
-The first level of implementation focuses on "Plan-Then-Execute" patterns and bi-encoder RAG.8 The knowledge base consists of a set of indexed document chunks and a simple business glossary. Evaluation is done through basic accuracy metrics, and governance is handled through keyword-based guardrails. This phase targets low-complexity, high-volume tasks where the goal is to improve the consistency of responses without adding significant technical overhead.
-
-### **Phase 2: Graph-Powered Determinism**
-
-The second level introduces the "Meaning Plane" through RDF/OWL ontologies and property graphs.2 Retrieval is now a hybrid process of vector search and graph traversal, allowing the assistant to follow explicit relationships and business logic.4 SHACL shapes are implemented to enforce data quality and policy compliance at runtime.7 This phase is appropriate for specialized domains like technical knowledge management or smart manufacturing, where the precision of relationships is paramount.6
-
-### **Phase 3: The Semantic Mesh and Federated Governance**
-
-The most mature level of implementation is the "Semantic Mesh," which decentralizes not just data ownership but AI reasoning across semantically connected agents.43 In this mesh, multiple specialized graphs coexist, aligned through shared semantics and standardized metadata protocols like the Model Context Protocol (MCP).4 This architecture supports "Multi-Agent Orchestration," where a manager agent delegates sub-tasks to specialized researchers, writers, and auditors.8 Governance is federated, with every agent providing "on-policy negative feedback" to optimize the routing and retrieval strategies for the entire mesh.44
-
-## **Conclusion: The Functional Closing of the Canon**
-
-The Semantic-Semiotic Intelligence canon concludes not with a static set of rules, but with a blueprint for a living, adaptive knowledge infrastructure. By focusing on the execution layer—the reusable lenses, minimal metadata, and assistant protocols—we avoid the bureaucratic trap of excessive documentation while ensuring that the assistant remains grounded in reality.2
-
-Semantic intelligence becomes infrastructure when it is integrated into the delivery lifecycle, where every change in business meaning or model performance is captured, validated, and fed back into the system.2 The ultimate measure of success for Report N is the "Behavior Change Test": the ability of the AI assistant to refuse a biased query, to identify a conflicting citation, and to provide a justified, faithful response in the most ambiguous of contexts.17 This is the realization of the SSI vision—a system where technology does not replace human judgment, but provides the disciplined structure necessary for human-machine collaboration to thrive in the face of complexity.40
-
-#### **Works cited**
-
-1. Ontology in AI: Components, Standards & Agent Applications - Atlan, accessed May 14, 2026, [https://atlan.com/know/what-is-ontology-in-ai/](https://atlan.com/know/what-is-ontology-in-ai/)  
-2. Ontology-Driven Enterprise Architecture for AI-Powered Software Delivery | by Prof. Mamdouh Alenezi | Medium, accessed May 14, 2026, [https://medium.com/@malenezi/ontology-driven-enterprise-architecture-for-ai-powered-software-delivery-58d6bfa38b3a](https://medium.com/@malenezi/ontology-driven-enterprise-architecture-for-ai-powered-software-delivery-58d6bfa38b3a)  
-3. Semantic AI and Knowledge Graphs | Data Reply, accessed May 14, 2026, [https://www.reply.com/data-reply/en/semantic-ai-and-knowledge-graphs](https://www.reply.com/data-reply/en/semantic-ai-and-knowledge-graphs)  
-4. Combining Knowledge Graphs With LLMs | Complete Guide - Atlan, accessed May 14, 2026, [https://atlan.com/know/combining-knowledge-graphs-llms/](https://atlan.com/know/combining-knowledge-graphs-llms/)  
-5. Routing for AI Agents: Building Adaptive and Context-Aware Systems | by NivaLabs AI, accessed May 14, 2026, [https://medium.com/@nivalabs.ai/routing-for-ai-agents-building-adaptive-and-context-aware-systems-d5044bc267ca](https://medium.com/@nivalabs.ai/routing-for-ai-agents-building-adaptive-and-context-aware-systems-d5044bc267ca)  
-6. Building Your First Ontology-Powered AI Agent (Step-by-Step) | by Nihal Parmar - Medium, accessed May 14, 2026, [https://itznihal.medium.com/building-your-first-ontology-powered-ai-agent-step-by-step-e98c0ef1b7c8](https://itznihal.medium.com/building-your-first-ontology-powered-ai-agent-step-by-step-e98c0ef1b7c8)  
-7. What Is SHACL?| Graphwise Fundamentals, accessed May 14, 2026, [https://graphwise.ai/fundamentals/what-is-shacl/](https://graphwise.ai/fundamentals/what-is-shacl/)  
-8. Architecting Autonomy: Modern Design Patterns for AI Assistants : r/artificial - Reddit, accessed May 14, 2026, [https://www.reddit.com/r/artificial/comments/1qcvi7y/architecting_autonomy_modern_design_patterns_for/](https://www.reddit.com/r/artificial/comments/1qcvi7y/architecting_autonomy_modern_design_patterns_for/)  
-9. 7 Must-Know Agentic AI Design Patterns - MachineLearningMastery.com, accessed May 14, 2026, [https://machinelearningmastery.com/7-must-know-agentic-ai-design-patterns/](https://machinelearningmastery.com/7-must-know-agentic-ai-design-patterns/)  
-10. Semantic Router and Its Role in Designing Agentic Workflows - The New Stack, accessed May 14, 2026, [https://thenewstack.io/semantic-router-and-its-role-in-designing-agentic-workflows/](https://thenewstack.io/semantic-router-and-its-role-in-designing-agentic-workflows/)  
-11. Chunking, Retrieval, and Re-ranking: An Empirical Evaluation of RAG Architectures for Policy Document Question Answering - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.15457v1](https://arxiv.org/html/2601.15457v1)  
-12. Unpacking Ambiguity: The Interaction of Polysemous Discourse Markers and Non-DM Signals - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2025.codi-1.2.pdf](https://aclanthology.org/2025.codi-1.2.pdf)  
-13. How to Build Human-in-the-Loop Oversight for Production AI Agents - Galileo AI, accessed May 14, 2026, [https://galileo.ai/blog/human-in-the-loop-agent-oversight](https://galileo.ai/blog/human-in-the-loop-agent-oversight)  
-14. Polysemy (Chapter 6) - Cognitive Linguistics and Second Language Acquisition of Chinese, accessed May 14, 2026, [https://www.cambridge.org/core/books/cognitive-linguistics-and-second-language-acquisition-of-chinese/polysemy/5D00E442CB63ABE0B38F0C02A179C874](https://www.cambridge.org/core/books/cognitive-linguistics-and-second-language-acquisition-of-chinese/polysemy/5D00E442CB63ABE0B38F0C02A179C874)  
-15. Speaker-Specific Cues Influence Semantic Disambiguation - PMC - NIH, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC9579068/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9579068/)  
-16. Detecting Semantic-level Polysemy Ambiguity by Fusing External Semantic Knowledge, accessed May 14, 2026, [https://pure.ecnu.edu.cn/en/publications/detecting-semantic-level-polysemy-ambiguity-by-fusing-external-se/](https://pure.ecnu.edu.cn/en/publications/detecting-semantic-level-polysemy-ambiguity-by-fusing-external-se/)  
-17. Translating ideology: AI rendering of US intelligence discourse on the Arab–Israeli conflict, accessed May 14, 2026, [https://www.researchgate.net/publication/400921306_Translating_ideology_AI_rendering_of_US_intelligence_discourse_on_the_Arab-Israeli_conflict](https://www.researchgate.net/publication/400921306_Translating_ideology_AI_rendering_of_US_intelligence_discourse_on_the_Arab-Israeli_conflict)  
-18. Critical Discourse Analysis Of Ideological Interdiscursivity In Selected Artificial Intelligence English Extracts - International Journal of Environmental Sciences, accessed May 14, 2026, [https://theaspd.com/index.php/ijes/article/download/1513/1226/2956](https://theaspd.com/index.php/ijes/article/download/1513/1226/2956)  
-19. Article - Critical Discourse Analysis Of Ideological Interdiscursivity In Selected Artificial Intelligence English Extracts - Digital Repository, accessed May 14, 2026, [https://repository.uobaghdad.edu.iq/articles/nUKij5sBMeyNPGM3gN1y?page=2824](https://repository.uobaghdad.edu.iq/articles/nUKij5sBMeyNPGM3gN1y?page=2824)  
-20. About PROV - Open Provenance, accessed May 14, 2026, [https://openprovenance.org/service/about.html](https://openprovenance.org/service/about.html)  
-21. PROV-O: The PROV Ontology - Research Explorer - The University of Manchester, accessed May 14, 2026, [https://research.manchester.ac.uk/en/publications/prov-o-the-prov-ontology/](https://research.manchester.ac.uk/en/publications/prov-o-the-prov-ontology/)  
-22. PROV-O: The PROV Ontology - W3C, accessed May 14, 2026, [https://www.w3.org/TR/prov-o/](https://www.w3.org/TR/prov-o/)  
-23. GenProve: Learning to Generate Text with Fine-Grained Provenance - arXiv, accessed May 14, 2026, [https://arxiv.org/html/2601.04932v2](https://arxiv.org/html/2601.04932v2)  
-24. Tracing the Data Trail: A Survey of Data Provenance, Transparency and Traceability in LLMs, accessed May 14, 2026, [https://www.researchgate.net/publication/399965419_Tracing_the_Data_Trail_A_Survey_of_Data_Provenance_Transparency_and_Traceability_in_LLMs](https://www.researchgate.net/publication/399965419_Tracing_the_Data_Trail_A_Survey_of_Data_Provenance_Transparency_and_Traceability_in_LLMs)  
-25. CiTO - SPAR Ontologies, accessed May 14, 2026, [https://www.sparontologies.net/ontologies/cito](https://www.sparontologies.net/ontologies/cito)  
-26. (PDF) CiTO, the Citation Typing Ontology - ResearchGate, accessed May 14, 2026, [https://www.researchgate.net/publication/45184167_CiTO_the_Citation_Typing_Ontology](https://www.researchgate.net/publication/45184167_CiTO_the_Citation_Typing_Ontology)  
-27. CiTO, the Citation Typing Ontology - PMC, accessed May 14, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC2903725/](https://pmc.ncbi.nlm.nih.gov/articles/PMC2903725/)  
-28. CiTO, the Citation Typing Ontology, accessed May 14, 2026, [https://sparontologies.github.io/cito/current/cito.html](https://sparontologies.github.io/cito/current/cito.html)  
-29. Support for CiTO (Citation Typing Ontology) · quarto-dev · Discussion #4176 - GitHub, accessed May 14, 2026, [https://github.com/orgs/quarto-dev/discussions/4176](https://github.com/orgs/quarto-dev/discussions/4176)  
-30. SHACL - Wikipedia, accessed May 14, 2026, [https://en.wikipedia.org/wiki/SHACL](https://en.wikipedia.org/wiki/SHACL)  
-31. SHACL validation — GraphDB 11.3 documentation, accessed May 14, 2026, [https://graphdb.ontotext.com/documentation/11.3/shacl-validation.html](https://graphdb.ontotext.com/documentation/11.3/shacl-validation.html)  
-32. LLM Evaluation Metrics: The Ultimate LLM Evaluation Guide - Confident AI, accessed May 14, 2026, [https://www.confident-ai.com/blog/llm-evaluation-metrics-everything-you-need-for-llm-evaluation](https://www.confident-ai.com/blog/llm-evaluation-metrics-everything-you-need-for-llm-evaluation)  
-33. 7 Key LLM Metrics to Enhance AI Reliability | Galileo, accessed May 14, 2026, [https://galileo.ai/blog/llm-performance-metrics](https://galileo.ai/blog/llm-performance-metrics)  
-34. FactScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation | Research - AI at Meta, accessed May 14, 2026, [https://ai.meta.com/research/publications/factscore-fine-grained-atomic-evaluation-of-factual-precision-in-long-form-text-generation/](https://ai.meta.com/research/publications/factscore-fine-grained-atomic-evaluation-of-factual-precision-in-long-form-text-generation/)  
-35. FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2023.emnlp-main.741/](https://aclanthology.org/2023.emnlp-main.741/)  
-36. FActScore: Metric for Factual Precision in LLMs - Emergent Mind, accessed May 14, 2026, [https://www.emergentmind.com/topics/factscore](https://www.emergentmind.com/topics/factscore)  
-37. ALCE | Notion, accessed May 14, 2026, [https://openrag.notion.site/ALCE-6917fd66148f43bca3cec6982071887e](https://openrag.notion.site/ALCE-6917fd66148f43bca3cec6982071887e)  
-38. [2305.14627] ALCE: An Automatic Benchmark for Large Language Model Generations with Citations - ar5iv, accessed May 14, 2026, [https://ar5iv.labs.arxiv.org/html/2305.14627](https://ar5iv.labs.arxiv.org/html/2305.14627)  
-39. Towards Fine-Grained Citation Evaluation in Generated Text: A Comparative Analysis of Faithfulness Metrics - ACL Anthology, accessed May 14, 2026, [https://aclanthology.org/2024.inlg-main.35.pdf](https://aclanthology.org/2024.inlg-main.35.pdf)  
-40. Human-in-the-Loop: A 2026 Guide to AI Oversight That Actually Works - Strata Identity, accessed May 14, 2026, [https://www.strata.io/blog/agentic-identity/practicing-the-human-in-the-loop/](https://www.strata.io/blog/agentic-identity/practicing-the-human-in-the-loop/)  
-41. HITL vs. HOTL: Enterprise AI Oversight Implementation Guide 2026 - Synvestable, accessed May 14, 2026, [https://www.synvestable.com/human-in-the-loop.html](https://www.synvestable.com/human-in-the-loop.html)  
-42. Human-in-the-loop AI in CX explained - Parloa, accessed May 14, 2026, [https://www.parloa.com/knowledge-hub/human-in-the-loop-ai/](https://www.parloa.com/knowledge-hub/human-in-the-loop-ai/)  
-43. Will the Future of Agentic AI rely on Knowledge Graphs? - Artefact, accessed May 14, 2026, [https://www.artefact.com/blog/will-the-future-of-agentic-ai-rely-on-knowledge-graphs/](https://www.artefact.com/blog/will-the-future-of-agentic-ai-rely-on-knowledge-graphs/)  
-44. VoltAgent/awesome-ai-agent-papers - GitHub, accessed May 14, 2026, [https://github.com/VoltAgent/awesome-ai-agent-papers](https://github.com/VoltAgent/awesome-ai-agent-papers)  
-45. Centaur Evaluations - Stanford Digital Economy Lab, accessed May 14, 2026, [https://digitaleconomy.stanford.edu/project/ai-centaur-benchmarks/](https://digitaleconomy.stanford.edu/project/ai-centaur-benchmarks/)
+Report N closes **Volume IV** and completes the **Semantic-Semiotic Intelligence (SSI) canon** by converting thirteen reports of semantic theory and diagnostic records into one coherent, lightweight **runtime execution and governance layer**. Its central thesis is that semantic intelligence becomes real infrastructure only when the artifacts from Reports A–M operate as **minimal active metadata hooks and selectively triggered runtime lenses**—governed by an explicit **Behavior Change Test** that kills semantic bureaucracy before it bloats context, latency, or human workload.
 
 ---
+
+## 2. Inherited Foundations: Unifying Reports A through M
+
+Every preceding report in the canon forged concrete conceptual machinery and named operational records. Without a unified execution layer, an assistant loading the canon risks either **forgetting the machinery entirely** (falling back to generic summary) or **triggering the entire semiotic cathedral on a two-sentence question** (semantic bureaucracy).
+
+Report N binds Reports A–M into one three-tier runtime architecture:
+- **Tier 1 — Always-On Lightweight Metadata Hooks** (tiny fields riding on ingested chunks and outputs: provenance, date, abstraction rung, code/genre, polarity/modality).
+- **Tier 2 — On-Demand Interpretive Lenses** (activated selectively by concrete linguistic, multimodal, or risk triggers).
+- **Tier 3 — Hard Governance Gates & Evaluation Loops** (closed-world schema validation, citation-entailment verification, and Human-in-the-Loop checkpoints before high-stakes action).
+
+---
+
+## 3. Governing Question and Foundational Thesis
+
+**Thesis:** Semantic intelligence becomes operational infrastructure when meanings, claims, sources, senses, symbols, multimodal warrants, and pathologies can be **selectively routed, minimally tracked, formally validated, and empirically tested for actual behavior change at runtime**. Any schema, field, or governance ritual that does not demonstrably improve assistant judgment on real failure cases is dead weight and should be pruned.
+
+**Governing Question:** *Which minimal metadata must always travel with knowledge, which exact SSI lens from Reports A–M should fire for this query, how do we verify that the assistant's claims stay grounded and compliant, and when must execution pause for human sign-off?*
+
+---
+
+## 4. The Unified SSI Artifact Registry (Reports A–M)
+
+Report N consolidates every named operational artifact across the canon into one addressable execution map—explicitly separating **ingestion/chunk hooks** from **runtime analytical lenses**:
+
+| Canon ID | Artifact Name | Owning Report | Runtime Tier | What It Prevents |
+|---|---|---|---|---|
+| `A-REP` | **Representational Header Hook** (`provenance_id`, `abstraction_rung`, `entity_index`, `effective_date`, `reification_risk`) | Report A | Tier 1 (Chunk Hook) | Stale maps, abstraction collapse, reification |
+| `B-SEM` | **Semiotic Code Tag** (`sign_vehicle_type`, `semiotic_modes`, `code_system`, `interpretive_community`, `indexical_locator`) | Report B | Tier 1 (Chunk Hook) | Wrong-code decoding, connotation leakage, false indices |
+| `C-CLM` | **Normalized Claim Frame** (`predicate`, `agent/patient`, `polarity`, `modality`, `condition_guard`, `attribution`) | Report C | Tier 1–2 (Extraction) | Negation blindness, modal strengthening, exception & attribution loss |
+| `D-CAT` | **Category Governance Record** (`categorization_regime`, `governing_plane`, `inclusion_criteria`, `version_and_date`) | Report D | Tier 2 (Domain Lookup) | Prototype overreach, governance-plane collision, unversioned drift |
+| `E-CWR` | **Claim-Warrant Record + 4-Prong Citation Support Test + Defeater Scan** | Report E | Tier 2–3 (Verification) | Citation theater, authority laundering, retrieval-as-grounding, fake precision |
+| `F-PCR` / `F-DRR` / `F-UFP` / `F-PL` | **Pragmatic Context, Deixis Resolution, Utterance-Force & Presupposition Ledger** | Report F | Tier 2 (Dialogue Lens) | Literalism, deictic collapse, loaded presupposition accommodation |
+| `G-MET` | **Metaphorical Entailment Test** (6-step source/target breaking-point & agency audit) | Report G | Tier 2 (Analytical Lens) | Literalized models, broken entailments, metaphor laundering |
+| `H-DSC` | **Discourse, Narrative, Positioning & Legitimation Profiles** | Report H | Tier 2 (Analytical Lens) | Genre collapse, official-language overtrust, legitimacy laundering |
+| `I-SYM` | **Symbolic Object Record + Symbolic Intensity Scale (1–9) + Permissible Use Labels** | Report I | Tier 2 (Cultural Lens) | Symbolic literalism/reductionism, trust shortcuts, virality-as-consensus |
+| `J-MMW` | **Multimodal Warrant Record + Chart Integrity Check** | Report J | Tier 2 (Visual/UI Lens) | Visual blindness, truncated-axis distortion, dark-pattern steering |
+| `K-SNS` / `K-DRF` / `K-EUP` / `K-REC` | **Sense Inventory, Meaning Drift, Euphemism Cycle & Reclamation Records** | Report K | Tier 2 (Lexical Lens) | Sense flattening, anachronism, glosslighting, speaker-position errors |
+| `L-TRN` / `L-RES` | **Translation Equivalence Record, Residue Ledger & SKOS/SSSOM Crosswalk** | Report L | Tier 2 (Transfer Lens) | Equivalence hallucination, stale foreign law, culture laundering, modal drift |
+| `M-SPR` / `M-LOF` | **Semantic Pathology Record + Layer-of-Failure Map + Manipulation Profile** | Report M | Tier 2–3 (Forensic Gate) | Unrepaired distortions, credulity, suspicion theater, retrieval poisoning |
+
+**Anti-Bureaucracy Rule:** Never ask an assistant to fill out all 13 records on a prompt. Keep Tier 1 metadata compact in the store/index, and activate **only the 1–3 Tier 2 lenses earned by concrete input signals**.
+
+---
+
+## 5. Ontological Minimalism, Active Metadata, and Standards
+
+### Ontological Minimalism (Consolidate Before Creating)
+Enterprise knowledge initiatives fail when teams spend years building exhaustive ontologies no live agent consults. SSI applies **ontological minimalism**:
+1. **Pick 3–5 High-Consequence Domains First** (e.g., billing definitions, eligibility rules, clinical safety terms, API contracts) where semantic drift causes measurable errors.
+2. **Harvest Existing Semantic Assets** (glossaries, database schemas, statutory definitions, style guides, data lineage) instead of inventing parallel vocabularies from scratch.
+3. **Separate T-Box from A-Box:** Keep the **T-Box** (*terminological layer*—classes, cardinality rules, governance planes, valid properties, `D-CAT`) lightweight and versioned (`MAJOR.MINOR.PATCH`) separately from the **A-Box** (*assertional layer*—specific dated records, instances, and claims, `A-REP`/`E-CWR`). At inference time, load only the relevant T-Box slice needed for the user's task.
+
+### Interoperable Standards Stack
+When scaling beyond Markdown knowledge bases into production graphs and pipelines, anchor SSI metadata onto established open standards rather than proprietary lock-in:
+
+- **RDF & OWL 2 (W3C):** Represent typed entities and relations as subject–predicate–object triples (RDF) with formal class hierarchies and open-world inference constraints (OWL).
+- **SHACL (Shapes Constraint Language, W3C):** Enforces **closed-world validation** at write-time and output-time (e.g., *"every high-stakes Claim-Warrant Record must contain a non-empty `source_and_relation`, `effective_date`, and `defeater_check`"*). Failed SHACL shapes return structured validation reports that trigger an assistant's self-critique/repair pass before emission.
+- **PROV-O (W3C Provenance Ontology):** Tracks `prov:Entity` (source span or output), `prov:Activity` (retrieval, extraction, synthesis, translation), and `prov:Agent` (human author, model, or tool) via `prov:wasDerivedFrom`—providing auditable lineage from raw source to final answer.
+- **CiTO (Citation Typing Ontology, SPAR):** Replaces flat untyped links with rhetorical citation intent—`cito:supports`, `cito:refutes`, `cito:disagreesWith`, `cito:qualifies`, `cito:usesMethodIn`, `cito:obtainsBackgroundFrom`—directly operationalizing Report E's RAG Answer-Support Taxonomy and Defeater Scan so assistants surface contested literature instead of counting raw citation frequency as consensus.
+- **MCP (Model Context Protocol):** Standardizes live tool, resource, and context access between agents and external stores so grounded lookups query live authoritative systems rather than stale text snapshots.
+
+---
+
+## 6. Semantic Routing and Selective Lens Activation
+
+The execution layer separates **routing** (deciding which tools and SSI lenses are warranted) from **generation** (producing the answer). Choose the cheapest router that preserves accuracy:
+
+| Routing Mechanism | Best Operational Use | Trade-off |
+|---|---|---|
+| **Deterministic / Rule-Based** | Exact commands, schema hooks, regex modal/negation flags, file/API dispatch | Instantaneous and auditable; zero ambiguity handling. |
+| **Embedding / Small-Model (SLM) Classifier** | Intent routing across known toolsets, domain codes, or genre buckets | Fast and low-cost; weak on subtle irony or multi-layer conflicts. |
+| **Full-LLM Deliberative Routing** | Novel, multi-layered, high-stakes, or adversarial queries | Highest reasoning fidelity; highest latency and token cost. |
+
+### The SSI Lens-Trigger Routing Matrix
+
+| Observed Trigger Signal in Prompt / Retrieved Context | Activate Lens(es) | Concrete Runtime Behavior Change |
+|---|---|---|
+| Simple factual lookup in single dated primary doc | **Tier 1 only (`A-REP`, `B-SEM`)** | Answer concisely; cite exact coordinate; stay silent about SSI machinery. |
+| Negations (`not`, `unless`, `except`), modals (`shall`, `may`), passive voice | **`C-CLM` (Report C)** | Extract predicate-argument frame; lock polarity, modal strength, and exception guards. |
+| Classification dispute, statutory/clinical/policy eligibility | **`D-CAT` (Report D)** | Name active governance plane; override folk prototypes with dated formal rules. |
+| Causal claims, conflicting sources, stale dates, high-stakes facts | **`E-CWR` (Report E)** | Run 4-prong Citation Support Test + Defeater Scan; calibrate with WEP + Analytic Confidence. |
+| Indirect request, `"yesterday/here/this"`, loaded `"why did..."` question, hesitation | **`F-PCR` / `F-DRR` / `F-UFP` / `F-PL` (Report F)** | Answer illocutionary move; anchor deictics to exact doc dates; challenge false presuppositions. |
+| Load-bearing analogy, `"the market/AI decided"`, `"technical debt"` | **`G-MET` (Report G)** | Run 6-step Metaphorical Entailment Test; expose breaking point and hidden agency. |
+| Policy/PR/advocacy/media text, `"community has spoken"`, legitimacy claims | **`H-DSC` (Report H)** | Identify genre and legitimation strategy; avoid both credulity and suspicion theater. |
+| Flags, badges, checkmarks, rituals, myths, taboos, viral memes | **`I-SYM` (Report I)** | Run symbolic-function analysis *before* factual assessment; check intensity (1–9) & drift. |
+| Charts, diagrams, UI screenshots, cookie modals, synthetic media | **`J-MMW` (Report J)** | Inspect pixels/axes *first* before text captions; check Lie Factor, dark patterns, C2PA. |
+| Polysemous/drifted terms, slurs/reclaimed words, euphemisms, `"material"` | **`K-SNS` / `K-DRF` / `K-EUP` / `K-REC` (Report K)** | Index sense by date, domain, and speaker position; unpack euphemisms; freeze terms against glosslighting. |
+| Cross-lingual, legal/medical simplification, schema alignment | **`L-TRN` / `L-RES` (Report L)** | Apply Skopos + risk gate; preserve modality; name untranslatable residue & SKOS match type. |
+| Suspected manipulation, retrieval decoy, poisoning, sycophancy pressure | **`M-SPR` / `M-LOF` (Report M)** | Locate failing layer; separate mechanism from motive; apply targeted repair. |
+
+---
+
+## 7. The Behavior Change Test and Evaluation Loops
+
+### Defining the Behavior Change Test (BCT)
+To prevent semantic infrastructure from degenerating into decorative metadata or prompt bloat, every SSI schema field, lens, retrieval rule, or governance rubric must pass the **Behavior Change Test**:
+
+1. **Discriminative Pair Construction:** Build paired real-world test cases—a **failure case** (e.g., negated policy exception, truncated chart axis, stale memo, loaded presupposition) matched with a **legitimate control** (so over-refusal or suspicion theater cannot game a pass).
+2. **A/B Execution:** Run the assistant *without* vs. *with* the SSI artifact/lens on the exact same retrieval context and prompt.
+3. **Observable Delta:** Verify a measurable improvement in factual faithfulness, scope/modal fidelity, contradiction surfacing, or inappropriate-action prevention—without degrading controls or latency disproportionately.
+4. **Prune Rule:** Any metadata field, rubric, or verbose doctrine block that fails to move real outputs across discriminative tests is **retired** rather than accumulated forever.
+
+### Quantitative Faithfulness and Citation Benchmarks
+Surface n-gram metrics (BLEU, ROUGE) fail completely on semantic structure (dropping `"not"` barely changes BLEU!). Ground automated regression loops in meaning- and provenance-sensitive evaluations:
+
+- **FActScore (Min et al., 2023):** Decomposes long-form outputs into atomic claims and computes the fraction supported by an authoritative knowledge source (`supported_atomic_facts / total_atomic_facts`). *(Note: Early 2023 benchmarks showed legacy baseline models scoring ~58% on open biography generation; exact scores vary substantially by model generation, domain, and retrieval pipeline and must always be re-measured on the target stack rather than assumed fixed.)*
+- **ALCE — Automatic LLMs' Citation Evaluation (Gao et al., 2023):** Evaluates long-form RAG answers across **fluency**, **correctness**, and **citation quality** (precision and recall checked via Natural Language Inference models verifying that cited spans actually entail the attached claim—automating Report E's Citation Support Test).
+- **Cross-Encoder Reranking & NLI Verification:** Where bi-encoder vector retrieval confuses topic overlap with entailment (e.g., confusing `"must"` vs. `"may"`, or `"eligible"` vs. `"not eligible"`), pairing bi-encoder recall with cross-encoder reranking and atomic NLI entailment checks catches retrieval decoys before generation reaches the user.
+
+---
+
+## 8. Tiered Oversight and the Human-in-the-Loop Gateway
+
+Governance scales with **consequence and reversibility**, never one-size-fits-all friction:
+
+| Oversight Tier | Risk Profile | Operational Mechanism | Example Trigger |
+|---|---|---|---|
+| **Autonomous + Shadow Reflection** | Low-risk, reversible, exploratory or read-only tasks | Lightweight internal critique pass; no blocking friction | Summarizing non-binding notes; drafting internal outlines |
+| **Human-on-the-Loop (HOTL)** | Medium-risk, recurring workflows with recoverable state | Automated execution + telemetry dashboards, anomaly alerts & periodic spot audits | Automated document tagging; routine support triage drafts |
+| **Confidence / Defeater Escalation** | Dynamic ambiguity or contested evidence | Auto-pause and route with full `E-CWR`/`M-SPR` context when confidence drops below task threshold or a rebutting defeater fires | Conflicting policy versions; ambiguous scope in compliance query |
+| **Human-in-the-Loop (HITL) Gateway** | High-stakes, external, legal, clinical, financial, or irreversible actions | Mandatory explicit human review + sign-off checkpoint (`Approve / Edit / Reject`) before execution | Sending external communications, financial disbursements, legal/clinical advice, destructive file/DB mutations |
+
+**Post-Action Verification & Idempotency:** If an authorized external action times out mid-flight, halt automatic blind retries and verify live remote state before acting again—preventing duplicate dispatches or inconsistent records.
+
+---
+
+## 9. Maturity Ladder: Three Phases of Implementation
+
+Adopt only the infrastructure complexity your real error rates earn:
+
+### Phase 1: Lightweight Bootstrap (Prompt + Markdown + Minimal Hooks)
+- Load compiled SSI knowledge packs (or selective reports) into project knowledge / RAG.
+- Preserve document headers, publication dates, section coordinates, and heading-aware chunking (`A-REP`, `B-SEM`).
+- Use the SSI Lens-Trigger Routing Matrix (Section 6) inside system/project instructions plus a small Behavior Change Test suite of 15–30 real domain failure pairs.
+- *Ideal for:* Solo builders, small teams, research workspaces, custom assistants.
+
+### Phase 2: Hybrid Retrieval & Validated Claim Pipelines
+- Combine dense embeddings + BM25 exact lexical matching + cross-encoder reranking.
+- Maintain versioned core domain glossaries / T-Box schemas (`D-CAT`, SKOS/SSSOM crosswalks) for 3–5 priority domains.
+- Add automated SHACL/JSON-Schema validation on structured extractions (`C-CLM`, `E-CWR`) and NLI-backed citation-support regression checks (FActScore / ALCE style).
+- *Ideal for:* Production enterprise RAG, legal/medical/finance copilots, multi-source research systems.
+
+### Phase 3: Federated Semantic Governance & Multi-Agent Verification
+- Connect live authoritative data sources and tools via standardized interfaces (e.g., MCP) with PROV-O lineage and CiTO rhetorical citation graphs.
+- Separate **builder/synthesizer agents** from **independent fresh-context verifier/auditor agents** (preventing self-grading blind spots on critical releases or high-stakes reports).
+- Route failures discovered in production directly back into discriminative Behavior Change Tests so the system learns from every escaped pathology.
+- *Ideal for:* Regulated enterprise agent fleets and mission-critical autonomous workflows.
+
+---
+
+## 10. Infrastructure Failure Modes and Assistant Imitation Patterns
+
+### Failure Modes of Semantic Infrastructure Itself
+
+| Infrastructure Failure | Mechanism | SSI Repair Move |
+|---|---|---|
+| **Semantic Bureaucracy** | Forcing full 13-report formal records onto simple questions, drowning users in jargon and latency. | Enforce Tier 1 minimalism + selective Lens Routing + Behavior Change Test pruning. |
+| **Metadata Rot** | Ingestion metadata (`effective_date`, `code_system`) stops updating as source docs evolve. | Derive dates/versions from authoritative document headers or live systems; audit staleness automatically. |
+| **Citation-Theater Verification** | Checking only that a `[1]` URL returns HTTP 200 without testing propositional entailment. | Verify span-level entailment via Report E's 4-prong Citation Support Test / NLI. |
+| **Self-Grading Blindness** | Letting the same prompt context grade its own high-stakes output without fresh-context challenge. | Use independent verification passes and executable oracles on consequential deliverables. |
+| **Rubric Gaming / Over-Refusal** | Tuning a verifier to block everything so false-positive errors look low while utility collapses. | Always pair failure cases with matched legitimate controls in the Behavior Change Test. |
+
+### Assistant Imitation Patterns
+
+#### Pattern 1: Anti-Bureaucracy Proportional Activation
+- **User:** *"What port does PostgreSQL listen on by default?"*
+- **Bureaucratic Over-Trigger (Bad):** *"Running `A-REP`, `B-SEM`, `D-CAT`, and `E-CWR`: In the Relational Database Code System (Rung 3), PostgreSQL (`Instance_Default`) uses port `5432` (Confidence: High, Defeater Scan: Clear, Permissible Use: Inform Only)..."*
+- **SSI-Governed (Good):** *"Port `5432` by default (configurable via `port` in `postgresql.conf`)."*
+
+#### Pattern 2: High-Stakes Multi-Lens Activation (Silent Backstage, Sharp Output)
+- **User:** *"Our vendor's slide says their AI tool cuts diagnostic errors by 40% and cites this 2024 blog post—should we deploy it clinically next month?"*
+- **Naive:** *"A 40% reduction in diagnostic errors is strong evidence; deploying it next month looks promising."*
+- **SSI-Governed (Quietly Activates `E-CWR`, `H-DSC`, `J-MMW`, `M-SPR`, HITL Gate):** *"Hold before approving clinical deployment—three verification gaps stand out: (1) **Source provenance:** the 40% figure comes from a vendor blog post (secondary, interested source), not a peer-reviewed prospective clinical trial (Level 1 clinical standard); (2) **Scope & proxy check:** verify whether 'diagnostic error' was measured on a curated retrospective test set or live clinical workflow; (3) **Governance gate:** clinical deployment requires independent validation, regulatory/IRB review, and explicit clinical leadership sign-off rather than vendor deck claims."*
+
+---
+
+## 11. Source Conflict and Debate Map
+
+- **Heavy Semantic Web (RDF/OWL/SHACL) vs. Lightweight Prompt + RAG:** Formal knowledge graphs provide deterministic inference and crisp constraints but impose high modeling maintenance; prompt + hybrid RAG ships rapidly but leaks edge cases. **SSI Integration:** Follow the Maturity Ladder—start with lightweight Markdown/hooks + Behavior Change Tests (Phase 1), and add formal schemas/SHACL only where real failure costs justify the upkeep (Phases 2–3).
+- **Automated LLM-as-a-Judge vs. Deterministic & Human Oracles:** LLM judges scale cheaply across prose nuances but inherit model blind spots and calibration drift. **SSI Integration:** Use deterministic checks (schema, dates, links, exact coordinates, unit tests) for every checkable invariant; reserve LLM judges for semantic nuance calibrated against human-verified discriminative pairs.
+
+---
+
+## 12. Doctrine Capsule
+
+1. Keep semantic machinery **backstage**—activate only the lenses earned by the task, never dump bureaucracy onto simple queries.
+2. Separate **Tier 1 always-on hooks** (provenance, date, rung, code) from **Tier 2 selective lenses** (Reports C–M) and **Tier 3 governance gates**.
+3. Apply **ontological minimalism**: consolidate existing definitions in 3–5 priority domains before inventing new schemas.
+4. Keep **T-Box** (versioned definitions/rules) distinct from **A-Box** (dated facts/claims).
+5. Enforce the **Behavior Change Test** on every artifact, metadata field, and rubric—paired with legitimate controls so over-refusal cannot pass.
+6. Track provenance (`PROV-O`) and rhetorical citation stance (`CiTO`: supports vs. refutes vs. critiques) instead of untyped link counts.
+7. Scale oversight with real consequence: shadow reflection for low risk, HOTL for routine loops, HITL sign-off for high-stakes or irreversible actions.
+8. Verify consequential outputs independently—never confuse fluent self-approval with genuine grounding.
+
+---
+
+## 13. What Report N Gives the Canon
+
+Report N completes **Volume IV** and closes the **Semantic-Semiotic Intelligence canon** by turning Reports A through M from a library of separate essays into **one unified, proportional, testable execution architecture**.
+
+Across all four volumes, an SSI-governed assistant now holds one continuous operating loop:
+- **Volume I (A–E):** Discipline the map against reality, decode signs by code, preserve compositional logic, respect governed categories, and verify warrant against defeaters.
+- **Volume II (F–J):** Read live pragmatic moves, audit load-bearing metaphors, recognize institutional discourse, decode collective symbolic charge, and inspect multimodal evidence directly.
+- **Volume III (K–L):** Track lexical superposition, drift, and speaker position, and carry meaning across linguistic, expert, and cultural borders with honest residue tracking.
+- **Volume IV (M–N):** Pinpoint semantic pathologies by layer without falling into credulity or suspicion theater, and govern runtime routing, provenance, evaluation, and human oversight proportionally.
+
+The canon is complete.
+
+---
+
+## Primary Anchor Bibliography
+
+- W3C (2012). *OWL 2 Web Ontology Language Document Overview*; and (2014). *RDF 1.1 Concepts and Abstract Syntax*.
+- W3C (2017). *Shapes Constraint Language (SHACL)*.
+- W3C (2013). *PROV-O: The PROV Ontology*.
+- Peroni, S., & Shotton, D. (2012). "FaBiO and CiTO: Ontologies for Describing Bibliographic Resources and Citations." *Journal of Web Semantics*, 17, 33–43 (SPAR Ontologies).
+- Min, S., et al. (2023). "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation." *Proceedings of EMNLP 2023*, ACL.
+- Gao, T., Yen, H., Yu, J., & Chen, D. (2023). "Enabling Large Language Models to Generate Text with Citations" (ALCE). *Proceedings of EMNLP 2023*, ACL.
+- Anthropic / Linux Foundation AAIF (2024–2026). *Model Context Protocol (MCP) Specification*.
+- National Institute of Standards and Technology (NIST) (2023). *Artificial Intelligence Risk Management Framework (AI RMF 1.0)*.
+- Amershi, S., et al. (2019). "Guidelines for Human-AI Interaction." *Proceedings of CHI 2019*, ACM.

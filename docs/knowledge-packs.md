@@ -32,20 +32,20 @@ Use the **compiled packs** unless you have a specific reason not to. They preser
 
 These are the canonical individual units.
 
-- [A. Reality, Representation & Abstraction.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/a-reality-representation-and-abstraction.md)
-- [B. Sign-Relations, Codes & Semiosis.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/b-sign-relations-codes-and-semiosis.md)
-- [C. Linguistic Structure & Compositional Meaning.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/c-linguistic-structure-and-compositional-meaning.md)
-- [D. Concepts, Categories & Frames.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/d-concepts-categories-and-frames.md)
-- [E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/e-reference-grounding-and-epistemic-validity.md)
-- [F. Context, Intention & Pragmatic Inference.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/f-context-intention-and-pragmatic-inference.md)
-- [G. Metaphor, Embodiment & Cognitive Models.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/g-metaphor-embodiment-and-cognitive-models.md)
-- [H. Discourse, Narrative & Social Reality.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/h-discourse-narrative-and-social-reality.md)
-- [I. Symbolic Culture, Myth, Ritual & Memetics.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/i-symbolic-culture-myth-ritual-and-memetics.md)
-- [J. Multimodal Signs & Interface Symbolics.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/j-multimodal-signs-and-interface-symbolics.md)
-- [K. Ambiguity, Polysemy & Semantic Drift.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/k-ambiguity-polysemy-and-semantic-drift.md)
-- [L. Translation, Domain Transfer & Cross-Cultural Variance.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/l-translation-domain-transfer-and-cross-cultural-variance.md)
-- [M. Semantic Pathologies, Manipulation & Interpretive Failure.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/m-semantic-pathologies-manipulation-and-interpretive-failure.md)
-- [N. Knowledge Infrastructure, Artifacts & Assistant Governance - The Execution Layer of the Semantic-Semiotic Intelligence Canon.md](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/n-knowledge-infrastructure-artifacts-and-assistant-governance.md)
+- [A. Reality, Representation & Abstraction](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/a-reality-representation-and-abstraction.md)
+- [B. Sign-Relations, Codes & Semiosis](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/b-sign-relations-codes-and-semiosis.md)
+- [C. Linguistic Structure & Compositional Meaning](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/c-linguistic-structure-and-compositional-meaning.md)
+- [D. Concepts, Categories & Frames](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/d-concepts-categories-and-frames.md)
+- [E. Reference, Grounding & Epistemic Validity — The Architecture of Warranted Semantic Action](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/e-reference-grounding-and-epistemic-validity.md)
+- [F. Context, Intention & Pragmatic Inference](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/f-context-intention-and-pragmatic-inference.md)
+- [G. Metaphor, Embodiment & Cognitive Models](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/g-metaphor-embodiment-and-cognitive-models.md)
+- [H. Discourse, Narrative & Social Reality](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/h-discourse-narrative-and-social-reality.md)
+- [I. Symbolic Culture, Myth, Ritual & Memetics](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/i-symbolic-culture-myth-ritual-and-memetics.md)
+- [J. Multimodal Signs & Interface Symbolics](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/j-multimodal-signs-and-interface-symbolics.md)
+- [K. Ambiguity, Polysemy & Semantic Drift](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/k-ambiguity-polysemy-and-semantic-drift.md)
+- [L. Translation, Domain Transfer & Cross-Cultural Variance](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/l-translation-domain-transfer-and-cross-cultural-variance.md)
+- [M. Semantic Pathologies, Manipulation & Interpretive Failure](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/m-semantic-pathologies-manipulation-and-interpretive-failure.md)
+- [N. Knowledge Infrastructure, Artifacts & Assistant Governance — The Execution Layer of the Semantic-Semiotic Intelligence Canon](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/blob/main/knowledge-packs/by-report/n-knowledge-infrastructure-artifacts-and-assistant-governance.md)
 
 ## Compiled Packs
 
