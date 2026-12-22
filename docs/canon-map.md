@@ -1,3 +1,8 @@
+---
+title: "Canon Map"
+description: "Four-volume report sequence (A–N) and unified SSI Canon Artifact IDs (A-REP through M-SPR) for Stunspot's Guide to Semantics, Semiotics, and Symbols."
+---
+
 # Canon Map — Stunspot's Guide to Semantics, Semiotics, and Symbols
 
 This canon maps **Semantic-Semiotic Intelligence (SSI)** as an operational discipline for models: how meaning is represented, how signs function, how claims become warranted, how context changes interpretation, how symbols accumulate social force, and how assistants can govern semantic failure at runtime.
