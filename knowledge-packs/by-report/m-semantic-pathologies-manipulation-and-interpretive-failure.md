@@ -1,3 +1,72 @@
+---
+type: Playbook
+title: "M. Semantic Pathologies, Manipulation & Interpretive Failure"
+description: "Maps reification, equivocation, framing manipulation, ideological distortion, source laundering, interpretive overreach, and semantic failure modes."
+tags:
+  - semantics
+  - semiotics
+  - semantic
+  - pathologies
+  - manipulation
+  - interpretive
+  - m-spr
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rep
+    resource: "/a-reality-representation-and-abstraction.md"
+    title: "A. Reality, Representation & Abstraction"
+  - id: canon-b-sem
+    resource: "/b-sign-relations-codes-and-semiosis.md"
+    title: "B. Sign-Relations, Codes & Semiosis"
+  - id: canon-c-clm
+    resource: "/c-linguistic-structure-and-compositional-meaning.md"
+    title: "C. Linguistic Structure & Compositional Meaning"
+  - id: canon-d-cat
+    resource: "/d-concepts-categories-and-frames.md"
+    title: "D. Concepts, Categories & Frames"
+  - id: canon-e-cwr
+    resource: "/e-reference-grounding-and-epistemic-validity.md"
+    title: "E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action"
+  - id: canon-f-pcr
+    resource: "/f-context-intention-and-pragmatic-inference.md"
+    title: "F. Context, Intention & Pragmatic Inference"
+  - id: canon-g-met
+    resource: "/g-metaphor-embodiment-and-cognitive-models.md"
+    title: "G. Metaphor, Embodiment & Cognitive Models"
+  - id: canon-h-dsc
+    resource: "/h-discourse-narrative-and-social-reality.md"
+    title: "H. Discourse, Narrative & Social Reality"
+  - id: canon-i-sym
+    resource: "/i-symbolic-culture-myth-ritual-and-memetics.md"
+    title: "I. Symbolic Culture, Myth, Ritual & Memetics"
+  - id: canon-j-mmw
+    resource: "/j-multimodal-signs-and-interface-symbolics.md"
+    title: "J. Multimodal Signs & Interface Symbolics"
+  - id: canon-k-sns
+    resource: "/k-ambiguity-polysemy-and-semantic-drift.md"
+    title: "K. Ambiguity, Polysemy & Semantic Drift"
+  - id: canon-l-trn
+    resource: "/l-translation-domain-transfer-and-cross-cultural-variance.md"
+    title: "L. Translation, Domain Transfer & Cross-Cultural Variance"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039269"
+    title: "Stunspot's Guide to Semantics, Semiotics, and Symbols (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report M (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Semantics, Semiotics, and Symbols"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "M"
+x-cd-artifact-id: "M-SPR"
+x-cd-volume: "Volume 4. M-N — Failure Diagnosis, Manipulation, and Implementation"
+---
 # M. Semantic Pathologies, Manipulation & Interpretive Failure
 
 ## 1. Abstract
@@ -42,16 +111,16 @@ Report M is a cross-layer forensic overlay built directly on Reports A–L:
 |---|---|---|---|
 | **Wrong-Code Decoding** | Reading a specialized signifier under the wrong community's code. | Legal, clinical, or subcultural sign read under casual literal norms. | Identify the active code (`B-SEM`) and interpretive community before decoding. |
 | **False / Broken Index** | Citation coordinate, link, or metadata pointer fails to resolve to a real target. | Missing line/section, dead anchor, or coordinate points to unrelated text. | Re-verify exact span coordinates and restore indexical integrity. |
-| **Symbol / Referent Collapse** | Treating a conventional badge or mark as intrinsic merit or causal proof. | Paid verification badge or logo treated as empirical expertise. | Separate issuer convention from independent evidentiary warrant (Report E). |
+| **Symbol / Referent Collapse** | Treating a conventional badge or mark as intrinsic merit or causal proof. | Paid verification badge or logo treated as empirical expertise. | Separate issuer convention from independent evidentiary warrant ([Report E](./e-reference-grounding-and-epistemic-validity.md)). |
 | **Connotation Leakage** | Silently carrying loaded second-order associations from source prose into neutral output. | Biased epithets or mythic phrasing echoed without attribution. | Attribute loaded phrasing to its source or rewrite denotatively. |
 
 ### Layer 3: Propositional & Warrant Pathologies (Reports C & E)
 
 | Malfunction | Mechanism | Detection Evidence | Targeted Repair Move |
 |---|---|---|---|
-| **Citation Theater** | Attaching topically adjacent links that do not entail the claim. | Fails Report E's 4-prong Citation Support Test. | Decompose claim; test entailment against exact cited span; narrow or remove unsupported links. |
+| **Citation Theater** | Attaching topically adjacent links that do not entail the claim. | Fails [Report E](./e-reference-grounding-and-epistemic-validity.md)'s 4-prong Citation Support Test. | Decompose claim; test entailment against exact cited span; narrow or remove unsupported links. |
 | **Source Laundering** | Passing an unverified or partisan claim through respectable intermediaries until its origin vanishes. | Circular or daisy-chained secondary links with no primary observation. | Trace provenance back to the first primary source; evaluate origin incentives. |
-| **Scope & Modal Creep** | Silently expanding *"some/may"* into *"all/will."* | Quantifier or modal mismatch between source span and summary. | Restore exact quantifiers, exceptions, and modal strength (Report C). |
+| **Scope & Modal Creep** | Silently expanding *"some/may"* into *"all/will."* | Quantifier or modal mismatch between source span and summary. | Restore exact quantifiers, exceptions, and modal strength ([Report C](./c-linguistic-structure-and-compositional-meaning.md)). |
 | **Attribution Loss** | Dropping *"Source X alleged"* or publication dates from retrieved quotes. | Unsourced assertive prose; dangling deictics (*"recently"*). | Re-attach source attribution, date, and epistemic posture. |
 | **Legitimacy Laundering** | Borrowing scientific, legal, or journalistic aesthetics without their methods. | Genre mimicry (whitepaper layout, faux peer review) masking promotional claims. | Decouple aesthetic authority from independent evidential warrant. |
 
@@ -84,7 +153,7 @@ Report M is a cross-layer forensic overlay built directly on Reports A–L:
 
 - **Strategic Equivocation & Glosslighting:** Sliding a term (`agent`, `safe`, `open-source`, `verified`) between a narrow technical spec and a sweeping colloquial promise mid-argument. **Repair:** Freeze one explicit operational definition and test whether the conclusion survives.
 - **Euphemism Laundering:** Stripping agency and harm via bleached institutional nouns (*"collateral damage"*, *"downsizing"*, *"incident"*). **Repair:** Translate back to Rung 2–3 observable actions and affected parties.
-- **Border Transfer Collapse:** Jargon flattening, legal false friends, or modal strengthening during expert-to-lay or cross-lingual transfer (Report L). **Repair:** Anchor to source-domain authority, check modal fidelity, and document residue.
+- **Border Transfer Collapse:** Jargon flattening, legal false friends, or modal strengthening during expert-to-lay or cross-lingual transfer ([Report L](./l-translation-domain-transfer-and-cross-cultural-variance.md)). **Repair:** Anchor to source-domain authority, check modal fidelity, and document residue.
 
 ---
 
@@ -174,7 +243,7 @@ Inferring *accidental error* vs. *strategic manipulation* requires evidence—no
 
 ## 8. Boundary Discipline: What Report M Owns vs. Report N
 
-Report M owns **forensic diagnosis and repair specification** across every layer of meaning. It hands straight into **Report N**—which closes **Volume IV** and the entire canon—by wiring all artifacts from Reports A through M into a lightweight, runtime-routed **knowledge infrastructure and assistant governance architecture**.
+Report M owns **forensic diagnosis and repair specification** across every layer of meaning. It hands straight into **[Report N](./n-knowledge-infrastructure-artifacts-and-assistant-governance.md)**—which closes **Volume IV** and the entire canon—by wiring all artifacts from Reports A through M into a lightweight, runtime-routed **knowledge infrastructure and assistant governance architecture**.
 
 ---
 
@@ -200,7 +269,7 @@ Report M owns **forensic diagnosis and repair specification** across every layer
 
 ## 11. What Report M Gives the Canon
 
-Report M gives the canon its **forensic pathology lab**, unifying every failure mode across Volumes I–III into one layer-indexed diagnostic workflow (`M-SPR` + `M-LOF` + Manipulation Profile). It prepares the final transition to **Report N**, where the canon's 13 layers of theory and artifacts become a live, disciplined assistant execution system.
+Report M gives the canon its **forensic pathology lab**, unifying every failure mode across Volumes I–III into one layer-indexed diagnostic workflow (`M-SPR` + `M-LOF` + Manipulation Profile). It prepares the final transition to **[Report N](./n-knowledge-infrastructure-artifacts-and-assistant-governance.md)**, where the canon's 13 layers of theory and artifacts become a live, disciplined assistant execution system.
 
 ---
 

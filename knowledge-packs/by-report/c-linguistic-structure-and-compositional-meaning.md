@@ -1,17 +1,56 @@
+---
+type: Reference
+title: "C. Linguistic Structure & Compositional Meaning"
+description: "Moves from signs to language structure: syntax, compositionality, lexical meaning, reference-bearing expressions, and how structure constrains interpretation."
+tags:
+  - semantics
+  - semiotics
+  - linguistic
+  - structure
+  - compositional
+  - meaning
+  - c-clm
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rep
+    resource: "/a-reality-representation-and-abstraction.md"
+    title: "A. Reality, Representation & Abstraction"
+  - id: canon-b-sem
+    resource: "/b-sign-relations-codes-and-semiosis.md"
+    title: "B. Sign-Relations, Codes & Semiosis"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039269"
+    title: "Stunspot's Guide to Semantics, Semiotics, and Symbols (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report C (15 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Semantics, Semiotics, and Symbols"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "C"
+x-cd-artifact-id: "C-CLM"
+x-cd-volume: "Volume 1. A-E — Foundations of Representation, Meaning, and Evaluation"
+---
 # C. Linguistic Structure & Compositional Meaning
 
 ## 1. Abstract
 
-Report C supplies the mechanical bridge between the semiotic sign-vehicle (Report B) and the truth-evaluable reasoning object (Report E). Its central thesis is that **linguistic structure is the generative constraint system by which sign-vehicles compose into structured claims**: morphemes compose into words, words into hierarchical phrases and clauses, clauses into truth-evaluable propositions, and situated propositions into attributed claims. For an AI assistant, linguistic-structural intelligence means preserving polarity, modality, quantifier scope, thematic roles, conditionals, and attribution throughout retrieval, summarization, and inference—preventing structured commitments from decaying into a flat *"bag of keywords."*
+Report C supplies the mechanical bridge between the semiotic sign-vehicle ([Report B](./b-sign-relations-codes-and-semiosis.md)) and the truth-evaluable reasoning object ([Report E](./e-reference-grounding-and-epistemic-validity.md)). Its central thesis is that **linguistic structure is the generative constraint system by which sign-vehicles compose into structured claims**: morphemes compose into words, words into hierarchical phrases and clauses, clauses into truth-evaluable propositions, and situated propositions into attributed claims. For an AI assistant, linguistic-structural intelligence means preserving polarity, modality, quantifier scope, thematic roles, conditionals, and attribution throughout retrieval, summarization, and inference—preventing structured commitments from decaying into a flat *"bag of keywords."*
 
 ---
 
 ## 2. Inherited Foundations from Reports A and B
 
-- **From Report A:** Every linguistic expression is a partial, lossy map of reality; logical form is a disciplined representation for inference, not an exhaustive mirror of the world; referents remain indexed and dated.
-- **From Report B:** Morphemes, words, and clauses are sign-vehicles governed by community codes across syntactics, semantics, and pragmatics; retrieved text chunks and generated replies form links in a recursive semiosis chain.
+- **From [Report A](./a-reality-representation-and-abstraction.md):** Every linguistic expression is a partial, lossy map of reality; logical form is a disciplined representation for inference, not an exhaustive mirror of the world; referents remain indexed and dated.
+- **From [Report B](./b-sign-relations-codes-and-semiosis.md):** Morphemes, words, and clauses are sign-vehicles governed by community codes across syntactics, semantics, and pragmatics; retrieved text chunks and generated replies form links in a recursive semiosis chain.
 
-Where Report A disciplined representation and Report B mapped sign-relations, Report C governs the internal structural rules that determine **who did what to whom, under what conditions, with what polarity, and with what modal force**.
+Where [Report A](./a-reality-representation-and-abstraction.md) disciplined representation and [Report B](./b-sign-relations-codes-and-semiosis.md) mapped sign-relations, Report C governs the internal structural rules that determine **who did what to whom, under what conditions, with what polarity, and with what modal force**.
 
 ---
 
@@ -45,15 +84,15 @@ Standard LLMs and vector retrievers regularly exhibit **negation blindness**, **
 
 | Term | Definition | Contrast | Assistant Operational Rule | Downstream Link |
 |---|---|---|---|---|
-| **Morpheme** | Smallest meaning-bearing unit (*un-*, *break*, *-able*, *-ed*). | **Lexeme** (abstract dictionary word). | Inspect negative/tense affixes (*un-helmeted*, *non-binding*) before trusting root-token hits. | Report D |
-| **Lexeme** | Abstract lexical entry (*RUN*). | **Wordform** (inflected realization: *ran*, *running*). | Normalize inflections when tracking entities/events while preserving tense/aspect. | Report K |
-| **Phrase** | Syntactically cohesive constituent (*"the expired annual license"*). | **Clause** (full predicate + arguments). | Preserve modifier attachment boundaries; never split modifiers across chunks blindly. | Report K |
-| **Predicate** | Core relation, state, or event (*delete*, *prohibit*, *associated with*). | **Argument** (participating entities). | Anchor claim extraction on the predicate first, not surrounding topic nouns. | Report E |
-| **Thematic Role** | Semantic participation role (*Agent, Patient, Experiencer, Instrument, Goal*). | **Syntactic Role** (*Subject, Object*). | Extract *"who did what to whom"* via thematic roles so passive voice never swaps actor and target. | Report E |
-| **Proposition** | Truth-evaluable logical content abstracted from surface phrasing. | **Claim** (a proposition asserted with attribution/modality). | Active and passive paraphrases can express the same proposition. | Report E |
-| **Polarity** | Affirmative vs. negative truth commitment (`affirmed` / `negated`). | **Topic Relevance** (both mention the same subject). | Never average or collapse opposite polarities during synthesis. | Report E |
-| **Modality** | Linguistic encoding of necessity, obligation, permission, or possibility (*must, shall, should, may, might*). | **Factuality** (assertion of actual occurrence). | Preserve exact modal category (epistemic vs. deontic) and strength; never upgrade *"may"* to *"will."* | Report F |
-| **Scope** | Structural domain over which an operator (*not, every, only, unless*) applies. | **Surface Linear Order** (left-to-right token position). | Resolve or flag operator scope before drawing universal or negative inferences. | Report K |
+| **Morpheme** | Smallest meaning-bearing unit (*un-*, *break*, *-able*, *-ed*). | **Lexeme** (abstract dictionary word). | Inspect negative/tense affixes (*un-helmeted*, *non-binding*) before trusting root-token hits. | [Report D](./d-concepts-categories-and-frames.md) |
+| **Lexeme** | Abstract lexical entry (*RUN*). | **Wordform** (inflected realization: *ran*, *running*). | Normalize inflections when tracking entities/events while preserving tense/aspect. | [Report K](./k-ambiguity-polysemy-and-semantic-drift.md) |
+| **Phrase** | Syntactically cohesive constituent (*"the expired annual license"*). | **Clause** (full predicate + arguments). | Preserve modifier attachment boundaries; never split modifiers across chunks blindly. | [Report K](./k-ambiguity-polysemy-and-semantic-drift.md) |
+| **Predicate** | Core relation, state, or event (*delete*, *prohibit*, *associated with*). | **Argument** (participating entities). | Anchor claim extraction on the predicate first, not surrounding topic nouns. | [Report E](./e-reference-grounding-and-epistemic-validity.md) |
+| **Thematic Role** | Semantic participation role (*Agent, Patient, Experiencer, Instrument, Goal*). | **Syntactic Role** (*Subject, Object*). | Extract *"who did what to whom"* via thematic roles so passive voice never swaps actor and target. | [Report E](./e-reference-grounding-and-epistemic-validity.md) |
+| **Proposition** | Truth-evaluable logical content abstracted from surface phrasing. | **Claim** (a proposition asserted with attribution/modality). | Active and passive paraphrases can express the same proposition. | [Report E](./e-reference-grounding-and-epistemic-validity.md) |
+| **Polarity** | Affirmative vs. negative truth commitment (`affirmed` / `negated`). | **Topic Relevance** (both mention the same subject). | Never average or collapse opposite polarities during synthesis. | [Report E](./e-reference-grounding-and-epistemic-validity.md) |
+| **Modality** | Linguistic encoding of necessity, obligation, permission, or possibility (*must, shall, should, may, might*). | **Factuality** (assertion of actual occurrence). | Preserve exact modal category (epistemic vs. deontic) and strength; never upgrade *"may"* to *"will."* | [Report F](./f-context-intention-and-pragmatic-inference.md) |
+| **Scope** | Structural domain over which an operator (*not, every, only, unless*) applies. | **Surface Linear Order** (left-to-right token position). | Resolve or flag operator scope before drawing universal or negative inferences. | [Report K](./k-ambiguity-polysemy-and-semantic-drift.md) |
 
 ---
 
@@ -89,7 +128,7 @@ Compositionality explains how finite rules generate unbounded sentence meanings,
 
 - **Idioms & Formulaic Expressions:** *"Kick the bucket"* or *"at arm's length"* carry conventionalized multi-word meanings that must be retrieved as holistic units.
 - **Constructional Meaning:** Grammatical templates themselves add semantics (e.g., the English caused-motion construction *"She sneezed the napkin off the table"* forces a motion reading onto an intransitive verb).
-- **Type Coercion:** In *"I finished the book"*, the verb *finished* expects an event, coercing the physical/informational object *book* into *reading* or *writing* the book—requiring Frame Semantics (Report D) and pragmatic context (Report F).
+- **Type Coercion:** In *"I finished the book"*, the verb *finished* expects an event, coercing the physical/informational object *book* into *reading* or *writing* the book—requiring Frame Semantics ([Report D](./d-concepts-categories-and-frames.md)) and pragmatic context ([Report F](./f-context-intention-and-pragmatic-inference.md)).
 
 ---
 
@@ -159,7 +198,7 @@ English relies heavily on fixed Subject–Verb–Object (SVO) word order and mos
 - **Case Marking & Flexible Word Order:** Morphologically rich languages (Finnish, Turkish, Polish, Russian, Latin) mark grammatical roles via case suffixes rather than position; flexible-order languages like Czech and German exhibit significantly higher rates of **non-projective** (crossing) dependency arcs, where surface word-order shortcuts misassign Agent and Patient.
 - **Syncretism:** When one inflected form serves multiple grammatical cases, agreement and context—not bare token lookup—must resolve role assignment.
 - **Topic-Prominence:** In languages such as Mandarin Chinese, Japanese, or Korean, the sentence-initial **Topic** need not be the grammatical Subject or semantic Agent.
-- **Grammatical Evidentiality:** In languages with obligatory evidential morphology (e.g., Quechua, Turkish, Tariana), verb suffixes directly encode whether the speaker witnessed, inferred, or heard a claim—high-value epistemic signals that should never be dropped in translation (Report L).
+- **Grammatical Evidentiality:** In languages with obligatory evidential morphology (e.g., Quechua, Turkish, Tariana), verb suffixes directly encode whether the speaker witnessed, inferred, or heard a claim—high-value epistemic signals that should never be dropped in translation ([Report L](./l-translation-domain-transfer-and-cross-cultural-variance.md)).
 
 ---
 
@@ -249,11 +288,11 @@ English relies heavily on fixed Subject–Verb–Object (SVO) word order and mos
 
 | Concept | Report C Owns | Deepened In | Boundary Rule |
 |---|---|---|---|
-| **Lexical Units** | Morphological & syntactic form | **Report D** (Concepts & Categories) | C owns grammatical form; D owns conceptual boundaries. |
-| **Propositions** | Logical form & truth conditions | **Report E** (Evidence & Warrant) | C owns what *would* make it true; E owns whether evidence warrants it. |
-| **Literal Claims** | Surface-to-logical extraction | **Report F** (Pragmatics & Intent) | C owns encoded structure; F owns implicature and illocutionary force. |
-| **Structural Ambiguity** | Syntactic & scope ambiguity | **Report K** (Polysemy & Drift) | C owns competing parses; K owns lexical sense shifts. |
-| **Morphosyntactic Diversity** | Case, word order, evidentiality | **Report L** (Translation & Domain Transfer) | C owns grammatical contrast; L owns cross-lingual equivalence and residue. |
+| **Lexical Units** | Morphological & syntactic form | **[Report D](./d-concepts-categories-and-frames.md)** (Concepts & Categories) | C owns grammatical form; D owns conceptual boundaries. |
+| **Propositions** | Logical form & truth conditions | **[Report E](./e-reference-grounding-and-epistemic-validity.md)** (Evidence & Warrant) | C owns what *would* make it true; E owns whether evidence warrants it. |
+| **Literal Claims** | Surface-to-logical extraction | **[Report F](./f-context-intention-and-pragmatic-inference.md)** (Pragmatics & Intent) | C owns encoded structure; F owns implicature and illocutionary force. |
+| **Structural Ambiguity** | Syntactic & scope ambiguity | **[Report K](./k-ambiguity-polysemy-and-semantic-drift.md)** (Polysemy & Drift) | C owns competing parses; K owns lexical sense shifts. |
+| **Morphosyntactic Diversity** | Case, word order, evidentiality | **[Report L](./l-translation-domain-transfer-and-cross-cultural-variance.md)** (Translation & Domain Transfer) | C owns grammatical contrast; L owns cross-lingual equivalence and residue. |
 
 ---
 
@@ -282,7 +321,7 @@ English relies heavily on fixed Subject–Verb–Object (SVO) word order and mos
 
 ## 21. What Report C Gives the Canon
 
-Report C supplies the canon's **linguistic-structural ontology, form-to-claim pipeline, logical-form discipline, and structural failure diagnostics**. It ensures that every claim handed to Report D (conceptual framing) and Report E (epistemic warrant) retains its exact polarity, modality, scope, conditionality, and source attribution.
+Report C supplies the canon's **linguistic-structural ontology, form-to-claim pipeline, logical-form discipline, and structural failure diagnostics**. It ensures that every claim handed to [Report D](./d-concepts-categories-and-frames.md) (conceptual framing) and [Report E](./e-reference-grounding-and-epistemic-validity.md) (epistemic warrant) retains its exact polarity, modality, scope, conditionality, and source attribution.
 
 ---
 

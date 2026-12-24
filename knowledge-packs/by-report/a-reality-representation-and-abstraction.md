@@ -1,3 +1,35 @@
+---
+type: Reference
+title: "A. Reality, Representation & Abstraction"
+description: "Establishes the semantic constitution: territory vs. map, non-identity, non-allness, indexing, dating, abstraction ladders, and representational failure modes."
+tags:
+  - semantics
+  - semiotics
+  - reality
+  - representation
+  - abstraction
+  - a-rep
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039269"
+    title: "Stunspot's Guide to Semantics, Semiotics, and Symbols (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report A (8 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Semantics, Semiotics, and Symbols"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "A"
+x-cd-artifact-id: "A-REP"
+x-cd-volume: "Volume 1. A-E — Foundations of Representation, Meaning, and Evaluation"
+---
 # A. Reality, Representation & Abstraction
 
 ## 1. Abstract
@@ -138,12 +170,12 @@ In SSI, **Retrieval-Augmented Generation is a map-assembly pipeline**, not direc
 
 | Concept | Report A Treatment | Deepened In |
 |---|---|---|
-| Signifier, Signified, Representamen | Map-side preview | **Report B** (Sign-Relations, Codes & Semiosis) |
-| Logical Form & Quantification | Sense/Reference boundary | **Report C** (Linguistic Structure & Compositional Meaning) |
-| Categories, Prototypes & Frames | Abstraction rungs | **Report D** (Concepts, Categories & Frames) |
-| Warrant, Evidence & Defeaters | Claim vs. territory separation | **Report E** (Reference, Grounding & Epistemic Validity) |
-| Reification & Collapse as Pathologies | Representational definitions | **Report M** (Semantic Pathologies, Manipulation & Interpretive Failure) |
-| Runtime Metadata & Validation | Conceptual requirements | **Report N** (Knowledge Infrastructure, Artifacts & Assistant Governance) |
+| Signifier, Signified, Representamen | Map-side preview | **[Report B](./b-sign-relations-codes-and-semiosis.md)** (Sign-Relations, Codes & Semiosis) |
+| Logical Form & Quantification | Sense/Reference boundary | **[Report C](./c-linguistic-structure-and-compositional-meaning.md)** (Linguistic Structure & Compositional Meaning) |
+| Categories, Prototypes & Frames | Abstraction rungs | **[Report D](./d-concepts-categories-and-frames.md)** (Concepts, Categories & Frames) |
+| Warrant, Evidence & Defeaters | Claim vs. territory separation | **[Report E](./e-reference-grounding-and-epistemic-validity.md)** (Reference, Grounding & Epistemic Validity) |
+| Reification & Collapse as Pathologies | Representational definitions | **[Report M](./m-semantic-pathologies-manipulation-and-interpretive-failure.md)** (Semantic Pathologies, Manipulation & Interpretive Failure) |
+| Runtime Metadata & Validation | Conceptual requirements | **[Report N](./n-knowledge-infrastructure-artifacts-and-assistant-governance.md)** (Knowledge Infrastructure, Artifacts & Assistant Governance) |
 
 ---
 
@@ -179,7 +211,7 @@ Attach lightweight representational metadata to high-stakes chunks and synthesiz
 
 ## 16. Handoff to Later Reports
 
-Report B inherits the *map is not the territory* axiom as its governing constraint. While Report A polices the outer boundary between **Map** and **Territory**, Report B opens the internal machinery of the map itself—explaining how sign-vehicles, objects, interpretants, and codes interact through recursive semiosis.
+[Report B](./b-sign-relations-codes-and-semiosis.md) inherits the *map is not the territory* axiom as its governing constraint. While Report A polices the outer boundary between **Map** and **Territory**, [Report B](./b-sign-relations-codes-and-semiosis.md) opens the internal machinery of the map itself—explaining how sign-vehicles, objects, interpretants, and codes interact through recursive semiosis.
 
 ---
 

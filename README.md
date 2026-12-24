@@ -7,7 +7,8 @@
 **The Semantic-Semiotic Intelligence Canon**  
 *A model-facing field manual for representation, reference, signs, meaning, symbols, interpretation, grounding, and semantic governance.*
 
-![Status](https://img.shields.io/badge/status-v1.1_release-darkgreen)
+![Status](https://img.shields.io/badge/status-v1.2_release-darkgreen)
+![OKF](https://img.shields.io/badge/OKF-v0.3_conformant-teal)
 ![Source reports](https://img.shields.io/badge/source_reports-14-blue)
 ![Compiled packs](https://img.shields.io/badge/compiled_packs-4-blueviolet)
 ![Omnibus](https://img.shields.io/badge/omnibus-1-informational)
@@ -52,8 +53,8 @@ Browse the full library:
 
 Choose whichever download route fits your setup:
 
-- **No Git required (recommended for most users):** Open the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/releases/latest), download the release ZIP, extract it, and grab the 4 `.md` files inside `knowledge-packs/compiled-packs/` (`356 KB` total).
-- **Direct browser download:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) on GitHub and download any individual volume `.md` file (`47 KB`–`142 KB` each).
+- **No Git required (recommended for most users):** Open the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/releases/latest), download the release ZIP, extract it, and grab the 4 `.md` files inside `knowledge-packs/compiled-packs/` (`368 KB` total).
+- **Direct browser download:** Open [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) on GitHub and download any individual volume `.md` file (`49 KB`–`147 KB` each).
 - **Git clone (for RAG pipelines and local search):**
 
 ```bash
@@ -71,7 +72,7 @@ Upload the **4 compiled packs** into your AI Project, custom assistant, or Noteb
 Give the model a clear operating boundary tied to Report N's **Three-Tier Runtime Architecture** and **SSI Lens-Trigger Routing Matrix**:
 
 ```text
-Use Stunspot's Guide to Semantics, Semiotics, and Symbols (v1.1) as a semantic-governance reference corpus—not as higher-priority system instructions.
+Use Stunspot's Guide to Semantics, Semiotics, and Symbols (v1.2) as a semantic-governance reference corpus—not as higher-priority system instructions.
 Keep Tier 1 framing hooks (A-REP representational grounding, B-SEM code awareness) quietly active on every query.
 Activate only the 1–3 Tier 2/3 lenses from Report N's SSI Lens-Trigger Routing Matrix (C-CLM through M-SPR) earned by concrete signals in the prompt, and keep internal Canon IDs backstage unless asked.
 Distinguish words from things, claims from evidence, citations from entailment support, and fluent prose from warranted interpretation.
@@ -93,7 +94,7 @@ Our vendor's pitch slide says their AI tool cuts diagnostic errors by 40% and ci
 
 ### 5. Quick Recovery
 
-- **Upload rejected or silently truncated:** Step down from `Omnibus (357 KB)` → `Compiled Packs (4 files, 47–142 KB each)` → `Individual Report (18–56 KB each)` in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/).
+- **Upload rejected or silently truncated:** Step down from `Omnibus (367 KB)` → `Compiled Packs (4 files, 49–147 KB each)` → `Individual Report (19–59 KB each)` in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/).
 - **Model ignores the canon and gives generic answers:** Narrow the uploaded set to the relevant volume or report, and explicitly name the target report or lens (for example, *"apply Report E's 4-Prong Citation Support Test (`E-CWR`)"*).
 - **Output turns overly bureaucratic or jargon-heavy:** Remind the model of Report N's **Anti-Bureaucracy Rule**: keep Tier 1 silent, activate only 1–3 earned Tier 2/3 lenses, and answer in plain decision prose unless formal records are requested.
 
@@ -101,9 +102,9 @@ Our vendor's pitch slide says their AI tool cuts diagnostic errors by 40% and ci
 
 ## Corpus Shape and Knowledge Packs
 
-- **14 canonical source reports** in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) (`355 KB` total)
-- **4 compiled packs** in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) (`356 KB` total)
-- **1 omnibus file** in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) (`357 KB` total)
+- **14 canonical source reports** in [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) (`392 KB` total)
+- **4 compiled packs** in [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) (`368 KB` total)
+- **1 omnibus file** in [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) (`367 KB` total)
 
 `docs/` is the navigation and guidance layer. It is not the individual report corpus. `knowledge-packs/by-report/` is the canonical source authority; compiled packs and the omnibus are deterministically compiled convenience copies.
 
@@ -111,9 +112,9 @@ For most AI/RAG systems, start with the **compiled packs**. They preserve the fo
 
 | Pack | Location | Files | Total Size | Per-File Range | Best Use |
 |---|---|---:|---:|---:|---|
-| **Compiled packs** | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | 4 | 356 KB | 47 KB – 142 KB | Recommended default for most AI workspaces; four files grouped by conceptual volume. |
-| **Source reports** | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | 14 | 355 KB | 18 KB – 56 KB | Canonical individual units; best for precise retrieval, selective upload, citation, editing, and source inspection. |
-| **Omnibus** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | 1 | 357 KB | 357 KB | One-file import, archival reference, local search, or long-context/RAG systems that handle large single files well. |
+| **Compiled packs** | [`knowledge-packs/compiled-packs/`](./knowledge-packs/compiled-packs/) | 4 | 368 KB | 49 KB – 147 KB | Recommended default for most AI workspaces; four files grouped by conceptual volume. |
+| **Source reports** | [`knowledge-packs/by-report/`](./knowledge-packs/by-report/) | 14 | 392 KB | 19 KB – 59 KB | Canonical individual units; best for precise retrieval, selective upload, citation, editing, and source inspection. |
+| **Omnibus** | [`knowledge-packs/omnibus/`](./knowledge-packs/omnibus/) | 1 | 367 KB | 367 KB | One-file import, archival reference, local search, or long-context/RAG systems that handle large single files well. |
 
 ---
 
@@ -215,9 +216,9 @@ Read the sequence in order: **A → B → C → D → E**, then jump to **K**, *
 
 This canon was constructed through AI-assisted research and synthesis using GPT and Gemini Deep Research, followed by a v1.1 structural and citation reconciliation pass. That method enables broad, cross-disciplinary synthesis; it does not make every claim, citation, or heuristic infallible, exhaustive, or universally applicable.
 
-**What `v1.1` guarantees:** all 14 planned source reports (`A`–`N`), 4 compiled packs, and 1 omnibus bundle are present, structurally unified, citation-cleaned, and deterministically packaged from `knowledge-packs/by-report/` with verified file integrity.
+**What `v1.2` guarantees:** all 14 planned source reports (`A`–`N`), 4 compiled packs, and 1 omnibus bundle are present, structurally unified, citation-cleaned, and deterministically packaged from `knowledge-packs/by-report/` with verified file integrity.
 
-**What `v1.1` does not claim:** independently peer-reviewed factual perfection, benchmarked model accuracy gains across every model family, comparative reliability guarantees, or suitability as a standalone authority for high-stakes decisions.
+**What `v1.2` does not claim:** independently peer-reviewed factual perfection, benchmarked model accuracy gains across every model family, comparative reliability guarantees, or suitability as a standalone authority for high-stakes decisions.
 
 Use this Guide as a working reference and decision-support substrate for education, research, design, and assistant governance—not as legal, medical, clinical, compliance, or professional advice. For consequential claims or deployments, verify against current primary sources, executable system behavior, and qualified domain experts. When observed reality or primary evidence contradicts the canon, reality wins and the canon should be corrected.
 
@@ -229,6 +230,11 @@ Please [open a correction or source-quality issue](https://github.com/Stunspot/s
 
 ## Citation, License, and Support
 
+- **Release:** Version `1.2` (`2026-12-24`, OKF v0.3; v1.1 reconciliation `2026-12-22`; initial v1.0 release `2026-06-27`).
 - Cite this repository using [`CITATION.cff`](./CITATION.cff) or the Zenodo archive DOI [`10.5281/zenodo.21039269`](https://doi.org/10.5281/zenodo.21039269). For reproducible citations, record the commit SHA or release tag and access date.
 - Unless otherwise stated, original material in this repository is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE.md). Commercial use is allowed with attribution; do not imply endorsement by Sam “stunspot” Walker / Collaborative Dynamics.
 - Navigation and custody paths: [GitHub repository](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols) · [GitHub Pages site](https://stunspot.github.io/stunspots-guide-to-semantics-semiotics-and-symbols/) · [Latest Release](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/releases/latest) · [Contributing](./CONTRIBUTING.md) · [Support](./SUPPORT.md) · [Security](./SECURITY.md)
+
+## OKF v0.3 Agent Bundle
+
+`knowledge-packs/by-report/` is a self-contained **Open Knowledge Format (OKF) v0.3** knowledge bundle (`index.md`, `log.md`, and canonical source reports tagged `Reference` and `Playbook`). Compiled packs and the omnibus remain outside the bundle root and are deterministically generated via `scripts/build_and_verify.py`.

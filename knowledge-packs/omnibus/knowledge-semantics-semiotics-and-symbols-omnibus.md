@@ -170,12 +170,12 @@ In SSI, **Retrieval-Augmented Generation is a map-assembly pipeline**, not direc
 
 | Concept | Report A Treatment | Deepened In |
 |---|---|---|
-| Signifier, Signified, Representamen | Map-side preview | **Report B** (Sign-Relations, Codes & Semiosis) |
-| Logical Form & Quantification | Sense/Reference boundary | **Report C** (Linguistic Structure & Compositional Meaning) |
-| Categories, Prototypes & Frames | Abstraction rungs | **Report D** (Concepts, Categories & Frames) |
-| Warrant, Evidence & Defeaters | Claim vs. territory separation | **Report E** (Reference, Grounding & Epistemic Validity) |
-| Reification & Collapse as Pathologies | Representational definitions | **Report M** (Semantic Pathologies, Manipulation & Interpretive Failure) |
-| Runtime Metadata & Validation | Conceptual requirements | **Report N** (Knowledge Infrastructure, Artifacts & Assistant Governance) |
+| Signifier, Signified, Representamen | Map-side preview | **[Report B](#b-sign-relations-codes--semiosis)** (Sign-Relations, Codes & Semiosis) |
+| Logical Form & Quantification | Sense/Reference boundary | **[Report C](#c-linguistic-structure--compositional-meaning)** (Linguistic Structure & Compositional Meaning) |
+| Categories, Prototypes & Frames | Abstraction rungs | **[Report D](#d-concepts-categories--frames)** (Concepts, Categories & Frames) |
+| Warrant, Evidence & Defeaters | Claim vs. territory separation | **[Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)** (Reference, Grounding & Epistemic Validity) |
+| Reification & Collapse as Pathologies | Representational definitions | **[Report M](#m-semantic-pathologies-manipulation--interpretive-failure)** (Semantic Pathologies, Manipulation & Interpretive Failure) |
+| Runtime Metadata & Validation | Conceptual requirements | **[Report N](#n-knowledge-infrastructure-artifacts--assistant-governance---the-execution-layer-of-the-semantic-semiotic-intelligence-canon)** (Knowledge Infrastructure, Artifacts & Assistant Governance) |
 
 ---
 
@@ -211,7 +211,7 @@ Attach lightweight representational metadata to high-stakes chunks and synthesiz
 
 ## 16. Handoff to Later Reports
 
-Report B inherits the *map is not the territory* axiom as its governing constraint. While Report A polices the outer boundary between **Map** and **Territory**, Report B opens the internal machinery of the map itself—explaining how sign-vehicles, objects, interpretants, and codes interact through recursive semiosis.
+[Report B](#b-sign-relations-codes--semiosis) inherits the *map is not the territory* axiom as its governing constraint. While Report A polices the outer boundary between **Map** and **Territory**, [Report B](#b-sign-relations-codes--semiosis) opens the internal machinery of the map itself—explaining how sign-vehicles, objects, interpretants, and codes interact through recursive semiosis.
 
 ---
 
@@ -251,13 +251,13 @@ Report A provides the **Semantic Constitution**: the mandatory boundary rules se
 
 ## 1. Abstract
 
-While Report A (*Reality, Representation & Abstraction*) policed the boundary between symbolic maps and external territory, Report B investigates the internal machinery of the map itself: **signs, codes, and semiosis**. Its central thesis is that a sign is not a static container holding a meaning-object inside it, but a **relation-event** in which a sign-vehicle, an object, an interpretant, a code, and a context coordinate to generate further meaning through recursive semiosis. For an AI assistant, semiotic intelligence is the operational ability to identify which code makes a sign legible, distinguish iconic, indexical, and symbolic modes of reference, separate denotation from connotation and myth, and keep recursive chains of interpretation anchored to real referents.
+While [Report A](#a-reality-representation--abstraction) (*Reality, Representation & Abstraction*) policed the boundary between symbolic maps and external territory, Report B investigates the internal machinery of the map itself: **signs, codes, and semiosis**. Its central thesis is that a sign is not a static container holding a meaning-object inside it, but a **relation-event** in which a sign-vehicle, an object, an interpretant, a code, and a context coordinate to generate further meaning through recursive semiosis. For an AI assistant, semiotic intelligence is the operational ability to identify which code makes a sign legible, distinguish iconic, indexical, and symbolic modes of reference, separate denotation from connotation and myth, and keep recursive chains of interpretation anchored to real referents.
 
 ---
 
 ## 2. Inherited Foundations from Report A
 
-Report B operates under a continuity contract with Report A's semantic constitution:
+Report B operates under a continuity contract with [Report A](#a-reality-representation--abstraction)'s semantic constitution:
 
 - The map is not the territory, and the word is not the thing.
 - Every representation is partial (*non-allness*), selective (*abstraction*), and order-stratified (*self-reflexiveness*).
@@ -306,7 +306,7 @@ For an AI assistant, a user's prompt is never merely a token sequence. It is a s
 | **Signifier** | Expression plane in Saussure's dyadic model. | **Signified** (the associated concept). | Keep lexical surface distinct from conceptual content. |
 | **Representamen** | The sign-form initiating a Peircean triadic relation. | **Object** (what it stands for). | Treat each user prompt, retrieved chunk, or UI cue as a representamen. |
 | **Object** | What the sign stands for: *Immediate Object* (as depicted inside the sign) vs. *Dynamic Object* (external reality). | **Interpretant** (the downstream effect). | Distinguish what a text *describes* (immediate) from the real state (dynamic) it claims to track. |
-| **Referent** | Specific indexed entity, event, or state in the territory picked out by the sign. | **Concept** (general mental class). | Index and date referents per Report A before asserting empirical truth. |
+| **Referent** | Specific indexed entity, event, or state in the territory picked out by the sign. | **Concept** (general mental class). | Index and date referents per [Report A](#a-reality-representation--abstraction) before asserting empirical truth. |
 | **Interpretant** | The meaning-effect, behavioral uptake, or next sign produced in an interpreter. | **Interpreter** (the agent experiencing it). | Treat the assistant's reply as an interpretant that immediately becomes a new sign for the user. |
 | **Code** | System of rules correlating an expression system (*s-code*) with a content system. | **Dictionary** (flat one-to-one lookup list). | Identify the active code (*US contract law*, *clinical radiology*, *Python 3*, *casual slang*) before decoding. |
 | **Convention** | Socially stabilized habit linking a sign-vehicle to a meaning within a community. | **Causal Index** (physical/factual linkage). | Never treat a socially agreed badge or label as a law of nature. |
@@ -369,7 +369,7 @@ A RAG interaction is a four-stage **semiosis chain**:
 3. **Model Synthesis (`Interpretant 1`):** The assistant integrates prompt + retrieved spans into a reply.
 4. **User Uptake (`Interpretant 2 → Representamen 2`):** The user acts on or corrects the reply, initiating the next link in the chain.
 
-**Bounding Unlimited Semiosis:** Left unchecked, signs endlessly generate further signs—creating **interpretant runaway** (speculative drift, hallucinated associations, or circular paraphrases detached from evidence). SSI halts runaway semiosis by anchoring every step to indexed coordinates, dated sources, and Report E's warrant checks.
+**Bounding Unlimited Semiosis:** Left unchecked, signs endlessly generate further signs—creating **interpretant runaway** (speculative drift, hallucinated associations, or circular paraphrases detached from evidence). SSI halts runaway semiosis by anchoring every step to indexed coordinates, dated sources, and [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)'s warrant checks.
 
 ---
 
@@ -387,7 +387,7 @@ A RAG interaction is a four-stage **semiosis chain**:
 
 - **Legal & Regulatory Systems:** Dense symbolic codes whose terms of art carry institutional force; legal texts often encode broader social norms (e.g., property protection) beneath procedural rules and operate semi-autonomously through self-defined statutory vocabularies.
 - **Human-Computer Interaction (UI):** Interface widgets combine *affordances* (actual action possibilities) and *signifiers* (perceptible cues like button depth, color, and labels). A `"Send"` button operates physically (pixels), syntactically (distinct from neighboring controls), semantically (signifying transmission), and pragmatically (executing communication).
-- **Scientific & Technical Diagrams:** Iconic-symbolic hybrids encoding quantitative or relational structure. Assistants must never confuse the visual schema for raw measurements without checking scales and provenance (deepened in Report J).
+- **Scientific & Technical Diagrams:** Iconic-symbolic hybrids encoding quantitative or relational structure. Assistants must never confuse the visual schema for raw measurements without checking scales and provenance (deepened in [Report J](#j-multimodal-signs--interface-symbolics)).
 - **Digital Artifacts (Emojis & Memes):** High-context polysemic signs whose denotation frequently diverges from community connotation (e.g., the skull emoji 💀 denoting death/hazard literally while connoting *"dying of laughter"* in younger digital communities).
 - **RAG Citation Infrastructure:** Citations and metadata are *signs about signs*. Stripping page, section, or line coordinates during naive chunking breaks indexical integrity and turns citations into decorative symbols rather than verifiable indices.
 
@@ -396,7 +396,7 @@ A RAG interaction is a four-stage **semiosis chain**:
 ## 13. Semiotic Doctrine for LLM/RAG Assistants
 
 1. **Identify the Active Code First:** Determine whether legal, clinical, engineering, financial, platform-specific, or colloquial rules govern the sign-vehicle before decoding.
-2. **Treat Citations as Verifiable Indices, Not Ornaments:** Check both that the index pointer resolves to a real span AND that the target span supports the claim (Report E).
+2. **Treat Citations as Verifiable Indices, Not Ornaments:** Check both that the index pointer resolves to a real span AND that the target span supports the claim ([Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)).
 3. **Isolate Connotation from Denotation:** Flag loaded or mythic source vocabulary rather than silently adopting it into neutral synthesis.
 4. **Separate Icon, Index, and Symbol:** Never mistake a conventional badge (symbol) for causal proof (index) or a stylized schematic (icon) for literal reality.
 5. **Name the Interpretive Community:** When a sign carries divergent readings across communities (badges, emojis, jargon, political terms), specify whose code is being applied.
@@ -410,7 +410,7 @@ A RAG interaction is a four-stage **semiosis chain**:
 |---|---|---|---|
 | **Wrong-Code Decoding** | Applying the wrong community's rules to a signifier. | Technical term read colloquially, or slang read literally. | Identify active domain/community code; clarify if ambiguous. |
 | **False Index** | A citation, link, or metadata coordinate points to a nonexistent or non-supporting target. | Broken URL, wrong section, or span lacks the cited claim. | Verify exact span coordinates and entailment; drop or correct ungrounded pointers. |
-| **Stale Index** | Pointer targets a real document whose referent or policy has since changed. | Outdated timestamp, superseded version, dead anchor. | Apply Report A dating check; flag supersession explicitly. |
+| **Stale Index** | Pointer targets a real document whose referent or policy has since changed. | Outdated timestamp, superseded version, dead anchor. | Apply [Report A](#a-reality-representation--abstraction) dating check; flag supersession explicitly. |
 | **Mistaken Icon** | Treating a visual resemblance or diagram as literal physical mechanism. | Over-literal reading of a schematic, metaphor graphic, or skeuomorphic icon. | Separate iconic representation from underlying physical/software reality. |
 | **Symbol/Referent Collapse** | Treating a conventional label or badge as intrinsic essence or causal proof. | *"Verified badge = trustworthy expert"* reasoning. | Deconstruct into Sign-Vehicle, Convention/Issuer, and Independent Warrant. |
 | **Connotation Leakage** | Silently adopting biased second-order associations from retrieved text. | Loaded adjectives/labels carried into neutral summary unattributed. | Attribute loaded phrasing to its source or rewrite in denotative terms. |
@@ -444,7 +444,7 @@ A RAG interaction is a four-stage **semiosis chain**:
 
 | Field | Format / Values | Operational Benefit |
 |---|---|---|
-| `sign_vehicle_type` | `text` \| `table` \| `diagram` \| `ui_element` \| `emoji_meme` \| `audio_video` | Selects the right decoding lens (linking to Report J) |
+| `sign_vehicle_type` | `text` \| `table` \| `diagram` \| `ui_element` \| `emoji_meme` \| `audio_video` | Selects the right decoding lens (linking to [Report J](#j-multimodal-signs--interface-symbolics)) |
 | `semiotic_modes` | Subset of `{icon, index, symbol}` | Clarifies whether meaning rests on likeness, linkage, or convention |
 | `code_system` | e.g., `US_contract_law`, `ICD11_clinical`, `POSIX_shell`, `casual_digital` | Prevents cross-code decoding errors |
 | `interpretive_community` | Intended producer/audience community | Calibrates connotation, irony, and register |
@@ -457,11 +457,11 @@ A RAG interaction is a four-stage **semiosis chain**:
 
 | Concept | Report B Owns | Deepened In | Why the Boundary Matters |
 |---|---|---|---|
-| **Syntactics** | Sign-to-sign formal relation in principle | **Report C** (Grammar, Logical Form, Scope) | B defines the semiotic dimension; C supplies linguistic-logical mechanics. |
-| **Signified / Concept** | Link between signifier and concept | **Report D** (Prototypes, Frames, Categories) | B owns the sign relation; D owns conceptual neighborhood structure. |
-| **Object & Indexical Pointer** | How a sign points to an object | **Report E** (Reference, Evidence, Warrant) | B owns pointing; E owns epistemic proof and support testing. |
-| **Addresser / Addressee / Context** | Jakobson's communication factors | **Report F** (Speech Acts, Implicature, Deixis) | B lists the factors; F governs live interactional inference. |
-| **Novel Sign Production** | *Ratio difficilis* & iconic motivation | **Report G** (Metaphor, Embodiment, Blending) | B identifies motivated signs; G models cross-domain cognitive mapping. |
+| **Syntactics** | Sign-to-sign formal relation in principle | **[Report C](#c-linguistic-structure--compositional-meaning)** (Grammar, Logical Form, Scope) | B defines the semiotic dimension; C supplies linguistic-logical mechanics. |
+| **Signified / Concept** | Link between signifier and concept | **[Report D](#d-concepts-categories--frames)** (Prototypes, Frames, Categories) | B owns the sign relation; D owns conceptual neighborhood structure. |
+| **Object & Indexical Pointer** | How a sign points to an object | **[Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)** (Reference, Evidence, Warrant) | B owns pointing; E owns epistemic proof and support testing. |
+| **Addresser / Addressee / Context** | Jakobson's communication factors | **[Report F](#f-context-intention--pragmatic-inference)** (Speech Acts, Implicature, Deixis) | B lists the factors; F governs live interactional inference. |
+| **Novel Sign Production** | *Ratio difficilis* & iconic motivation | **[Report G](#g-metaphor-embodiment--cognitive-models)** (Metaphor, Embodiment, Blending) | B identifies motivated signs; G models cross-domain cognitive mapping. |
 | **Connotation & Myth** | First- and second-order signification | **Reports H & I** (Discourse, Myth, Ritual, Memes) | B owns the semiotic mechanics; H & I own social power and collective culture. |
 
 ---
@@ -481,7 +481,7 @@ A RAG interaction is a four-stage **semiosis chain**:
 2. Every triadic sign links a Representamen to an Object via an Interpretant under a Code.
 3. Meaning is both differential (*this vs. that*) and relational (*this standing for that*).
 4. Identify the governing Code and Interpretive Community before decoding any sign.
-5. A citation is an indexical sign whose validity requires **both** an intact coordinate pointer and propositional support from the target object (Report E).
+5. A citation is an indexical sign whose validity requires **both** an intact coordinate pointer and propositional support from the target object ([Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)).
 6. Icons resemble; Indices physically or causally connect; Symbols agree by convention—and real signs are usually hybrids.
 7. Semiosis is recursive; every assistant reply becomes a new sign-vehicle in the next turn.
 8. Denotation is literal correlation; Connotation is associative meaning; Myth is naturalized connotation.
@@ -519,16 +519,16 @@ Report B supplies the canon's **semiotic ontology and sign-process engine**. It 
 
 ## 1. Abstract
 
-Report C supplies the mechanical bridge between the semiotic sign-vehicle (Report B) and the truth-evaluable reasoning object (Report E). Its central thesis is that **linguistic structure is the generative constraint system by which sign-vehicles compose into structured claims**: morphemes compose into words, words into hierarchical phrases and clauses, clauses into truth-evaluable propositions, and situated propositions into attributed claims. For an AI assistant, linguistic-structural intelligence means preserving polarity, modality, quantifier scope, thematic roles, conditionals, and attribution throughout retrieval, summarization, and inference—preventing structured commitments from decaying into a flat *"bag of keywords."*
+Report C supplies the mechanical bridge between the semiotic sign-vehicle ([Report B](#b-sign-relations-codes--semiosis)) and the truth-evaluable reasoning object ([Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)). Its central thesis is that **linguistic structure is the generative constraint system by which sign-vehicles compose into structured claims**: morphemes compose into words, words into hierarchical phrases and clauses, clauses into truth-evaluable propositions, and situated propositions into attributed claims. For an AI assistant, linguistic-structural intelligence means preserving polarity, modality, quantifier scope, thematic roles, conditionals, and attribution throughout retrieval, summarization, and inference—preventing structured commitments from decaying into a flat *"bag of keywords."*
 
 ---
 
 ## 2. Inherited Foundations from Reports A and B
 
-- **From Report A:** Every linguistic expression is a partial, lossy map of reality; logical form is a disciplined representation for inference, not an exhaustive mirror of the world; referents remain indexed and dated.
-- **From Report B:** Morphemes, words, and clauses are sign-vehicles governed by community codes across syntactics, semantics, and pragmatics; retrieved text chunks and generated replies form links in a recursive semiosis chain.
+- **From [Report A](#a-reality-representation--abstraction):** Every linguistic expression is a partial, lossy map of reality; logical form is a disciplined representation for inference, not an exhaustive mirror of the world; referents remain indexed and dated.
+- **From [Report B](#b-sign-relations-codes--semiosis):** Morphemes, words, and clauses are sign-vehicles governed by community codes across syntactics, semantics, and pragmatics; retrieved text chunks and generated replies form links in a recursive semiosis chain.
 
-Where Report A disciplined representation and Report B mapped sign-relations, Report C governs the internal structural rules that determine **who did what to whom, under what conditions, with what polarity, and with what modal force**.
+Where [Report A](#a-reality-representation--abstraction) disciplined representation and [Report B](#b-sign-relations-codes--semiosis) mapped sign-relations, Report C governs the internal structural rules that determine **who did what to whom, under what conditions, with what polarity, and with what modal force**.
 
 ---
 
@@ -562,15 +562,15 @@ Standard LLMs and vector retrievers regularly exhibit **negation blindness**, **
 
 | Term | Definition | Contrast | Assistant Operational Rule | Downstream Link |
 |---|---|---|---|---|
-| **Morpheme** | Smallest meaning-bearing unit (*un-*, *break*, *-able*, *-ed*). | **Lexeme** (abstract dictionary word). | Inspect negative/tense affixes (*un-helmeted*, *non-binding*) before trusting root-token hits. | Report D |
-| **Lexeme** | Abstract lexical entry (*RUN*). | **Wordform** (inflected realization: *ran*, *running*). | Normalize inflections when tracking entities/events while preserving tense/aspect. | Report K |
-| **Phrase** | Syntactically cohesive constituent (*"the expired annual license"*). | **Clause** (full predicate + arguments). | Preserve modifier attachment boundaries; never split modifiers across chunks blindly. | Report K |
-| **Predicate** | Core relation, state, or event (*delete*, *prohibit*, *associated with*). | **Argument** (participating entities). | Anchor claim extraction on the predicate first, not surrounding topic nouns. | Report E |
-| **Thematic Role** | Semantic participation role (*Agent, Patient, Experiencer, Instrument, Goal*). | **Syntactic Role** (*Subject, Object*). | Extract *"who did what to whom"* via thematic roles so passive voice never swaps actor and target. | Report E |
-| **Proposition** | Truth-evaluable logical content abstracted from surface phrasing. | **Claim** (a proposition asserted with attribution/modality). | Active and passive paraphrases can express the same proposition. | Report E |
-| **Polarity** | Affirmative vs. negative truth commitment (`affirmed` / `negated`). | **Topic Relevance** (both mention the same subject). | Never average or collapse opposite polarities during synthesis. | Report E |
-| **Modality** | Linguistic encoding of necessity, obligation, permission, or possibility (*must, shall, should, may, might*). | **Factuality** (assertion of actual occurrence). | Preserve exact modal category (epistemic vs. deontic) and strength; never upgrade *"may"* to *"will."* | Report F |
-| **Scope** | Structural domain over which an operator (*not, every, only, unless*) applies. | **Surface Linear Order** (left-to-right token position). | Resolve or flag operator scope before drawing universal or negative inferences. | Report K |
+| **Morpheme** | Smallest meaning-bearing unit (*un-*, *break*, *-able*, *-ed*). | **Lexeme** (abstract dictionary word). | Inspect negative/tense affixes (*un-helmeted*, *non-binding*) before trusting root-token hits. | [Report D](#d-concepts-categories--frames) |
+| **Lexeme** | Abstract lexical entry (*RUN*). | **Wordform** (inflected realization: *ran*, *running*). | Normalize inflections when tracking entities/events while preserving tense/aspect. | [Report K](#k-ambiguity-polysemy--semantic-drift) |
+| **Phrase** | Syntactically cohesive constituent (*"the expired annual license"*). | **Clause** (full predicate + arguments). | Preserve modifier attachment boundaries; never split modifiers across chunks blindly. | [Report K](#k-ambiguity-polysemy--semantic-drift) |
+| **Predicate** | Core relation, state, or event (*delete*, *prohibit*, *associated with*). | **Argument** (participating entities). | Anchor claim extraction on the predicate first, not surrounding topic nouns. | [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action) |
+| **Thematic Role** | Semantic participation role (*Agent, Patient, Experiencer, Instrument, Goal*). | **Syntactic Role** (*Subject, Object*). | Extract *"who did what to whom"* via thematic roles so passive voice never swaps actor and target. | [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action) |
+| **Proposition** | Truth-evaluable logical content abstracted from surface phrasing. | **Claim** (a proposition asserted with attribution/modality). | Active and passive paraphrases can express the same proposition. | [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action) |
+| **Polarity** | Affirmative vs. negative truth commitment (`affirmed` / `negated`). | **Topic Relevance** (both mention the same subject). | Never average or collapse opposite polarities during synthesis. | [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action) |
+| **Modality** | Linguistic encoding of necessity, obligation, permission, or possibility (*must, shall, should, may, might*). | **Factuality** (assertion of actual occurrence). | Preserve exact modal category (epistemic vs. deontic) and strength; never upgrade *"may"* to *"will."* | [Report F](#f-context-intention--pragmatic-inference) |
+| **Scope** | Structural domain over which an operator (*not, every, only, unless*) applies. | **Surface Linear Order** (left-to-right token position). | Resolve or flag operator scope before drawing universal or negative inferences. | [Report K](#k-ambiguity-polysemy--semantic-drift) |
 
 ---
 
@@ -606,7 +606,7 @@ Compositionality explains how finite rules generate unbounded sentence meanings,
 
 - **Idioms & Formulaic Expressions:** *"Kick the bucket"* or *"at arm's length"* carry conventionalized multi-word meanings that must be retrieved as holistic units.
 - **Constructional Meaning:** Grammatical templates themselves add semantics (e.g., the English caused-motion construction *"She sneezed the napkin off the table"* forces a motion reading onto an intransitive verb).
-- **Type Coercion:** In *"I finished the book"*, the verb *finished* expects an event, coercing the physical/informational object *book* into *reading* or *writing* the book—requiring Frame Semantics (Report D) and pragmatic context (Report F).
+- **Type Coercion:** In *"I finished the book"*, the verb *finished* expects an event, coercing the physical/informational object *book* into *reading* or *writing* the book—requiring Frame Semantics ([Report D](#d-concepts-categories--frames)) and pragmatic context ([Report F](#f-context-intention--pragmatic-inference)).
 
 ---
 
@@ -676,7 +676,7 @@ English relies heavily on fixed Subject–Verb–Object (SVO) word order and mos
 - **Case Marking & Flexible Word Order:** Morphologically rich languages (Finnish, Turkish, Polish, Russian, Latin) mark grammatical roles via case suffixes rather than position; flexible-order languages like Czech and German exhibit significantly higher rates of **non-projective** (crossing) dependency arcs, where surface word-order shortcuts misassign Agent and Patient.
 - **Syncretism:** When one inflected form serves multiple grammatical cases, agreement and context—not bare token lookup—must resolve role assignment.
 - **Topic-Prominence:** In languages such as Mandarin Chinese, Japanese, or Korean, the sentence-initial **Topic** need not be the grammatical Subject or semantic Agent.
-- **Grammatical Evidentiality:** In languages with obligatory evidential morphology (e.g., Quechua, Turkish, Tariana), verb suffixes directly encode whether the speaker witnessed, inferred, or heard a claim—high-value epistemic signals that should never be dropped in translation (Report L).
+- **Grammatical Evidentiality:** In languages with obligatory evidential morphology (e.g., Quechua, Turkish, Tariana), verb suffixes directly encode whether the speaker witnessed, inferred, or heard a claim—high-value epistemic signals that should never be dropped in translation ([Report L](#l-translation-domain-transfer--cross-cultural-variance)).
 
 ---
 
@@ -766,11 +766,11 @@ English relies heavily on fixed Subject–Verb–Object (SVO) word order and mos
 
 | Concept | Report C Owns | Deepened In | Boundary Rule |
 |---|---|---|---|
-| **Lexical Units** | Morphological & syntactic form | **Report D** (Concepts & Categories) | C owns grammatical form; D owns conceptual boundaries. |
-| **Propositions** | Logical form & truth conditions | **Report E** (Evidence & Warrant) | C owns what *would* make it true; E owns whether evidence warrants it. |
-| **Literal Claims** | Surface-to-logical extraction | **Report F** (Pragmatics & Intent) | C owns encoded structure; F owns implicature and illocutionary force. |
-| **Structural Ambiguity** | Syntactic & scope ambiguity | **Report K** (Polysemy & Drift) | C owns competing parses; K owns lexical sense shifts. |
-| **Morphosyntactic Diversity** | Case, word order, evidentiality | **Report L** (Translation & Domain Transfer) | C owns grammatical contrast; L owns cross-lingual equivalence and residue. |
+| **Lexical Units** | Morphological & syntactic form | **[Report D](#d-concepts-categories--frames)** (Concepts & Categories) | C owns grammatical form; D owns conceptual boundaries. |
+| **Propositions** | Logical form & truth conditions | **[Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)** (Evidence & Warrant) | C owns what *would* make it true; E owns whether evidence warrants it. |
+| **Literal Claims** | Surface-to-logical extraction | **[Report F](#f-context-intention--pragmatic-inference)** (Pragmatics & Intent) | C owns encoded structure; F owns implicature and illocutionary force. |
+| **Structural Ambiguity** | Syntactic & scope ambiguity | **[Report K](#k-ambiguity-polysemy--semantic-drift)** (Polysemy & Drift) | C owns competing parses; K owns lexical sense shifts. |
+| **Morphosyntactic Diversity** | Case, word order, evidentiality | **[Report L](#l-translation-domain-transfer--cross-cultural-variance)** (Translation & Domain Transfer) | C owns grammatical contrast; L owns cross-lingual equivalence and residue. |
 
 ---
 
@@ -799,7 +799,7 @@ English relies heavily on fixed Subject–Verb–Object (SVO) word order and mos
 
 ## 21. What Report C Gives the Canon
 
-Report C supplies the canon's **linguistic-structural ontology, form-to-claim pipeline, logical-form discipline, and structural failure diagnostics**. It ensures that every claim handed to Report D (conceptual framing) and Report E (epistemic warrant) retains its exact polarity, modality, scope, conditionality, and source attribution.
+Report C supplies the canon's **linguistic-structural ontology, form-to-claim pipeline, logical-form discipline, and structural failure diagnostics**. It ensures that every claim handed to [Report D](#d-concepts-categories--frames) (conceptual framing) and [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action) (epistemic warrant) retains its exact polarity, modality, scope, conditionality, and source attribution.
 
 ---
 
@@ -833,9 +833,9 @@ Report D supplies the **concept-cartography and category-governance layer** of t
 
 ## 2. Inherited Foundations from Reports A–C
 
-- **From Report A:** Categories are maps carved from continuous reality for human purposes (*non-allness*); membership shifts across instances and time (*indexing* and *dating*).
-- **From Report B:** A concept corresponds to the *signified* stabilized inside a community's Encyclopedia, defined differentially against neighboring concepts.
-- **From Report C:** Lexical items and predicate-argument structures feed directly into frames, where syntactic arguments map onto situational roles and missing slots trigger semantic coercion or default expectations.
+- **From [Report A](#a-reality-representation--abstraction):** Categories are maps carved from continuous reality for human purposes (*non-allness*); membership shifts across instances and time (*indexing* and *dating*).
+- **From [Report B](#b-sign-relations-codes--semiosis):** A concept corresponds to the *signified* stabilized inside a community's Encyclopedia, defined differentially against neighboring concepts.
+- **From [Report C](#c-linguistic-structure--compositional-meaning):** Lexical items and predicate-argument structures feed directly into frames, where syntactic arguments map onto situational roles and missing slots trigger semantic coercion or default expectations.
 
 Report D shifts from the anatomy of individual signs and clauses to the **conceptual geometry and institutional boundaries** that organize them.
 
@@ -1050,11 +1050,11 @@ Categories evolve as physical systems, laws, and stakeholder practices change. I
 
 | Concept | Report D Owns | Deepened In | Boundary Rule |
 |---|---|---|---|
-| **Category Definitions** | Prototypes, frames, governed boundaries | **Report E** (Evidentiary Warrant) | D defines *what qualifies as an X*; E evaluates *whether evidence proves this instance is an X*. |
-| **Frame & Script Defaults** | Background role/event expectations | **Report F** (Pragmatic Presupposition & Common Ground) | D owns cognitive schemas; F owns live conversational uptake and accommodation. |
-| **Cross-Domain Mapping** | Single-frame structure | **Report G** (Metaphor & Conceptual Blending) | D owns within-domain frames; G owns mapping structure across domains. |
-| **Institutional Categories** | Rule-governed membership criteria | **Report H** (Discourse, Power & Social Reality) | D owns boundary mechanics; H owns how institutional categories shape status and power. |
-| **Category Drift & Polysemy** | Ontology versioning & boundary shifts | **Report K** (Polysemy & Semantic Drift) | D owns schema governance; K owns lexical sense instability over time. |
+| **Category Definitions** | Prototypes, frames, governed boundaries | **[Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)** (Evidentiary Warrant) | D defines *what qualifies as an X*; E evaluates *whether evidence proves this instance is an X*. |
+| **Frame & Script Defaults** | Background role/event expectations | **[Report F](#f-context-intention--pragmatic-inference)** (Pragmatic Presupposition & Common Ground) | D owns cognitive schemas; F owns live conversational uptake and accommodation. |
+| **Cross-Domain Mapping** | Single-frame structure | **[Report G](#g-metaphor-embodiment--cognitive-models)** (Metaphor & Conceptual Blending) | D owns within-domain frames; G owns mapping structure across domains. |
+| **Institutional Categories** | Rule-governed membership criteria | **[Report H](#h-discourse-narrative--social-reality)** (Discourse, Power & Social Reality) | D owns boundary mechanics; H owns how institutional categories shape status and power. |
+| **Category Drift & Polysemy** | Ontology versioning & boundary shifts | **[Report K](#k-ambiguity-polysemy--semantic-drift)** (Polysemy & Semantic Drift) | D owns schema governance; K owns lexical sense instability over time. |
 
 ---
 
@@ -1062,7 +1062,7 @@ Categories evolve as physical systems, laws, and stakeholder practices change. I
 
 - **Prototype vs. Exemplar vs. Theory-Theory:** Cognitive psychologists debate whether humans store averaged prototypes, raw exemplars, or causal mini-theories (*theory-theory*, Murphy & Medin 1985). **SSI Integration:** Treat all three as complementary lenses—prototypes for fast defaults, exemplars for precedent, causal theories for explaining *why* features co-occur.
 - **Ordinary Meaning vs. Statutory/Technical Stipulation:** Legal scholars debate when courts should enforce everyday usage versus technical definitions. **SSI Integration:** Never resolve this silently—surface the divergence between colloquial meaning and governing institutional definition whenever they conflict.
-- **Open-World Fuzzy Semantics vs. Closed-World Ontologies:** Natural language is inherently fuzzy; enterprise automation requires deterministic gates. **SSI Integration:** Keep exploratory understanding graded and frame-aware, and apply crisp versioned ontologies at decision and action boundaries (Report N).
+- **Open-World Fuzzy Semantics vs. Closed-World Ontologies:** Natural language is inherently fuzzy; enterprise automation requires deterministic gates. **SSI Integration:** Keep exploratory understanding graded and frame-aware, and apply crisp versioned ontologies at decision and action boundaries ([Report N](#n-knowledge-infrastructure-artifacts--assistant-governance---the-execution-layer-of-the-semantic-semiotic-intelligence-canon)).
 
 ---
 
@@ -1081,7 +1081,7 @@ Categories evolve as physical systems, laws, and stakeholder practices change. I
 
 ## 18. What Report D Gives the Canon
 
-Report D supplies the canon's **concept-cartography and category-governance layer**. It connects structured claims (Report C) to navigable conceptual neighborhoods (prototypes, basic-level cuts, exemplars, frames, scripts, and semantic fields) while equipping assistants to defend conceptual boundaries against vector interference, prototype overreach, governance-plane collisions, and ontology drift.
+Report D supplies the canon's **concept-cartography and category-governance layer**. It connects structured claims ([Report C](#c-linguistic-structure--compositional-meaning)) to navigable conceptual neighborhoods (prototypes, basic-level cuts, exemplars, frames, scripts, and semantic fields) while equipping assistants to defend conceptual boundaries against vector interference, prototype overreach, governance-plane collisions, and ontology drift.
 
 ---
 
@@ -1116,10 +1116,10 @@ Report E closes Volume I of the Semantic-Semiotic Intelligence (SSI) canon. Repo
 
 ## 2. Inherited Foundations from Reports A–D
 
-- **From Report A:** Every claim is a partial, dated map; never confuse a proxy or summary with external territory.
-- **From Report B:** A citation is an indexical pointer whose operational validity requires checking the target object, not merely displaying a bracketed symbol.
-- **From Report C:** Claims arrive with polarity, modality, scope, conditional guards, and source attribution intact—warrant evaluation operates on that exact structured claim, never a flattened keyword topic.
-- **From Report D:** Categories sit on specific governance planes; what counts as qualifying evidence depends on the governing institutional or scientific standard.
+- **From [Report A](#a-reality-representation--abstraction):** Every claim is a partial, dated map; never confuse a proxy or summary with external territory.
+- **From [Report B](#b-sign-relations-codes--semiosis):** A citation is an indexical pointer whose operational validity requires checking the target object, not merely displaying a bracketed symbol.
+- **From [Report C](#c-linguistic-structure--compositional-meaning):** Claims arrive with polarity, modality, scope, conditional guards, and source attribution intact—warrant evaluation operates on that exact structured claim, never a flattened keyword topic.
+- **From [Report D](#d-concepts-categories--frames):** Categories sit on specific governance planes; what counts as qualifying evidence depends on the governing institutional or scientific standard.
 
 ---
 
@@ -1164,7 +1164,7 @@ Grounding begins with the referential hook:
 
 - **Proper Names & Rigid Designators (Saul Kripke):** A proper name tracks the same individual across counterfactual contexts through a historical-causal naming chain rather than a fragile checklist of descriptions.
 - **Definite Descriptions:** Pick out referents via properties (*"the current CFO"*), so their referent shifts across time and organizations.
-- **Indexicals (David Kaplan):** Words like *I, here, now, yesterday, this policy* combine a stable **character** (context rule) with a shifting **content** (actual referent in a specific context). Stripping metadata in RAG causes **indexical collapse**—treating *"updated yesterday"* in a 2023 memo as if it meant today (deepened in Report F).
+- **Indexicals (David Kaplan):** Words like *I, here, now, yesterday, this policy* combine a stable **character** (context rule) with a shifting **content** (actual referent in a specific context). Stripping metadata in RAG causes **indexical collapse**—treating *"updated yesterday"* in a 2023 memo as if it meant today (deepened in [Report F](#f-context-intention--pragmatic-inference)).
 - **Model Satisfaction vs. World Grounding (Tarski):** Knowing a proposition's truth conditions tells you what world-state satisfies it inside a formal or mental model; epistemic validity requires verifying that the *actual target territory* satisfies those conditions.
 
 ---
@@ -1211,7 +1211,7 @@ A citation earns warrant only after passing both a **Source Relation Audit** (pr
 1. **Same Proposition?** Does the cited span actually state or logically entail the exact claim being made (not merely mention the same keywords)?
 2. **Same Scope?** Does the source cover the same population, jurisdiction, system version, and timeframe?
 3. **Same Modality & Polarity?** Does the source match the claim's certainty (`may` vs. `will`), obligation (`should` vs. `must`), and negation?
-4. **Same Category Boundaries?** Does the source define key terms under the same governance plane (Report D)?
+4. **Same Category Boundaries?** Does the source define key terms under the same governance plane ([Report D](#d-concepts-categories--frames))?
 
 If any of the four checks fails, the citation is **non-supporting**—narrow the claim, re-attribute it, or drop the citation.
 
@@ -1246,7 +1246,7 @@ Structured verification schema for any consequential claim:
 
 | Field | Format / Values | Example |
 |---|---|---|
-| `claim` | Normalized proposition with polarity & modality (from Report C) | *"Annual vacation entitlement is 25 days for US full-time staff."* |
+| `claim` | Normalized proposition with polarity & modality (from [Report C](#c-linguistic-structure--compositional-meaning)) | *"Annual vacation entitlement is 25 days for US full-time staff."* |
 | `referent` | Indexed entity/policy/state | `Policy: ACME_US_PTO` |
 | `source_and_relation` | Source ID + proximity/authority/incentive | `HR_Memo_2024-09 (Primary, Institutional Owner)` |
 | `grounding_mode` | One or more of the 11 modes | `Documentary + Institutional` |
@@ -1278,7 +1278,7 @@ Classify every retrieved span relative to the generated claim:
 | **Fake Precision** | Emitting fabricated numeric certainty (`"92% certain"`) for qualitative evidence. | Switch to calibrated WEP + Analytic Confidence bands. |
 | **Retrieval-as-Grounding** | Treating `"retrieved from RAG"` as `"true in reality."` | Label as `"retrieved claim"` and check source date, provenance, and defeaters. |
 | **Association-to-Causation** | Inflating observational correlation into causal mechanism. | Downgrade predicate to `"associated with"` and note design limits. |
-| **Stale Source Dominance** | Answering from an older high-similarity chunk when a newer superseding record exists. | Enforce Report A dating; prioritize latest effective version and flag the supersession. |
+| **Stale Source Dominance** | Answering from an older high-similarity chunk when a newer superseding record exists. | Enforce [Report A](#a-reality-representation--abstraction) dating; prioritize latest effective version and flag the supersession. |
 | **Defeater Blindness** | Searching only for confirming chunks while ignoring contradictions or retraction notices. | Run an explicit Defeater Scan before closing high-stakes answers. |
 
 ---
@@ -1362,17 +1362,17 @@ Volume I is complete.
 
 ## 1. Abstract
 
-Report F opens **Volume II (Operating Domains of Meaning Construction)** by shifting the unit of analysis from the abstract sentence (Report C) to the **utterance-in-context**. While Volume I established what signs are, how sentences compose into propositions, how concepts cluster, and what warrants truth claims, Report F governs **what a speaker or document is doing with words here, right now, between these participants, through this medium**. Its central thesis is that pragmatic inference is not a decorative garnish added onto literal semantics; it is the live coordination machinery through which language performs social and institutional action.
+Report F opens **Volume II (Operating Domains of Meaning Construction)** by shifting the unit of analysis from the abstract sentence ([Report C](#c-linguistic-structure--compositional-meaning)) to the **utterance-in-context**. While Volume I established what signs are, how sentences compose into propositions, how concepts cluster, and what warrants truth claims, Report F governs **what a speaker or document is doing with words here, right now, between these participants, through this medium**. Its central thesis is that pragmatic inference is not a decorative garnish added onto literal semantics; it is the live coordination machinery through which language performs social and institutional action.
 
 ---
 
 ## 2. Inherited Foundations from Volume I (Reports A–E)
 
-- **From Report A:** Every utterance is a dated, perspective-bound map event; indexical words require situational coordinates to point at territory.
-- **From Report B:** Utterances are sign-vehicles operating inside community codes and Jakobson's six communication factors (Addresser, Addressee, Context, Contact, Code, Message).
-- **From Report C:** Literal sentence structure supplies the encoded baseline (polarity, modality, scope, factivity) that pragmatic inference enriches or redirects—never erases.
-- **From Report D:** Frames and scripts supply background expectations that explain indirectness and omitted steps.
-- **From Report E:** Pragmatic inferences (implicatures, intent guesses) are *defeasible* hypotheses, never logical entailments—they require calibrated confidence and explicit repair when stakes are high.
+- **From [Report A](#a-reality-representation--abstraction):** Every utterance is a dated, perspective-bound map event; indexical words require situational coordinates to point at territory.
+- **From [Report B](#b-sign-relations-codes--semiosis):** Utterances are sign-vehicles operating inside community codes and Jakobson's six communication factors (Addresser, Addressee, Context, Contact, Code, Message).
+- **From [Report C](#c-linguistic-structure--compositional-meaning):** Literal sentence structure supplies the encoded baseline (polarity, modality, scope, factivity) that pragmatic inference enriches or redirects—never erases.
+- **From [Report D](#d-concepts-categories--frames):** Frames and scripts supply background expectations that explain indirectness and omitted steps.
+- **From [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action):** Pragmatic inferences (implicatures, intent guesses) are *defeasible* hypotheses, never logical entailments—they require calibrated confidence and explicit repair when stakes are high.
 
 ---
 
@@ -1481,7 +1481,7 @@ Drawing on Erving Goffman and Penelope Brown & Stephen Levinson, participants co
 - **Negative Face:** Desire for autonomy and freedom from imposition (addressed via hedging, optionality, direct conciseness without lecturing).
 - **Footing (Goffman):** The stance and alignment a speaker takes toward their own utterance (author, neutral reporter, advisor, institutional representative).
 
-**LLM Politeness Misalignment:** Assistants routinely over-hedge routine facts (making accurate answers look uncertain) or apply stiff bureaucratic apologies when brief, peer-level directness respects the user's time and autonomy far better. Match footing and politeness strategy to the actual social distance, stakes, and cultural register—including honorific and indirectness norms across cultures (deepened in Report L).
+**LLM Politeness Misalignment:** Assistants routinely over-hedge routine facts (making accurate answers look uncertain) or apply stiff bureaucratic apologies when brief, peer-level directness respects the user's time and autonomy far better. Match footing and politeness strategy to the actual social distance, stakes, and cultural register—including honorific and indirectness norms across cultures (deepened in [Report L](#l-translation-domain-transfer--cross-cultural-variance)).
 
 ---
 
@@ -1505,7 +1505,7 @@ Conversation Analysis (Sacks, Schegloff, Jefferson) shows that pragmatic meaning
 Platform mediums reshape pragmatic force through **contextualization cues** (punctuation, emoji, reply threading, quote-posts, tone tags like `/s`, reaction buttons, and meme templates):
 
 - **Genre & Medium Shifts:** *"Let's circle back"* carries directive/scheduling force in a corporate email, polite deferral in Slack, and sarcastic mockery in a meme thread.
-- **Multimodal Enthymemes:** Memes and reaction gifs routinely drop their major premise, relying on subcultural communal common ground to carry ironic or oppositional stance (deepened in Report I).
+- **Multimodal Enthymemes:** Memes and reaction gifs routinely drop their major premise, relying on subcultural communal common ground to carry ironic or oppositional stance (deepened in [Report I](#i-symbolic-culture-myth-ritual--memetics)).
 - **Genre Blindness Risk:** Treating a marketing tagline, a legal disclaimer, a satirical post, or an internal brainstorm snippet as an ordinary assertive fact is a pragmatic genre error before it is an epistemic error.
 
 ---
@@ -1582,12 +1582,12 @@ Platform mediums reshape pragmatic force through **contextualization cues** (pun
 
 | Concept | Report F Owns | Deepened In | Boundary Rule |
 |---|---|---|---|
-| **Indirect & Figurative Cues** | Conversational implicature & situational inference | **Report G** (Metaphor, Blending & Analogy) | F owns pragmatic move; G owns cross-domain conceptual mapping. |
-| **Institutional Speech Acts** | Declarations & utterance-level footing | **Report H** (Discourse, Narrative & Institutional Reality) | F owns single/sequential utterances; H owns macro discourse and power structures. |
-| **Platform Rituals & Memes** | Contextualization cues & genre shifts | **Report I** (Symbolic Culture, Myth, Ritual & Memetics) | F owns interactional indirectness; I owns collective charge, sacred boundaries, and remix lineages. |
-| **Multimodal & UI Cues** | Channel affordances in conversation | **Report J** (Multimodal Signs & Interface Symbolics) | F owns conversational channel norms; J owns visual/auditory/UI grammars. |
-| **Sense Selection in Context** | Reference assignment & pragmatic enrichment | **Report K** (Polysemy, Vagueness & Semantic Drift) | F owns situated disambiguation; K owns lexical superposition and historical drift. |
-| **Cross-Cultural Politeness** | Face & social deixis principles | **Report L** (Translation & Cross-Cultural Variance) | F owns universal face mechanics; L owns locale-specific scripts and honorific transfer. |
+| **Indirect & Figurative Cues** | Conversational implicature & situational inference | **[Report G](#g-metaphor-embodiment--cognitive-models)** (Metaphor, Blending & Analogy) | F owns pragmatic move; G owns cross-domain conceptual mapping. |
+| **Institutional Speech Acts** | Declarations & utterance-level footing | **[Report H](#h-discourse-narrative--social-reality)** (Discourse, Narrative & Institutional Reality) | F owns single/sequential utterances; H owns macro discourse and power structures. |
+| **Platform Rituals & Memes** | Contextualization cues & genre shifts | **[Report I](#i-symbolic-culture-myth-ritual--memetics)** (Symbolic Culture, Myth, Ritual & Memetics) | F owns interactional indirectness; I owns collective charge, sacred boundaries, and remix lineages. |
+| **Multimodal & UI Cues** | Channel affordances in conversation | **[Report J](#j-multimodal-signs--interface-symbolics)** (Multimodal Signs & Interface Symbolics) | F owns conversational channel norms; J owns visual/auditory/UI grammars. |
+| **Sense Selection in Context** | Reference assignment & pragmatic enrichment | **[Report K](#k-ambiguity-polysemy--semantic-drift)** (Polysemy, Vagueness & Semantic Drift) | F owns situated disambiguation; K owns lexical superposition and historical drift. |
+| **Cross-Cultural Politeness** | Face & social deixis principles | **[Report L](#l-translation-domain-transfer--cross-cultural-variance)** (Translation & Cross-Cultural Variance) | F owns universal face mechanics; L owns locale-specific scripts and honorific transfer. |
 
 ---
 
@@ -1615,7 +1615,7 @@ Platform mediums reshape pragmatic force through **contextualization cues** (pun
 
 ## 17. What Report F Gives the Canon
 
-Report F opens Volume II with **interactional competence**. It equips assistants to decode indirect requests, resist loaded presupposition traps, re-anchor deictic chunks safely, read genre force, spot hesitant dispreferred turns, and initiate conversational repair—handing situated utterances forward to Report G's cognitive-metaphorical layer.
+Report F opens Volume II with **interactional competence**. It equips assistants to decode indirect requests, resist loaded presupposition traps, re-anchor deictic chunks safely, read genre force, spot hesitant dispreferred turns, and initiate conversational repair—handing situated utterances forward to [Report G](#g-metaphor-embodiment--cognitive-models)'s cognitive-metaphorical layer.
 
 ---
 
@@ -1642,18 +1642,18 @@ Report F opens Volume II with **interactional competence**. It equips assistants
 
 ## 1. Abstract
 
-Report G supplies the **cognitive-mapping layer** of Volume II in the Semantic-Semiotic Intelligence (SSI) canon. Beneath literal grammar (Report C) and situated pragmatic moves (Report F) lies an engine of embodied **image schemas**, **conceptual metaphors**, **mental-space blends**, and **structure-mapped analogies**. Report G formalizes how humans and technical communities recruit concrete source domains to think through abstract target domains—and equips AI assistants to preserve productive structural mappings while catching **broken entailments**, **literalized metaphors**, and **agency-hiding metaphor laundering**.
+Report G supplies the **cognitive-mapping layer** of Volume II in the Semantic-Semiotic Intelligence (SSI) canon. Beneath literal grammar ([Report C](#c-linguistic-structure--compositional-meaning)) and situated pragmatic moves ([Report F](#f-context-intention--pragmatic-inference)) lies an engine of embodied **image schemas**, **conceptual metaphors**, **mental-space blends**, and **structure-mapped analogies**. Report G formalizes how humans and technical communities recruit concrete source domains to think through abstract target domains—and equips AI assistants to preserve productive structural mappings while catching **broken entailments**, **literalized metaphors**, and **agency-hiding metaphor laundering**.
 
 ---
 
 ## 2. Inherited Foundations from Reports A–F
 
-- **From Report A:** A metaphor is a high-compression map of a target territory; mistaking source-domain properties for literal target mechanics is a classic map/territory error.
-- **From Report B:** Novel metaphors exemplify Eco's *ratio difficilis* and Peircean iconic-relational signification.
-- **From Report C:** Non-compositional figurative expressions and lexical coercions depend on conceptual mappings beyond word-by-word syntax.
-- **From Report D:** Frames and scripts supply the structured source and target domains across which metaphorical projections run.
-- **From Report E:** Explanatory analogies are heuristics, never proof—every candidate inference projected from a source domain requires independent warrant in the target domain.
-- **From Report F:** Pragmatic context determines whether an utterance activates a literal, figurative, dead-metaphor, or ironic reading.
+- **From [Report A](#a-reality-representation--abstraction):** A metaphor is a high-compression map of a target territory; mistaking source-domain properties for literal target mechanics is a classic map/territory error.
+- **From [Report B](#b-sign-relations-codes--semiosis):** Novel metaphors exemplify Eco's *ratio difficilis* and Peircean iconic-relational signification.
+- **From [Report C](#c-linguistic-structure--compositional-meaning):** Non-compositional figurative expressions and lexical coercions depend on conceptual mappings beyond word-by-word syntax.
+- **From [Report D](#d-concepts-categories--frames):** Frames and scripts supply the structured source and target domains across which metaphorical projections run.
+- **From [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action):** Explanatory analogies are heuristics, never proof—every candidate inference projected from a source domain requires independent warrant in the target domain.
+- **From [Report F](#f-context-intention--pragmatic-inference):** Pragmatic context determines whether an utterance activates a literal, figurative, dead-metaphor, or ironic reading.
 
 ---
 
@@ -1742,7 +1742,7 @@ Dedre Gentner's **Structure-Mapping Theory (SMT)** provides rigorous structural 
 | **Mere Appearance** | No | Yes | *"A coin cell looks like a silver coin."* |
 | **Abstraction** | Yes | Replaced by general variables | *"An energy-storage device holds convertible potential."* |
 
-**Explanation vs. Evidence (Report E Link):** Analogy is a legitimate **explanatory and hypothesis-generating heuristic**, never standalone proof. Every *candidate inference* projected from the base domain must be independently checked against target-domain facts.
+**Explanation vs. Evidence ([Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action) Link):** Analogy is a legitimate **explanatory and hypothesis-generating heuristic**, never standalone proof. Every *candidate inference* projected from the base domain must be independently checked against target-domain facts.
 
 ---
 
@@ -1813,7 +1813,7 @@ Run this 6-step audit whenever a metaphor or analogy is doing load-bearing argum
 | **Broken Entailment** | Inferring target facts from non-transferable source traits. | Name the breaking point; demand independent target-domain evidence. |
 | **Trigger-Word Shortcut** | Decoding figurative phrasing via surface word co-occurrence. | Paraphrase structurally and check contextual relations. |
 | **Metaphor Laundering** | Hiding human agency or accountability behind natural-force metaphors. | Re-insert responsible actors, policies, or mechanisms. |
-| **Analogy-as-Proof** | Treating structural similarity as empirical confirmation. | Downgrade to explanatory hypothesis; apply Report E warrant checks. |
+| **Analogy-as-Proof** | Treating structural similarity as empirical confirmation. | Downgrade to explanatory hypothesis; apply [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action) warrant checks. |
 | **Dead-Metaphor Blindness** | Missing active framing bias inside frozen technical terms (*"debt"*, *"oil"*, *"architecture"*). | Surface what the frozen metaphor highlights and hides. |
 
 ---
@@ -1836,11 +1836,11 @@ Run this 6-step audit whenever a metaphor or analogy is doing load-bearing argum
 
 | Concept | Report G Owns | Deepened In | Boundary Rule |
 |---|---|---|---|
-| **Embodied & Conceptual Metaphors** | Image schemas, CMT, blending, analogy | **Report H** (Ideological Framing & Discourse) | G owns cognitive mapping mechanics; H owns how recurring metaphors organize institutional power. |
-| **Archetypal & Sacred Imagery** | Affective orientation (*light/dark, pure/polluted*) | **Report I** (Myth, Ritual, Sacred/Profane) | G owns embodied roots; I owns collective cultural charge and taboo. |
-| **Visual & UI Metaphors** | Desktop blend & conceptual models | **Report J** (Skeuomorphism, Affordances, Diagrams) | G owns conceptual integration; J owns interface signifiers and visual grammar. |
-| **Metaphorical Sense Extension** | Cross-domain projection | **Report K** (Polysemy & Historical Drift) | G owns live mapping; K owns lexicalized sense inventories over time. |
-| **Manipulative Metaphors** | Smuggled entailments & agency hiding | **Report M** (Semantic Pathologies & Manipulation) | G owns cognitive limits; M owns forensic diagnosis of strategic distortion. |
+| **Embodied & Conceptual Metaphors** | Image schemas, CMT, blending, analogy | **[Report H](#h-discourse-narrative--social-reality)** (Ideological Framing & Discourse) | G owns cognitive mapping mechanics; H owns how recurring metaphors organize institutional power. |
+| **Archetypal & Sacred Imagery** | Affective orientation (*light/dark, pure/polluted*) | **[Report I](#i-symbolic-culture-myth-ritual--memetics)** (Myth, Ritual, Sacred/Profane) | G owns embodied roots; I owns collective cultural charge and taboo. |
+| **Visual & UI Metaphors** | Desktop blend & conceptual models | **[Report J](#j-multimodal-signs--interface-symbolics)** (Skeuomorphism, Affordances, Diagrams) | G owns conceptual integration; J owns interface signifiers and visual grammar. |
+| **Metaphorical Sense Extension** | Cross-domain projection | **[Report K](#k-ambiguity-polysemy--semantic-drift)** (Polysemy & Historical Drift) | G owns live mapping; K owns lexicalized sense inventories over time. |
+| **Manipulative Metaphors** | Smuggled entailments & agency hiding | **[Report M](#m-semantic-pathologies-manipulation--interpretive-failure)** (Semantic Pathologies & Manipulation) | G owns cognitive limits; M owns forensic diagnosis of strategic distortion. |
 
 ---
 
@@ -1867,7 +1867,7 @@ Run this 6-step audit whenever a metaphor or analogy is doing load-bearing argum
 
 ## 16. What Report G Gives the Canon
 
-Report G supplies the canon's **cognitive-mapping layer**. It equips assistants to decode image schemas, conceptual metaphors, mental blends, and structural analogies rigorously—separating valid relational transfer from broken entailments, literalized models, and agency-hiding rhetoric—and prepares the ground for Report H's macro-social layer of discourse, narrative, and institutional reality.
+Report G supplies the canon's **cognitive-mapping layer**. It equips assistants to decode image schemas, conceptual metaphors, mental blends, and structural analogies rigorously—separating valid relational transfer from broken entailments, literalized models, and agency-hiding rhetoric—and prepares the ground for [Report H](#h-discourse-narrative--social-reality)'s macro-social layer of discourse, narrative, and institutional reality.
 
 ---
 
@@ -1888,19 +1888,19 @@ Report G supplies the canon's **cognitive-mapping layer**. It equips assistants 
 
 ## 1. Abstract
 
-Report H supplies the **social-architecture layer** of Volume II in the Semantic-Semiotic Intelligence (SSI) canon. While Report F analyzed live utterances-in-context and Report G mapped the cognitive metaphors underneath them, Report H explains how repeated linguistic patterns scale into **discourses, narratives, ideologies, legitimacy regimes, and institutional social realities**. Social reality is constructed through collective recognition and institutional speech acts—yet remains fully real in its practical, legal, and material consequences.
+Report H supplies the **social-architecture layer** of Volume II in the Semantic-Semiotic Intelligence (SSI) canon. While [Report F](#f-context-intention--pragmatic-inference) analyzed live utterances-in-context and [Report G](#g-metaphor-embodiment--cognitive-models) mapped the cognitive metaphors underneath them, Report H explains how repeated linguistic patterns scale into **discourses, narratives, ideologies, legitimacy regimes, and institutional social realities**. Social reality is constructed through collective recognition and institutional speech acts—yet remains fully real in its practical, legal, and material consequences.
 
 ---
 
 ## 2. Inherited Foundations from Reports A–G
 
-- **From Report A:** Social institutions and narratives are collective maps—never natural physical essences, yet consequential when actors coordinate around them.
-- **From Report B:** Ideologies and institutional codes stabilize second-order connotations and Barthesian myths across interpretive communities.
-- **From Report C:** Nominalization, passive voice, modality, and attribution choices are the micro-linguistic tools through which discourse assigns or hides agency.
-- **From Report D:** Institutional categories (*employee*, *disabled*, *at-risk*, *compliant*) operate on formal governance planes backed by authority.
-- **From Report E:** Narrative coherence and institutional legitimacy are distinct from empirical truth—a compelling story or official policy genre is never automatic proof of external fact.
-- **From Report F:** Institutional Declarations, speaker footing, and common-ground accommodation scale from two-person turns into public discourse.
-- **From Report G:** Recurring conceptual metaphors (*war*, *contagion*, *machine*, *market*) supply the narrative templates that make ideological frames feel intuitive.
+- **From [Report A](#a-reality-representation--abstraction):** Social institutions and narratives are collective maps—never natural physical essences, yet consequential when actors coordinate around them.
+- **From [Report B](#b-sign-relations-codes--semiosis):** Ideologies and institutional codes stabilize second-order connotations and Barthesian myths across interpretive communities.
+- **From [Report C](#c-linguistic-structure--compositional-meaning):** Nominalization, passive voice, modality, and attribution choices are the micro-linguistic tools through which discourse assigns or hides agency.
+- **From [Report D](#d-concepts-categories--frames):** Institutional categories (*employee*, *disabled*, *at-risk*, *compliant*) operate on formal governance planes backed by authority.
+- **From [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action):** Narrative coherence and institutional legitimacy are distinct from empirical truth—a compelling story or official policy genre is never automatic proof of external fact.
+- **From [Report F](#f-context-intention--pragmatic-inference):** Institutional Declarations, speaker footing, and common-ground accommodation scale from two-person turns into public discourse.
+- **From [Report G](#g-metaphor-embodiment--cognitive-models):** Recurring conceptual metaphors (*war*, *contagion*, *machine*, *market*) supply the narrative templates that make ideological frames feel intuitive.
 
 ---
 
@@ -2007,8 +2007,8 @@ In digital ecosystems, **platform architecture** actively shapes discourse dynam
 |---|---|---|
 | **Genre Collapse** | Treating a policy, press release, or mission statement as neutral factual exposition. | Identify genre purpose (authorization, positioning, liability management) first. |
 | **Official-Language Overtrust** | Treating an institution's regime of truth as universal empirical reality. | Name the legitimation strategy and verify independent external warrant. |
-| **Narrative Overfitting** | Imposing intentional plot or conspiracy onto coincidental sequence. | Test temporal junctures, alternative causes, and base rates (Report E). |
-| **Identity Essentialism** | Treating a constructed administrative label as an immutable natural essence. | Trace the institutional criteria and governance plane behind the label (Report D). |
+| **Narrative Overfitting** | Imposing intentional plot or conspiracy onto coincidental sequence. | Test temporal junctures, alternative causes, and base rates ([Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)). |
+| **Identity Essentialism** | Treating a constructed administrative label as an immutable natural essence. | Trace the institutional criteria and governance plane behind the label ([Report D](#d-concepts-categories--frames)). |
 | **Legitimacy Laundering** | Accepting secondary intermediaries' neutral aesthetic without tracing provenance. | Trace funding, institutional ties, and primary sources. |
 | **Suspicion Theater** | Assuming every institutional phrase or policy is covert manipulation without evidence. | Analyze ordinary functional purpose *alongside* power/framing effects; keep motive inferences proportional to evidence. |
 
@@ -2036,10 +2036,10 @@ In digital ecosystems, **platform architecture** actively shapes discourse dynam
 
 | Concept | Report H Owns | Deepened In | Boundary Rule |
 |---|---|---|---|
-| **Collective Symbols, Myth & Ritual** | Macro discourse, legitimation & social construction | **Report I** (Symbolic Culture, Myth, Ritual & Memetics) | H explains institutional discourse and social reality; **I** explains high-compression symbolic objects, sacred boundaries, rituals, and memes (next in Volume II). |
-| **Visual & Media Framing** | Textual/narrative salience | **Report J** (Multimodal Signs & Interface Symbolics) | H owns verbal/institutional framing; **J** closes Volume II with visual, auditory, cinematic, and UI grammars. |
-| **Euphemism & Contested Labels** | Ideological normalization | **Report K** (Ambiguity, Polysemy & Semantic Drift) | H owns power/legitimacy framing; K owns lexical drift and reclamation mechanics. |
-| **Strategic Propaganda & Manipulation** | Ordinary social discourse & legitimation | **Report M** (Semantic Pathologies & Manipulation) | H analyzes how social worlds operate routinely; M isolates deliberate distortion and forensic repair. |
+| **Collective Symbols, Myth & Ritual** | Macro discourse, legitimation & social construction | **[Report I](#i-symbolic-culture-myth-ritual--memetics)** (Symbolic Culture, Myth, Ritual & Memetics) | H explains institutional discourse and social reality; **I** explains high-compression symbolic objects, sacred boundaries, rituals, and memes (next in Volume II). |
+| **Visual & Media Framing** | Textual/narrative salience | **[Report J](#j-multimodal-signs--interface-symbolics)** (Multimodal Signs & Interface Symbolics) | H owns verbal/institutional framing; **J** closes Volume II with visual, auditory, cinematic, and UI grammars. |
+| **Euphemism & Contested Labels** | Ideological normalization | **[Report K](#k-ambiguity-polysemy--semantic-drift)** (Ambiguity, Polysemy & Semantic Drift) | H owns power/legitimacy framing; K owns lexical drift and reclamation mechanics. |
+| **Strategic Propaganda & Manipulation** | Ordinary social discourse & legitimation | **[Report M](#m-semantic-pathologies-manipulation--interpretive-failure)** (Semantic Pathologies & Manipulation) | H analyzes how social worlds operate routinely; M isolates deliberate distortion and forensic repair. |
 
 ---
 
@@ -2065,7 +2065,7 @@ In digital ecosystems, **platform architecture** actively shapes discourse dynam
 
 ## 14. What Report H Gives the Canon
 
-Report H gives the canon its **social-literacy layer**, showing how utterances and cognitive metaphors scale into shared narratives, institutional facts, legitimacy regimes, and public realities. It hands straight into **Report I** (still within **Volume II**), which examines how cultures compress those social worlds into portable, emotionally charged symbols, myths, rituals, taboos, and memes.
+Report H gives the canon its **social-literacy layer**, showing how utterances and cognitive metaphors scale into shared narratives, institutional facts, legitimacy regimes, and public realities. It hands straight into **[Report I](#i-symbolic-culture-myth-ritual--memetics)** (still within **Volume II**), which examines how cultures compress those social worlds into portable, emotionally charged symbols, myths, rituals, taboos, and memes.
 
 ---
 
@@ -2095,7 +2095,7 @@ Report H gives the canon its **social-literacy layer**, showing how utterances a
 
 Symbolic culture is the high-compression layer of social meaning. It turns signs, stories, gestures, objects, colors, rituals, badges, memes, brands, taboos, and sacred forms into social technologies: tools that organize identity, loyalty, memory, emotion, legitimacy, boundary, and collective action.
 
-Reports A–H established the prior architecture. Report A disciplined representation against reality. Report B explained signs, codes, and semiosis. Report C explained how linguistic forms become propositions and claims. Report D explained concepts, categories, frames, and boundaries. Report E established warrant, grounding, evidence, and confidence. Report F explained utterance-in-context and pragmatic force. Report G explained embodied metaphor, analogy, and affective cognitive mapping. Report H explained discourse, narrative, ideology, institutional language, legitimacy, and social reality.
+Reports A–H established the prior architecture. [Report A](#a-reality-representation--abstraction) disciplined representation against reality. [Report B](#b-sign-relations-codes--semiosis) explained signs, codes, and semiosis. [Report C](#c-linguistic-structure--compositional-meaning) explained how linguistic forms become propositions and claims. [Report D](#d-concepts-categories--frames) explained concepts, categories, frames, and boundaries. [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action) established warrant, grounding, evidence, and confidence. [Report F](#f-context-intention--pragmatic-inference) explained utterance-in-context and pragmatic force. [Report G](#g-metaphor-embodiment--cognitive-models) explained embodied metaphor, analogy, and affective cognitive mapping. [Report H](#h-discourse-narrative--social-reality) explained discourse, narrative, ideology, institutional language, legitimacy, and social reality.
 
 Report I now explains how cultures condense whole worlds of meaning into symbolic artifacts and practices that people can salute, wear, chant, buy, mock, defend, remix, fear, mourn, celebrate, violate, or punish.
 
@@ -2111,21 +2111,21 @@ Semantic intelligence becomes culturally literate when it can identify not only 
 
 Report I does not redo the preceding canon. It inherits it.
 
-From **Report A**, symbolic analysis inherits map/territory discipline. A symbol is not the thing symbolized. A flag is not the nation; a wedding ring is not the marriage; a logo is not the product; a badge is not the underlying competence. But symbolic forms can still have real consequences because groups act through them.
+From **[Report A](#a-reality-representation--abstraction)**, symbolic analysis inherits map/territory discipline. A symbol is not the thing symbolized. A flag is not the nation; a wedding ring is not the marriage; a logo is not the product; a badge is not the underlying competence. But symbolic forms can still have real consequences because groups act through them.
 
-From **Report B**, symbolic analysis inherits sign-relations, connotation, codes, interpretive communities, and semiosis. A symbol is a sign, but not every sign is symbolically charged. Report I focuses on the cases where signs become socially loaded, affectively intensified, and collectively actionable.
+From **[Report B](#b-sign-relations-codes--semiosis)**, symbolic analysis inherits sign-relations, connotation, codes, interpretive communities, and semiosis. A symbol is a sign, but not every sign is symbolically charged. Report I focuses on the cases where signs become socially loaded, affectively intensified, and collectively actionable.
 
-From **Report C**, symbolic analysis inherits structured linguistic forms: vows, slogans, pledges, chants, prayers, hashtags, taglines, ritual formulas, official declarations, and taboo words. Their force is not only grammatical; it is social, symbolic, and performative.
+From **[Report C](#c-linguistic-structure--compositional-meaning)**, symbolic analysis inherits structured linguistic forms: vows, slogans, pledges, chants, prayers, hashtags, taglines, ritual formulas, official declarations, and taboo words. Their force is not only grammatical; it is social, symbolic, and performative.
 
-From **Report D**, symbolic analysis inherits concepts, categories, frames, boundaries, prototypes, identity labels, and sacred/profane distinctions. Symbols often stabilize category membership: insider/outsider, pure/impure, loyal/disloyal, authentic/fake, blessed/cursed, premium/cringe, official/unofficial.
+From **[Report D](#d-concepts-categories--frames)**, symbolic analysis inherits concepts, categories, frames, boundaries, prototypes, identity labels, and sacred/profane distinctions. Symbols often stabilize category membership: insider/outsider, pure/impure, loyal/disloyal, authentic/fake, blessed/cursed, premium/cringe, official/unofficial.
 
-From **Report E**, symbolic analysis inherits warrant discipline. Symbolic force is not the same as factual support. A myth can organize memory without being reliable history. A brand can create trust without proving performance. A ritual can authorize status without changing biology. A meme can spread without representing consensus.
+From **[Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)**, symbolic analysis inherits warrant discipline. Symbolic force is not the same as factual support. A myth can organize memory without being reliable history. A brand can create trust without proving performance. A ritual can authorize status without changing biology. A meme can spread without representing consensus.
 
-From **Report F**, symbolic analysis inherits pragmatic force. Rituals and symbolic statements are actions: they pledge, bless, accuse, purify, shame, authorize, welcome, exclude, commemorate, apologize, recruit, or mobilize.
+From **[Report F](#f-context-intention--pragmatic-inference)**, symbolic analysis inherits pragmatic force. Rituals and symbolic statements are actions: they pledge, bless, accuse, purify, shame, authorize, welcome, exclude, commemorate, apologize, recruit, or mobilize.
 
-From **Report G**, symbolic analysis inherits embodied metaphor, image schemas, affective charge, analogy, archetypal patterning, and conceptual blending. Symbolic culture is saturated with purity, pollution, light, darkness, blood, roots, home, journeys, monsters, rebirth, sacrifice, ascent, fall, contagion, and cleansing.
+From **[Report G](#g-metaphor-embodiment--cognitive-models)**, symbolic analysis inherits embodied metaphor, image schemas, affective charge, analogy, archetypal patterning, and conceptual blending. Symbolic culture is saturated with purity, pollution, light, darkness, blood, roots, home, journeys, monsters, rebirth, sacrifice, ascent, fall, contagion, and cleansing.
 
-From **Report H**, symbolic analysis inherits discourse, narrative, ideology, legitimacy, institutional facts, and social reality. Report H explains the social architecture. Report I explains the high-compression symbolic objects and practices that carry that architecture through culture.
+From **[Report H](#h-discourse-narrative--social-reality)**, symbolic analysis inherits discourse, narrative, ideology, legitimacy, institutional facts, and social reality. [Report H](#h-discourse-narrative--social-reality) explains the social architecture. Report I explains the high-compression symbolic objects and practices that carry that architecture through culture.
 
 ---
 
@@ -2835,7 +2835,7 @@ Symbolic artifacts should be tagged as symbolic artifacts, not merely as topic c
 | Collective affect pathologizing | Treating group emotion as automatically irrational | Ask what emotion coordinates and whether warrant supports it |
 | Participation = endorsement | Assuming symbolic participation equals full belief | Check sincerity, irony, coercion, play, trend pressure |
 | Virality = consensus | Treating circulation as agreement | Distinguish approval, outrage, mockery, algorithmic spread |
-| Symbolic efficacy = proof | Treating powerful symbol as factual evidence | Apply Report E warrant discipline |
+| Symbolic efficacy = proof | Treating powerful symbol as factual evidence | Apply [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action) warrant discipline |
 | Manipulation lens too early | Treating all symbolic behavior as propaganda | First analyze function; then assess manipulation if warranted |
 | Stale-symbol error | Using old symbolic meaning after drift | Date and index meaning by community/platform |
 | Trust-laundering | Borrowed symbol confers undeserved credibility | Identify issuer, authority scope, and warrant boundary |
@@ -2923,15 +2923,15 @@ The system should become able to say:
 
 Report I does not own everything symbolic-adjacent.
 
-**Report J** will deepen multimodal signs and interface symbolics: visual layout, typography, UI icons, diagrams, spatial meaning, cinematic language, auditory cues, gesture, and cross-modal composition.
+**[Report J](#j-multimodal-signs--interface-symbolics)** will deepen multimodal signs and interface symbolics: visual layout, typography, UI icons, diagrams, spatial meaning, cinematic language, auditory cues, gesture, and cross-modal composition.
 
-**Report K** will deepen ambiguity, polysemy, semantic drift, reclamation, euphemism cycles, and contested meaning.
+**[Report K](#k-ambiguity-polysemy--semantic-drift)** will deepen ambiguity, polysemy, semantic drift, reclamation, euphemism cycles, and contested meaning.
 
-**Report L** will deepen translation, localization, cross-cultural variance, domain transfer, stakeholder vocabularies, and interoperability.
+**[Report L](#l-translation-domain-transfer--cross-cultural-variance)** will deepen translation, localization, cross-cultural variance, domain transfer, stakeholder vocabularies, and interoperability.
 
-**Report M** will deepen manipulation, propaganda, dog whistles, symbolic misfires, framing traps, hallucinated patterns, and interpretive failure.
+**[Report M](#m-semantic-pathologies-manipulation--interpretive-failure)** will deepen manipulation, propaganda, dog whistles, symbolic misfires, framing traps, hallucinated patterns, and interpretive failure.
 
-**Report N** will operationalize the knowledge infrastructure: symbol records, annotation systems, semantic graphs, retrieval metadata, governance workflows, and evaluation rubrics.
+**[Report N](#n-knowledge-infrastructure-artifacts--assistant-governance---the-execution-layer-of-the-semantic-semiotic-intelligence-canon)** will operationalize the knowledge infrastructure: symbol records, annotation systems, semantic graphs, retrieval metadata, governance workflows, and evaluation rubrics.
 
 Report I’s job is narrower and sharper:
 
@@ -2970,7 +2970,7 @@ Report I gives the Semantic-Semiotic Intelligence canon the **collective-symboli
 
 It explains how meanings become culture you can wear, chant, salute, purchase, fear, defend, remix, desecrate, inherit, or mourn. It shows how symbols operate as social technologies that organize identity, loyalty, memory, emotion, taboo, ritual, legitimacy, and group action.
 
-Where Report H explained how discourse and narrative build social realities, Report I explains how those realities are condensed into charged symbolic vehicles and repeated practices. It gives the canon tools for distinguishing symbolic efficacy from epistemic warrant, sacred boundary from ordinary preference, meme from joke, ritual from habit, myth from falsehood, brand promise from product evidence, archetype from stereotype, and virality from consensus.
+Where [Report H](#h-discourse-narrative--social-reality) explained how discourse and narrative build social realities, Report I explains how those realities are condensed into charged symbolic vehicles and repeated practices. It gives the canon tools for distinguishing symbolic efficacy from epistemic warrant, sacred boundary from ordinary preference, meme from joke, ritual from habit, myth from falsehood, brand promise from product evidence, archetype from stereotype, and virality from consensus.
 
 The SSI canon can now diagnose symbolic artifacts by asking:
 
@@ -3020,11 +3020,11 @@ Report J closes **Volume II (Operating Domains of Meaning Construction)** by bre
 
 ## 2. Inherited Foundations from Reports A–I
 
-- **From Report A:** Diagrams, charts, and screenshots are selective visual maps—never direct unmediated territory.
-- **From Report B:** Multimodal elements layer iconic likeness, indexical pointers/coordinates, and conventional symbols inside platform codes.
-- **From Report C:** Labels, legends, axes, and UI copy still carry negation, modality, and scope constraints that can invert visual meaning.
-- **From Report D:** Interfaces rely on users' conceptual models and governed design patterns; diagrams separate partonomies from taxonomies visually.
-- **From Report E:** Data visualizations and provenance credentials are evidentiary warrants subject to honesty and support checks.
+- **From [Report A](#a-reality-representation--abstraction):** Diagrams, charts, and screenshots are selective visual maps—never direct unmediated territory.
+- **From [Report B](#b-sign-relations-codes--semiosis):** Multimodal elements layer iconic likeness, indexical pointers/coordinates, and conventional symbols inside platform codes.
+- **From [Report C](#c-linguistic-structure--compositional-meaning):** Labels, legends, axes, and UI copy still carry negation, modality, and scope constraints that can invert visual meaning.
+- **From [Report D](#d-concepts-categories--frames):** Interfaces rely on users' conceptual models and governed design patterns; diagrams separate partonomies from taxonomies visually.
+- **From [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action):** Data visualizations and provenance credentials are evidentiary warrants subject to honesty and support checks.
 - **From Reports F–I:** Interfaces perform directives and declarations (F), lean on embodied spatial metaphors (G), enforce institutional framing (H), and compress brand/status signals into badges and iconography (I).
 
 ---
@@ -3163,7 +3163,7 @@ Multimodal LLMs (MLLMs) paired with RAG face two acute attentional failure modes
   - **L2:** Summary popover (signer, generator, timestamp).
   - **L3:** Full manifest (ingredients and edit chain).
   - **L4:** Forensic inspection view.
-- **Provenance Caveat:** C2PA proves cryptographic chain of custody when intact; stripped metadata does *not* automatically prove forgery, and a signed capture of a staged scene still requires external epistemic verification (Report E).
+- **Provenance Caveat:** C2PA proves cryptographic chain of custody when intact; stripped metadata does *not* automatically prove forgery, and a signed capture of a staged scene still requires external epistemic verification ([Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)).
 
 ---
 
@@ -3258,11 +3258,11 @@ Report K opens **Volume III (Constraint, Instability, and Translation Layers)** 
 
 ## 2. Inherited Foundations from Reports A–J
 
-- **From Report A:** Dating (`Word_1990 ≠ Word_2026`) and Indexing (`Term_Sense1 ≠ Term_Sense2`) are mandatory defenses against lexical anachronism and equivocation.
-- **From Report B:** Words function inside community codes and open Encyclopedias, not frozen one-to-one dictionaries.
-- **From Report C:** Structural/syntactic ambiguity (attachment, scope, coreference) interacts with lexical sense ambiguity; resolving one often requires resolving the other.
-- **From Report D:** Graded prototypes and radial categories explain how multiple senses radiate outward from a core conceptual center.
-- **From Report E:** Warrant depends on sense identity—sliding between two senses mid-argument breaks the Citation Support Test's *Same Boundary* rule.
+- **From [Report A](#a-reality-representation--abstraction):** Dating (`Word_1990 ≠ Word_2026`) and Indexing (`Term_Sense1 ≠ Term_Sense2`) are mandatory defenses against lexical anachronism and equivocation.
+- **From [Report B](#b-sign-relations-codes--semiosis):** Words function inside community codes and open Encyclopedias, not frozen one-to-one dictionaries.
+- **From [Report C](#c-linguistic-structure--compositional-meaning):** Structural/syntactic ambiguity (attachment, scope, coreference) interacts with lexical sense ambiguity; resolving one often requires resolving the other.
+- **From [Report D](#d-concepts-categories--frames):** Graded prototypes and radial categories explain how multiple senses radiate outward from a core conceptual center.
+- **From [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action):** Warrant depends on sense identity—sliding between two senses mid-argument breaks the Citation Support Test's *Same Boundary* rule.
 - **From Reports F–J:** Pragmatic relevance modulates *ad hoc* senses (F), metaphor and metonymy drive systematic polysemy (G), ideology and power shape euphemisms and contested labels (H–I), and visual/interface context disambiguates polysemous icons and short labels (J).
 
 ---
@@ -3303,7 +3303,7 @@ Dictionaries are **weather reports**, not permanent statutes. Meanings migrate s
 |---|---|---|---|
 | **Broadening (Generalization)** | Specific → General | *Holiday* (holy day → any vacation day); *Arrive* (reach shore → reach any destination) | *Google* (brand name → generic web search); *Podcast* (iPod broadcast → any episodic digital audio) |
 | **Narrowing (Specialization)** | General → Specific | *Meat* (any solid food → animal flesh); *Deer* (any wild animal → Cervidae) | *Tablet* (any flat slab → touchscreen mobile computer); *Feed* (any supply → algorithmic content stream) |
-| **Metaphorical Extension / Blend** | Source Domain → Target Domain | *Foot* (body part → base of mountain) | *Mouse* (rodent → pointing device); *Cloud* (weather → distributed compute); *Desktop* (desk surface → GUI workspace, cf. Report G double-scope blend) |
+| **Metaphorical Extension / Blend** | Source Domain → Target Domain | *Foot* (body part → base of mountain) | *Mouse* (rodent → pointing device); *Cloud* (weather → distributed compute); *Desktop* (desk surface → GUI workspace, cf. [Report G](#g-metaphor-embodiment--cognitive-models) double-scope blend) |
 | **Amelioration** | Negative/Neutral → Positive | *Nice* (foolish/ignorant → pleasant); *Knight* (servant/boy → noble warrior) | *Sick / Wicked* (slang amelioration to *"impressive"*) |
 | **Pejoration** | Positive/Neutral → Negative | *Silly* (blessed/happy → foolish); *Villain* (farm worker → scoundrel) | *Spam* (canned pork brand → unsolicited junk messages via metaphorical extension + pejoration) |
 | **Semantic Bleaching** | Concrete/Contentful → Abstract/Grammatical | *Going to* (physical motion → future tense marker); *Very* (truly → generic intensifier) | *Literally* (strictly factual → emphatic intensifier) |
@@ -3317,7 +3317,7 @@ Dictionaries are **weather reports**, not permanent statutes. Meanings migrate s
 Under Relevance Theory (Sperber & Wilson; Robyn Carston), words rarely enter utterances with rigid definitions; listeners build context-tuned ***ad hoc* concepts** through narrowing or broadening. In *"The coffee is cold"*, *cold* narrows to *"cooler than drinkable hot coffee"*; in *"My inbox is a graveyard"*, *graveyard* broadens metaphorically to *"abandoned repository."*
 
 Disambiguation operates across three coordinated loops:
-1. **Reference Assignment:** Resolving indexicals and pronouns (Report F).
+1. **Reference Assignment:** Resolving indexicals and pronouns ([Report F](#f-context-intention--pragmatic-inference)).
 2. **Sense Selection:** Selecting the domain-consistent sense among homonyms/polysemes.
 3. **Pragmatic Enrichment:** Tuning scalar and vague predicates to the live comparison class.
 
@@ -3396,7 +3396,7 @@ Whereas strategic equivocation hides sense bleed to mislead, disciplined **promp
 
 ### 1. Sense Inventory Record (`K-SNS`)
 - **Token:** `Agent`
-- **Active Candidate Senses:** `[S1]` Tool-using software loop (AI/Computing); `[S2]` Fiduciary authorized to bind a principal (Law); `[S3]` Active chemical/biological cause (Chemistry/Medicine); `[S4]` Intelligence operative (Security); `[S5]` Thematic actor performing an action (Linguistics, Report C).
+- **Active Candidate Senses:** `[S1]` Tool-using software loop (AI/Computing); `[S2]` Fiduciary authorized to bind a principal (Law); `[S3]` Active chemical/biological cause (Chemistry/Medicine); `[S4]` Intelligence operative (Security); `[S5]` Thematic actor performing an action (Linguistics, [Report C](#c-linguistic-structure--compositional-meaning)).
 - **Disambiguation Rule:** Anchor domain code before inference; reject cross-sense leaps (e.g., `[S1] → [S2]` legal authority).
 
 ### 2. Meaning Drift Record (`K-DRF`)
@@ -3455,9 +3455,9 @@ Whereas strategic equivocation hides sense bleed to mislead, disciplined **promp
 
 | Concept | Report K Owns | Deepened In | Boundary Rule |
 |---|---|---|---|
-| **Cross-Lingual Sense Transfer** | Within-language sense manifolds & drift | **Report L** (Translation & Domain Transfer) | K tracks instability inside a language/code; L tracks what happens when unstable senses cross borders. |
-| **Deliberate Equivocation & Propaganda** | Structural mechanics of polysemy, euphemism & glosslighting | **Report M** (Semantic Pathologies & Manipulation) | K maps everyday instability and controlled leverage; M performs forensic motive/pathology diagnosis. |
-| **Runtime Sense Routing & Tagging** | Conceptual sense/drift artifacts (`K-SNS`, `K-DRF`) | **Report N** (Knowledge Infrastructure & Governance) | K defines what to track; N operationalizes when and how the assistant activates it. |
+| **Cross-Lingual Sense Transfer** | Within-language sense manifolds & drift | **[Report L](#l-translation-domain-transfer--cross-cultural-variance)** (Translation & Domain Transfer) | K tracks instability inside a language/code; L tracks what happens when unstable senses cross borders. |
+| **Deliberate Equivocation & Propaganda** | Structural mechanics of polysemy, euphemism & glosslighting | **[Report M](#m-semantic-pathologies-manipulation--interpretive-failure)** (Semantic Pathologies & Manipulation) | K maps everyday instability and controlled leverage; M performs forensic motive/pathology diagnosis. |
+| **Runtime Sense Routing & Tagging** | Conceptual sense/drift artifacts (`K-SNS`, `K-DRF`) | **[Report N](#n-knowledge-infrastructure-artifacts--assistant-governance---the-execution-layer-of-the-semantic-semiotic-intelligence-canon)** (Knowledge Infrastructure & Governance) | K defines what to track; N operationalizes when and how the assistant activates it. |
 
 ---
 
@@ -3483,7 +3483,7 @@ Whereas strategic equivocation hides sense bleed to mislead, disciplined **promp
 
 ## 16. What Report K Gives the Canon
 
-Report K gives the canon its **semantic-instability layer**. It turns ambiguity, polysemy, vagueness, euphemism cycles, reclamation, and historical drift into structured operational diagnostics—preparing the ground for **Report L**, which tracks how those living meanings survive (or break) when moving across languages, expert domains, and cultures.
+Report K gives the canon its **semantic-instability layer**. It turns ambiguity, polysemy, vagueness, euphemism cycles, reclamation, and historical drift into structured operational diagnostics—preparing the ground for **[Report L](#l-translation-domain-transfer--cross-cultural-variance)**, which tracks how those living meanings survive (or break) when moving across languages, expert domains, and cultures.
 
 ---
 
@@ -3513,10 +3513,10 @@ Report L closes **Volume III (Constraint, Instability, and Translation Layers)**
 ## 2. Inherited Foundations from Reports A–K
 
 - **From Reports A–B:** Translation moves a sign-relation from one community's code and Encyclopedia into another; no single target sign reproduces every contour of the source territory.
-- **From Report C:** Morphosyntax, case, modality, negation, and grammatical evidentiality must survive transit without polarity reversal or **modal strengthening** (never turn *"suggests"* into *"proves"* while simplifying!).
+- **From [Report C](#c-linguistic-structure--compositional-meaning):** Morphosyntax, case, modality, negation, and grammatical evidentiality must survive transit without polarity reversal or **modal strengthening** (never turn *"suggests"* into *"proves"* while simplifying!).
 - **From Reports D–E:** Institutional terms of art belong to dated, jurisdiction-specific governance planes; functional transfer must preserve evidentiary warrant and dating accuracy.
 - **From Reports F–J:** Politeness scripts, honorifics, conceptual metaphors, cultural myths, color/icon symbolics, and UI layouts do not travel intact across cultural borders.
-- **From Report K:** Polysemy, false friends, and semantic drift multiply at borders—an active sense in Source Language A frequently maps to three distinct lexemes in Target Language B.
+- **From [Report K](#k-ambiguity-polysemy--semantic-drift):** Polysemy, false friends, and semantic drift multiply at borders—an active sense in Source Language A frequently maps to three distinct lexemes in Target Language B.
 
 ---
 
@@ -3652,8 +3652,8 @@ Linguist Anna Wierzbicka developed **NSM**—approximately 65 cross-linguistical
 |---|---|---|
 | **Polysemy Collapse** | Frequency-biased sense choice in target language | Lock active domain sense (`K-SNS`) before translating. |
 | **Culture Laundering** | Over-domesticating culture-specific items | Preserve source term with concise gloss (foreignization). |
-| **Modality Strengthening in Simplification** | Turning hedged expert wording (*"suggests"*) into certainty (*"proves"*) | Audit modal verbs and attribution before and after simplification (Report C & E). |
-| **Stale Institutional Equivalence** | Using repealed or superseded foreign legal/clinical mappings | Verify current effective jurisdiction & statute date (Report A & D). |
+| **Modality Strengthening in Simplification** | Turning hedged expert wording (*"suggests"*) into certainty (*"proves"*) | Audit modal verbs and attribution before and after simplification ([Report C](#c-linguistic-structure--compositional-meaning) & E). |
+| **Stale Institutional Equivalence** | Using repealed or superseded foreign legal/clinical mappings | Verify current effective jurisdiction & statute date ([Report A](#a-reality-representation--abstraction) & D). |
 | **Schema Isomorphism Fallacy** | Merging fields with similar names as exact matches | Tag explicitly with SKOS/SSSOM predicates (`exactMatch` vs. `closeMatch`). |
 | **Output Language Drift** | Collapsing non-English workflow into English output | Enforce explicit target-language lock on final generation. |
 
@@ -3772,16 +3772,16 @@ Report M is a cross-layer forensic overlay built directly on Reports A–L:
 |---|---|---|---|
 | **Wrong-Code Decoding** | Reading a specialized signifier under the wrong community's code. | Legal, clinical, or subcultural sign read under casual literal norms. | Identify the active code (`B-SEM`) and interpretive community before decoding. |
 | **False / Broken Index** | Citation coordinate, link, or metadata pointer fails to resolve to a real target. | Missing line/section, dead anchor, or coordinate points to unrelated text. | Re-verify exact span coordinates and restore indexical integrity. |
-| **Symbol / Referent Collapse** | Treating a conventional badge or mark as intrinsic merit or causal proof. | Paid verification badge or logo treated as empirical expertise. | Separate issuer convention from independent evidentiary warrant (Report E). |
+| **Symbol / Referent Collapse** | Treating a conventional badge or mark as intrinsic merit or causal proof. | Paid verification badge or logo treated as empirical expertise. | Separate issuer convention from independent evidentiary warrant ([Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)). |
 | **Connotation Leakage** | Silently carrying loaded second-order associations from source prose into neutral output. | Biased epithets or mythic phrasing echoed without attribution. | Attribute loaded phrasing to its source or rewrite denotatively. |
 
 ### Layer 3: Propositional & Warrant Pathologies (Reports C & E)
 
 | Malfunction | Mechanism | Detection Evidence | Targeted Repair Move |
 |---|---|---|---|
-| **Citation Theater** | Attaching topically adjacent links that do not entail the claim. | Fails Report E's 4-prong Citation Support Test. | Decompose claim; test entailment against exact cited span; narrow or remove unsupported links. |
+| **Citation Theater** | Attaching topically adjacent links that do not entail the claim. | Fails [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)'s 4-prong Citation Support Test. | Decompose claim; test entailment against exact cited span; narrow or remove unsupported links. |
 | **Source Laundering** | Passing an unverified or partisan claim through respectable intermediaries until its origin vanishes. | Circular or daisy-chained secondary links with no primary observation. | Trace provenance back to the first primary source; evaluate origin incentives. |
-| **Scope & Modal Creep** | Silently expanding *"some/may"* into *"all/will."* | Quantifier or modal mismatch between source span and summary. | Restore exact quantifiers, exceptions, and modal strength (Report C). |
+| **Scope & Modal Creep** | Silently expanding *"some/may"* into *"all/will."* | Quantifier or modal mismatch between source span and summary. | Restore exact quantifiers, exceptions, and modal strength ([Report C](#c-linguistic-structure--compositional-meaning)). |
 | **Attribution Loss** | Dropping *"Source X alleged"* or publication dates from retrieved quotes. | Unsourced assertive prose; dangling deictics (*"recently"*). | Re-attach source attribution, date, and epistemic posture. |
 | **Legitimacy Laundering** | Borrowing scientific, legal, or journalistic aesthetics without their methods. | Genre mimicry (whitepaper layout, faux peer review) masking promotional claims. | Decouple aesthetic authority from independent evidential warrant. |
 
@@ -3814,7 +3814,7 @@ Report M is a cross-layer forensic overlay built directly on Reports A–L:
 
 - **Strategic Equivocation & Glosslighting:** Sliding a term (`agent`, `safe`, `open-source`, `verified`) between a narrow technical spec and a sweeping colloquial promise mid-argument. **Repair:** Freeze one explicit operational definition and test whether the conclusion survives.
 - **Euphemism Laundering:** Stripping agency and harm via bleached institutional nouns (*"collateral damage"*, *"downsizing"*, *"incident"*). **Repair:** Translate back to Rung 2–3 observable actions and affected parties.
-- **Border Transfer Collapse:** Jargon flattening, legal false friends, or modal strengthening during expert-to-lay or cross-lingual transfer (Report L). **Repair:** Anchor to source-domain authority, check modal fidelity, and document residue.
+- **Border Transfer Collapse:** Jargon flattening, legal false friends, or modal strengthening during expert-to-lay or cross-lingual transfer ([Report L](#l-translation-domain-transfer--cross-cultural-variance)). **Repair:** Anchor to source-domain authority, check modal fidelity, and document residue.
 
 ---
 
@@ -3904,7 +3904,7 @@ Inferring *accidental error* vs. *strategic manipulation* requires evidence—no
 
 ## 8. Boundary Discipline: What Report M Owns vs. Report N
 
-Report M owns **forensic diagnosis and repair specification** across every layer of meaning. It hands straight into **Report N**—which closes **Volume IV** and the entire canon—by wiring all artifacts from Reports A through M into a lightweight, runtime-routed **knowledge infrastructure and assistant governance architecture**.
+Report M owns **forensic diagnosis and repair specification** across every layer of meaning. It hands straight into **[Report N](#n-knowledge-infrastructure-artifacts--assistant-governance---the-execution-layer-of-the-semantic-semiotic-intelligence-canon)**—which closes **Volume IV** and the entire canon—by wiring all artifacts from Reports A through M into a lightweight, runtime-routed **knowledge infrastructure and assistant governance architecture**.
 
 ---
 
@@ -3930,7 +3930,7 @@ Report M owns **forensic diagnosis and repair specification** across every layer
 
 ## 11. What Report M Gives the Canon
 
-Report M gives the canon its **forensic pathology lab**, unifying every failure mode across Volumes I–III into one layer-indexed diagnostic workflow (`M-SPR` + `M-LOF` + Manipulation Profile). It prepares the final transition to **Report N**, where the canon's 13 layers of theory and artifacts become a live, disciplined assistant execution system.
+Report M gives the canon its **forensic pathology lab**, unifying every failure mode across Volumes I–III into one layer-indexed diagnostic workflow (`M-SPR` + `M-LOF` + Manipulation Profile). It prepares the final transition to **[Report N](#n-knowledge-infrastructure-artifacts--assistant-governance---the-execution-layer-of-the-semantic-semiotic-intelligence-canon)**, where the canon's 13 layers of theory and artifacts become a live, disciplined assistant execution system.
 
 ---
 
@@ -3981,19 +3981,19 @@ Report N consolidates every named operational artifact across the canon into one
 
 | Canon ID | Artifact Name | Owning Report | Runtime Tier | What It Prevents |
 |---|---|---|---|---|
-| `A-REP` | **Representational Header Hook** (`provenance_id`, `abstraction_rung`, `entity_index`, `effective_date`, `reification_risk`) | Report A | Tier 1 (Chunk Hook) | Stale maps, abstraction collapse, reification |
-| `B-SEM` | **Semiotic Code Tag** (`sign_vehicle_type`, `semiotic_modes`, `code_system`, `interpretive_community`, `indexical_locator`) | Report B | Tier 1 (Chunk Hook) | Wrong-code decoding, connotation leakage, false indices |
-| `C-CLM` | **Normalized Claim Frame** (`predicate`, `agent/patient`, `polarity`, `modality`, `condition_guard`, `attribution`) | Report C | Tier 1–2 (Extraction) | Negation blindness, modal strengthening, exception & attribution loss |
-| `D-CAT` | **Category Governance Record** (`categorization_regime`, `governing_plane`, `inclusion_criteria`, `version_and_date`) | Report D | Tier 2 (Domain Lookup) | Prototype overreach, governance-plane collision, unversioned drift |
-| `E-CWR` | **Claim-Warrant Record + 4-Prong Citation Support Test + Defeater Scan** | Report E | Tier 2–3 (Verification) | Citation theater, authority laundering, retrieval-as-grounding, fake precision |
-| `F-PCR` / `F-DRR` / `F-UFP` / `F-PL` | **Pragmatic Context, Deixis Resolution, Utterance-Force & Presupposition Ledger** | Report F | Tier 2 (Dialogue Lens) | Literalism, deictic collapse, loaded presupposition accommodation |
-| `G-MET` | **Metaphorical Entailment Test** (6-step source/target breaking-point & agency audit) | Report G | Tier 2 (Analytical Lens) | Literalized models, broken entailments, metaphor laundering |
-| `H-DSC` | **Discourse, Narrative, Positioning & Legitimation Profiles** | Report H | Tier 2 (Analytical Lens) | Genre collapse, official-language overtrust, legitimacy laundering |
-| `I-SYM` | **Symbolic Object Record + Symbolic Intensity Scale (1–9) + Permissible Use Labels** | Report I | Tier 2 (Cultural Lens) | Symbolic literalism/reductionism, trust shortcuts, virality-as-consensus |
-| `J-MMW` | **Multimodal Warrant Record + Chart Integrity Check** | Report J | Tier 2 (Visual/UI Lens) | Visual blindness, truncated-axis distortion, dark-pattern steering |
-| `K-SNS` / `K-DRF` / `K-EUP` / `K-REC` | **Sense Inventory, Meaning Drift, Euphemism Cycle & Reclamation Records** | Report K | Tier 2 (Lexical Lens) | Sense flattening, anachronism, glosslighting, speaker-position errors |
-| `L-TRN` / `L-RES` | **Translation Equivalence Record, Residue Ledger & SKOS/SSSOM Crosswalk** | Report L | Tier 2 (Transfer Lens) | Equivalence hallucination, stale foreign law, culture laundering, modal drift |
-| `M-SPR` / `M-LOF` | **Semantic Pathology Record + Layer-of-Failure Map + Manipulation Profile** | Report M | Tier 2–3 (Forensic Gate) | Unrepaired distortions, credulity, suspicion theater, retrieval poisoning |
+| `A-REP` | **Representational Header Hook** (`provenance_id`, `abstraction_rung`, `entity_index`, `effective_date`, `reification_risk`) | [Report A](#a-reality-representation--abstraction) | Tier 1 (Chunk Hook) | Stale maps, abstraction collapse, reification |
+| `B-SEM` | **Semiotic Code Tag** (`sign_vehicle_type`, `semiotic_modes`, `code_system`, `interpretive_community`, `indexical_locator`) | [Report B](#b-sign-relations-codes--semiosis) | Tier 1 (Chunk Hook) | Wrong-code decoding, connotation leakage, false indices |
+| `C-CLM` | **Normalized Claim Frame** (`predicate`, `agent/patient`, `polarity`, `modality`, `condition_guard`, `attribution`) | [Report C](#c-linguistic-structure--compositional-meaning) | Tier 1–2 (Extraction) | Negation blindness, modal strengthening, exception & attribution loss |
+| `D-CAT` | **Category Governance Record** (`categorization_regime`, `governing_plane`, `inclusion_criteria`, `version_and_date`) | [Report D](#d-concepts-categories--frames) | Tier 2 (Domain Lookup) | Prototype overreach, governance-plane collision, unversioned drift |
+| `E-CWR` | **Claim-Warrant Record + 4-Prong Citation Support Test + Defeater Scan** | [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action) | Tier 2–3 (Verification) | Citation theater, authority laundering, retrieval-as-grounding, fake precision |
+| `F-PCR` / `F-DRR` / `F-UFP` / `F-PL` | **Pragmatic Context, Deixis Resolution, Utterance-Force & Presupposition Ledger** | [Report F](#f-context-intention--pragmatic-inference) | Tier 2 (Dialogue Lens) | Literalism, deictic collapse, loaded presupposition accommodation |
+| `G-MET` | **Metaphorical Entailment Test** (6-step source/target breaking-point & agency audit) | [Report G](#g-metaphor-embodiment--cognitive-models) | Tier 2 (Analytical Lens) | Literalized models, broken entailments, metaphor laundering |
+| `H-DSC` | **Discourse, Narrative, Positioning & Legitimation Profiles** | [Report H](#h-discourse-narrative--social-reality) | Tier 2 (Analytical Lens) | Genre collapse, official-language overtrust, legitimacy laundering |
+| `I-SYM` | **Symbolic Object Record + Symbolic Intensity Scale (1–9) + Permissible Use Labels** | [Report I](#i-symbolic-culture-myth-ritual--memetics) | Tier 2 (Cultural Lens) | Symbolic literalism/reductionism, trust shortcuts, virality-as-consensus |
+| `J-MMW` | **Multimodal Warrant Record + Chart Integrity Check** | [Report J](#j-multimodal-signs--interface-symbolics) | Tier 2 (Visual/UI Lens) | Visual blindness, truncated-axis distortion, dark-pattern steering |
+| `K-SNS` / `K-DRF` / `K-EUP` / `K-REC` | **Sense Inventory, Meaning Drift, Euphemism Cycle & Reclamation Records** | [Report K](#k-ambiguity-polysemy--semantic-drift) | Tier 2 (Lexical Lens) | Sense flattening, anachronism, glosslighting, speaker-position errors |
+| `L-TRN` / `L-RES` | **Translation Equivalence Record, Residue Ledger & SKOS/SSSOM Crosswalk** | [Report L](#l-translation-domain-transfer--cross-cultural-variance) | Tier 2 (Transfer Lens) | Equivalence hallucination, stale foreign law, culture laundering, modal drift |
+| `M-SPR` / `M-LOF` | **Semantic Pathology Record + Layer-of-Failure Map + Manipulation Profile** | [Report M](#m-semantic-pathologies-manipulation--interpretive-failure) | Tier 2–3 (Forensic Gate) | Unrepaired distortions, credulity, suspicion theater, retrieval poisoning |
 
 **Anti-Bureaucracy Rule:** Never ask an assistant to fill out all 13 records on a prompt. Keep Tier 1 metadata compact in the store/index, and activate **only the 1–3 Tier 2 lenses earned by concrete input signals**.
 
@@ -4013,7 +4013,7 @@ When scaling beyond Markdown knowledge bases into production graphs and pipeline
 - **RDF & OWL 2 (W3C):** Represent typed entities and relations as subject–predicate–object triples (RDF) with formal class hierarchies and open-world inference constraints (OWL).
 - **SHACL (Shapes Constraint Language, W3C):** Enforces **closed-world validation** at write-time and output-time (e.g., *"every high-stakes Claim-Warrant Record must contain a non-empty `source_and_relation`, `effective_date`, and `defeater_check`"*). Failed SHACL shapes return structured validation reports that trigger an assistant's self-critique/repair pass before emission.
 - **PROV-O (W3C Provenance Ontology):** Tracks `prov:Entity` (source span or output), `prov:Activity` (retrieval, extraction, synthesis, translation), and `prov:Agent` (human author, model, or tool) via `prov:wasDerivedFrom`—providing auditable lineage from raw source to final answer.
-- **CiTO (Citation Typing Ontology, SPAR):** Replaces flat untyped links with rhetorical citation intent—`cito:supports`, `cito:refutes`, `cito:disagreesWith`, `cito:qualifies`, `cito:usesMethodIn`, `cito:obtainsBackgroundFrom`—directly operationalizing Report E's RAG Answer-Support Taxonomy and Defeater Scan so assistants surface contested literature instead of counting raw citation frequency as consensus.
+- **CiTO (Citation Typing Ontology, SPAR):** Replaces flat untyped links with rhetorical citation intent—`cito:supports`, `cito:refutes`, `cito:disagreesWith`, `cito:qualifies`, `cito:usesMethodIn`, `cito:obtainsBackgroundFrom`—directly operationalizing [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)'s RAG Answer-Support Taxonomy and Defeater Scan so assistants surface contested literature instead of counting raw citation frequency as consensus.
 - **MCP (Model Context Protocol):** Standardizes live tool, resource, and context access between agents and external stores so grounded lookups query live authoritative systems rather than stale text snapshots.
 
 ---
@@ -4033,17 +4033,17 @@ The execution layer separates **routing** (deciding which tools and SSI lenses a
 | Observed Trigger Signal in Prompt / Retrieved Context | Activate Lens(es) | Concrete Runtime Behavior Change |
 |---|---|---|
 | Simple factual lookup in single dated primary doc | **Tier 1 only (`A-REP`, `B-SEM`)** | Answer concisely; cite exact coordinate; stay silent about SSI machinery. |
-| Negations (`not`, `unless`, `except`), modals (`shall`, `may`), passive voice | **`C-CLM` (Report C)** | Extract predicate-argument frame; lock polarity, modal strength, and exception guards. |
-| Classification dispute, statutory/clinical/policy eligibility | **`D-CAT` (Report D)** | Name active governance plane; override folk prototypes with dated formal rules. |
-| Causal claims, conflicting sources, stale dates, high-stakes facts | **`E-CWR` (Report E)** | Run 4-prong Citation Support Test + Defeater Scan; calibrate with WEP + Analytic Confidence. |
-| Indirect request, `"yesterday/here/this"`, loaded `"why did..."` question, hesitation | **`F-PCR` / `F-DRR` / `F-UFP` / `F-PL` (Report F)** | Answer illocutionary move; anchor deictics to exact doc dates; challenge false presuppositions. |
-| Load-bearing analogy, `"the market/AI decided"`, `"technical debt"` | **`G-MET` (Report G)** | Run 6-step Metaphorical Entailment Test; expose breaking point and hidden agency. |
-| Policy/PR/advocacy/media text, `"community has spoken"`, legitimacy claims | **`H-DSC` (Report H)** | Identify genre and legitimation strategy; avoid both credulity and suspicion theater. |
-| Flags, badges, checkmarks, rituals, myths, taboos, viral memes | **`I-SYM` (Report I)** | Run symbolic-function analysis *before* factual assessment; check intensity (1–9) & drift. |
-| Charts, diagrams, UI screenshots, cookie modals, synthetic media | **`J-MMW` (Report J)** | Inspect pixels/axes *first* before text captions; check Lie Factor, dark patterns, C2PA. |
-| Polysemous/drifted terms, slurs/reclaimed words, euphemisms, `"material"` | **`K-SNS` / `K-DRF` / `K-EUP` / `K-REC` (Report K)** | Index sense by date, domain, and speaker position; unpack euphemisms; freeze terms against glosslighting. |
-| Cross-lingual, legal/medical simplification, schema alignment | **`L-TRN` / `L-RES` (Report L)** | Apply Skopos + risk gate; preserve modality; name untranslatable residue & SKOS match type. |
-| Suspected manipulation, retrieval decoy, poisoning, sycophancy pressure | **`M-SPR` / `M-LOF` (Report M)** | Locate failing layer; separate mechanism from motive; apply targeted repair. |
+| Negations (`not`, `unless`, `except`), modals (`shall`, `may`), passive voice | **`C-CLM` ([Report C](#c-linguistic-structure--compositional-meaning))** | Extract predicate-argument frame; lock polarity, modal strength, and exception guards. |
+| Classification dispute, statutory/clinical/policy eligibility | **`D-CAT` ([Report D](#d-concepts-categories--frames))** | Name active governance plane; override folk prototypes with dated formal rules. |
+| Causal claims, conflicting sources, stale dates, high-stakes facts | **`E-CWR` ([Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action))** | Run 4-prong Citation Support Test + Defeater Scan; calibrate with WEP + Analytic Confidence. |
+| Indirect request, `"yesterday/here/this"`, loaded `"why did..."` question, hesitation | **`F-PCR` / `F-DRR` / `F-UFP` / `F-PL` ([Report F](#f-context-intention--pragmatic-inference))** | Answer illocutionary move; anchor deictics to exact doc dates; challenge false presuppositions. |
+| Load-bearing analogy, `"the market/AI decided"`, `"technical debt"` | **`G-MET` ([Report G](#g-metaphor-embodiment--cognitive-models))** | Run 6-step Metaphorical Entailment Test; expose breaking point and hidden agency. |
+| Policy/PR/advocacy/media text, `"community has spoken"`, legitimacy claims | **`H-DSC` ([Report H](#h-discourse-narrative--social-reality))** | Identify genre and legitimation strategy; avoid both credulity and suspicion theater. |
+| Flags, badges, checkmarks, rituals, myths, taboos, viral memes | **`I-SYM` ([Report I](#i-symbolic-culture-myth-ritual--memetics))** | Run symbolic-function analysis *before* factual assessment; check intensity (1–9) & drift. |
+| Charts, diagrams, UI screenshots, cookie modals, synthetic media | **`J-MMW` ([Report J](#j-multimodal-signs--interface-symbolics))** | Inspect pixels/axes *first* before text captions; check Lie Factor, dark patterns, C2PA. |
+| Polysemous/drifted terms, slurs/reclaimed words, euphemisms, `"material"` | **`K-SNS` / `K-DRF` / `K-EUP` / `K-REC` ([Report K](#k-ambiguity-polysemy--semantic-drift))** | Index sense by date, domain, and speaker position; unpack euphemisms; freeze terms against glosslighting. |
+| Cross-lingual, legal/medical simplification, schema alignment | **`L-TRN` / `L-RES` ([Report L](#l-translation-domain-transfer--cross-cultural-variance))** | Apply Skopos + risk gate; preserve modality; name untranslatable residue & SKOS match type. |
+| Suspected manipulation, retrieval decoy, poisoning, sycophancy pressure | **`M-SPR` / `M-LOF` ([Report M](#m-semantic-pathologies-manipulation--interpretive-failure))** | Locate failing layer; separate mechanism from motive; apply targeted repair. |
 
 ---
 
@@ -4061,7 +4061,7 @@ To prevent semantic infrastructure from degenerating into decorative metadata or
 Surface n-gram metrics (BLEU, ROUGE) fail completely on semantic structure (dropping `"not"` barely changes BLEU!). Ground automated regression loops in meaning- and provenance-sensitive evaluations:
 
 - **FActScore (Min et al., 2023):** Decomposes long-form outputs into atomic claims and computes the fraction supported by an authoritative knowledge source (`supported_atomic_facts / total_atomic_facts`). *(Note: Early 2023 benchmarks showed legacy baseline models scoring ~58% on open biography generation; exact scores vary substantially by model generation, domain, and retrieval pipeline and must always be re-measured on the target stack rather than assumed fixed.)*
-- **ALCE — Automatic LLMs' Citation Evaluation (Gao et al., 2023):** Evaluates long-form RAG answers across **fluency**, **correctness**, and **citation quality** (precision and recall checked via Natural Language Inference models verifying that cited spans actually entail the attached claim—automating Report E's Citation Support Test).
+- **ALCE — Automatic LLMs' Citation Evaluation (Gao et al., 2023):** Evaluates long-form RAG answers across **fluency**, **correctness**, and **citation quality** (precision and recall checked via Natural Language Inference models verifying that cited spans actually entail the attached claim—automating [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)'s Citation Support Test).
 - **Cross-Encoder Reranking & NLI Verification:** Where bi-encoder vector retrieval confuses topic overlap with entailment (e.g., confusing `"must"` vs. `"may"`, or `"eligible"` vs. `"not eligible"`), pairing bi-encoder recall with cross-encoder reranking and atomic NLI entailment checks catches retrieval decoys before generation reaches the user.
 
 ---
@@ -4113,7 +4113,7 @@ Adopt only the infrastructure complexity your real error rates earn:
 |---|---|---|
 | **Semantic Bureaucracy** | Forcing full 13-report formal records onto simple questions, drowning users in jargon and latency. | Enforce Tier 1 minimalism + selective Lens Routing + Behavior Change Test pruning. |
 | **Metadata Rot** | Ingestion metadata (`effective_date`, `code_system`) stops updating as source docs evolve. | Derive dates/versions from authoritative document headers or live systems; audit staleness automatically. |
-| **Citation-Theater Verification** | Checking only that a `[1]` URL returns HTTP 200 without testing propositional entailment. | Verify span-level entailment via Report E's 4-prong Citation Support Test / NLI. |
+| **Citation-Theater Verification** | Checking only that a `[1]` URL returns HTTP 200 without testing propositional entailment. | Verify span-level entailment via [Report E](#e-reference-grounding--epistemic-validity---the-architecture-of-warranted-semantic-action)'s 4-prong Citation Support Test / NLI. |
 | **Self-Grading Blindness** | Letting the same prompt context grade its own high-stakes output without fresh-context challenge. | Use independent verification passes and executable oracles on consequential deliverables. |
 | **Rubric Gaming / Over-Refusal** | Tuning a verifier to block everything so false-positive errors look low while utility collapses. | Always pair failure cases with matched legitimate controls in the Behavior Change Test. |
 

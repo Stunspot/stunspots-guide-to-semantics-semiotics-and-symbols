@@ -1,19 +1,69 @@
+---
+type: Reference
+title: "G. Metaphor, Embodiment & Cognitive Models"
+description: "Explains metaphor as structured conceptual mapping, including embodied schemas and model-transfer risks."
+tags:
+  - semantics
+  - semiotics
+  - metaphor
+  - embodiment
+  - cognitive
+  - g-met
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rep
+    resource: "/a-reality-representation-and-abstraction.md"
+    title: "A. Reality, Representation & Abstraction"
+  - id: canon-b-sem
+    resource: "/b-sign-relations-codes-and-semiosis.md"
+    title: "B. Sign-Relations, Codes & Semiosis"
+  - id: canon-c-clm
+    resource: "/c-linguistic-structure-and-compositional-meaning.md"
+    title: "C. Linguistic Structure & Compositional Meaning"
+  - id: canon-d-cat
+    resource: "/d-concepts-categories-and-frames.md"
+    title: "D. Concepts, Categories & Frames"
+  - id: canon-e-cwr
+    resource: "/e-reference-grounding-and-epistemic-validity.md"
+    title: "E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action"
+  - id: canon-f-pcr
+    resource: "/f-context-intention-and-pragmatic-inference.md"
+    title: "F. Context, Intention & Pragmatic Inference"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039269"
+    title: "Stunspot's Guide to Semantics, Semiotics, and Symbols (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report G (8 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Semantics, Semiotics, and Symbols"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "G"
+x-cd-artifact-id: "G-MET"
+x-cd-volume: "Volume 2. F-J — Operating Domains of Meaning Construction"
+---
 # G. Metaphor, Embodiment & Cognitive Models
 
 ## 1. Abstract
 
-Report G supplies the **cognitive-mapping layer** of Volume II in the Semantic-Semiotic Intelligence (SSI) canon. Beneath literal grammar (Report C) and situated pragmatic moves (Report F) lies an engine of embodied **image schemas**, **conceptual metaphors**, **mental-space blends**, and **structure-mapped analogies**. Report G formalizes how humans and technical communities recruit concrete source domains to think through abstract target domains—and equips AI assistants to preserve productive structural mappings while catching **broken entailments**, **literalized metaphors**, and **agency-hiding metaphor laundering**.
+Report G supplies the **cognitive-mapping layer** of Volume II in the Semantic-Semiotic Intelligence (SSI) canon. Beneath literal grammar ([Report C](./c-linguistic-structure-and-compositional-meaning.md)) and situated pragmatic moves ([Report F](./f-context-intention-and-pragmatic-inference.md)) lies an engine of embodied **image schemas**, **conceptual metaphors**, **mental-space blends**, and **structure-mapped analogies**. Report G formalizes how humans and technical communities recruit concrete source domains to think through abstract target domains—and equips AI assistants to preserve productive structural mappings while catching **broken entailments**, **literalized metaphors**, and **agency-hiding metaphor laundering**.
 
 ---
 
 ## 2. Inherited Foundations from Reports A–F
 
-- **From Report A:** A metaphor is a high-compression map of a target territory; mistaking source-domain properties for literal target mechanics is a classic map/territory error.
-- **From Report B:** Novel metaphors exemplify Eco's *ratio difficilis* and Peircean iconic-relational signification.
-- **From Report C:** Non-compositional figurative expressions and lexical coercions depend on conceptual mappings beyond word-by-word syntax.
-- **From Report D:** Frames and scripts supply the structured source and target domains across which metaphorical projections run.
-- **From Report E:** Explanatory analogies are heuristics, never proof—every candidate inference projected from a source domain requires independent warrant in the target domain.
-- **From Report F:** Pragmatic context determines whether an utterance activates a literal, figurative, dead-metaphor, or ironic reading.
+- **From [Report A](./a-reality-representation-and-abstraction.md):** A metaphor is a high-compression map of a target territory; mistaking source-domain properties for literal target mechanics is a classic map/territory error.
+- **From [Report B](./b-sign-relations-codes-and-semiosis.md):** Novel metaphors exemplify Eco's *ratio difficilis* and Peircean iconic-relational signification.
+- **From [Report C](./c-linguistic-structure-and-compositional-meaning.md):** Non-compositional figurative expressions and lexical coercions depend on conceptual mappings beyond word-by-word syntax.
+- **From [Report D](./d-concepts-categories-and-frames.md):** Frames and scripts supply the structured source and target domains across which metaphorical projections run.
+- **From [Report E](./e-reference-grounding-and-epistemic-validity.md):** Explanatory analogies are heuristics, never proof—every candidate inference projected from a source domain requires independent warrant in the target domain.
+- **From [Report F](./f-context-intention-and-pragmatic-inference.md):** Pragmatic context determines whether an utterance activates a literal, figurative, dead-metaphor, or ironic reading.
 
 ---
 
@@ -102,7 +152,7 @@ Dedre Gentner's **Structure-Mapping Theory (SMT)** provides rigorous structural 
 | **Mere Appearance** | No | Yes | *"A coin cell looks like a silver coin."* |
 | **Abstraction** | Yes | Replaced by general variables | *"An energy-storage device holds convertible potential."* |
 
-**Explanation vs. Evidence (Report E Link):** Analogy is a legitimate **explanatory and hypothesis-generating heuristic**, never standalone proof. Every *candidate inference* projected from the base domain must be independently checked against target-domain facts.
+**Explanation vs. Evidence ([Report E](./e-reference-grounding-and-epistemic-validity.md) Link):** Analogy is a legitimate **explanatory and hypothesis-generating heuristic**, never standalone proof. Every *candidate inference* projected from the base domain must be independently checked against target-domain facts.
 
 ---
 
@@ -173,7 +223,7 @@ Run this 6-step audit whenever a metaphor or analogy is doing load-bearing argum
 | **Broken Entailment** | Inferring target facts from non-transferable source traits. | Name the breaking point; demand independent target-domain evidence. |
 | **Trigger-Word Shortcut** | Decoding figurative phrasing via surface word co-occurrence. | Paraphrase structurally and check contextual relations. |
 | **Metaphor Laundering** | Hiding human agency or accountability behind natural-force metaphors. | Re-insert responsible actors, policies, or mechanisms. |
-| **Analogy-as-Proof** | Treating structural similarity as empirical confirmation. | Downgrade to explanatory hypothesis; apply Report E warrant checks. |
+| **Analogy-as-Proof** | Treating structural similarity as empirical confirmation. | Downgrade to explanatory hypothesis; apply [Report E](./e-reference-grounding-and-epistemic-validity.md) warrant checks. |
 | **Dead-Metaphor Blindness** | Missing active framing bias inside frozen technical terms (*"debt"*, *"oil"*, *"architecture"*). | Surface what the frozen metaphor highlights and hides. |
 
 ---
@@ -196,11 +246,11 @@ Run this 6-step audit whenever a metaphor or analogy is doing load-bearing argum
 
 | Concept | Report G Owns | Deepened In | Boundary Rule |
 |---|---|---|---|
-| **Embodied & Conceptual Metaphors** | Image schemas, CMT, blending, analogy | **Report H** (Ideological Framing & Discourse) | G owns cognitive mapping mechanics; H owns how recurring metaphors organize institutional power. |
-| **Archetypal & Sacred Imagery** | Affective orientation (*light/dark, pure/polluted*) | **Report I** (Myth, Ritual, Sacred/Profane) | G owns embodied roots; I owns collective cultural charge and taboo. |
-| **Visual & UI Metaphors** | Desktop blend & conceptual models | **Report J** (Skeuomorphism, Affordances, Diagrams) | G owns conceptual integration; J owns interface signifiers and visual grammar. |
-| **Metaphorical Sense Extension** | Cross-domain projection | **Report K** (Polysemy & Historical Drift) | G owns live mapping; K owns lexicalized sense inventories over time. |
-| **Manipulative Metaphors** | Smuggled entailments & agency hiding | **Report M** (Semantic Pathologies & Manipulation) | G owns cognitive limits; M owns forensic diagnosis of strategic distortion. |
+| **Embodied & Conceptual Metaphors** | Image schemas, CMT, blending, analogy | **[Report H](./h-discourse-narrative-and-social-reality.md)** (Ideological Framing & Discourse) | G owns cognitive mapping mechanics; H owns how recurring metaphors organize institutional power. |
+| **Archetypal & Sacred Imagery** | Affective orientation (*light/dark, pure/polluted*) | **[Report I](./i-symbolic-culture-myth-ritual-and-memetics.md)** (Myth, Ritual, Sacred/Profane) | G owns embodied roots; I owns collective cultural charge and taboo. |
+| **Visual & UI Metaphors** | Desktop blend & conceptual models | **[Report J](./j-multimodal-signs-and-interface-symbolics.md)** (Skeuomorphism, Affordances, Diagrams) | G owns conceptual integration; J owns interface signifiers and visual grammar. |
+| **Metaphorical Sense Extension** | Cross-domain projection | **[Report K](./k-ambiguity-polysemy-and-semantic-drift.md)** (Polysemy & Historical Drift) | G owns live mapping; K owns lexicalized sense inventories over time. |
+| **Manipulative Metaphors** | Smuggled entailments & agency hiding | **[Report M](./m-semantic-pathologies-manipulation-and-interpretive-failure.md)** (Semantic Pathologies & Manipulation) | G owns cognitive limits; M owns forensic diagnosis of strategic distortion. |
 
 ---
 
@@ -227,7 +277,7 @@ Run this 6-step audit whenever a metaphor or analogy is doing load-bearing argum
 
 ## 16. What Report G Gives the Canon
 
-Report G supplies the canon's **cognitive-mapping layer**. It equips assistants to decode image schemas, conceptual metaphors, mental blends, and structural analogies rigorously—separating valid relational transfer from broken entailments, literalized models, and agency-hiding rhetoric—and prepares the ground for Report H's macro-social layer of discourse, narrative, and institutional reality.
+Report G supplies the canon's **cognitive-mapping layer**. It equips assistants to decode image schemas, conceptual metaphors, mental blends, and structural analogies rigorously—separating valid relational transfer from broken entailments, literalized models, and agency-hiding rhetoric—and prepares the ground for [Report H](./h-discourse-narrative-and-social-reality.md)'s macro-social layer of discourse, narrative, and institutional reality.
 
 ---
 

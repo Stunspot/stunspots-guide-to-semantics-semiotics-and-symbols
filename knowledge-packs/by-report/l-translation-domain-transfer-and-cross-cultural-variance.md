@@ -1,3 +1,69 @@
+---
+type: Reference
+title: "L. Translation, Domain Transfer & Cross-Cultural Variance"
+description: "Governs translation across languages, domains, cultures, disciplines, interfaces, and symbolic systems without false equivalence."
+tags:
+  - semantics
+  - semiotics
+  - translation
+  - domain
+  - transfer
+  - cross-cultural
+  - l-trn
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rep
+    resource: "/a-reality-representation-and-abstraction.md"
+    title: "A. Reality, Representation & Abstraction"
+  - id: canon-b-sem
+    resource: "/b-sign-relations-codes-and-semiosis.md"
+    title: "B. Sign-Relations, Codes & Semiosis"
+  - id: canon-c-clm
+    resource: "/c-linguistic-structure-and-compositional-meaning.md"
+    title: "C. Linguistic Structure & Compositional Meaning"
+  - id: canon-d-cat
+    resource: "/d-concepts-categories-and-frames.md"
+    title: "D. Concepts, Categories & Frames"
+  - id: canon-e-cwr
+    resource: "/e-reference-grounding-and-epistemic-validity.md"
+    title: "E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action"
+  - id: canon-f-pcr
+    resource: "/f-context-intention-and-pragmatic-inference.md"
+    title: "F. Context, Intention & Pragmatic Inference"
+  - id: canon-g-met
+    resource: "/g-metaphor-embodiment-and-cognitive-models.md"
+    title: "G. Metaphor, Embodiment & Cognitive Models"
+  - id: canon-h-dsc
+    resource: "/h-discourse-narrative-and-social-reality.md"
+    title: "H. Discourse, Narrative & Social Reality"
+  - id: canon-i-sym
+    resource: "/i-symbolic-culture-myth-ritual-and-memetics.md"
+    title: "I. Symbolic Culture, Myth, Ritual & Memetics"
+  - id: canon-j-mmw
+    resource: "/j-multimodal-signs-and-interface-symbolics.md"
+    title: "J. Multimodal Signs & Interface Symbolics"
+  - id: canon-k-sns
+    resource: "/k-ambiguity-polysemy-and-semantic-drift.md"
+    title: "K. Ambiguity, Polysemy & Semantic Drift"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039269"
+    title: "Stunspot's Guide to Semantics, Semiotics, and Symbols (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report L (11 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Semantics, Semiotics, and Symbols"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "L"
+x-cd-artifact-id: "L-TRN"
+x-cd-volume: "Volume 3. K-L — Constraint, Instability, and Translation Layers"
+---
 # L. Translation, Domain Transfer & Cross-Cultural Variance
 
 ## 1. Abstract
@@ -9,10 +75,10 @@ Report L closes **Volume III (Constraint, Instability, and Translation Layers)**
 ## 2. Inherited Foundations from Reports A–K
 
 - **From Reports A–B:** Translation moves a sign-relation from one community's code and Encyclopedia into another; no single target sign reproduces every contour of the source territory.
-- **From Report C:** Morphosyntax, case, modality, negation, and grammatical evidentiality must survive transit without polarity reversal or **modal strengthening** (never turn *"suggests"* into *"proves"* while simplifying!).
+- **From [Report C](./c-linguistic-structure-and-compositional-meaning.md):** Morphosyntax, case, modality, negation, and grammatical evidentiality must survive transit without polarity reversal or **modal strengthening** (never turn *"suggests"* into *"proves"* while simplifying!).
 - **From Reports D–E:** Institutional terms of art belong to dated, jurisdiction-specific governance planes; functional transfer must preserve evidentiary warrant and dating accuracy.
 - **From Reports F–J:** Politeness scripts, honorifics, conceptual metaphors, cultural myths, color/icon symbolics, and UI layouts do not travel intact across cultural borders.
-- **From Report K:** Polysemy, false friends, and semantic drift multiply at borders—an active sense in Source Language A frequently maps to three distinct lexemes in Target Language B.
+- **From [Report K](./k-ambiguity-polysemy-and-semantic-drift.md):** Polysemy, false friends, and semantic drift multiply at borders—an active sense in Source Language A frequently maps to three distinct lexemes in Target Language B.
 
 ---
 
@@ -148,8 +214,8 @@ Linguist Anna Wierzbicka developed **NSM**—approximately 65 cross-linguistical
 |---|---|---|
 | **Polysemy Collapse** | Frequency-biased sense choice in target language | Lock active domain sense (`K-SNS`) before translating. |
 | **Culture Laundering** | Over-domesticating culture-specific items | Preserve source term with concise gloss (foreignization). |
-| **Modality Strengthening in Simplification** | Turning hedged expert wording (*"suggests"*) into certainty (*"proves"*) | Audit modal verbs and attribution before and after simplification (Report C & E). |
-| **Stale Institutional Equivalence** | Using repealed or superseded foreign legal/clinical mappings | Verify current effective jurisdiction & statute date (Report A & D). |
+| **Modality Strengthening in Simplification** | Turning hedged expert wording (*"suggests"*) into certainty (*"proves"*) | Audit modal verbs and attribution before and after simplification ([Report C](./c-linguistic-structure-and-compositional-meaning.md) & E). |
+| **Stale Institutional Equivalence** | Using repealed or superseded foreign legal/clinical mappings | Verify current effective jurisdiction & statute date ([Report A](./a-reality-representation-and-abstraction.md) & D). |
 | **Schema Isomorphism Fallacy** | Merging fields with similar names as exact matches | Tag explicitly with SKOS/SSSOM predicates (`exactMatch` vs. `closeMatch`). |
 | **Output Language Drift** | Collapsing non-English workflow into English output | Enforce explicit target-language lock on final generation. |
 

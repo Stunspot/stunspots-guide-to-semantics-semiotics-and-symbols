@@ -1,7 +1,7 @@
 # Manifest — Stunspot's Guide to Semantics, Semiotics, and Symbols
 
-Generated: 2026-12-22T02:45:00-06:00  
-Public canon reconciliation pass: 2026-12-22 (v1.1)
+Generated: 2026-12-24T23:15:00Z
+Public canon release: 2026-12-24 (v1.2, OKF v0.3; v1.1 reconciliation pass: 2026-12-22)
 
 ## Citation and Archive
 
@@ -12,8 +12,8 @@ Public canon reconciliation pass: 2026-12-22 (v1.1)
 
 - Title: Stunspot's Guide to Semantics, Semiotics, and Symbols
 - Short positioning: The Semantic-Semiotic Intelligence Canon
-- Version: 1.1
-- Release date: 2026-12-22 (v1.0 initial public release: 2026-06-27)
+- Version: 1.2
+- Release date: 2026-12-24 (v1.1 reconciliation: 2026-12-22; v1.0 initial public release: 2026-06-27)
 - Author attribution: Sam “stunspot” Walker / Collaborative Dynamics
 - License: Creative Commons Attribution 4.0 International (CC BY 4.0)
 - Repository: `Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols`
@@ -103,3 +103,9 @@ Public canon reconciliation pass: 2026-12-22 (v1.1)
 - Source reports (`knowledge-packs/by-report/`) are the canonical individual units.
 - Compiled packs and the omnibus are generated directly from the canonical source reports without drift.
 - `manifest.json` preserves machine-readable release metadata.
+
+## OKF v0.3 Bundle Metadata & Build Tooling (`v1.2`)
+
+- `knowledge-packs/by-report/index.md` — OKF v0.3 bundle root metadata (`okf_version: "0.3"`, `license: CC-BY-4.0`) and catalog (`4 KB`)
+- `knowledge-packs/by-report/log.md` — OKF chronological update log (`1 KB`, no frontmatter)
+- `scripts/build_and_verify.py` — deterministic pack compiler and parity/OKF verifier (`--build` / `--check`)

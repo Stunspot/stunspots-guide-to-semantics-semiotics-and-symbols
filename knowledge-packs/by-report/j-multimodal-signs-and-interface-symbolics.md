@@ -1,3 +1,63 @@
+---
+type: Reference
+title: "J. Multimodal Signs & Interface Symbolics"
+description: "Extends SSI into images, layout, UI, diagrams, icons, affordances, visual hierarchy, and cross-modal meaning."
+tags:
+  - semantics
+  - semiotics
+  - multimodal
+  - signs
+  - interface
+  - symbolics
+  - j-mmw
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rep
+    resource: "/a-reality-representation-and-abstraction.md"
+    title: "A. Reality, Representation & Abstraction"
+  - id: canon-b-sem
+    resource: "/b-sign-relations-codes-and-semiosis.md"
+    title: "B. Sign-Relations, Codes & Semiosis"
+  - id: canon-c-clm
+    resource: "/c-linguistic-structure-and-compositional-meaning.md"
+    title: "C. Linguistic Structure & Compositional Meaning"
+  - id: canon-d-cat
+    resource: "/d-concepts-categories-and-frames.md"
+    title: "D. Concepts, Categories & Frames"
+  - id: canon-e-cwr
+    resource: "/e-reference-grounding-and-epistemic-validity.md"
+    title: "E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action"
+  - id: canon-f-pcr
+    resource: "/f-context-intention-and-pragmatic-inference.md"
+    title: "F. Context, Intention & Pragmatic Inference"
+  - id: canon-g-met
+    resource: "/g-metaphor-embodiment-and-cognitive-models.md"
+    title: "G. Metaphor, Embodiment & Cognitive Models"
+  - id: canon-h-dsc
+    resource: "/h-discourse-narrative-and-social-reality.md"
+    title: "H. Discourse, Narrative & Social Reality"
+  - id: canon-i-sym
+    resource: "/i-symbolic-culture-myth-ritual-and-memetics.md"
+    title: "I. Symbolic Culture, Myth, Ritual & Memetics"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039269"
+    title: "Stunspot's Guide to Semantics, Semiotics, and Symbols (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report J (14 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Semantics, Semiotics, and Symbols"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "J"
+x-cd-artifact-id: "J-MMW"
+x-cd-volume: "Volume 2. F-J — Operating Domains of Meaning Construction"
+---
 # J. Multimodal Signs & Interface Symbolics
 
 ## 1. Abstract
@@ -8,11 +68,11 @@ Report J closes **Volume II (Operating Domains of Meaning Construction)** by bre
 
 ## 2. Inherited Foundations from Reports A–I
 
-- **From Report A:** Diagrams, charts, and screenshots are selective visual maps—never direct unmediated territory.
-- **From Report B:** Multimodal elements layer iconic likeness, indexical pointers/coordinates, and conventional symbols inside platform codes.
-- **From Report C:** Labels, legends, axes, and UI copy still carry negation, modality, and scope constraints that can invert visual meaning.
-- **From Report D:** Interfaces rely on users' conceptual models and governed design patterns; diagrams separate partonomies from taxonomies visually.
-- **From Report E:** Data visualizations and provenance credentials are evidentiary warrants subject to honesty and support checks.
+- **From [Report A](./a-reality-representation-and-abstraction.md):** Diagrams, charts, and screenshots are selective visual maps—never direct unmediated territory.
+- **From [Report B](./b-sign-relations-codes-and-semiosis.md):** Multimodal elements layer iconic likeness, indexical pointers/coordinates, and conventional symbols inside platform codes.
+- **From [Report C](./c-linguistic-structure-and-compositional-meaning.md):** Labels, legends, axes, and UI copy still carry negation, modality, and scope constraints that can invert visual meaning.
+- **From [Report D](./d-concepts-categories-and-frames.md):** Interfaces rely on users' conceptual models and governed design patterns; diagrams separate partonomies from taxonomies visually.
+- **From [Report E](./e-reference-grounding-and-epistemic-validity.md):** Data visualizations and provenance credentials are evidentiary warrants subject to honesty and support checks.
 - **From Reports F–I:** Interfaces perform directives and declarations (F), lean on embodied spatial metaphors (G), enforce institutional framing (H), and compress brand/status signals into badges and iconography (I).
 
 ---
@@ -151,7 +211,7 @@ Multimodal LLMs (MLLMs) paired with RAG face two acute attentional failure modes
   - **L2:** Summary popover (signer, generator, timestamp).
   - **L3:** Full manifest (ingredients and edit chain).
   - **L4:** Forensic inspection view.
-- **Provenance Caveat:** C2PA proves cryptographic chain of custody when intact; stripped metadata does *not* automatically prove forgery, and a signed capture of a staged scene still requires external epistemic verification (Report E).
+- **Provenance Caveat:** C2PA proves cryptographic chain of custody when intact; stripped metadata does *not* automatically prove forgery, and a signed capture of a staged scene still requires external epistemic verification ([Report E](./e-reference-grounding-and-epistemic-validity.md)).
 
 ---
 

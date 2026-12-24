@@ -1,3 +1,44 @@
+---
+type: Reference
+title: "D. Concepts, Categories & Frames"
+description: "Explains how meanings cluster into concepts, prototypes, categories, frames, schemas, and interpretive expectations."
+tags:
+  - semantics
+  - semiotics
+  - concepts
+  - categories
+  - frames
+  - d-cat
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rep
+    resource: "/a-reality-representation-and-abstraction.md"
+    title: "A. Reality, Representation & Abstraction"
+  - id: canon-b-sem
+    resource: "/b-sign-relations-codes-and-semiosis.md"
+    title: "B. Sign-Relations, Codes & Semiosis"
+  - id: canon-c-clm
+    resource: "/c-linguistic-structure-and-compositional-meaning.md"
+    title: "C. Linguistic Structure & Compositional Meaning"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039269"
+    title: "Stunspot's Guide to Semantics, Semiotics, and Symbols (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report D (16 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Semantics, Semiotics, and Symbols"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "D"
+x-cd-artifact-id: "D-CAT"
+x-cd-volume: "Volume 1. A-E — Foundations of Representation, Meaning, and Evaluation"
+---
 # D. Concepts, Categories & Frames
 
 ## 1. Abstract
@@ -8,9 +49,9 @@ Report D supplies the **concept-cartography and category-governance layer** of t
 
 ## 2. Inherited Foundations from Reports A–C
 
-- **From Report A:** Categories are maps carved from continuous reality for human purposes (*non-allness*); membership shifts across instances and time (*indexing* and *dating*).
-- **From Report B:** A concept corresponds to the *signified* stabilized inside a community's Encyclopedia, defined differentially against neighboring concepts.
-- **From Report C:** Lexical items and predicate-argument structures feed directly into frames, where syntactic arguments map onto situational roles and missing slots trigger semantic coercion or default expectations.
+- **From [Report A](./a-reality-representation-and-abstraction.md):** Categories are maps carved from continuous reality for human purposes (*non-allness*); membership shifts across instances and time (*indexing* and *dating*).
+- **From [Report B](./b-sign-relations-codes-and-semiosis.md):** A concept corresponds to the *signified* stabilized inside a community's Encyclopedia, defined differentially against neighboring concepts.
+- **From [Report C](./c-linguistic-structure-and-compositional-meaning.md):** Lexical items and predicate-argument structures feed directly into frames, where syntactic arguments map onto situational roles and missing slots trigger semantic coercion or default expectations.
 
 Report D shifts from the anatomy of individual signs and clauses to the **conceptual geometry and institutional boundaries** that organize them.
 
@@ -225,11 +266,11 @@ Categories evolve as physical systems, laws, and stakeholder practices change. I
 
 | Concept | Report D Owns | Deepened In | Boundary Rule |
 |---|---|---|---|
-| **Category Definitions** | Prototypes, frames, governed boundaries | **Report E** (Evidentiary Warrant) | D defines *what qualifies as an X*; E evaluates *whether evidence proves this instance is an X*. |
-| **Frame & Script Defaults** | Background role/event expectations | **Report F** (Pragmatic Presupposition & Common Ground) | D owns cognitive schemas; F owns live conversational uptake and accommodation. |
-| **Cross-Domain Mapping** | Single-frame structure | **Report G** (Metaphor & Conceptual Blending) | D owns within-domain frames; G owns mapping structure across domains. |
-| **Institutional Categories** | Rule-governed membership criteria | **Report H** (Discourse, Power & Social Reality) | D owns boundary mechanics; H owns how institutional categories shape status and power. |
-| **Category Drift & Polysemy** | Ontology versioning & boundary shifts | **Report K** (Polysemy & Semantic Drift) | D owns schema governance; K owns lexical sense instability over time. |
+| **Category Definitions** | Prototypes, frames, governed boundaries | **[Report E](./e-reference-grounding-and-epistemic-validity.md)** (Evidentiary Warrant) | D defines *what qualifies as an X*; E evaluates *whether evidence proves this instance is an X*. |
+| **Frame & Script Defaults** | Background role/event expectations | **[Report F](./f-context-intention-and-pragmatic-inference.md)** (Pragmatic Presupposition & Common Ground) | D owns cognitive schemas; F owns live conversational uptake and accommodation. |
+| **Cross-Domain Mapping** | Single-frame structure | **[Report G](./g-metaphor-embodiment-and-cognitive-models.md)** (Metaphor & Conceptual Blending) | D owns within-domain frames; G owns mapping structure across domains. |
+| **Institutional Categories** | Rule-governed membership criteria | **[Report H](./h-discourse-narrative-and-social-reality.md)** (Discourse, Power & Social Reality) | D owns boundary mechanics; H owns how institutional categories shape status and power. |
+| **Category Drift & Polysemy** | Ontology versioning & boundary shifts | **[Report K](./k-ambiguity-polysemy-and-semantic-drift.md)** (Polysemy & Semantic Drift) | D owns schema governance; K owns lexical sense instability over time. |
 
 ---
 
@@ -237,7 +278,7 @@ Categories evolve as physical systems, laws, and stakeholder practices change. I
 
 - **Prototype vs. Exemplar vs. Theory-Theory:** Cognitive psychologists debate whether humans store averaged prototypes, raw exemplars, or causal mini-theories (*theory-theory*, Murphy & Medin 1985). **SSI Integration:** Treat all three as complementary lenses—prototypes for fast defaults, exemplars for precedent, causal theories for explaining *why* features co-occur.
 - **Ordinary Meaning vs. Statutory/Technical Stipulation:** Legal scholars debate when courts should enforce everyday usage versus technical definitions. **SSI Integration:** Never resolve this silently—surface the divergence between colloquial meaning and governing institutional definition whenever they conflict.
-- **Open-World Fuzzy Semantics vs. Closed-World Ontologies:** Natural language is inherently fuzzy; enterprise automation requires deterministic gates. **SSI Integration:** Keep exploratory understanding graded and frame-aware, and apply crisp versioned ontologies at decision and action boundaries (Report N).
+- **Open-World Fuzzy Semantics vs. Closed-World Ontologies:** Natural language is inherently fuzzy; enterprise automation requires deterministic gates. **SSI Integration:** Keep exploratory understanding graded and frame-aware, and apply crisp versioned ontologies at decision and action boundaries ([Report N](./n-knowledge-infrastructure-artifacts-and-assistant-governance.md)).
 
 ---
 
@@ -256,7 +297,7 @@ Categories evolve as physical systems, laws, and stakeholder practices change. I
 
 ## 18. What Report D Gives the Canon
 
-Report D supplies the canon's **concept-cartography and category-governance layer**. It connects structured claims (Report C) to navigable conceptual neighborhoods (prototypes, basic-level cuts, exemplars, frames, scripts, and semantic fields) while equipping assistants to defend conceptual boundaries against vector interference, prototype overreach, governance-plane collisions, and ontology drift.
+Report D supplies the canon's **concept-cartography and category-governance layer**. It connects structured claims ([Report C](./c-linguistic-structure-and-compositional-meaning.md)) to navigable conceptual neighborhoods (prototypes, basic-level cuts, exemplars, frames, scripts, and semantic fields) while equipping assistants to defend conceptual boundaries against vector interference, prototype overreach, governance-plane collisions, and ontology drift.
 
 ---
 
