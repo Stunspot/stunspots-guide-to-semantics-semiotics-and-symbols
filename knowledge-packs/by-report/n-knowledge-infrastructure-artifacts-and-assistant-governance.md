@@ -1,3 +1,75 @@
+---
+type: Playbook
+title: "N. Knowledge Infrastructure, Artifacts & Assistant Governance - The Execution Layer of the Semantic-Semiotic Intelligence Canon"
+description: "Unifies Reports A–M (A-REP through M-SPR) into a three-tier runtime execution layer: active metadata hooks, the SSI Lens-Trigger Routing Matrix, PROV-O/CiTO/SHACL governance, tiered oversight, and the Behavior Change Test."
+tags:
+  - semantics
+  - semiotics
+  - knowledge
+  - infrastructure
+  - artifacts
+  - assistant
+  - a-rep
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rep
+    resource: "/a-reality-representation-and-abstraction.md"
+    title: "A. Reality, Representation & Abstraction"
+  - id: canon-b-sem
+    resource: "/b-sign-relations-codes-and-semiosis.md"
+    title: "B. Sign-Relations, Codes & Semiosis"
+  - id: canon-c-clm
+    resource: "/c-linguistic-structure-and-compositional-meaning.md"
+    title: "C. Linguistic Structure & Compositional Meaning"
+  - id: canon-d-cat
+    resource: "/d-concepts-categories-and-frames.md"
+    title: "D. Concepts, Categories & Frames"
+  - id: canon-e-cwr
+    resource: "/e-reference-grounding-and-epistemic-validity.md"
+    title: "E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action"
+  - id: canon-f-pcr
+    resource: "/f-context-intention-and-pragmatic-inference.md"
+    title: "F. Context, Intention & Pragmatic Inference"
+  - id: canon-g-met
+    resource: "/g-metaphor-embodiment-and-cognitive-models.md"
+    title: "G. Metaphor, Embodiment & Cognitive Models"
+  - id: canon-h-dsc
+    resource: "/h-discourse-narrative-and-social-reality.md"
+    title: "H. Discourse, Narrative & Social Reality"
+  - id: canon-i-sym
+    resource: "/i-symbolic-culture-myth-ritual-and-memetics.md"
+    title: "I. Symbolic Culture, Myth, Ritual & Memetics"
+  - id: canon-j-mmw
+    resource: "/j-multimodal-signs-and-interface-symbolics.md"
+    title: "J. Multimodal Signs & Interface Symbolics"
+  - id: canon-k-sns
+    resource: "/k-ambiguity-polysemy-and-semantic-drift.md"
+    title: "K. Ambiguity, Polysemy & Semantic Drift"
+  - id: canon-l-trn
+    resource: "/l-translation-domain-transfer-and-cross-cultural-variance.md"
+    title: "L. Translation, Domain Transfer & Cross-Cultural Variance"
+  - id: canon-m-spr
+    resource: "/m-semantic-pathologies-manipulation-and-interpretive-failure.md"
+    title: "M. Semantic Pathologies, Manipulation & Interpretive Failure"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039269"
+    title: "Stunspot's Guide to Semantics, Semiotics, and Symbols (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report N (9 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Semantics, Semiotics, and Symbols"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "N"
+x-cd-artifact-id: "A-REP"
+x-cd-volume: "Volume 4. M-N — Failure Diagnosis, Manipulation, and Implementation"
+---
 # N. Knowledge Infrastructure, Artifacts & Assistant Governance - The Execution Layer of the Semantic-Semiotic Intelligence Canon
 
 ## 1. Abstract
@@ -31,19 +103,19 @@ Report N consolidates every named operational artifact across the canon into one
 
 | Canon ID | Artifact Name | Owning Report | Runtime Tier | What It Prevents |
 |---|---|---|---|---|
-| `A-REP` | **Representational Header Hook** (`provenance_id`, `abstraction_rung`, `entity_index`, `effective_date`, `reification_risk`) | Report A | Tier 1 (Chunk Hook) | Stale maps, abstraction collapse, reification |
-| `B-SEM` | **Semiotic Code Tag** (`sign_vehicle_type`, `semiotic_modes`, `code_system`, `interpretive_community`, `indexical_locator`) | Report B | Tier 1 (Chunk Hook) | Wrong-code decoding, connotation leakage, false indices |
-| `C-CLM` | **Normalized Claim Frame** (`predicate`, `agent/patient`, `polarity`, `modality`, `condition_guard`, `attribution`) | Report C | Tier 1–2 (Extraction) | Negation blindness, modal strengthening, exception & attribution loss |
-| `D-CAT` | **Category Governance Record** (`categorization_regime`, `governing_plane`, `inclusion_criteria`, `version_and_date`) | Report D | Tier 2 (Domain Lookup) | Prototype overreach, governance-plane collision, unversioned drift |
-| `E-CWR` | **Claim-Warrant Record + 4-Prong Citation Support Test + Defeater Scan** | Report E | Tier 2–3 (Verification) | Citation theater, authority laundering, retrieval-as-grounding, fake precision |
-| `F-PCR` / `F-DRR` / `F-UFP` / `F-PL` | **Pragmatic Context, Deixis Resolution, Utterance-Force & Presupposition Ledger** | Report F | Tier 2 (Dialogue Lens) | Literalism, deictic collapse, loaded presupposition accommodation |
-| `G-MET` | **Metaphorical Entailment Test** (6-step source/target breaking-point & agency audit) | Report G | Tier 2 (Analytical Lens) | Literalized models, broken entailments, metaphor laundering |
-| `H-DSC` | **Discourse, Narrative, Positioning & Legitimation Profiles** | Report H | Tier 2 (Analytical Lens) | Genre collapse, official-language overtrust, legitimacy laundering |
-| `I-SYM` | **Symbolic Object Record + Symbolic Intensity Scale (1–9) + Permissible Use Labels** | Report I | Tier 2 (Cultural Lens) | Symbolic literalism/reductionism, trust shortcuts, virality-as-consensus |
-| `J-MMW` | **Multimodal Warrant Record + Chart Integrity Check** | Report J | Tier 2 (Visual/UI Lens) | Visual blindness, truncated-axis distortion, dark-pattern steering |
-| `K-SNS` / `K-DRF` / `K-EUP` / `K-REC` | **Sense Inventory, Meaning Drift, Euphemism Cycle & Reclamation Records** | Report K | Tier 2 (Lexical Lens) | Sense flattening, anachronism, glosslighting, speaker-position errors |
-| `L-TRN` / `L-RES` | **Translation Equivalence Record, Residue Ledger & SKOS/SSSOM Crosswalk** | Report L | Tier 2 (Transfer Lens) | Equivalence hallucination, stale foreign law, culture laundering, modal drift |
-| `M-SPR` / `M-LOF` | **Semantic Pathology Record + Layer-of-Failure Map + Manipulation Profile** | Report M | Tier 2–3 (Forensic Gate) | Unrepaired distortions, credulity, suspicion theater, retrieval poisoning |
+| `A-REP` | **Representational Header Hook** (`provenance_id`, `abstraction_rung`, `entity_index`, `effective_date`, `reification_risk`) | [Report A](./a-reality-representation-and-abstraction.md) | Tier 1 (Chunk Hook) | Stale maps, abstraction collapse, reification |
+| `B-SEM` | **Semiotic Code Tag** (`sign_vehicle_type`, `semiotic_modes`, `code_system`, `interpretive_community`, `indexical_locator`) | [Report B](./b-sign-relations-codes-and-semiosis.md) | Tier 1 (Chunk Hook) | Wrong-code decoding, connotation leakage, false indices |
+| `C-CLM` | **Normalized Claim Frame** (`predicate`, `agent/patient`, `polarity`, `modality`, `condition_guard`, `attribution`) | [Report C](./c-linguistic-structure-and-compositional-meaning.md) | Tier 1–2 (Extraction) | Negation blindness, modal strengthening, exception & attribution loss |
+| `D-CAT` | **Category Governance Record** (`categorization_regime`, `governing_plane`, `inclusion_criteria`, `version_and_date`) | [Report D](./d-concepts-categories-and-frames.md) | Tier 2 (Domain Lookup) | Prototype overreach, governance-plane collision, unversioned drift |
+| `E-CWR` | **Claim-Warrant Record + 4-Prong Citation Support Test + Defeater Scan** | [Report E](./e-reference-grounding-and-epistemic-validity.md) | Tier 2–3 (Verification) | Citation theater, authority laundering, retrieval-as-grounding, fake precision |
+| `F-PCR` / `F-DRR` / `F-UFP` / `F-PL` | **Pragmatic Context, Deixis Resolution, Utterance-Force & Presupposition Ledger** | [Report F](./f-context-intention-and-pragmatic-inference.md) | Tier 2 (Dialogue Lens) | Literalism, deictic collapse, loaded presupposition accommodation |
+| `G-MET` | **Metaphorical Entailment Test** (6-step source/target breaking-point & agency audit) | [Report G](./g-metaphor-embodiment-and-cognitive-models.md) | Tier 2 (Analytical Lens) | Literalized models, broken entailments, metaphor laundering |
+| `H-DSC` | **Discourse, Narrative, Positioning & Legitimation Profiles** | [Report H](./h-discourse-narrative-and-social-reality.md) | Tier 2 (Analytical Lens) | Genre collapse, official-language overtrust, legitimacy laundering |
+| `I-SYM` | **Symbolic Object Record + Symbolic Intensity Scale (1–9) + Permissible Use Labels** | [Report I](./i-symbolic-culture-myth-ritual-and-memetics.md) | Tier 2 (Cultural Lens) | Symbolic literalism/reductionism, trust shortcuts, virality-as-consensus |
+| `J-MMW` | **Multimodal Warrant Record + Chart Integrity Check** | [Report J](./j-multimodal-signs-and-interface-symbolics.md) | Tier 2 (Visual/UI Lens) | Visual blindness, truncated-axis distortion, dark-pattern steering |
+| `K-SNS` / `K-DRF` / `K-EUP` / `K-REC` | **Sense Inventory, Meaning Drift, Euphemism Cycle & Reclamation Records** | [Report K](./k-ambiguity-polysemy-and-semantic-drift.md) | Tier 2 (Lexical Lens) | Sense flattening, anachronism, glosslighting, speaker-position errors |
+| `L-TRN` / `L-RES` | **Translation Equivalence Record, Residue Ledger & SKOS/SSSOM Crosswalk** | [Report L](./l-translation-domain-transfer-and-cross-cultural-variance.md) | Tier 2 (Transfer Lens) | Equivalence hallucination, stale foreign law, culture laundering, modal drift |
+| `M-SPR` / `M-LOF` | **Semantic Pathology Record + Layer-of-Failure Map + Manipulation Profile** | [Report M](./m-semantic-pathologies-manipulation-and-interpretive-failure.md) | Tier 2–3 (Forensic Gate) | Unrepaired distortions, credulity, suspicion theater, retrieval poisoning |
 
 **Anti-Bureaucracy Rule:** Never ask an assistant to fill out all 13 records on a prompt. Keep Tier 1 metadata compact in the store/index, and activate **only the 1–3 Tier 2 lenses earned by concrete input signals**.
 
@@ -63,7 +135,7 @@ When scaling beyond Markdown knowledge bases into production graphs and pipeline
 - **RDF & OWL 2 (W3C):** Represent typed entities and relations as subject–predicate–object triples (RDF) with formal class hierarchies and open-world inference constraints (OWL).
 - **SHACL (Shapes Constraint Language, W3C):** Enforces **closed-world validation** at write-time and output-time (e.g., *"every high-stakes Claim-Warrant Record must contain a non-empty `source_and_relation`, `effective_date`, and `defeater_check`"*). Failed SHACL shapes return structured validation reports that trigger an assistant's self-critique/repair pass before emission.
 - **PROV-O (W3C Provenance Ontology):** Tracks `prov:Entity` (source span or output), `prov:Activity` (retrieval, extraction, synthesis, translation), and `prov:Agent` (human author, model, or tool) via `prov:wasDerivedFrom`—providing auditable lineage from raw source to final answer.
-- **CiTO (Citation Typing Ontology, SPAR):** Replaces flat untyped links with rhetorical citation intent—`cito:supports`, `cito:refutes`, `cito:disagreesWith`, `cito:qualifies`, `cito:usesMethodIn`, `cito:obtainsBackgroundFrom`—directly operationalizing Report E's RAG Answer-Support Taxonomy and Defeater Scan so assistants surface contested literature instead of counting raw citation frequency as consensus.
+- **CiTO (Citation Typing Ontology, SPAR):** Replaces flat untyped links with rhetorical citation intent—`cito:supports`, `cito:refutes`, `cito:disagreesWith`, `cito:qualifies`, `cito:usesMethodIn`, `cito:obtainsBackgroundFrom`—directly operationalizing [Report E](./e-reference-grounding-and-epistemic-validity.md)'s RAG Answer-Support Taxonomy and Defeater Scan so assistants surface contested literature instead of counting raw citation frequency as consensus.
 - **MCP (Model Context Protocol):** Standardizes live tool, resource, and context access between agents and external stores so grounded lookups query live authoritative systems rather than stale text snapshots.
 
 ---
@@ -83,17 +155,17 @@ The execution layer separates **routing** (deciding which tools and SSI lenses a
 | Observed Trigger Signal in Prompt / Retrieved Context | Activate Lens(es) | Concrete Runtime Behavior Change |
 |---|---|---|
 | Simple factual lookup in single dated primary doc | **Tier 1 only (`A-REP`, `B-SEM`)** | Answer concisely; cite exact coordinate; stay silent about SSI machinery. |
-| Negations (`not`, `unless`, `except`), modals (`shall`, `may`), passive voice | **`C-CLM` (Report C)** | Extract predicate-argument frame; lock polarity, modal strength, and exception guards. |
-| Classification dispute, statutory/clinical/policy eligibility | **`D-CAT` (Report D)** | Name active governance plane; override folk prototypes with dated formal rules. |
-| Causal claims, conflicting sources, stale dates, high-stakes facts | **`E-CWR` (Report E)** | Run 4-prong Citation Support Test + Defeater Scan; calibrate with WEP + Analytic Confidence. |
-| Indirect request, `"yesterday/here/this"`, loaded `"why did..."` question, hesitation | **`F-PCR` / `F-DRR` / `F-UFP` / `F-PL` (Report F)** | Answer illocutionary move; anchor deictics to exact doc dates; challenge false presuppositions. |
-| Load-bearing analogy, `"the market/AI decided"`, `"technical debt"` | **`G-MET` (Report G)** | Run 6-step Metaphorical Entailment Test; expose breaking point and hidden agency. |
-| Policy/PR/advocacy/media text, `"community has spoken"`, legitimacy claims | **`H-DSC` (Report H)** | Identify genre and legitimation strategy; avoid both credulity and suspicion theater. |
-| Flags, badges, checkmarks, rituals, myths, taboos, viral memes | **`I-SYM` (Report I)** | Run symbolic-function analysis *before* factual assessment; check intensity (1–9) & drift. |
-| Charts, diagrams, UI screenshots, cookie modals, synthetic media | **`J-MMW` (Report J)** | Inspect pixels/axes *first* before text captions; check Lie Factor, dark patterns, C2PA. |
-| Polysemous/drifted terms, slurs/reclaimed words, euphemisms, `"material"` | **`K-SNS` / `K-DRF` / `K-EUP` / `K-REC` (Report K)** | Index sense by date, domain, and speaker position; unpack euphemisms; freeze terms against glosslighting. |
-| Cross-lingual, legal/medical simplification, schema alignment | **`L-TRN` / `L-RES` (Report L)** | Apply Skopos + risk gate; preserve modality; name untranslatable residue & SKOS match type. |
-| Suspected manipulation, retrieval decoy, poisoning, sycophancy pressure | **`M-SPR` / `M-LOF` (Report M)** | Locate failing layer; separate mechanism from motive; apply targeted repair. |
+| Negations (`not`, `unless`, `except`), modals (`shall`, `may`), passive voice | **`C-CLM` ([Report C](./c-linguistic-structure-and-compositional-meaning.md))** | Extract predicate-argument frame; lock polarity, modal strength, and exception guards. |
+| Classification dispute, statutory/clinical/policy eligibility | **`D-CAT` ([Report D](./d-concepts-categories-and-frames.md))** | Name active governance plane; override folk prototypes with dated formal rules. |
+| Causal claims, conflicting sources, stale dates, high-stakes facts | **`E-CWR` ([Report E](./e-reference-grounding-and-epistemic-validity.md))** | Run 4-prong Citation Support Test + Defeater Scan; calibrate with WEP + Analytic Confidence. |
+| Indirect request, `"yesterday/here/this"`, loaded `"why did..."` question, hesitation | **`F-PCR` / `F-DRR` / `F-UFP` / `F-PL` ([Report F](./f-context-intention-and-pragmatic-inference.md))** | Answer illocutionary move; anchor deictics to exact doc dates; challenge false presuppositions. |
+| Load-bearing analogy, `"the market/AI decided"`, `"technical debt"` | **`G-MET` ([Report G](./g-metaphor-embodiment-and-cognitive-models.md))** | Run 6-step Metaphorical Entailment Test; expose breaking point and hidden agency. |
+| Policy/PR/advocacy/media text, `"community has spoken"`, legitimacy claims | **`H-DSC` ([Report H](./h-discourse-narrative-and-social-reality.md))** | Identify genre and legitimation strategy; avoid both credulity and suspicion theater. |
+| Flags, badges, checkmarks, rituals, myths, taboos, viral memes | **`I-SYM` ([Report I](./i-symbolic-culture-myth-ritual-and-memetics.md))** | Run symbolic-function analysis *before* factual assessment; check intensity (1–9) & drift. |
+| Charts, diagrams, UI screenshots, cookie modals, synthetic media | **`J-MMW` ([Report J](./j-multimodal-signs-and-interface-symbolics.md))** | Inspect pixels/axes *first* before text captions; check Lie Factor, dark patterns, C2PA. |
+| Polysemous/drifted terms, slurs/reclaimed words, euphemisms, `"material"` | **`K-SNS` / `K-DRF` / `K-EUP` / `K-REC` ([Report K](./k-ambiguity-polysemy-and-semantic-drift.md))** | Index sense by date, domain, and speaker position; unpack euphemisms; freeze terms against glosslighting. |
+| Cross-lingual, legal/medical simplification, schema alignment | **`L-TRN` / `L-RES` ([Report L](./l-translation-domain-transfer-and-cross-cultural-variance.md))** | Apply Skopos + risk gate; preserve modality; name untranslatable residue & SKOS match type. |
+| Suspected manipulation, retrieval decoy, poisoning, sycophancy pressure | **`M-SPR` / `M-LOF` ([Report M](./m-semantic-pathologies-manipulation-and-interpretive-failure.md))** | Locate failing layer; separate mechanism from motive; apply targeted repair. |
 
 ---
 
@@ -111,7 +183,7 @@ To prevent semantic infrastructure from degenerating into decorative metadata or
 Surface n-gram metrics (BLEU, ROUGE) fail completely on semantic structure (dropping `"not"` barely changes BLEU!). Ground automated regression loops in meaning- and provenance-sensitive evaluations:
 
 - **FActScore (Min et al., 2023):** Decomposes long-form outputs into atomic claims and computes the fraction supported by an authoritative knowledge source (`supported_atomic_facts / total_atomic_facts`). *(Note: Early 2023 benchmarks showed legacy baseline models scoring ~58% on open biography generation; exact scores vary substantially by model generation, domain, and retrieval pipeline and must always be re-measured on the target stack rather than assumed fixed.)*
-- **ALCE — Automatic LLMs' Citation Evaluation (Gao et al., 2023):** Evaluates long-form RAG answers across **fluency**, **correctness**, and **citation quality** (precision and recall checked via Natural Language Inference models verifying that cited spans actually entail the attached claim—automating Report E's Citation Support Test).
+- **ALCE — Automatic LLMs' Citation Evaluation (Gao et al., 2023):** Evaluates long-form RAG answers across **fluency**, **correctness**, and **citation quality** (precision and recall checked via Natural Language Inference models verifying that cited spans actually entail the attached claim—automating [Report E](./e-reference-grounding-and-epistemic-validity.md)'s Citation Support Test).
 - **Cross-Encoder Reranking & NLI Verification:** Where bi-encoder vector retrieval confuses topic overlap with entailment (e.g., confusing `"must"` vs. `"may"`, or `"eligible"` vs. `"not eligible"`), pairing bi-encoder recall with cross-encoder reranking and atomic NLI entailment checks catches retrieval decoys before generation reaches the user.
 
 ---
@@ -163,7 +235,7 @@ Adopt only the infrastructure complexity your real error rates earn:
 |---|---|---|
 | **Semantic Bureaucracy** | Forcing full 13-report formal records onto simple questions, drowning users in jargon and latency. | Enforce Tier 1 minimalism + selective Lens Routing + Behavior Change Test pruning. |
 | **Metadata Rot** | Ingestion metadata (`effective_date`, `code_system`) stops updating as source docs evolve. | Derive dates/versions from authoritative document headers or live systems; audit staleness automatically. |
-| **Citation-Theater Verification** | Checking only that a `[1]` URL returns HTTP 200 without testing propositional entailment. | Verify span-level entailment via Report E's 4-prong Citation Support Test / NLI. |
+| **Citation-Theater Verification** | Checking only that a `[1]` URL returns HTTP 200 without testing propositional entailment. | Verify span-level entailment via [Report E](./e-reference-grounding-and-epistemic-validity.md)'s 4-prong Citation Support Test / NLI. |
 | **Self-Grading Blindness** | Letting the same prompt context grade its own high-stakes output without fresh-context challenge. | Use independent verification passes and executable oracles on consequential deliverables. |
 | **Rubric Gaming / Over-Refusal** | Tuning a verifier to block everything so false-positive errors look low while utility collapses. | Always pair failure cases with matched legitimate controls in the Behavior Change Test. |
 

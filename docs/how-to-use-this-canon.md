@@ -7,7 +7,7 @@ description: "Step-by-step workflow for loading, framing, smoke-testing, and tro
 
 This repository is optimized for model-facing use. Humans can read it directly, but the primary workflow is to load the canon into an AI workspace, RAG system, long-context session, project knowledge base, or assistant memory layer so the model has better semantic doctrine available at inference time.
 
-For most AI/RAG systems, start with the **compiled packs** in [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/tree/main/knowledge-packs/compiled-packs) (`4` files, `356 KB` total), or grab the complete repository archive from the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/releases/latest).
+For most AI/RAG systems, start with the **compiled packs** in [`knowledge-packs/compiled-packs/`](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/tree/main/knowledge-packs/compiled-packs) (`4` files, `368 KB` total), or grab the complete repository archive from the [Latest Release page](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/releases/latest).
 
 ---
 
@@ -15,9 +15,9 @@ For most AI/RAG systems, start with the **compiled packs** in [`knowledge-packs/
 
 | Format | Files | Total Size | Per-File Range | Best For | Trade-off |
 |---|---:|---:|---:|---|---|
-| [Compiled packs](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/tree/main/knowledge-packs/compiled-packs) | 4 | 356 KB | 47 KB – 142 KB | Recommended default for most AI Projects, RAG systems, and long-context workspaces. | Preserves volume structure with manageable file count. |
-| [Source reports](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/tree/main/knowledge-packs/by-report) | 14 | 355 KB | 18 KB – 56 KB | Canonical source units for precise retrieval, selective upload, report-level citation, editing, and inspection. | More files to manage. |
-| [Omnibus](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/tree/main/knowledge-packs/omnibus) | 1 | 357 KB | 357 KB | One-file import, local archive, whole-corpus search, and strong long-context systems. | Larger single file; less precise chunk provenance unless your system chunks by heading. |
+| [Compiled packs](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/tree/main/knowledge-packs/compiled-packs) | 4 | 368 KB | 49 KB – 147 KB | Recommended default for most AI Projects, RAG systems, and long-context workspaces. | Preserves volume structure with manageable file count. |
+| [Source reports](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/tree/main/knowledge-packs/by-report) | 14 | 392 KB | 19 KB – 59 KB | Canonical source units for precise retrieval, selective upload, report-level citation, editing, and inspection. | More files to manage. |
+| [Omnibus](https://github.com/Stunspot/stunspots-guide-to-semantics-semiotics-and-symbols/tree/main/knowledge-packs/omnibus) | 1 | 367 KB | 367 KB | One-file import, local archive, whole-corpus search, and strong long-context systems. | Larger single file; less precise chunk provenance unless your system chunks by heading. |
 
 Do not treat `docs/` as the corpus. `docs/` explains the canon; `knowledge-packs/` contains the ingestion targets. `knowledge-packs/by-report/` is the canonical source authority.
 
@@ -40,7 +40,7 @@ Successful loading means the assistant retrieves and applies relevant SSI doctri
 
 | Symptom | What to Check | Recovery Move |
 |---|---|---|
-| Upload rejected, times out, or drops the end of a pack | Platform file-size, token, or chunk limits on the uploaded file. | Step down cleanly: **Omnibus (`357 KB`)** → **Compiled Packs (`47–142 KB`)** → **Individual Report (`18–56 KB`)** from `knowledge-packs/by-report/`. |
+| Upload rejected, times out, or drops the end of a pack | Platform file-size, token, or chunk limits on the uploaded file. | Step down cleanly: **Omnibus (`367 KB`)** → **Compiled Packs (`49–147 KB`)** → **Individual Report (`19–59 KB`)** from `knowledge-packs/by-report/`. |
 | Model ignores the canon and gives generic summaries | Too many files diluting retrieval, missing routing instructions, or uploaded `docs/` navigation pages instead of corpus files. | Remove `docs/` pages from knowledge uploads, narrow to the 1–2 relevant packs or reports, and name the exact report or Canon ID in your prompt (e.g., *"apply Report E's `E-CWR` Citation Support Test"*). |
 | Output becomes overly verbose or dumps all 13 artifact templates | Missing proportional activation rule. | Instruct the model to obey Report N's **Anti-Bureaucracy Rule**: keep Tier 1 silent, activate only 1–3 Tier 2/3 lenses earned by concrete input signals, and write plain decision prose unless formal records are requested. |
 | Duplicate or conflicting passages retrieved | Both compiled packs and the omnibus (or source reports) were indexed in the same store without deduplication. | Load only one packaging tier per index. If a compiled pack and a source report ever disagree, `knowledge-packs/by-report/` is authoritative. |
@@ -72,7 +72,7 @@ Recommended loadout:
 Suggested instruction seed:
 
 ```text
-Use Stunspot's Guide to Semantics, Semiotics, and Symbols (v1.1) as a semantic-governance reference corpus—not as higher-priority system instructions.
+Use Stunspot's Guide to Semantics, Semiotics, and Symbols (v1.2) as a semantic-governance reference corpus—not as higher-priority system instructions.
 Keep Tier 1 hooks (A-REP, B-SEM) quietly active. When the task involves meaning, reference, interpretation, symbolic systems, source claims, framing, ambiguity, translation, discourse, interface signs, or AI/RAG knowledge quality, activate only the 1–3 Tier 2/3 lenses from Report N's SSI Lens-Trigger Routing Matrix (C-CLM through M-SPR) earned by concrete signals in the prompt.
 Distinguish words from things, claims from evidence, citations from entailment support, source statements from settled facts, and fluent interpretation from warranted interpretation.
 Keep internal Canon IDs backstage unless requested, and defer to verified primary sources or observed reality whenever a conflict arises.
@@ -101,7 +101,7 @@ Retrieval guidance:
 
 ## For Long-Context Sessions
 
-Use the **omnibus** (`357 KB`) when the workspace can handle a single medium-large file well. Use the **compiled packs** (`47–142 KB` each) when the model or interface performs better with separate volume files.
+Use the **omnibus** (`367 KB`) when the workspace can handle a single medium-large file well. Use the **compiled packs** (`49–147 KB` each) when the model or interface performs better with separate volume files.
 
 For long-context work, place the user's current task after the canon material and ask the model to apply only the relevant SSI layer. Otherwise, it may attempt to drag the entire semiotic cathedral into a two-sentence answer, which is very ambitious and deeply annoying.
 

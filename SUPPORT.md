@@ -1,6 +1,6 @@
 # Support
 
-This repository is the public source and packaging home for **Stunspot's Guide to Semantics, Semiotics, and Symbols** (**v1.1**). It contains Markdown source reports, GitHub Pages navigation, citation and license records, manifests, and upload-ready knowledge packs.
+This repository is the public source and packaging home for **Stunspot's Guide to Semantics, Semiotics, and Symbols** (**v1.2**). It contains Markdown source reports, GitHub Pages navigation, citation and license records, manifests, and upload-ready knowledge packs.
 
 ## Repository Help and Corrections
 
@@ -20,7 +20,7 @@ For commercial licensing questions, collaboration, consulting, or other business
 
 ## Scope
 
-This repository is not executable software. It does not provide runtime support, API support, installation support, model-provider support, or troubleshooting for third-party AI tools.
+This repository distributes Markdown knowledge materials alongside a small maintainer build/verification script (`scripts/build_and_verify.py`), not hosted or runtime software. It does not provide runtime support, API support, installation support, model-provider support, or troubleshooting for third-party AI tools.
 
 Repository support is maintainer-operated and best effort; no response-time or resolution-time service level is promised. If an issue remains reproducible, add concise new evidence to the existing report rather than opening duplicates.
 

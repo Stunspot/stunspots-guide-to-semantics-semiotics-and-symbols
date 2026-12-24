@@ -15,11 +15,11 @@ Report K opens **Volume III (Constraint, Instability, and Translation Layers)** 
 
 ## 2. Inherited Foundations from Reports A–J
 
-- **From Report A:** Dating (`Word_1990 ≠ Word_2026`) and Indexing (`Term_Sense1 ≠ Term_Sense2`) are mandatory defenses against lexical anachronism and equivocation.
-- **From Report B:** Words function inside community codes and open Encyclopedias, not frozen one-to-one dictionaries.
-- **From Report C:** Structural/syntactic ambiguity (attachment, scope, coreference) interacts with lexical sense ambiguity; resolving one often requires resolving the other.
-- **From Report D:** Graded prototypes and radial categories explain how multiple senses radiate outward from a core conceptual center.
-- **From Report E:** Warrant depends on sense identity—sliding between two senses mid-argument breaks the Citation Support Test's *Same Boundary* rule.
+- **From [Report A](../by-report/a-reality-representation-and-abstraction.md):** Dating (`Word_1990 ≠ Word_2026`) and Indexing (`Term_Sense1 ≠ Term_Sense2`) are mandatory defenses against lexical anachronism and equivocation.
+- **From [Report B](../by-report/b-sign-relations-codes-and-semiosis.md):** Words function inside community codes and open Encyclopedias, not frozen one-to-one dictionaries.
+- **From [Report C](../by-report/c-linguistic-structure-and-compositional-meaning.md):** Structural/syntactic ambiguity (attachment, scope, coreference) interacts with lexical sense ambiguity; resolving one often requires resolving the other.
+- **From [Report D](../by-report/d-concepts-categories-and-frames.md):** Graded prototypes and radial categories explain how multiple senses radiate outward from a core conceptual center.
+- **From [Report E](../by-report/e-reference-grounding-and-epistemic-validity.md):** Warrant depends on sense identity—sliding between two senses mid-argument breaks the Citation Support Test's *Same Boundary* rule.
 - **From Reports F–J:** Pragmatic relevance modulates *ad hoc* senses (F), metaphor and metonymy drive systematic polysemy (G), ideology and power shape euphemisms and contested labels (H–I), and visual/interface context disambiguates polysemous icons and short labels (J).
 
 ---
@@ -60,7 +60,7 @@ Dictionaries are **weather reports**, not permanent statutes. Meanings migrate s
 |---|---|---|---|
 | **Broadening (Generalization)** | Specific → General | *Holiday* (holy day → any vacation day); *Arrive* (reach shore → reach any destination) | *Google* (brand name → generic web search); *Podcast* (iPod broadcast → any episodic digital audio) |
 | **Narrowing (Specialization)** | General → Specific | *Meat* (any solid food → animal flesh); *Deer* (any wild animal → Cervidae) | *Tablet* (any flat slab → touchscreen mobile computer); *Feed* (any supply → algorithmic content stream) |
-| **Metaphorical Extension / Blend** | Source Domain → Target Domain | *Foot* (body part → base of mountain) | *Mouse* (rodent → pointing device); *Cloud* (weather → distributed compute); *Desktop* (desk surface → GUI workspace, cf. Report G double-scope blend) |
+| **Metaphorical Extension / Blend** | Source Domain → Target Domain | *Foot* (body part → base of mountain) | *Mouse* (rodent → pointing device); *Cloud* (weather → distributed compute); *Desktop* (desk surface → GUI workspace, cf. [Report G](../by-report/g-metaphor-embodiment-and-cognitive-models.md) double-scope blend) |
 | **Amelioration** | Negative/Neutral → Positive | *Nice* (foolish/ignorant → pleasant); *Knight* (servant/boy → noble warrior) | *Sick / Wicked* (slang amelioration to *"impressive"*) |
 | **Pejoration** | Positive/Neutral → Negative | *Silly* (blessed/happy → foolish); *Villain* (farm worker → scoundrel) | *Spam* (canned pork brand → unsolicited junk messages via metaphorical extension + pejoration) |
 | **Semantic Bleaching** | Concrete/Contentful → Abstract/Grammatical | *Going to* (physical motion → future tense marker); *Very* (truly → generic intensifier) | *Literally* (strictly factual → emphatic intensifier) |
@@ -74,7 +74,7 @@ Dictionaries are **weather reports**, not permanent statutes. Meanings migrate s
 Under Relevance Theory (Sperber & Wilson; Robyn Carston), words rarely enter utterances with rigid definitions; listeners build context-tuned ***ad hoc* concepts** through narrowing or broadening. In *"The coffee is cold"*, *cold* narrows to *"cooler than drinkable hot coffee"*; in *"My inbox is a graveyard"*, *graveyard* broadens metaphorically to *"abandoned repository."*
 
 Disambiguation operates across three coordinated loops:
-1. **Reference Assignment:** Resolving indexicals and pronouns (Report F).
+1. **Reference Assignment:** Resolving indexicals and pronouns ([Report F](../by-report/f-context-intention-and-pragmatic-inference.md)).
 2. **Sense Selection:** Selecting the domain-consistent sense among homonyms/polysemes.
 3. **Pragmatic Enrichment:** Tuning scalar and vague predicates to the live comparison class.
 
@@ -153,7 +153,7 @@ Whereas strategic equivocation hides sense bleed to mislead, disciplined **promp
 
 ### 1. Sense Inventory Record (`K-SNS`)
 - **Token:** `Agent`
-- **Active Candidate Senses:** `[S1]` Tool-using software loop (AI/Computing); `[S2]` Fiduciary authorized to bind a principal (Law); `[S3]` Active chemical/biological cause (Chemistry/Medicine); `[S4]` Intelligence operative (Security); `[S5]` Thematic actor performing an action (Linguistics, Report C).
+- **Active Candidate Senses:** `[S1]` Tool-using software loop (AI/Computing); `[S2]` Fiduciary authorized to bind a principal (Law); `[S3]` Active chemical/biological cause (Chemistry/Medicine); `[S4]` Intelligence operative (Security); `[S5]` Thematic actor performing an action (Linguistics, [Report C](../by-report/c-linguistic-structure-and-compositional-meaning.md)).
 - **Disambiguation Rule:** Anchor domain code before inference; reject cross-sense leaps (e.g., `[S1] → [S2]` legal authority).
 
 ### 2. Meaning Drift Record (`K-DRF`)
@@ -212,9 +212,9 @@ Whereas strategic equivocation hides sense bleed to mislead, disciplined **promp
 
 | Concept | Report K Owns | Deepened In | Boundary Rule |
 |---|---|---|---|
-| **Cross-Lingual Sense Transfer** | Within-language sense manifolds & drift | **Report L** (Translation & Domain Transfer) | K tracks instability inside a language/code; L tracks what happens when unstable senses cross borders. |
-| **Deliberate Equivocation & Propaganda** | Structural mechanics of polysemy, euphemism & glosslighting | **Report M** (Semantic Pathologies & Manipulation) | K maps everyday instability and controlled leverage; M performs forensic motive/pathology diagnosis. |
-| **Runtime Sense Routing & Tagging** | Conceptual sense/drift artifacts (`K-SNS`, `K-DRF`) | **Report N** (Knowledge Infrastructure & Governance) | K defines what to track; N operationalizes when and how the assistant activates it. |
+| **Cross-Lingual Sense Transfer** | Within-language sense manifolds & drift | **[Report L](#l-translation-domain-transfer--cross-cultural-variance)** (Translation & Domain Transfer) | K tracks instability inside a language/code; L tracks what happens when unstable senses cross borders. |
+| **Deliberate Equivocation & Propaganda** | Structural mechanics of polysemy, euphemism & glosslighting | **[Report M](../by-report/m-semantic-pathologies-manipulation-and-interpretive-failure.md)** (Semantic Pathologies & Manipulation) | K maps everyday instability and controlled leverage; M performs forensic motive/pathology diagnosis. |
+| **Runtime Sense Routing & Tagging** | Conceptual sense/drift artifacts (`K-SNS`, `K-DRF`) | **[Report N](../by-report/n-knowledge-infrastructure-artifacts-and-assistant-governance.md)** (Knowledge Infrastructure & Governance) | K defines what to track; N operationalizes when and how the assistant activates it. |
 
 ---
 
@@ -240,7 +240,7 @@ Whereas strategic equivocation hides sense bleed to mislead, disciplined **promp
 
 ## 16. What Report K Gives the Canon
 
-Report K gives the canon its **semantic-instability layer**. It turns ambiguity, polysemy, vagueness, euphemism cycles, reclamation, and historical drift into structured operational diagnostics—preparing the ground for **Report L**, which tracks how those living meanings survive (or break) when moving across languages, expert domains, and cultures.
+Report K gives the canon its **semantic-instability layer**. It turns ambiguity, polysemy, vagueness, euphemism cycles, reclamation, and historical drift into structured operational diagnostics—preparing the ground for **[Report L](#l-translation-domain-transfer--cross-cultural-variance)**, which tracks how those living meanings survive (or break) when moving across languages, expert domains, and cultures.
 
 ---
 
@@ -270,10 +270,10 @@ Report L closes **Volume III (Constraint, Instability, and Translation Layers)**
 ## 2. Inherited Foundations from Reports A–K
 
 - **From Reports A–B:** Translation moves a sign-relation from one community's code and Encyclopedia into another; no single target sign reproduces every contour of the source territory.
-- **From Report C:** Morphosyntax, case, modality, negation, and grammatical evidentiality must survive transit without polarity reversal or **modal strengthening** (never turn *"suggests"* into *"proves"* while simplifying!).
+- **From [Report C](../by-report/c-linguistic-structure-and-compositional-meaning.md):** Morphosyntax, case, modality, negation, and grammatical evidentiality must survive transit without polarity reversal or **modal strengthening** (never turn *"suggests"* into *"proves"* while simplifying!).
 - **From Reports D–E:** Institutional terms of art belong to dated, jurisdiction-specific governance planes; functional transfer must preserve evidentiary warrant and dating accuracy.
 - **From Reports F–J:** Politeness scripts, honorifics, conceptual metaphors, cultural myths, color/icon symbolics, and UI layouts do not travel intact across cultural borders.
-- **From Report K:** Polysemy, false friends, and semantic drift multiply at borders—an active sense in Source Language A frequently maps to three distinct lexemes in Target Language B.
+- **From [Report K](#k-ambiguity-polysemy--semantic-drift):** Polysemy, false friends, and semantic drift multiply at borders—an active sense in Source Language A frequently maps to three distinct lexemes in Target Language B.
 
 ---
 
@@ -409,8 +409,8 @@ Linguist Anna Wierzbicka developed **NSM**—approximately 65 cross-linguistical
 |---|---|---|
 | **Polysemy Collapse** | Frequency-biased sense choice in target language | Lock active domain sense (`K-SNS`) before translating. |
 | **Culture Laundering** | Over-domesticating culture-specific items | Preserve source term with concise gloss (foreignization). |
-| **Modality Strengthening in Simplification** | Turning hedged expert wording (*"suggests"*) into certainty (*"proves"*) | Audit modal verbs and attribution before and after simplification (Report C & E). |
-| **Stale Institutional Equivalence** | Using repealed or superseded foreign legal/clinical mappings | Verify current effective jurisdiction & statute date (Report A & D). |
+| **Modality Strengthening in Simplification** | Turning hedged expert wording (*"suggests"*) into certainty (*"proves"*) | Audit modal verbs and attribution before and after simplification ([Report C](../by-report/c-linguistic-structure-and-compositional-meaning.md) & E). |
+| **Stale Institutional Equivalence** | Using repealed or superseded foreign legal/clinical mappings | Verify current effective jurisdiction & statute date ([Report A](../by-report/a-reality-representation-and-abstraction.md) & D). |
 | **Schema Isomorphism Fallacy** | Merging fields with similar names as exact matches | Tag explicitly with SKOS/SSSOM predicates (`exactMatch` vs. `closeMatch`). |
 | **Output Language Drift** | Collapsing non-English workflow into English output | Enforce explicit target-language lock on final generation. |
 

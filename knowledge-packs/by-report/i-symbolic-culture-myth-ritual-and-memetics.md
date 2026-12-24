@@ -1,10 +1,67 @@
+---
+type: Reference
+title: "I. Symbolic Culture, Myth, Ritual & Memetics"
+description: "Maps cultural symbols, mythic structures, ritual action, memetic propagation, and the social charge attached to recurring symbolic forms."
+tags:
+  - semantics
+  - semiotics
+  - symbolic
+  - culture
+  - myth
+  - ritual
+  - i-sym
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rep
+    resource: "/a-reality-representation-and-abstraction.md"
+    title: "A. Reality, Representation & Abstraction"
+  - id: canon-b-sem
+    resource: "/b-sign-relations-codes-and-semiosis.md"
+    title: "B. Sign-Relations, Codes & Semiosis"
+  - id: canon-c-clm
+    resource: "/c-linguistic-structure-and-compositional-meaning.md"
+    title: "C. Linguistic Structure & Compositional Meaning"
+  - id: canon-d-cat
+    resource: "/d-concepts-categories-and-frames.md"
+    title: "D. Concepts, Categories & Frames"
+  - id: canon-e-cwr
+    resource: "/e-reference-grounding-and-epistemic-validity.md"
+    title: "E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action"
+  - id: canon-f-pcr
+    resource: "/f-context-intention-and-pragmatic-inference.md"
+    title: "F. Context, Intention & Pragmatic Inference"
+  - id: canon-g-met
+    resource: "/g-metaphor-embodiment-and-cognitive-models.md"
+    title: "G. Metaphor, Embodiment & Cognitive Models"
+  - id: canon-h-dsc
+    resource: "/h-discourse-narrative-and-social-reality.md"
+    title: "H. Discourse, Narrative & Social Reality"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039269"
+    title: "Stunspot's Guide to Semantics, Semiotics, and Symbols (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report I (10 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Semantics, Semiotics, and Symbols"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "I"
+x-cd-artifact-id: "I-SYM"
+x-cd-volume: "Volume 2. F-J — Operating Domains of Meaning Construction"
+---
 # I. Symbolic Culture, Myth, Ritual & Memetics
 
 ## Abstract
 
 Symbolic culture is the high-compression layer of social meaning. It turns signs, stories, gestures, objects, colors, rituals, badges, memes, brands, taboos, and sacred forms into social technologies: tools that organize identity, loyalty, memory, emotion, legitimacy, boundary, and collective action.
 
-Reports A–H established the prior architecture. Report A disciplined representation against reality. Report B explained signs, codes, and semiosis. Report C explained how linguistic forms become propositions and claims. Report D explained concepts, categories, frames, and boundaries. Report E established warrant, grounding, evidence, and confidence. Report F explained utterance-in-context and pragmatic force. Report G explained embodied metaphor, analogy, and affective cognitive mapping. Report H explained discourse, narrative, ideology, institutional language, legitimacy, and social reality.
+Reports A–H established the prior architecture. [Report A](./a-reality-representation-and-abstraction.md) disciplined representation against reality. [Report B](./b-sign-relations-codes-and-semiosis.md) explained signs, codes, and semiosis. [Report C](./c-linguistic-structure-and-compositional-meaning.md) explained how linguistic forms become propositions and claims. [Report D](./d-concepts-categories-and-frames.md) explained concepts, categories, frames, and boundaries. [Report E](./e-reference-grounding-and-epistemic-validity.md) established warrant, grounding, evidence, and confidence. [Report F](./f-context-intention-and-pragmatic-inference.md) explained utterance-in-context and pragmatic force. [Report G](./g-metaphor-embodiment-and-cognitive-models.md) explained embodied metaphor, analogy, and affective cognitive mapping. [Report H](./h-discourse-narrative-and-social-reality.md) explained discourse, narrative, ideology, institutional language, legitimacy, and social reality.
 
 Report I now explains how cultures condense whole worlds of meaning into symbolic artifacts and practices that people can salute, wear, chant, buy, mock, defend, remix, fear, mourn, celebrate, violate, or punish.
 
@@ -20,21 +77,21 @@ Semantic intelligence becomes culturally literate when it can identify not only 
 
 Report I does not redo the preceding canon. It inherits it.
 
-From **Report A**, symbolic analysis inherits map/territory discipline. A symbol is not the thing symbolized. A flag is not the nation; a wedding ring is not the marriage; a logo is not the product; a badge is not the underlying competence. But symbolic forms can still have real consequences because groups act through them.
+From **[Report A](./a-reality-representation-and-abstraction.md)**, symbolic analysis inherits map/territory discipline. A symbol is not the thing symbolized. A flag is not the nation; a wedding ring is not the marriage; a logo is not the product; a badge is not the underlying competence. But symbolic forms can still have real consequences because groups act through them.
 
-From **Report B**, symbolic analysis inherits sign-relations, connotation, codes, interpretive communities, and semiosis. A symbol is a sign, but not every sign is symbolically charged. Report I focuses on the cases where signs become socially loaded, affectively intensified, and collectively actionable.
+From **[Report B](./b-sign-relations-codes-and-semiosis.md)**, symbolic analysis inherits sign-relations, connotation, codes, interpretive communities, and semiosis. A symbol is a sign, but not every sign is symbolically charged. Report I focuses on the cases where signs become socially loaded, affectively intensified, and collectively actionable.
 
-From **Report C**, symbolic analysis inherits structured linguistic forms: vows, slogans, pledges, chants, prayers, hashtags, taglines, ritual formulas, official declarations, and taboo words. Their force is not only grammatical; it is social, symbolic, and performative.
+From **[Report C](./c-linguistic-structure-and-compositional-meaning.md)**, symbolic analysis inherits structured linguistic forms: vows, slogans, pledges, chants, prayers, hashtags, taglines, ritual formulas, official declarations, and taboo words. Their force is not only grammatical; it is social, symbolic, and performative.
 
-From **Report D**, symbolic analysis inherits concepts, categories, frames, boundaries, prototypes, identity labels, and sacred/profane distinctions. Symbols often stabilize category membership: insider/outsider, pure/impure, loyal/disloyal, authentic/fake, blessed/cursed, premium/cringe, official/unofficial.
+From **[Report D](./d-concepts-categories-and-frames.md)**, symbolic analysis inherits concepts, categories, frames, boundaries, prototypes, identity labels, and sacred/profane distinctions. Symbols often stabilize category membership: insider/outsider, pure/impure, loyal/disloyal, authentic/fake, blessed/cursed, premium/cringe, official/unofficial.
 
-From **Report E**, symbolic analysis inherits warrant discipline. Symbolic force is not the same as factual support. A myth can organize memory without being reliable history. A brand can create trust without proving performance. A ritual can authorize status without changing biology. A meme can spread without representing consensus.
+From **[Report E](./e-reference-grounding-and-epistemic-validity.md)**, symbolic analysis inherits warrant discipline. Symbolic force is not the same as factual support. A myth can organize memory without being reliable history. A brand can create trust without proving performance. A ritual can authorize status without changing biology. A meme can spread without representing consensus.
 
-From **Report F**, symbolic analysis inherits pragmatic force. Rituals and symbolic statements are actions: they pledge, bless, accuse, purify, shame, authorize, welcome, exclude, commemorate, apologize, recruit, or mobilize.
+From **[Report F](./f-context-intention-and-pragmatic-inference.md)**, symbolic analysis inherits pragmatic force. Rituals and symbolic statements are actions: they pledge, bless, accuse, purify, shame, authorize, welcome, exclude, commemorate, apologize, recruit, or mobilize.
 
-From **Report G**, symbolic analysis inherits embodied metaphor, image schemas, affective charge, analogy, archetypal patterning, and conceptual blending. Symbolic culture is saturated with purity, pollution, light, darkness, blood, roots, home, journeys, monsters, rebirth, sacrifice, ascent, fall, contagion, and cleansing.
+From **[Report G](./g-metaphor-embodiment-and-cognitive-models.md)**, symbolic analysis inherits embodied metaphor, image schemas, affective charge, analogy, archetypal patterning, and conceptual blending. Symbolic culture is saturated with purity, pollution, light, darkness, blood, roots, home, journeys, monsters, rebirth, sacrifice, ascent, fall, contagion, and cleansing.
 
-From **Report H**, symbolic analysis inherits discourse, narrative, ideology, legitimacy, institutional facts, and social reality. Report H explains the social architecture. Report I explains the high-compression symbolic objects and practices that carry that architecture through culture.
+From **[Report H](./h-discourse-narrative-and-social-reality.md)**, symbolic analysis inherits discourse, narrative, ideology, legitimacy, institutional facts, and social reality. [Report H](./h-discourse-narrative-and-social-reality.md) explains the social architecture. Report I explains the high-compression symbolic objects and practices that carry that architecture through culture.
 
 ---
 
@@ -744,7 +801,7 @@ Symbolic artifacts should be tagged as symbolic artifacts, not merely as topic c
 | Collective affect pathologizing | Treating group emotion as automatically irrational | Ask what emotion coordinates and whether warrant supports it |
 | Participation = endorsement | Assuming symbolic participation equals full belief | Check sincerity, irony, coercion, play, trend pressure |
 | Virality = consensus | Treating circulation as agreement | Distinguish approval, outrage, mockery, algorithmic spread |
-| Symbolic efficacy = proof | Treating powerful symbol as factual evidence | Apply Report E warrant discipline |
+| Symbolic efficacy = proof | Treating powerful symbol as factual evidence | Apply [Report E](./e-reference-grounding-and-epistemic-validity.md) warrant discipline |
 | Manipulation lens too early | Treating all symbolic behavior as propaganda | First analyze function; then assess manipulation if warranted |
 | Stale-symbol error | Using old symbolic meaning after drift | Date and index meaning by community/platform |
 | Trust-laundering | Borrowed symbol confers undeserved credibility | Identify issuer, authority scope, and warrant boundary |
@@ -832,15 +889,15 @@ The system should become able to say:
 
 Report I does not own everything symbolic-adjacent.
 
-**Report J** will deepen multimodal signs and interface symbolics: visual layout, typography, UI icons, diagrams, spatial meaning, cinematic language, auditory cues, gesture, and cross-modal composition.
+**[Report J](./j-multimodal-signs-and-interface-symbolics.md)** will deepen multimodal signs and interface symbolics: visual layout, typography, UI icons, diagrams, spatial meaning, cinematic language, auditory cues, gesture, and cross-modal composition.
 
-**Report K** will deepen ambiguity, polysemy, semantic drift, reclamation, euphemism cycles, and contested meaning.
+**[Report K](./k-ambiguity-polysemy-and-semantic-drift.md)** will deepen ambiguity, polysemy, semantic drift, reclamation, euphemism cycles, and contested meaning.
 
-**Report L** will deepen translation, localization, cross-cultural variance, domain transfer, stakeholder vocabularies, and interoperability.
+**[Report L](./l-translation-domain-transfer-and-cross-cultural-variance.md)** will deepen translation, localization, cross-cultural variance, domain transfer, stakeholder vocabularies, and interoperability.
 
-**Report M** will deepen manipulation, propaganda, dog whistles, symbolic misfires, framing traps, hallucinated patterns, and interpretive failure.
+**[Report M](./m-semantic-pathologies-manipulation-and-interpretive-failure.md)** will deepen manipulation, propaganda, dog whistles, symbolic misfires, framing traps, hallucinated patterns, and interpretive failure.
 
-**Report N** will operationalize the knowledge infrastructure: symbol records, annotation systems, semantic graphs, retrieval metadata, governance workflows, and evaluation rubrics.
+**[Report N](./n-knowledge-infrastructure-artifacts-and-assistant-governance.md)** will operationalize the knowledge infrastructure: symbol records, annotation systems, semantic graphs, retrieval metadata, governance workflows, and evaluation rubrics.
 
 Report I’s job is narrower and sharper:
 
@@ -879,7 +936,7 @@ Report I gives the Semantic-Semiotic Intelligence canon the **collective-symboli
 
 It explains how meanings become culture you can wear, chant, salute, purchase, fear, defend, remix, desecrate, inherit, or mourn. It shows how symbols operate as social technologies that organize identity, loyalty, memory, emotion, taboo, ritual, legitimacy, and group action.
 
-Where Report H explained how discourse and narrative build social realities, Report I explains how those realities are condensed into charged symbolic vehicles and repeated practices. It gives the canon tools for distinguishing symbolic efficacy from epistemic warrant, sacred boundary from ordinary preference, meme from joke, ritual from habit, myth from falsehood, brand promise from product evidence, archetype from stereotype, and virality from consensus.
+Where [Report H](./h-discourse-narrative-and-social-reality.md) explained how discourse and narrative build social realities, Report I explains how those realities are condensed into charged symbolic vehicles and repeated practices. It gives the canon tools for distinguishing symbolic efficacy from epistemic warrant, sacred boundary from ordinary preference, meme from joke, ritual from habit, myth from falsehood, brand promise from product evidence, archetype from stereotype, and virality from consensus.
 
 The SSI canon can now diagnose symbolic artifacts by asking:
 

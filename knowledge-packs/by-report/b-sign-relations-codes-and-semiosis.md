@@ -1,14 +1,49 @@
+---
+type: Reference
+title: "B. Sign-Relations, Codes & Semiosis"
+description: "Defines signs as relation-events among sign-vehicle, object, interpretant, code, and context; introduces semiosis, icon/index/symbol distinctions, and code systems."
+tags:
+  - semantics
+  - semiotics
+  - sign-relations
+  - codes
+  - semiosis
+  - b-sem
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rep
+    resource: "/a-reality-representation-and-abstraction.md"
+    title: "A. Reality, Representation & Abstraction"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039269"
+    title: "Stunspot's Guide to Semantics, Semiotics, and Symbols (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report B (14 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Semantics, Semiotics, and Symbols"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "B"
+x-cd-artifact-id: "B-SEM"
+x-cd-volume: "Volume 1. A-E — Foundations of Representation, Meaning, and Evaluation"
+---
 # B. Sign-Relations, Codes & Semiosis
 
 ## 1. Abstract
 
-While Report A (*Reality, Representation & Abstraction*) policed the boundary between symbolic maps and external territory, Report B investigates the internal machinery of the map itself: **signs, codes, and semiosis**. Its central thesis is that a sign is not a static container holding a meaning-object inside it, but a **relation-event** in which a sign-vehicle, an object, an interpretant, a code, and a context coordinate to generate further meaning through recursive semiosis. For an AI assistant, semiotic intelligence is the operational ability to identify which code makes a sign legible, distinguish iconic, indexical, and symbolic modes of reference, separate denotation from connotation and myth, and keep recursive chains of interpretation anchored to real referents.
+While [Report A](./a-reality-representation-and-abstraction.md) (*Reality, Representation & Abstraction*) policed the boundary between symbolic maps and external territory, Report B investigates the internal machinery of the map itself: **signs, codes, and semiosis**. Its central thesis is that a sign is not a static container holding a meaning-object inside it, but a **relation-event** in which a sign-vehicle, an object, an interpretant, a code, and a context coordinate to generate further meaning through recursive semiosis. For an AI assistant, semiotic intelligence is the operational ability to identify which code makes a sign legible, distinguish iconic, indexical, and symbolic modes of reference, separate denotation from connotation and myth, and keep recursive chains of interpretation anchored to real referents.
 
 ---
 
 ## 2. Inherited Foundations from Report A
 
-Report B operates under a continuity contract with Report A's semantic constitution:
+Report B operates under a continuity contract with [Report A](./a-reality-representation-and-abstraction.md)'s semantic constitution:
 
 - The map is not the territory, and the word is not the thing.
 - Every representation is partial (*non-allness*), selective (*abstraction*), and order-stratified (*self-reflexiveness*).
@@ -57,7 +92,7 @@ For an AI assistant, a user's prompt is never merely a token sequence. It is a s
 | **Signifier** | Expression plane in Saussure's dyadic model. | **Signified** (the associated concept). | Keep lexical surface distinct from conceptual content. |
 | **Representamen** | The sign-form initiating a Peircean triadic relation. | **Object** (what it stands for). | Treat each user prompt, retrieved chunk, or UI cue as a representamen. |
 | **Object** | What the sign stands for: *Immediate Object* (as depicted inside the sign) vs. *Dynamic Object* (external reality). | **Interpretant** (the downstream effect). | Distinguish what a text *describes* (immediate) from the real state (dynamic) it claims to track. |
-| **Referent** | Specific indexed entity, event, or state in the territory picked out by the sign. | **Concept** (general mental class). | Index and date referents per Report A before asserting empirical truth. |
+| **Referent** | Specific indexed entity, event, or state in the territory picked out by the sign. | **Concept** (general mental class). | Index and date referents per [Report A](./a-reality-representation-and-abstraction.md) before asserting empirical truth. |
 | **Interpretant** | The meaning-effect, behavioral uptake, or next sign produced in an interpreter. | **Interpreter** (the agent experiencing it). | Treat the assistant's reply as an interpretant that immediately becomes a new sign for the user. |
 | **Code** | System of rules correlating an expression system (*s-code*) with a content system. | **Dictionary** (flat one-to-one lookup list). | Identify the active code (*US contract law*, *clinical radiology*, *Python 3*, *casual slang*) before decoding. |
 | **Convention** | Socially stabilized habit linking a sign-vehicle to a meaning within a community. | **Causal Index** (physical/factual linkage). | Never treat a socially agreed badge or label as a law of nature. |
@@ -120,7 +155,7 @@ A RAG interaction is a four-stage **semiosis chain**:
 3. **Model Synthesis (`Interpretant 1`):** The assistant integrates prompt + retrieved spans into a reply.
 4. **User Uptake (`Interpretant 2 → Representamen 2`):** The user acts on or corrects the reply, initiating the next link in the chain.
 
-**Bounding Unlimited Semiosis:** Left unchecked, signs endlessly generate further signs—creating **interpretant runaway** (speculative drift, hallucinated associations, or circular paraphrases detached from evidence). SSI halts runaway semiosis by anchoring every step to indexed coordinates, dated sources, and Report E's warrant checks.
+**Bounding Unlimited Semiosis:** Left unchecked, signs endlessly generate further signs—creating **interpretant runaway** (speculative drift, hallucinated associations, or circular paraphrases detached from evidence). SSI halts runaway semiosis by anchoring every step to indexed coordinates, dated sources, and [Report E](./e-reference-grounding-and-epistemic-validity.md)'s warrant checks.
 
 ---
 
@@ -138,7 +173,7 @@ A RAG interaction is a four-stage **semiosis chain**:
 
 - **Legal & Regulatory Systems:** Dense symbolic codes whose terms of art carry institutional force; legal texts often encode broader social norms (e.g., property protection) beneath procedural rules and operate semi-autonomously through self-defined statutory vocabularies.
 - **Human-Computer Interaction (UI):** Interface widgets combine *affordances* (actual action possibilities) and *signifiers* (perceptible cues like button depth, color, and labels). A `"Send"` button operates physically (pixels), syntactically (distinct from neighboring controls), semantically (signifying transmission), and pragmatically (executing communication).
-- **Scientific & Technical Diagrams:** Iconic-symbolic hybrids encoding quantitative or relational structure. Assistants must never confuse the visual schema for raw measurements without checking scales and provenance (deepened in Report J).
+- **Scientific & Technical Diagrams:** Iconic-symbolic hybrids encoding quantitative or relational structure. Assistants must never confuse the visual schema for raw measurements without checking scales and provenance (deepened in [Report J](./j-multimodal-signs-and-interface-symbolics.md)).
 - **Digital Artifacts (Emojis & Memes):** High-context polysemic signs whose denotation frequently diverges from community connotation (e.g., the skull emoji 💀 denoting death/hazard literally while connoting *"dying of laughter"* in younger digital communities).
 - **RAG Citation Infrastructure:** Citations and metadata are *signs about signs*. Stripping page, section, or line coordinates during naive chunking breaks indexical integrity and turns citations into decorative symbols rather than verifiable indices.
 
@@ -147,7 +182,7 @@ A RAG interaction is a four-stage **semiosis chain**:
 ## 13. Semiotic Doctrine for LLM/RAG Assistants
 
 1. **Identify the Active Code First:** Determine whether legal, clinical, engineering, financial, platform-specific, or colloquial rules govern the sign-vehicle before decoding.
-2. **Treat Citations as Verifiable Indices, Not Ornaments:** Check both that the index pointer resolves to a real span AND that the target span supports the claim (Report E).
+2. **Treat Citations as Verifiable Indices, Not Ornaments:** Check both that the index pointer resolves to a real span AND that the target span supports the claim ([Report E](./e-reference-grounding-and-epistemic-validity.md)).
 3. **Isolate Connotation from Denotation:** Flag loaded or mythic source vocabulary rather than silently adopting it into neutral synthesis.
 4. **Separate Icon, Index, and Symbol:** Never mistake a conventional badge (symbol) for causal proof (index) or a stylized schematic (icon) for literal reality.
 5. **Name the Interpretive Community:** When a sign carries divergent readings across communities (badges, emojis, jargon, political terms), specify whose code is being applied.
@@ -161,7 +196,7 @@ A RAG interaction is a four-stage **semiosis chain**:
 |---|---|---|---|
 | **Wrong-Code Decoding** | Applying the wrong community's rules to a signifier. | Technical term read colloquially, or slang read literally. | Identify active domain/community code; clarify if ambiguous. |
 | **False Index** | A citation, link, or metadata coordinate points to a nonexistent or non-supporting target. | Broken URL, wrong section, or span lacks the cited claim. | Verify exact span coordinates and entailment; drop or correct ungrounded pointers. |
-| **Stale Index** | Pointer targets a real document whose referent or policy has since changed. | Outdated timestamp, superseded version, dead anchor. | Apply Report A dating check; flag supersession explicitly. |
+| **Stale Index** | Pointer targets a real document whose referent or policy has since changed. | Outdated timestamp, superseded version, dead anchor. | Apply [Report A](./a-reality-representation-and-abstraction.md) dating check; flag supersession explicitly. |
 | **Mistaken Icon** | Treating a visual resemblance or diagram as literal physical mechanism. | Over-literal reading of a schematic, metaphor graphic, or skeuomorphic icon. | Separate iconic representation from underlying physical/software reality. |
 | **Symbol/Referent Collapse** | Treating a conventional label or badge as intrinsic essence or causal proof. | *"Verified badge = trustworthy expert"* reasoning. | Deconstruct into Sign-Vehicle, Convention/Issuer, and Independent Warrant. |
 | **Connotation Leakage** | Silently adopting biased second-order associations from retrieved text. | Loaded adjectives/labels carried into neutral summary unattributed. | Attribute loaded phrasing to its source or rewrite in denotative terms. |
@@ -195,7 +230,7 @@ A RAG interaction is a four-stage **semiosis chain**:
 
 | Field | Format / Values | Operational Benefit |
 |---|---|---|
-| `sign_vehicle_type` | `text` \| `table` \| `diagram` \| `ui_element` \| `emoji_meme` \| `audio_video` | Selects the right decoding lens (linking to Report J) |
+| `sign_vehicle_type` | `text` \| `table` \| `diagram` \| `ui_element` \| `emoji_meme` \| `audio_video` | Selects the right decoding lens (linking to [Report J](./j-multimodal-signs-and-interface-symbolics.md)) |
 | `semiotic_modes` | Subset of `{icon, index, symbol}` | Clarifies whether meaning rests on likeness, linkage, or convention |
 | `code_system` | e.g., `US_contract_law`, `ICD11_clinical`, `POSIX_shell`, `casual_digital` | Prevents cross-code decoding errors |
 | `interpretive_community` | Intended producer/audience community | Calibrates connotation, irony, and register |
@@ -208,11 +243,11 @@ A RAG interaction is a four-stage **semiosis chain**:
 
 | Concept | Report B Owns | Deepened In | Why the Boundary Matters |
 |---|---|---|---|
-| **Syntactics** | Sign-to-sign formal relation in principle | **Report C** (Grammar, Logical Form, Scope) | B defines the semiotic dimension; C supplies linguistic-logical mechanics. |
-| **Signified / Concept** | Link between signifier and concept | **Report D** (Prototypes, Frames, Categories) | B owns the sign relation; D owns conceptual neighborhood structure. |
-| **Object & Indexical Pointer** | How a sign points to an object | **Report E** (Reference, Evidence, Warrant) | B owns pointing; E owns epistemic proof and support testing. |
-| **Addresser / Addressee / Context** | Jakobson's communication factors | **Report F** (Speech Acts, Implicature, Deixis) | B lists the factors; F governs live interactional inference. |
-| **Novel Sign Production** | *Ratio difficilis* & iconic motivation | **Report G** (Metaphor, Embodiment, Blending) | B identifies motivated signs; G models cross-domain cognitive mapping. |
+| **Syntactics** | Sign-to-sign formal relation in principle | **[Report C](./c-linguistic-structure-and-compositional-meaning.md)** (Grammar, Logical Form, Scope) | B defines the semiotic dimension; C supplies linguistic-logical mechanics. |
+| **Signified / Concept** | Link between signifier and concept | **[Report D](./d-concepts-categories-and-frames.md)** (Prototypes, Frames, Categories) | B owns the sign relation; D owns conceptual neighborhood structure. |
+| **Object & Indexical Pointer** | How a sign points to an object | **[Report E](./e-reference-grounding-and-epistemic-validity.md)** (Reference, Evidence, Warrant) | B owns pointing; E owns epistemic proof and support testing. |
+| **Addresser / Addressee / Context** | Jakobson's communication factors | **[Report F](./f-context-intention-and-pragmatic-inference.md)** (Speech Acts, Implicature, Deixis) | B lists the factors; F governs live interactional inference. |
+| **Novel Sign Production** | *Ratio difficilis* & iconic motivation | **[Report G](./g-metaphor-embodiment-and-cognitive-models.md)** (Metaphor, Embodiment, Blending) | B identifies motivated signs; G models cross-domain cognitive mapping. |
 | **Connotation & Myth** | First- and second-order signification | **Reports H & I** (Discourse, Myth, Ritual, Memes) | B owns the semiotic mechanics; H & I own social power and collective culture. |
 
 ---
@@ -232,7 +267,7 @@ A RAG interaction is a four-stage **semiosis chain**:
 2. Every triadic sign links a Representamen to an Object via an Interpretant under a Code.
 3. Meaning is both differential (*this vs. that*) and relational (*this standing for that*).
 4. Identify the governing Code and Interpretive Community before decoding any sign.
-5. A citation is an indexical sign whose validity requires **both** an intact coordinate pointer and propositional support from the target object (Report E).
+5. A citation is an indexical sign whose validity requires **both** an intact coordinate pointer and propositional support from the target object ([Report E](./e-reference-grounding-and-epistemic-validity.md)).
 6. Icons resemble; Indices physically or causally connect; Symbols agree by convention—and real signs are usually hybrids.
 7. Semiosis is recursive; every assistant reply becomes a new sign-vehicle in the next turn.
 8. Denotation is literal correlation; Connotation is associative meaning; Myth is naturalized connotation.

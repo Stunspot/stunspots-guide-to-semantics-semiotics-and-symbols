@@ -1,11 +1,11 @@
 # Status
 
-*Stunspot's Guide to Semantics, Semiotics, and Symbols* is at **v1.1**: a reconciled, citation-cleaned, operationally unified public release of the Semantic-Semiotic Intelligence (SSI) canon as a model-facing Markdown knowledge corpus.
+*Stunspot's Guide to Semantics, Semiotics, and Symbols* is at **v1.2**: a reconciled, citation-cleaned, operationally unified public release of the Semantic-Semiotic Intelligence (SSI) canon as a model-facing Markdown knowledge corpus.
 
 ## Release Facts
 
-- Version: 1.1
-- Release date: 2026-12-22 (initial v1.0 release: 2026-06-27)
+- Version: 1.2
+- Release date: 2026-12-24 (v1.1 reconciliation: 2026-12-22; initial v1.0 release: 2026-06-27)
 - Source reports: 14
 - Compiled packs: 4
 - Omnibus files: 1

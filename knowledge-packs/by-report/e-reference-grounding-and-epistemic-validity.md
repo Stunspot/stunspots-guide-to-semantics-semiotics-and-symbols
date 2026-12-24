@@ -1,3 +1,48 @@
+---
+type: Reference
+title: "E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action"
+description: "Converts meaning into warranted use: claim, referent, truth condition, evidence, source relation, grounding path, confidence, uncertainty, and permissible action."
+tags:
+  - semantics
+  - semiotics
+  - reference
+  - grounding
+  - epistemic
+  - validity
+  - e-cwr
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rep
+    resource: "/a-reality-representation-and-abstraction.md"
+    title: "A. Reality, Representation & Abstraction"
+  - id: canon-b-sem
+    resource: "/b-sign-relations-codes-and-semiosis.md"
+    title: "B. Sign-Relations, Codes & Semiosis"
+  - id: canon-c-clm
+    resource: "/c-linguistic-structure-and-compositional-meaning.md"
+    title: "C. Linguistic Structure & Compositional Meaning"
+  - id: canon-d-cat
+    resource: "/d-concepts-categories-and-frames.md"
+    title: "D. Concepts, Categories & Frames"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039269"
+    title: "Stunspot's Guide to Semantics, Semiotics, and Symbols (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report E (13 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Semantics, Semiotics, and Symbols"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "E"
+x-cd-artifact-id: "E-CWR"
+x-cd-volume: "Volume 1. A-E — Foundations of Representation, Meaning, and Evaluation"
+---
 # E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action
 
 ## 1. Abstract
@@ -8,10 +53,10 @@ Report E closes Volume I of the Semantic-Semiotic Intelligence (SSI) canon. Repo
 
 ## 2. Inherited Foundations from Reports A–D
 
-- **From Report A:** Every claim is a partial, dated map; never confuse a proxy or summary with external territory.
-- **From Report B:** A citation is an indexical pointer whose operational validity requires checking the target object, not merely displaying a bracketed symbol.
-- **From Report C:** Claims arrive with polarity, modality, scope, conditional guards, and source attribution intact—warrant evaluation operates on that exact structured claim, never a flattened keyword topic.
-- **From Report D:** Categories sit on specific governance planes; what counts as qualifying evidence depends on the governing institutional or scientific standard.
+- **From [Report A](./a-reality-representation-and-abstraction.md):** Every claim is a partial, dated map; never confuse a proxy or summary with external territory.
+- **From [Report B](./b-sign-relations-codes-and-semiosis.md):** A citation is an indexical pointer whose operational validity requires checking the target object, not merely displaying a bracketed symbol.
+- **From [Report C](./c-linguistic-structure-and-compositional-meaning.md):** Claims arrive with polarity, modality, scope, conditional guards, and source attribution intact—warrant evaluation operates on that exact structured claim, never a flattened keyword topic.
+- **From [Report D](./d-concepts-categories-and-frames.md):** Categories sit on specific governance planes; what counts as qualifying evidence depends on the governing institutional or scientific standard.
 
 ---
 
@@ -56,7 +101,7 @@ Grounding begins with the referential hook:
 
 - **Proper Names & Rigid Designators (Saul Kripke):** A proper name tracks the same individual across counterfactual contexts through a historical-causal naming chain rather than a fragile checklist of descriptions.
 - **Definite Descriptions:** Pick out referents via properties (*"the current CFO"*), so their referent shifts across time and organizations.
-- **Indexicals (David Kaplan):** Words like *I, here, now, yesterday, this policy* combine a stable **character** (context rule) with a shifting **content** (actual referent in a specific context). Stripping metadata in RAG causes **indexical collapse**—treating *"updated yesterday"* in a 2023 memo as if it meant today (deepened in Report F).
+- **Indexicals (David Kaplan):** Words like *I, here, now, yesterday, this policy* combine a stable **character** (context rule) with a shifting **content** (actual referent in a specific context). Stripping metadata in RAG causes **indexical collapse**—treating *"updated yesterday"* in a 2023 memo as if it meant today (deepened in [Report F](./f-context-intention-and-pragmatic-inference.md)).
 - **Model Satisfaction vs. World Grounding (Tarski):** Knowing a proposition's truth conditions tells you what world-state satisfies it inside a formal or mental model; epistemic validity requires verifying that the *actual target territory* satisfies those conditions.
 
 ---
@@ -103,7 +148,7 @@ A citation earns warrant only after passing both a **Source Relation Audit** (pr
 1. **Same Proposition?** Does the cited span actually state or logically entail the exact claim being made (not merely mention the same keywords)?
 2. **Same Scope?** Does the source cover the same population, jurisdiction, system version, and timeframe?
 3. **Same Modality & Polarity?** Does the source match the claim's certainty (`may` vs. `will`), obligation (`should` vs. `must`), and negation?
-4. **Same Category Boundaries?** Does the source define key terms under the same governance plane (Report D)?
+4. **Same Category Boundaries?** Does the source define key terms under the same governance plane ([Report D](./d-concepts-categories-and-frames.md))?
 
 If any of the four checks fails, the citation is **non-supporting**—narrow the claim, re-attribute it, or drop the citation.
 
@@ -138,7 +183,7 @@ Structured verification schema for any consequential claim:
 
 | Field | Format / Values | Example |
 |---|---|---|
-| `claim` | Normalized proposition with polarity & modality (from Report C) | *"Annual vacation entitlement is 25 days for US full-time staff."* |
+| `claim` | Normalized proposition with polarity & modality (from [Report C](./c-linguistic-structure-and-compositional-meaning.md)) | *"Annual vacation entitlement is 25 days for US full-time staff."* |
 | `referent` | Indexed entity/policy/state | `Policy: ACME_US_PTO` |
 | `source_and_relation` | Source ID + proximity/authority/incentive | `HR_Memo_2024-09 (Primary, Institutional Owner)` |
 | `grounding_mode` | One or more of the 11 modes | `Documentary + Institutional` |
@@ -170,7 +215,7 @@ Classify every retrieved span relative to the generated claim:
 | **Fake Precision** | Emitting fabricated numeric certainty (`"92% certain"`) for qualitative evidence. | Switch to calibrated WEP + Analytic Confidence bands. |
 | **Retrieval-as-Grounding** | Treating `"retrieved from RAG"` as `"true in reality."` | Label as `"retrieved claim"` and check source date, provenance, and defeaters. |
 | **Association-to-Causation** | Inflating observational correlation into causal mechanism. | Downgrade predicate to `"associated with"` and note design limits. |
-| **Stale Source Dominance** | Answering from an older high-similarity chunk when a newer superseding record exists. | Enforce Report A dating; prioritize latest effective version and flag the supersession. |
+| **Stale Source Dominance** | Answering from an older high-similarity chunk when a newer superseding record exists. | Enforce [Report A](./a-reality-representation-and-abstraction.md) dating; prioritize latest effective version and flag the supersession. |
 | **Defeater Blindness** | Searching only for confirming chunks while ignoring contradictions or retraction notices. | Run an explicit Defeater Scan before closing high-stakes answers. |
 
 ---

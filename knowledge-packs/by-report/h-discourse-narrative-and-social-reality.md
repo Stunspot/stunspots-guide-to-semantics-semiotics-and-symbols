@@ -1,20 +1,74 @@
+---
+type: Reference
+title: "H. Discourse, Narrative & Social Reality"
+description: "Treats language as social action: discourse roles, narrative framing, institutional meaning, status, legitimacy, and shared reality formation."
+tags:
+  - semantics
+  - semiotics
+  - discourse
+  - narrative
+  - social
+  - reality
+  - h-dsc
+status: stable
+generated:
+  by: "team:collaborative-dynamics"
+  at: "2026-12-22T09:30:00Z"
+verified:
+  - by: "process:cd-canon-v1.1-reconciliation"
+    at: "2026-12-22T09:30:00Z"
+sources:
+  - id: canon-a-rep
+    resource: "/a-reality-representation-and-abstraction.md"
+    title: "A. Reality, Representation & Abstraction"
+  - id: canon-b-sem
+    resource: "/b-sign-relations-codes-and-semiosis.md"
+    title: "B. Sign-Relations, Codes & Semiosis"
+  - id: canon-c-clm
+    resource: "/c-linguistic-structure-and-compositional-meaning.md"
+    title: "C. Linguistic Structure & Compositional Meaning"
+  - id: canon-d-cat
+    resource: "/d-concepts-categories-and-frames.md"
+    title: "D. Concepts, Categories & Frames"
+  - id: canon-e-cwr
+    resource: "/e-reference-grounding-and-epistemic-validity.md"
+    title: "E. Reference, Grounding & Epistemic Validity - The Architecture of Warranted Semantic Action"
+  - id: canon-f-pcr
+    resource: "/f-context-intention-and-pragmatic-inference.md"
+    title: "F. Context, Intention & Pragmatic Inference"
+  - id: canon-g-met
+    resource: "/g-metaphor-embodiment-and-cognitive-models.md"
+    title: "G. Metaphor, Embodiment & Cognitive Models"
+  - id: zenodo-canon
+    resource: "https://doi.org/10.5281/zenodo.21039269"
+    title: "Stunspot's Guide to Semantics, Semiotics, and Symbols (Zenodo archive)"
+    author: "human:stunspot"
+  - id: primary-anchor-bibliography
+    resource: "Curated Primary Anchor Bibliography in Report H (15 canonical works)"
+    title: "Primary Anchor Bibliography"
+x-cd-canon: "Stunspot's Guide to Semantics, Semiotics, and Symbols"
+x-cd-canon-version: "1.2"
+x-cd-report-code: "H"
+x-cd-artifact-id: "H-DSC"
+x-cd-volume: "Volume 2. F-J — Operating Domains of Meaning Construction"
+---
 # H. Discourse, Narrative & Social Reality
 
 ## 1. Abstract
 
-Report H supplies the **social-architecture layer** of Volume II in the Semantic-Semiotic Intelligence (SSI) canon. While Report F analyzed live utterances-in-context and Report G mapped the cognitive metaphors underneath them, Report H explains how repeated linguistic patterns scale into **discourses, narratives, ideologies, legitimacy regimes, and institutional social realities**. Social reality is constructed through collective recognition and institutional speech acts—yet remains fully real in its practical, legal, and material consequences.
+Report H supplies the **social-architecture layer** of Volume II in the Semantic-Semiotic Intelligence (SSI) canon. While [Report F](./f-context-intention-and-pragmatic-inference.md) analyzed live utterances-in-context and [Report G](./g-metaphor-embodiment-and-cognitive-models.md) mapped the cognitive metaphors underneath them, Report H explains how repeated linguistic patterns scale into **discourses, narratives, ideologies, legitimacy regimes, and institutional social realities**. Social reality is constructed through collective recognition and institutional speech acts—yet remains fully real in its practical, legal, and material consequences.
 
 ---
 
 ## 2. Inherited Foundations from Reports A–G
 
-- **From Report A:** Social institutions and narratives are collective maps—never natural physical essences, yet consequential when actors coordinate around them.
-- **From Report B:** Ideologies and institutional codes stabilize second-order connotations and Barthesian myths across interpretive communities.
-- **From Report C:** Nominalization, passive voice, modality, and attribution choices are the micro-linguistic tools through which discourse assigns or hides agency.
-- **From Report D:** Institutional categories (*employee*, *disabled*, *at-risk*, *compliant*) operate on formal governance planes backed by authority.
-- **From Report E:** Narrative coherence and institutional legitimacy are distinct from empirical truth—a compelling story or official policy genre is never automatic proof of external fact.
-- **From Report F:** Institutional Declarations, speaker footing, and common-ground accommodation scale from two-person turns into public discourse.
-- **From Report G:** Recurring conceptual metaphors (*war*, *contagion*, *machine*, *market*) supply the narrative templates that make ideological frames feel intuitive.
+- **From [Report A](./a-reality-representation-and-abstraction.md):** Social institutions and narratives are collective maps—never natural physical essences, yet consequential when actors coordinate around them.
+- **From [Report B](./b-sign-relations-codes-and-semiosis.md):** Ideologies and institutional codes stabilize second-order connotations and Barthesian myths across interpretive communities.
+- **From [Report C](./c-linguistic-structure-and-compositional-meaning.md):** Nominalization, passive voice, modality, and attribution choices are the micro-linguistic tools through which discourse assigns or hides agency.
+- **From [Report D](./d-concepts-categories-and-frames.md):** Institutional categories (*employee*, *disabled*, *at-risk*, *compliant*) operate on formal governance planes backed by authority.
+- **From [Report E](./e-reference-grounding-and-epistemic-validity.md):** Narrative coherence and institutional legitimacy are distinct from empirical truth—a compelling story or official policy genre is never automatic proof of external fact.
+- **From [Report F](./f-context-intention-and-pragmatic-inference.md):** Institutional Declarations, speaker footing, and common-ground accommodation scale from two-person turns into public discourse.
+- **From [Report G](./g-metaphor-embodiment-and-cognitive-models.md):** Recurring conceptual metaphors (*war*, *contagion*, *machine*, *market*) supply the narrative templates that make ideological frames feel intuitive.
 
 ---
 
@@ -121,8 +175,8 @@ In digital ecosystems, **platform architecture** actively shapes discourse dynam
 |---|---|---|
 | **Genre Collapse** | Treating a policy, press release, or mission statement as neutral factual exposition. | Identify genre purpose (authorization, positioning, liability management) first. |
 | **Official-Language Overtrust** | Treating an institution's regime of truth as universal empirical reality. | Name the legitimation strategy and verify independent external warrant. |
-| **Narrative Overfitting** | Imposing intentional plot or conspiracy onto coincidental sequence. | Test temporal junctures, alternative causes, and base rates (Report E). |
-| **Identity Essentialism** | Treating a constructed administrative label as an immutable natural essence. | Trace the institutional criteria and governance plane behind the label (Report D). |
+| **Narrative Overfitting** | Imposing intentional plot or conspiracy onto coincidental sequence. | Test temporal junctures, alternative causes, and base rates ([Report E](./e-reference-grounding-and-epistemic-validity.md)). |
+| **Identity Essentialism** | Treating a constructed administrative label as an immutable natural essence. | Trace the institutional criteria and governance plane behind the label ([Report D](./d-concepts-categories-and-frames.md)). |
 | **Legitimacy Laundering** | Accepting secondary intermediaries' neutral aesthetic without tracing provenance. | Trace funding, institutional ties, and primary sources. |
 | **Suspicion Theater** | Assuming every institutional phrase or policy is covert manipulation without evidence. | Analyze ordinary functional purpose *alongside* power/framing effects; keep motive inferences proportional to evidence. |
 
@@ -150,10 +204,10 @@ In digital ecosystems, **platform architecture** actively shapes discourse dynam
 
 | Concept | Report H Owns | Deepened In | Boundary Rule |
 |---|---|---|---|
-| **Collective Symbols, Myth & Ritual** | Macro discourse, legitimation & social construction | **Report I** (Symbolic Culture, Myth, Ritual & Memetics) | H explains institutional discourse and social reality; **I** explains high-compression symbolic objects, sacred boundaries, rituals, and memes (next in Volume II). |
-| **Visual & Media Framing** | Textual/narrative salience | **Report J** (Multimodal Signs & Interface Symbolics) | H owns verbal/institutional framing; **J** closes Volume II with visual, auditory, cinematic, and UI grammars. |
-| **Euphemism & Contested Labels** | Ideological normalization | **Report K** (Ambiguity, Polysemy & Semantic Drift) | H owns power/legitimacy framing; K owns lexical drift and reclamation mechanics. |
-| **Strategic Propaganda & Manipulation** | Ordinary social discourse & legitimation | **Report M** (Semantic Pathologies & Manipulation) | H analyzes how social worlds operate routinely; M isolates deliberate distortion and forensic repair. |
+| **Collective Symbols, Myth & Ritual** | Macro discourse, legitimation & social construction | **[Report I](./i-symbolic-culture-myth-ritual-and-memetics.md)** (Symbolic Culture, Myth, Ritual & Memetics) | H explains institutional discourse and social reality; **I** explains high-compression symbolic objects, sacred boundaries, rituals, and memes (next in Volume II). |
+| **Visual & Media Framing** | Textual/narrative salience | **[Report J](./j-multimodal-signs-and-interface-symbolics.md)** (Multimodal Signs & Interface Symbolics) | H owns verbal/institutional framing; **J** closes Volume II with visual, auditory, cinematic, and UI grammars. |
+| **Euphemism & Contested Labels** | Ideological normalization | **[Report K](./k-ambiguity-polysemy-and-semantic-drift.md)** (Ambiguity, Polysemy & Semantic Drift) | H owns power/legitimacy framing; K owns lexical drift and reclamation mechanics. |
+| **Strategic Propaganda & Manipulation** | Ordinary social discourse & legitimation | **[Report M](./m-semantic-pathologies-manipulation-and-interpretive-failure.md)** (Semantic Pathologies & Manipulation) | H analyzes how social worlds operate routinely; M isolates deliberate distortion and forensic repair. |
 
 ---
 
@@ -179,7 +233,7 @@ In digital ecosystems, **platform architecture** actively shapes discourse dynam
 
 ## 14. What Report H Gives the Canon
 
-Report H gives the canon its **social-literacy layer**, showing how utterances and cognitive metaphors scale into shared narratives, institutional facts, legitimacy regimes, and public realities. It hands straight into **Report I** (still within **Volume II**), which examines how cultures compress those social worlds into portable, emotionally charged symbols, myths, rituals, taboos, and memes.
+Report H gives the canon its **social-literacy layer**, showing how utterances and cognitive metaphors scale into shared narratives, institutional facts, legitimacy regimes, and public realities. It hands straight into **[Report I](./i-symbolic-culture-myth-ritual-and-memetics.md)** (still within **Volume II**), which examines how cultures compress those social worlds into portable, emotionally charged symbols, myths, rituals, taboos, and memes.
 
 ---
 
